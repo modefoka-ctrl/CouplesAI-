@@ -110,6 +110,49 @@ t = run_js(STUBS + data + "\n" + inline_of(index, "function generate()") + REND,
 check(t["n"] == 6 and t["cards"] == 6, "six variants render as six cards")
 check("copyVariant(this)" in t["html"] and len(t["prompt"]) > 100, "each card has a Copy button and stores its full prompt (a broken onclick once disabled copying)")
 
+print("\n5b. Solo and Group (world data is written for couples; the adapter reshapes it)")
+_sb = data[data.index("const SUBJECTS"):]; _j = _sb.index("["); _d = 0
+for _k, _ch in enumerate(_sb[_j:], _j):
+    if _ch == "[": _d += 1
+    elif _ch == "]":
+        _d -= 1
+        if _d == 0: _sb = _sb[_j:_k + 1]; break
+_ids = re.findall(r"value\s*:\s*['\"]([^'\"]+)['\"]", _sb)
+SID = {"solo": next((i for i in _ids if re.search("solo|single", i, re.I)), None), "group": next((i for i in _ids if re.search("group|friend", i, re.I)), None)}
+check(all(SID.values()), f"the subject selector offers solo and group ({_ids})")
+FORBID = {"solo": re.compile(r"each other|\bthe other\b|one another|\bcouple|\bpartner\b|wearing [^.]*\beach\b|\bsubjects\b|double portrait|faces fill", re.I),
+          "group": re.compile(r"\bcouple|\bpartner\b|\bthe other\b(?!s)|double portrait", re.I)}
+for _kind in ("solo", "group"):
+    if not SID[_kind]: continue
+    _rs = harness(data, index, SID[_kind])
+    _bad = [k for k, p in _rs["all"].items() if FORBID[_kind].search(p)] + [w + " (variants)" for w, v in _rs["first"].items() if any(FORBID[_kind].search(x) for x in v["variants"])]
+    check(not _bad, f"{_kind}: all {len(_rs['all'])} prompts and every variant read correctly for this subject")
+    for _b in _bad[:4]:
+        _p = _rs["all"].get(_b) or " ".join(_rs["first"].get(_b.split(" ")[0], {}).get("variants", []))
+        _m = FORBID[_kind].search(_p); print("      ", _b, "->", _m.group(0) if _m else "?", "|", _p[max(0, (_m.start() if _m else 0) - 60):(_m.end() if _m else 0) + 40])
+SUBJ_QP = r"""
+;(function(){var res={};
+ var FB={solo:/each other|\bthe other\b|one another|\bcouple|\bpartner\b|wearing [^.]*\beach\b|\bsubjects\b|double portrait/i, group:/\bcouple|\bpartner\b|\bthe other\b(?!s)|double portrait/i};
+ ['solo','group'].forEach(function(k){var bad=0,unfit=0,n=0; S.subject=__IDS[k];
+   for(var i=0;i<400;i++){randomize();n++; if(!_isGeneric(S.pose)&&!poseFits(S.pose,k)) unfit++; var v=buildVariants(); var hit=v.filter(function(x){return FB[k].test(x.full);})[0]; if(hit){bad++; if(!res[k+'s']){var q=hit.full.search(FB[k]); res[k+'s']=hit.full.slice(Math.max(0,q-70),q+50);}}}
+   res[k]={n:n,bad:bad,unfit:unfit};});
+ var t0=0,t0g=0,tt=0; ['solo','group'].forEach(function(k){WORLDS.forEach(function(w){w.tensions.forEach(function(t){tt++; var a=w.affinities[t].poses; if(!a.some(function(p){return poseFits(p,k);})){t0++; if(!w.poses.some(function(p){return poseFits(p,k);})) t0g++;}});});});
+ var ub={solo:0,group:0,lookSolo:0,checked:0};
+ WORLDS.forEach(function(w){w.poses.forEach(function(p){['solo','group'].forEach(function(k){var a=adaptPose(p,k);ub.checked++;if(a!==null&&/\bboth\b/i.test(a)) ub[k]++;});}); w.looks.forEach(function(l){if(/\beach\b/i.test(adaptLook(l,'solo'))) ub.lookSolo++;});});
+ res.unit=ub;
+ res.noMatch=t0; res.noWorld=t0g; res.total=tt; res.hasSetSubject=(typeof setSubject==='function');
+ console.log('@@S@@'+JSON.stringify(res));process.exit(0);})();
+"""
+if all(SID.values()):
+    _q = run_js(STUBS + "var __IDS=" + json.dumps(SID) + ";\n" + data + "\n" + inline_of(index, "function generate()") + SUBJ_QP, "@@S@@")
+    check(_q["hasSetSubject"], "the quick page has a Solo / Couple / Group selector")
+    check(_q["unit"]["solo"] == 0 and _q["unit"]["group"] == 0 and _q["unit"]["lookSolo"] == 0, f"no adapted pose still says 'both' and no solo wardrobe still says 'each' ({_q['unit']['checked']} pose adaptations checked)")
+    for _kind in ("solo", "group"):
+        check(_q[_kind]["bad"] == 0 and _q[_kind]["unfit"] == 0, f"quick page {_kind}: {_q[_kind]['n']} random draws, every variant reads correctly and every pose fits")
+        if _q[_kind]["bad"] or _q[_kind]["unfit"]: print("      ", _q[_kind], "|", _q.get(_kind + "s"))
+    check(_q["noWorld"] == 0, "every world has Solo and Group poses (no generic fallback needed)")
+    if _q["noMatch"] > 0.05 * _q["total"]: warn(f"{_q['noMatch']} of {_q['total']} solo/group tension checks have no fitting pose in their matched set (they use another pose from the same world)")
+
 print("\n6. Full generator (its real randomizers, run in a tolerant stub DOM)")
 FULL_STUBS = r"""
 const __els={};
@@ -148,18 +191,27 @@ FULLTEST = r"""
  function unlock(){for(var key in LOCKS)LOCKS[key]=false;}
  try{for(var i=0;i<1500;i++){unlock();randomizeAll();chk('rand');}}catch(e){res.errors.push('randomizeAll: '+e.message);}
  try{for(var j=0;j<1500;j++){unlock();if(j%25===0)randomizeAll();spinUnlocked();chk('spin');}}catch(e){res.errors.push('spinUnlocked: '+e.message);}
+ var FORB={solo:/each other|\bthe other\b|one another|\bcouple|\bpartner\b|wearing [^.]*\beach\b|\bsubjects\b|double portrait/i,group:/\bcouple|\bpartner\b|\bthe other\b(?!s)|double portrait/i};
+ ['solo','group'].forEach(function(k){S.subject=__IDS[k];var n=0,unfit=0,bad=0;
+   for(var i=0;i<600;i++){unlock();(i%2?spinUnlocked:randomizeAll)();n++; if(S.pose&&!_isGeneric(S.pose)&&!poseFits(S.pose,k)) unfit++; var p=buildPromptString(); if(FORB[k].test(p)){bad++; if(!res['s_'+k]){var q=p.search(FORB[k]); res['s_'+k]=p.slice(Math.max(0,q-70),q+50);}}}
+   res['subj_'+k]={n:n,unfit:unfit,bad:bad};});
+ S.subject='couple';
  console.log('@@F@@'+JSON.stringify(res));process.exit(0);
 })();
 """
 ap = re.findall(r"const AFFINITY_RATE\s*=\s*([0-9.]+)", full)
 check(bool(ap) and float(ap[0]) == 1.0, "AFFINITY_RATE is 1: randomizeAll/spinUnlocked always draw from the tension's matched set (0.7 mixed scenes)")
 try:
-    fr = run_js(FULL_STUBS + data + "\n" + inline_of(full, "function buildPromptString") + FULLTEST, "@@F@@")
+    fr = run_js(FULL_STUBS + "var __IDS=" + json.dumps(SID) + ";\n" + data + "\n" + inline_of(full, "function buildPromptString") + FULLTEST, "@@F@@")
     check(not fr["errors"], "randomizeAll and spinUnlocked run without errors")
     if fr["errors"]: print("      ", fr["errors"][:2])
     for kind, label in (("rand", "randomizeAll"), ("spin", "spinUnlocked")):
         pct = 100 * fr[kind]["all3"] / max(fr[kind]["tot"], 1)
         check(pct >= 99, f"{label}: {pct:.0f}% of {fr[kind]['tot']} draws came entirely from the tension's matched set")
+    for _kind in ("solo", "group"):
+        _s = fr.get("subj_" + _kind) or {"n": 0, "unfit": 1, "bad": 1}
+        check(_s["unfit"] == 0 and _s["bad"] == 0, f"full generator {_kind}: {_s['n']} randomize/spin draws, every pose fits and every prompt reads correctly")
+        if _s["unfit"] or _s["bad"]: print("      ", _s, "|", fr.get("s_" + _kind))
 except Exception as ex:
     warn("could not run the full page's randomizers in the stub DOM: " + str(ex)[:200])
 

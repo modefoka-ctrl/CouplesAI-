@@ -126,7 +126,7 @@ HARN = r"""
 ;(function(){var res={all:{},first:{}};
  WORLDS.forEach(function(w){w.tensions.forEach(function(t,ti){
    var a=(w.affinities&&w.affinities[t])||{locs:[w.locs[0]],poses:[w.poses[0]],looks:[w.looks[0]]};
-   S.world=w.id;S.tension=t;S.loc=a.locs[0];S.pose=a.poses[0];S.look=a.looks[0];S.lighting=null;S.shot=null;S.era=null;S.ratio='4:5';S.subject='couple';
+   S.world=w.id;S.tension=t;S.loc=a.locs[0];S.pose=(S.subject!=='couple'&&typeof pickPose==='function')?pickPose(a.poses,w):a.poses[0];S.look=a.looks[0];S.lighting=null;S.shot=null;S.era=null;S.ratio='4:5';S.subject=__SUBJ;
    var m=buildPromptString(); res.all[w.id+'|'+t]=m;
    if(ti===0) res.first[w.id]={main:m,variants:buildVariants().map(v=>v.full)};});});
  console.log('@@J@@'+JSON.stringify(res));})();
@@ -136,9 +136,9 @@ def run_js(code, tag, timeout=240):
     r = subprocess.run(["node", p], capture_output=True, text=True, timeout=timeout); os.unlink(p)
     if tag not in r.stdout: raise RuntimeError("node run failed: " + r.stderr[:600])
     return json.loads(r.stdout.split(tag)[1])
-def harness(data, simple):
-    """Run the REAL quick-page prompt code (with a stub DOM) for every world and tension."""
-    return run_js(STUBS + data + "\n" + inline_of(simple, "function generate()") + HARN, "@@J@@")
+def harness(data, simple, subject="couple"):
+    """Run the REAL quick-page prompt code (with a stub DOM) for every world and tension, for the given subject id."""
+    return run_js(STUBS + "var __SUBJ=" + json.dumps(subject) + ";\n" + data + "\n" + inline_of(simple, "function generate()") + HARN, "@@J@@")
 def node_ok(code):
     with tempfile.NamedTemporaryFile(mode="w", suffix=".js", delete=False, encoding="utf-8") as f: f.write(code); p = f.name
     ok = subprocess.run(["node", "--check", p], capture_output=True, text=True).returncode == 0; os.unlink(p); return ok

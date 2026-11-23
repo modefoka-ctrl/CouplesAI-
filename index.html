@@ -173,6 +173,9 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
 .btn-regen:hover{transform:translateY(-1px);box-shadow:0 6px 28px rgba(232,160,48,.35)}
 .btn-regen:active{transform:translateY(0)}
 
+.subj-toggle{display:flex;gap:4px;background:var(--raise);border:1px solid var(--rim);border-radius:20px;padding:3px;margin:0 0 14px;width:max-content;max-width:100%}
+.subj-btn{border:0;background:transparent;color:var(--sub);font:600 12px "Inter",sans-serif;padding:6px 16px;border-radius:16px;cursor:pointer;transition:all var(--t)}
+.subj-btn.active{background:var(--gold);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -197,8 +200,13 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
 </div>
 
 <main class="main">
+  <div class="subj-toggle" role="group" aria-label="Who is in the portrait">
+    <button type="button" class="subj-btn" data-s="solo" onclick="setSubject('solo')">Solo</button>
+    <button type="button" class="subj-btn active" data-s="couple" onclick="setSubject('couple')">Couple</button>
+    <button type="button" class="subj-btn" data-s="group" onclick="setSubject('group')">Group</button>
+  </div>
   <div class="intro" id="intro" style="display:none;margin-bottom:16px;background:var(--lift);border-radius:var(--r-lg);border:1px solid var(--rim);padding:14px 16px">
-    <div style="font-size:12px;color:var(--sub);line-height:1.7;margin-bottom:10px">A random world, tension, location, pose and wardrobe are selected automatically. Each variant is a different photographic strategy for the same scene. Copy any prompt and paste it directly into your AI image generator.</div>
+    <div style="font-size:12px;color:var(--sub);line-height:1.7;margin-bottom:10px">A random world, tension, location, pose and wardrobe are selected automatically. Each variant is a different photographic strategy for the same scene. Pick Solo, Couple or Group above, then copy any prompt and paste it directly into your AI image generator.</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
       <div style="font-size:10px;color:var(--mute);display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:50%;background:#e8a030;display:inline-block;flex-shrink:0"></span>Cinematic Scale</div>
       <div style="font-size:10px;color:var(--mute);display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:50%;background:#f0a060;display:inline-block;flex-shrink:0"></span>Human Scale</div>
@@ -321,7 +329,7 @@ function randomize(){
   var aff=(world.affinities&&world.affinities[S.tension])||{};
   var from=function(own,all){return (own&&own.length)?own:all;};
   if(world.locs&&world.locs.length) S.loc=pick(from(aff.locs,world.locs));
-  if(world.poses&&world.poses.length) S.pose=pick(from(aff.poses,world.poses));
+  if(world.poses&&world.poses.length) S.pose=pickPose(from(aff.poses,world.poses),world);
   if(world.looks&&world.looks.length) S.look=pick(from(aff.looks,world.looks));
   // Pick lighting filtered by loc
   if(Math.random()>.3){
@@ -470,6 +478,17 @@ window.addEventListener('load', function(){
   }
 });
 
+
+function setSubject(k){
+  S.subject=k;
+  var bs=document.querySelectorAll('.subj-btn');
+  for(var i=0;i<bs.length;i++) bs[i].classList.toggle('active',bs[i].getAttribute('data-s')===k);
+  generate();
+}
+// Solo / Group: the prompt builders see the pose, wardrobe, location and wording adapted to the subject
+if(typeof buildVariants==='function'){var __bv=buildVariants; buildVariants=function(){return withSubject(__bv,arguments,this);};}
+if(typeof buildPromptString==='function'){var __bpi=buildPromptString; buildPromptString=function(){return withSubject(__bpi,arguments,this);};}
+if(typeof populateDial==='function'&&!populateDial.__s){var __pdi=populateDial; populateDial=subjectDial(__pdi); populateDial.__s=1;}
 </script>
 <!-- Buy Me a Coffee Widget -->
 <script data-name="BMC-Widget" data-cfasync="false"

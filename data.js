@@ -662,7 +662,7 @@ const WORLDS = [
       "riddle vs. reveal",
       "secret door vs. grand entrance",
       "fog vs. spotlight",
-      "partner vs. rival",
+      "ally vs. rival",
       "puzzle vs. plot twist",
       "shadow vs. spark",
       "magnifying glass vs. champagne",
@@ -958,7 +958,7 @@ const WORLDS = [
           "tuxedo and evening gown each"
         ]
       },
-      "partner vs. rival": {
+      "ally vs. rival": {
         "locs": [
           "speakeasy behind bookcase",
           "foggy London street with a gaslight",
@@ -1377,7 +1377,7 @@ const WORLDS = [
       "rope vs. void",
       "pace vs. fatigue",
       "loaded vs. free",
-      "partner vs. self",
+      "ally vs. self",
       "weather vs. will",
       "trail vs. off-trail",
       "gear vs. skin",
@@ -1735,7 +1735,7 @@ const WORLDS = [
           "wool jumper and beanie each"
         ]
       },
-      "partner vs. self": {
+      "ally vs. self": {
         "locs": [
           "Pyrenees pass stone refuge",
           "Japanese Alps cedar forest",
@@ -19013,3 +19013,128 @@ const TENSION_TRANSLATIONS = {
   "the year ending vs. the year beginning": "the hinge between what was and what might be",
   "home vs. diaspora": "chinese new year in the country you left and the country you’re in"
 };
+
+// ── Subject adaptation: poses, wardrobe and wording for solo / couple / group ─────────────────
+// World data is written for a couple ("both ...", "one ..., the other ...", "... each"). These rules
+// reshape it at prompt time. Poses that need a partner are filtered out for Solo; romantic ones for Group.
+var REL_SOLO_HARD=/each other|\bother\b|one another|kiss|embrac|\bhug(?:s|ged|ging)?\b|tangled|\bshar(?:e|es|ed|ing)\b|between (?:them|the two)|clink|two (?:straws|spoons|cups)|duet|in sync|synchron|in unison|mirrored (?:poses?|stance)|mirror image|symmetr|identical|\bpair\b|couple|partner|each looking|facing each|trading|taking turns|passing (?:dishes|food|plates|each)|handing|feeding|swapping|\bone on each\b|\bboth\b|opposite|back to back|face to face|forehead|, one\b|\band one\b|\bwith each\b/i;
+var REL_GROUP=/kiss|forehead|tango|exchanging rings|\brings?\b|veil|signing the register|\bvows?\b|tangled|feeding|serenad|swoon|propos|honeymoon|\btwo\b|for two|cheek to cheek|nose to nose|spoons|straws|slow danc|face to face|romantic|lovers|bride|groom|\belop|lipsync|\bdip(?:ping|s)?\b/i;
+var SINGULARS=[[/\bfaces\b/g,'face'],[/\bheads\b/g,'head'],[/\bcoats\b/g,'coat'],[/\bhats\b/g,'hat'],[/\bscarves\b/g,'scarf'],[/\bcapes\b/g,'cape'],[/\bskirts\b/g,'skirt'],[/\brobes\b/g,'robe'],[/\bmasks\b/g,'mask'],[/\bhelmets\b/g,'helmet'],[/\blaps\b/g,'lap'],[/\bbags\b/g,'bag'],[/\bveils\b/g,'veil'],[/\bfigures\b/g,'figure']];
+var LOOK_SINGULARS=[[/\bjackets\b/g,'jacket'],[/\bcoats\b/g,'coat'],[/\bhats\b/g,'hat'],[/\bsuits\b/g,'suit'],[/\bwindbreakers\b/g,'windbreaker'],[/\bgowns\b/g,'gown'],[/\bdresses\b/g,'dress'],[/\bscarves\b/g,'scarf'],[/\bcapes\b/g,'cape'],[/\brobes\b/g,'robe'],[/\bskirts\b/g,'skirt'],[/\bshirts\b/g,'shirt'],[/\bsweaters\b/g,'sweater'],[/\bjumpers\b/g,'jumper'],[/\bvests\b/g,'vest'],[/\btunics\b/g,'tunic'],[/\bcloaks\b/g,'cloak'],[/\buniforms\b/g,'uniform'],[/\boutfits\b/g,'outfit'],[/\bcostumes\b/g,'costume'],[/\bblouses\b/g,'blouse'],[/\bcardigans\b/g,'cardigan'],[/\bparkas\b/g,'parka'],[/\bponchos\b/g,'poncho'],[/\bhelmets\b/g,'helmet'],[/\bhoodies\b/g,'hoodie'],[/\bkimonos\b/g,'kimono'],[/\btees\b/g,'tee'],[/\btops\b/g,'top'],[/\bheaddresses\b/g,'headdress'],[/\bbodysuits\b/g,'bodysuit'],[/\bjumpsuits\b/g,'jumpsuit'],[/\bleotards\b/g,'leotard'],[/\bgowns\b/g,'gown'],[/\bwigs\b/g,'wig'],[/\bblazers\b/g,'blazer'],[/\bwaistcoats\b/g,'waistcoat'],[/\bsashes\b/g,'sash'],[/\btracksuits\b/g,'tracksuit'],[/\bchokers\b/g,'choker']];
+var GENDER_SPLIT=/(?:suit|tuxedo|tailcoat|doublet|sherwani|dinner jacket|morning coat)\b.*\band\b.*(?:gown|dress|skirt|bodice|corset|lehenga|saree)|(?:gown|dress|skirt|bodice|corset|lehenga|saree)\b.*\band\b.*(?:suit|tuxedo|tailcoat|doublet|sherwani|dinner jacket|morning coat)/i;
+var PARTNER_CLAUSE=/,\s*(?:hand in hand|arm in arm|side by side|shoulder to shoulder|\b(?:heads?|shoulders?) (?:together|touching)|holding hands|hands (?:joined|clasped|linked)|arms around each other|close together|together)(?=\s*(?:,|$))/gi;
+var PARTNER_WORD=/\b(?:hand in hand|arm in arm|side by side|shoulder to shoulder|together)\b/gi;
+
+function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
+function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
+function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
+function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
+function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
+function _isGeneric(text){return (typeof SOLO_POSES!=='undefined'&&SOLO_POSES.indexOf(text)>-1)||(typeof GROUP_POSES!=='undefined'&&GROUP_POSES.indexOf(text)>-1);}
+function _stripPartner(t){
+  t=t.replace(PARTNER_CLAUSE,'').replace(PARTNER_WORD,'');
+  return t.replace(/\s+,/g,',').replace(/,\s*,/g,',').replace(/\s{2,}/g,' ').replace(/[,\s]+$/,'').replace(/^[,\s]+/,'').trim();
+}
+function _soloPose(text){
+  var t=String(text).trim().replace(/the other (side|end|shore|bank|way|direction|room)\b/gi,'the far $1').replace(/\bmatching\s+/gi,''), m;
+  if(/^one\b/i.test(t)&&(m=t.match(/^one\s+(.+?),\s+(?:and\s+)?(?:the\s+)?other\b/i))) t=m[1];
+  else if(/^both\b/i.test(t)) t=t.replace(/^both\s+/i,'');
+  else if(/^one\b/i.test(t)) t=t.replace(/^one\s+/i,'');
+  t=_stripPartner(t);
+  if(!t||t.split(/\s+/).length<2||REL_SOLO_HARD.test(t)) return null;
+  for(var i=0;i<SINGULARS.length;i++) t=t.replace(SINGULARS[i][0],SINGULARS[i][1]);
+  return t;
+}
+function _groupPose(text){
+  var t=String(text).trim().replace(/the other (side|end|shore|bank|way|direction|room)\b/gi,'the far $1');
+  if(REL_GROUP.test(t)) return null;
+  t=t.replace(/^both\b/i,'everyone').replace(/\bboth\b/gi,'everyone');
+  t=t.replace(/,\s+the other(?=\s)/g,', the others');
+  t=t.replace(/\bthe other's\b/g,"a friend's").replace(/\bthe other\b(?!s)/g,'a friend');
+  return t;
+}
+// the pose reworded for the subject, or null when it does not fit (needs a partner / is romantic)
+function adaptPose(text,kind){
+  if(!text||text==='__ai__'||!kind||kind==='couple') return text;
+  if(_isGeneric(text)) return text;
+  return kind==='solo'?_soloPose(text):_groupPose(text);
+}
+function poseFits(text,kind){return !kind||kind==='couple'||adaptPose(text,kind)!==null;}
+function fallbackPose(kind,seed){
+  var L=kind==='solo'?SOLO_POSES:GROUP_POSES, h=0, s=String(seed||'x');
+  for(var i=0;i<s.length;i++) h=(h*31+s.charCodeAt(i))>>>0;
+  return L[h%L.length];
+}
+function adaptPoseSafe(text,kind){var r=adaptPose(text,kind);return r===null?fallbackPose(kind,text):r;}
+function adaptLook(text,kind){
+  if(!text||text==='__ai__'||!kind||kind==='couple') return text;
+  var t=String(text).replace(/\bmatching\s+/gi,'').replace(/\bcouples?[\s-]+(?=\w)/gi,'');
+  if(kind==='solo'){
+    if(GENDER_SPLIT.test(t)) t=t.replace(/\s+and\s+/,' or ');
+    t=t.replace(/\s+each\b/,'');
+    for(var i=0;i<LOOK_SINGULARS.length;i++) t=t.replace(LOOK_SINGULARS[i][0],LOOK_SINGULARS[i][1]);
+  }
+  return t;
+}
+function adaptLoc(text,kind){
+  if(!text||text==='__ai__'||!kind||kind==='couple') return text;
+  var t=String(text);
+  if(kind==='solo') return t.replace(/table for two/gi,'table for one').replace(/\bone couple\b/gi,'one person').replace(/\bcouples\b/gi,'people').replace(/\bduet\b/gi,'solo');
+  return t.replace(/table for two/gi,'long table for friends').replace(/\bone couple\b/gi,'one group').replace(/\bcouples\b/gi,'groups').replace(/\bduet\b/gi,'singalong');
+}
+// directives, prefixes and suffixes: "the figures" -> "the figure", "double portrait" -> "portrait", etc.
+function adaptWords(text,kind){
+  if(!text||!kind||kind==='couple') return text;
+  var t=String(text);
+  if(kind==='group') return t.replace(/double portrait/gi,'group portrait');
+  return t.replace(/double portrait/gi,'portrait')
+    .replace(/subjects are the witnesses/gi,'subject is the witness').replace(/subjects are the heroes/gi,'subject is the hero')
+    .replace(/subjects may be heroes, villains, mad scientists, creatures or aliens/gi,'subject may be a hero, villain, mad scientist, creature or alien')
+    .replace(/\bsubjects are\b/gi,'subject is').replace(/\bsubjects do not\b/gi,'subject does not').replace(/\bsubjects exist\b/gi,'subject exists').replace(/\bsubjects\b/gi,'subject')
+    .replace(/\bthe figures\b/gi,'the figure').replace(/\bthe sitters\b/gi,'the sitter')
+    .replace(/\bfaces fill\b/gi,'face fills').replace(/\bfaces\b/gi,'face').replace(/\bfull bodies\b/gi,'full body').replace(/\bbodies as canvas\b/gi,'body as canvas');
+}
+function adaptWorldText(w,kind){
+  if(!w||!kind||kind==='couple') return w;
+  var c=Object.assign({},w);
+  if(w.promptPrefix) c.promptPrefix=adaptWords(w.promptPrefix,kind);
+  if(w.promptSuffix) c.promptSuffix=adaptWords(w.promptSuffix,kind);
+  if(w.variantDirectives) c.variantDirectives=w.variantDirectives.map(function(d){return adaptWords(d,kind);});
+  return c;
+}
+// a pose from `src` (original strings) that fits the current subject: matched set, then the world, then the generic lists
+function pickPose(src,world){
+  var kind=subjectKind();
+  if(kind==='couple') return pick(src);
+  var ok=src.filter(function(p){return poseFits(p,kind);});
+  if(ok.length) return pick(ok);
+  if(world){var wp=world.poses.filter(function(p){return poseFits(p,kind);}); if(wp.length) return pick(wp);}
+  return pick(kind==='solo'?SOLO_POSES:GROUP_POSES);
+}
+// run a prompt builder with pose, wardrobe, location and world wording adapted to the subject (nested calls pass straight through)
+var _inSubj=false;
+function withSubject(fn,args,self){
+  var kind=subjectKind();
+  if(kind==='couple'||_inSubj) return fn.apply(self,args);
+  var sp=S.pose,sl=S.look,sc=S.loc,w=(typeof getWorld==='function')?getWorld():null,wi=w?WORLDS.indexOf(w):-1,vd=null,tk=null,tv=null;
+  _inSubj=true; S.pose=adaptPoseSafe(S.pose,kind); S.look=adaptLook(S.look,kind); S.loc=adaptLoc(S.loc,kind);
+  if(wi>-1) WORLDS[wi]=adaptWorldText(w,kind);
+  if(typeof VARIANT_DIRECTIVES!=='undefined'){vd=VARIANT_DIRECTIVES.slice(); for(var i=0;i<VARIANT_DIRECTIVES.length;i++) VARIANT_DIRECTIVES[i]=adaptWords(vd[i],kind);}
+  if(typeof TENSION_TRANSLATIONS!=='undefined'&&S.tension&&TENSION_TRANSLATIONS[S.tension]&&/two people|couple|you and|she held you/i.test(TENSION_TRANSLATIONS[S.tension])){tk=S.tension;tv=TENSION_TRANSLATIONS[tk];delete TENSION_TRANSLATIONS[tk];}
+  try{return fn.apply(self,args);}
+  finally{_inSubj=false; S.pose=sp; S.look=sl; S.loc=sc; if(wi>-1) WORLDS[wi]=w; if(vd) for(var j=0;j<vd.length;j++) VARIANT_DIRECTIVES[j]=vd[j]; if(tk) TENSION_TRANSLATIONS[tk]=tv;}
+}
+
+// a populateDial that is subject-aware: poses are listed by populatePoseForSubject; wardrobe and location labels are reworded
+function subjectDial(_pd){
+  return function(key){
+    var kind=subjectKind();
+    if(key==='pose'&&kind!=='couple'&&typeof populatePoseForSubject==='function'){populatePoseForSubject();return;}
+    var r=_pd.apply(this,arguments);
+    if(key!=='pose'&&kind!=='couple'){
+      var sel=document.getElementById('s-'+key);
+      if(sel&&sel.options){for(var i=0;i<sel.options.length;i++){var o=sel.options[i];if(o.value&&o.value!=='__ai__') o.textContent=(key==='look')?adaptLook(o.value,kind):adaptLoc(o.value,kind);}}
+    }
+    return r;
+  };
+}

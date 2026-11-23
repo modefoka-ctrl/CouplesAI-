@@ -992,9 +992,9 @@ function updatePrompt(){
   const dot='<span style="color:#2e2a25">.</span>';
   const parts=[];
   if(S.tension && !(translateTension(S.tension)===S.tension && (S.loc||S.pose))) parts.push('<span class="pt-tension">'+translateTension(S.tension)+'</span>');
-  if(S.loc){ const v=S.loc==='__ai__'?'[AI: location]':S.loc; parts.push('<span class="pt-loc">'+v+'</span>'); }
-  if(S.pose){ const v=S.pose==='__ai__'?'[AI: pose]':S.pose; parts.push('<span class="pt-pose">'+v+'</span>'); }
-  if(S.look){ const v=S.look==='__ai__'?'[AI: look]':S.look; parts.push('<span class="pt-look">'+v+'</span>'); }
+  if(S.loc){ const v=S.loc==='__ai__'?'[AI: location]':adaptLoc(S.loc,subjectKind()); parts.push('<span class="pt-loc">'+v+'</span>'); }
+  if(S.pose){ const v=S.pose==='__ai__'?'[AI: pose]':adaptPoseSafe(S.pose,subjectKind()); parts.push('<span class="pt-pose">'+v+'</span>'); }
+  if(S.look){ const v=S.look==='__ai__'?'[AI: look]':adaptLook(S.look,subjectKind()); parts.push('<span class="pt-look">'+v+'</span>'); }
   if(S.era){ const e=ERAS.find(x=>x.label===S.era); if(e) parts.push('<span class="pt-era">'+e.tone+' aesthetic</span>'); }
   if(S.lighting){ const v=S.lighting==='__ai__'?'[AI: lighting]':('lit by '+S.lighting); parts.push('<span class="pt-light">'+v+'</span>'); }
   if(S.shot){ const v=S.shot==='__ai__'?'[AI: shot]':S.shot; parts.push('<span class="pt-shot">'+v+'</span>'); }
@@ -1378,7 +1378,7 @@ function randomizeAll(){
     const pool=key==='loc'?'locs':key==='pose'?'poses':'looks';
     const aff=S.tension&&w.affinities&&w.affinities[S.tension]?(w.affinities[S.tension][pool]||[]):[];
     const src=aff.length&&Math.random()<AFFINITY_RATE?aff:w[pool];
-    S[key]=pick(src);
+    S[key]=(key==='pose'?pickPose(src,w):pick(src));
   });
   populateDials();
   ['loc','pose','look'].forEach(key=>{
@@ -1454,7 +1454,7 @@ function spinUnlocked(){
     const pool=key==='loc'?'locs':key==='pose'?'poses':'looks';
     const aff=S.tension&&w.affinities&&w.affinities[S.tension]?(w.affinities[S.tension][pool]||[]):[];
     const src=aff.length&&Math.random()<AFFINITY_RATE?aff:w[pool];
-    S[key]=pick(src);
+    S[key]=(key==='pose'?pickPose(src,w):pick(src));
   });
   populateDials();
   ['loc','pose','look'].forEach(key=>{
@@ -1719,43 +1719,35 @@ function onRatio(){
   updatePrompt();
 }
 function onSubject(){
-  const v=document.getElementById('s-subject').value;
-  S.subject=v||'couple';
-  // Repopulate pose dial with subject-appropriate poses
-  populatePoseForSubject();
+  const sub=document.getElementById('s-subject');
+  if(sub&&sub.value) S.subject=sub.value;
+  const kind=subjectKind();
+  // a pose picked for a couple may not suit a solo or group portrait: clear it (unless locked)
+  if(kind!=='couple'&&S.pose&&S.pose!=='__ai__'&&!LOCKS.pose&&!_isGeneric(S.pose)&&!poseFits(S.pose,kind)) S.pose=null;
+  populateDial('loc'); populatePoseForSubject(); populateDial('look');
   updatePrompt();
 }
 function populatePoseForSubject(){
-  const sel=document.getElementById('s-pose');
-  if(!sel) return;
+  const kind=subjectKind();
+  if(kind==='couple'){ populateDial('pose'); return; }
+  const sel=document.getElementById('s-pose'); if(!sel) return;
   const w=getWorld();
-  if(S.subject==='solo'){
-    sel.innerHTML='<option value="">\u2014 choose pose \u2014</option><option value="__ai__">✦ AI decides</option>';
-    const sg=document.createElement('optgroup'); sg.label='▸ Solo poses';
-    SOLO_POSES.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;sg.appendChild(o);});
-    sel.appendChild(sg);
-    if(w){
-      const wg=document.createElement('optgroup'); wg.label='▸ World poses (adapt for solo)';
-      w.poses.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;wg.appendChild(o);});
-      sel.appendChild(wg);
-    }
-  } else if(S.subject==='group'){
-    sel.innerHTML='<option value="">\u2014 choose pose \u2014</option><option value="__ai__">✦ AI decides</option>';
-    const sg=document.createElement('optgroup'); sg.label='▸ Group poses';
-    GROUP_POSES.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;sg.appendChild(o);});
-    sel.appendChild(sg);
-    if(w){
-      const wg=document.createElement('optgroup'); wg.label='▸ World poses (adapt for group)';
-      w.poses.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;wg.appendChild(o);});
-      sel.appendChild(wg);
-    }
-  } else {
-    // couple \u2014 normal populateDial
-    populateDial('pose');
-  }
-  // restore selected value if still present
-  if(S.pose){try{sel.value=S.pose;}catch(e){}}
-  sel.classList.toggle('has-val',!!(S.pose&&S.pose!=='__ai__'));
+  sel.innerHTML='<option value="">— pose —</option><option value="__ai__">✦ AI decides</option>';
+  const add=function(list,label){
+    const items=list.filter(function(p){return poseFits(p,kind);});
+    if(!items.length) return;
+    const g=document.createElement('optgroup'); g.label=label;
+    items.forEach(function(p){var o=document.createElement('option'); o.value=p; o.textContent=adaptPose(p,kind); g.appendChild(o);});
+    sel.appendChild(g);
+  };
+  const aff=w&&S.tension&&w.affinities&&w.affinities[S.tension]?(w.affinities[S.tension].poses||[]):[];
+  if(aff.length) add(aff,'Matched to this tension');
+  if(w) add(w.poses.filter(function(p){return aff.indexOf(p)<0;}),'More from this world');
+  const gen=kind==='solo'?SOLO_POSES:GROUP_POSES;
+  const g2=document.createElement('optgroup'); g2.label=kind==='solo'?'Solo poses':'Group poses';
+  gen.forEach(function(p){var o=document.createElement('option'); o.value=p; o.textContent=p; g2.appendChild(o);});
+  sel.appendChild(g2);
+  if(S.pose) sel.value=S.pose;
 }
 
 
@@ -2031,6 +2023,11 @@ if(hadURL){
   if(ssu&&S.subject){ssu.value=S.subject;onSubject();}
 }
 
+
+// Solo / Group: the prompt builders and dial lists see the pose, wardrobe, location and wording adapted to the subject
+if(typeof buildPromptString==='function'){var __bps=buildPromptString; buildPromptString=function(){return withSubject(__bps,arguments,this);};}
+if(typeof refineLocal==='function'){var __rl=refineLocal; refineLocal=function(){return withSubject(__rl,arguments,this);};}
+if(typeof populateDial==='function'&&!populateDial.__s){var __pd=populateDial; populateDial=subjectDial(__pd); populateDial.__s=1;}
 </script>
 <!-- Buy Me a Coffee Widget -->
 <script data-name="BMC-Widget" data-cfasync="false"
