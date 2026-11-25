@@ -45,7 +45,7 @@ Per-world fields: `id, name, sub, color, tensions[], locs[], poses[], looks[], a
 `Create a {ratio} {subject} — ` + `[promptPrefix] ` + **scene sentence** + `.` + **mood note**
 - Scene sentence: `[tension phrase — ]pose {joiner} location[, wearing look][, bathed in lighting][, era aesthetic][. Shot as: shot]`.
 - Mood note: ` The emotional tension — {tension} — is atmosphere only. Do not illustrate it literally.` (skipped when `tensionIsStyle`) + ` {promptSuffix}`.
-- **Prefix worlds** (art, hero, cctv, legend, mystery, runway, expedition, archive, space, studio, bmovie, surreal, history) drop the lighting and era clauses, and drop the generic variant directive. They therefore **must** have 6 `variantDirectives`, or their six variants will not differ.
+- **Prefix worlds** (art, hero, legend, mystery, runway, expedition, archive, space, studio, bmovie, surreal, history) drop the lighting and era clauses, and drop the generic variant directive. They therefore **must** have 6 `variantDirectives`, or their six variants will not differ.
 - A tension with no `translations` entry appears once, in the mood note only.
 - **Six variants:** `TEMPLATES[0..5]` in the template reorder the sentence; each variant starts with `variantDirectives[i]` (world-specific) or the generic lens-based directive (non-prefix worlds).
 - The assembly logic exists **three times** (inline in `index.html`, inline in `full.html`, and `TEMPLATES` in `data.js`). Change one, change all, then run the checks.
@@ -92,7 +92,7 @@ Per-world fields: `id, name, sub, color, tensions[], locs[], poses[], looks[], a
 10. A prefix world without `variantDirectives` gives six near-identical variants.
 
 ## 11. History (summary)
-Started with 52 worlds. **Removed:** kitchen, farm, pier, dusk, spring, summer, autumn, winter, travel, market, monastery, concrete, dust, diner, still, absurd, glass, iron. **Added:** studio, bmovie, carnival, archive (now "THE PHOTOGRAPH", id unchanged), eleven single-holiday worlds. **Rebuilt** around scenes: art (35 artists, tension = artist), underground (subculture scenes; it was briefly turned into subways by mistake), hero (10 action genres), cctv, space, expedition and every other world (all 50 are now scene-built; the 15 original worlds went last). Protest and Underworld were replaced by Retro and Legend, and Romance, Mystery, Stage, B-Movie, Art and about 20 others were rewritten, because a product for images people frame or post cannot rest on arguments, confessions, grief or gloom. The Pollinations.ai image preview was removed from the quick page (unreliable and slow). `data.js` was split into `worlds/` and stale entries were pruned (about 15% smaller).
+Started with 52 worlds. **Removed:** kitchen, farm, pier, dusk, spring, summer, autumn, winter, travel, market, monastery, concrete, dust, diner, still, absurd, glass, iron. **Added:** studio, bmovie, carnival, archive (now "THE PHOTOGRAPH", id unchanged), eleven single-holiday worlds. **Rebuilt** around scenes: art (35 artists, tension = artist), underground (subculture scenes; it was briefly turned into subways by mistake), hero (10 action genres), cctv, space, expedition and every other world (all 50 are now scene-built; the 15 original worlds went last). Protest and Underworld were replaced by Retro and Legend, and Romance, Mystery, Stage, B-Movie, Art and about 20 others were rewritten, because a product for images people frame or post cannot rest on arguments, confessions, grief or gloom. Later, CCTV and Stage were replaced by Heist and Festival (both were bland: a staged moment in an everyday place has a low ceiling), and Mystery was restored to its original darker thriller form (the tone fix had turned it into a polite caper), now organised in scenes. Suspense is welcome; distress between the two people and gloom are not. The Pollinations.ai image preview was removed from the quick page (unreliable and slow). `data.js` was split into `worlds/` and stale entries were pruned (about 15% smaller).
 
 ## 12. Known issues and unverified
 - **No rendered images have been reviewed.** Everything above was judged from the text of the prompts and from tests; how the image generators respond is unknown.
@@ -121,8 +121,7 @@ The test for any change: *"will this render an image most people will find inter
 | id | name | tensions | locations | poses | looks | notes |
 |---|---|---|---|---|---|---|
 | romance | THE ROMANCE | 15 | 34 | 28 | 21 |  |
-| stage | THE STAGE | 10 | 30 | 12 | 10 |  |
-| mystery | THE MYSTERY | 20 | 41 | 20 | 15 | prefix world |
+| mystery | THE MYSTERY | 20 | 50 | 27 | 16 | prefix world |
 | wedding | THE WEDDING | 10 | 20 | 18 | 18 |  |
 | mountain | THE MOUNTAIN | 20 | 48 | 24 | 18 |  |
 | water | THE WATER | 20 | 50 | 24 | 18 |  |
@@ -146,6 +145,7 @@ The test for any change: *"will this render an image most people will find inter
 | circus | THE CIRCUS | 10 | 20 | 15 | 15 |  |
 | hero | THE HERO | 10 | 30 | 30 | 30 | prefix world |
 | carnival | THE CARNIVAL | 20 | 50 | 24 | 24 |  |
+| heist | THE HEIST | 20 | 42 | 24 | 18 |  |
 | gold | THE GOLD | 10 | 20 | 15 | 15 |  |
 | art | THE ART | 35 | 105 | 105 | 105 | prefix world, tension = style |
 | runway | THE RUNWAY | 20 | 46 | 20 | 15 | prefix world |
@@ -156,7 +156,6 @@ The test for any change: *"will this render an image most people will find inter
 | surreal | THE SURREAL | 20 | 40 | 20 | 15 | prefix world |
 | underground | THE UNDERGROUND | 20 | 60 | 60 | 60 |  |
 | expedition | THE EXPEDITION | 10 | 30 | 30 | 30 | prefix world |
-| cctv | THE CCTV | 10 | 30 | 20 | 10 | prefix world |
 | bmovie | THE B-MOVIE | 20 | 54 | 32 | 32 | prefix world |
 | legend | THE LEGEND | 20 | 36 | 24 | 18 | prefix world |
 | valentines | VALENTINE'S DAY | 15 | 30 | 15 | 15 |  |
@@ -170,3 +169,4 @@ The test for any change: *"will this render an image most people will find inter
 | newyearseve | NEW YEAR'S EVE | 10 | 20 | 12 | 12 |  |
 | diwali | DIWALI | 10 | 20 | 12 | 12 |  |
 | chinesenewyear | CHINESE NEW YEAR | 10 | 20 | 15 | 15 |  |
+| festival | THE FESTIVAL | 20 | 42 | 24 | 18 |  |

@@ -1,0 +1,511 @@
+{
+  "id": "heist",
+  "name": "THE HEIST",
+  "sub": "Vaults, Velvet & Getaway Cars",
+  "color": "#c9a24a",
+  "tensions": [
+    "plan vs. improvisation",
+    "vault vs. velvet",
+    "glamour vs. grit",
+    "crew vs. mark",
+    "silk vs. steel",
+    "alibi vs. audacity",
+    "disguise vs. dazzle",
+    "lock vs. key",
+    "spotlight vs. shadow",
+    "bluff vs. brilliance",
+    "getaway vs. grand exit",
+    "loot vs. legend",
+    "inside job vs. lucky break",
+    "poker face vs. grin",
+    "blueprint vs. bravado",
+    "sleight vs. spectacle",
+    "charm vs. code",
+    "the score vs. the style",
+    "close call vs. clean getaway",
+    "last job vs. next adventure"
+  ],
+  "locs": [
+    "a bank vault with criss-crossing laser beams",
+    "a museum gallery with a velvet-roped diamond",
+    "a jewellery store at midnight, one display glowing",
+    "an air duct above a glittering casino floor",
+    "a control room of blinking security monitors",
+    "a private bank's marble lobby after hours",
+    "a safe-deposit corridor with a door ajar",
+    "a casino floor in full roar",
+    "a high-roller room with green baize and chandeliers",
+    "a roulette table ringed with onlookers",
+    "a champagne bar in a grand hotel lobby",
+    "a penthouse suite with a city view and a hidden safe",
+    "a yacht deck at a billionaire's party",
+    "an opera box with a view of the target",
+    "a vintage convertible speeding along a coast road",
+    "a garage of gleaming sports cars",
+    "a helicopter pad on a skyscraper roof at dusk",
+    "a neon-lit tunnel with tail lights streaking",
+    "a train carriage at night with a stolen case",
+    "a speedboat cutting across a harbour at night",
+    "a dockside warehouse with a waiting van",
+    "a smoky back room with blueprints pinned to the wall",
+    "a rooftop above the city with a model of the plan",
+    "a jazz bar corner booth with a conspiratorial candle",
+    "a workshop of gadgets and gloves",
+    "a diner booth at 3am with coffee and a map",
+    "a boxing gym office with a chalkboard plan",
+    "a tailor's shop with a hidden door",
+    "a masquerade ballroom with swirling gowns",
+    "a backstage dressing room full of wigs and costumes",
+    "a fashion show catwalk used as cover",
+    "an embassy reception under chandeliers",
+    "a gala dinner beneath a dome of lights",
+    "a film premiere on the red carpet",
+    "a ski chalet with a roaring fire",
+    "a rooftop under the stars with a suitcase of loot",
+    "a beach at dawn with a jeep and champagne",
+    "a private jet cabin with feet up",
+    "a balcony in Monaco overlooking the sea",
+    "a fountain at night with confetti falling",
+    "an alpine pass with a convertible",
+    "a Venice canal with a water taxi at sunrise"
+  ],
+  "poses": [
+    "both crouched beneath a web of lasers, grinning",
+    "both slipping through a gap, perfect timing, eyes locked",
+    "both creeping past a camera, pressed to the wall, cool as ice",
+    "one lowering a gadget on a thread, the other holding a stopwatch, lips pursed",
+    "both leaning on the table, chips stacked, utterly poised",
+    "both toasting with champagne, eyes on the room",
+    "both strolling through the crowd, pretending to be strangers",
+    "one placing a bet, the other whispering a plan, both smirking",
+    "both in a speeding car, hair streaming, whooping",
+    "both leaning out of the window, laughing at the sirens behind them",
+    "both sprinting toward the waiting car, bags swinging",
+    "both leaping onto the moving train, hands reaching",
+    "both leaning over blueprints, a wicked glint in their eyes",
+    "one tapping the map, the other smiling slow and sly",
+    "both pulling on black gloves in perfect sync",
+    "both clinking glasses over the plan, eyes sparkling",
+    "both sweeping into the room in disguise, chins high",
+    "both exchanging a glance from behind their masks",
+    "one adjusting the other's bow tie, both mischievous",
+    "both waltzing, one slipping a key from a pocket",
+    "both lounging among piles of loot, laughing",
+    "both toasting the sunrise, feet up",
+    "both tossing confetti-money in the air",
+    "both leaning on the car, sunglasses on, victory grins"
+  ],
+  "looks": [
+    "black catsuit and sleek black turtleneck each",
+    "black tactical gear with a mask pushed up each",
+    "cat-burglar black with a flash of glitter each",
+    "tuxedo and sequin gown each",
+    "white dinner jacket and silk gown each",
+    "velvet jacket and cocktail dress each",
+    "leather jackets and aviator sunglasses each",
+    "driving gloves and silk scarves each",
+    "bomber jackets and cool shades each",
+    "black turtlenecks and tailored coats each",
+    "rolled sleeves, dark waistcoats and gloves each",
+    "chalk-stripe suits and fedoras each",
+    "masquerade masks and ball gowns each",
+    "wigs and elaborate disguises each",
+    "embassy-formal with a flash of jewels each",
+    "tuxedo with the bow tie undone and sequin gown each",
+    "white linen and sunglasses each",
+    "designer sunglasses and silk robes each"
+  ],
+  "promptSuffix": "Colour grade: cinematic and glossy: gold, deep shadow, neon and champagne sparkle, a heist-movie poster.",
+  "affinities": {
+    "plan vs. improvisation": {
+      "locs": [
+        "a smoky back room with blueprints pinned to the wall",
+        "a rooftop above the city with a model of the plan",
+        "a jazz bar corner booth with a conspiratorial candle"
+      ],
+      "poses": [
+        "both leaning over blueprints, a wicked glint in their eyes",
+        "one tapping the map, the other smiling slow and sly",
+        "both pulling on black gloves in perfect sync"
+      ],
+      "looks": [
+        "black turtlenecks and tailored coats each",
+        "rolled sleeves, dark waistcoats and gloves each",
+        "chalk-stripe suits and fedoras each"
+      ]
+    },
+    "vault vs. velvet": {
+      "locs": [
+        "a bank vault with criss-crossing laser beams",
+        "a museum gallery with a velvet-roped diamond",
+        "a jewellery store at midnight, one display glowing"
+      ],
+      "poses": [
+        "both crouched beneath a web of lasers, grinning",
+        "both slipping through a gap, perfect timing, eyes locked",
+        "both creeping past a camera, pressed to the wall, cool as ice"
+      ],
+      "looks": [
+        "black catsuit and sleek black turtleneck each",
+        "black tactical gear with a mask pushed up each",
+        "cat-burglar black with a flash of glitter each"
+      ]
+    },
+    "glamour vs. grit": {
+      "locs": [
+        "a casino floor in full roar",
+        "a high-roller room with green baize and chandeliers",
+        "a roulette table ringed with onlookers"
+      ],
+      "poses": [
+        "both leaning on the table, chips stacked, utterly poised",
+        "both toasting with champagne, eyes on the room",
+        "both strolling through the crowd, pretending to be strangers"
+      ],
+      "looks": [
+        "tuxedo and sequin gown each",
+        "white dinner jacket and silk gown each",
+        "velvet jacket and cocktail dress each"
+      ]
+    },
+    "crew vs. mark": {
+      "locs": [
+        "a workshop of gadgets and gloves",
+        "a diner booth at 3am with coffee and a map",
+        "a boxing gym office with a chalkboard plan"
+      ],
+      "poses": [
+        "one tapping the map, the other smiling slow and sly",
+        "both pulling on black gloves in perfect sync",
+        "both clinking glasses over the plan, eyes sparkling"
+      ],
+      "looks": [
+        "rolled sleeves, dark waistcoats and gloves each",
+        "chalk-stripe suits and fedoras each",
+        "black turtlenecks and tailored coats each"
+      ]
+    },
+    "silk vs. steel": {
+      "locs": [
+        "an air duct above a glittering casino floor",
+        "a control room of blinking security monitors",
+        "a private bank's marble lobby after hours"
+      ],
+      "poses": [
+        "both slipping through a gap, perfect timing, eyes locked",
+        "both creeping past a camera, pressed to the wall, cool as ice",
+        "one lowering a gadget on a thread, the other holding a stopwatch, lips pursed"
+      ],
+      "looks": [
+        "black tactical gear with a mask pushed up each",
+        "cat-burglar black with a flash of glitter each",
+        "black catsuit and sleek black turtleneck each"
+      ]
+    },
+    "alibi vs. audacity": {
+      "locs": [
+        "a masquerade ballroom with swirling gowns",
+        "a backstage dressing room full of wigs and costumes",
+        "a fashion show catwalk used as cover"
+      ],
+      "poses": [
+        "both sweeping into the room in disguise, chins high",
+        "both exchanging a glance from behind their masks",
+        "one adjusting the other's bow tie, both mischievous"
+      ],
+      "looks": [
+        "masquerade masks and ball gowns each",
+        "wigs and elaborate disguises each",
+        "embassy-formal with a flash of jewels each"
+      ]
+    },
+    "disguise vs. dazzle": {
+      "locs": [
+        "an embassy reception under chandeliers",
+        "a gala dinner beneath a dome of lights",
+        "a film premiere on the red carpet"
+      ],
+      "poses": [
+        "both exchanging a glance from behind their masks",
+        "one adjusting the other's bow tie, both mischievous",
+        "both waltzing, one slipping a key from a pocket"
+      ],
+      "looks": [
+        "wigs and elaborate disguises each",
+        "embassy-formal with a flash of jewels each",
+        "masquerade masks and ball gowns each"
+      ]
+    },
+    "lock vs. key": {
+      "locs": [
+        "a safe-deposit corridor with a door ajar",
+        "a bank vault with criss-crossing laser beams",
+        "a museum gallery with a velvet-roped diamond"
+      ],
+      "poses": [
+        "both creeping past a camera, pressed to the wall, cool as ice",
+        "one lowering a gadget on a thread, the other holding a stopwatch, lips pursed",
+        "both crouched beneath a web of lasers, grinning"
+      ],
+      "looks": [
+        "cat-burglar black with a flash of glitter each",
+        "black catsuit and sleek black turtleneck each",
+        "black tactical gear with a mask pushed up each"
+      ]
+    },
+    "spotlight vs. shadow": {
+      "locs": [
+        "a champagne bar in a grand hotel lobby",
+        "a penthouse suite with a city view and a hidden safe",
+        "a yacht deck at a billionaire's party"
+      ],
+      "poses": [
+        "both toasting with champagne, eyes on the room",
+        "both strolling through the crowd, pretending to be strangers",
+        "one placing a bet, the other whispering a plan, both smirking"
+      ],
+      "looks": [
+        "white dinner jacket and silk gown each",
+        "velvet jacket and cocktail dress each",
+        "tuxedo and sequin gown each"
+      ]
+    },
+    "bluff vs. brilliance": {
+      "locs": [
+        "an opera box with a view of the target",
+        "a casino floor in full roar",
+        "a high-roller room with green baize and chandeliers"
+      ],
+      "poses": [
+        "both strolling through the crowd, pretending to be strangers",
+        "one placing a bet, the other whispering a plan, both smirking",
+        "both leaning on the table, chips stacked, utterly poised"
+      ],
+      "looks": [
+        "velvet jacket and cocktail dress each",
+        "tuxedo and sequin gown each",
+        "white dinner jacket and silk gown each"
+      ]
+    },
+    "getaway vs. grand exit": {
+      "locs": [
+        "a vintage convertible speeding along a coast road",
+        "a garage of gleaming sports cars",
+        "a helicopter pad on a skyscraper roof at dusk"
+      ],
+      "poses": [
+        "both in a speeding car, hair streaming, whooping",
+        "both leaning out of the window, laughing at the sirens behind them",
+        "both sprinting toward the waiting car, bags swinging"
+      ],
+      "looks": [
+        "leather jackets and aviator sunglasses each",
+        "driving gloves and silk scarves each",
+        "bomber jackets and cool shades each"
+      ]
+    },
+    "loot vs. legend": {
+      "locs": [
+        "a rooftop under the stars with a suitcase of loot",
+        "a beach at dawn with a jeep and champagne",
+        "a private jet cabin with feet up"
+      ],
+      "poses": [
+        "both lounging among piles of loot, laughing",
+        "both toasting the sunrise, feet up",
+        "both tossing confetti-money in the air"
+      ],
+      "looks": [
+        "tuxedo with the bow tie undone and sequin gown each",
+        "white linen and sunglasses each",
+        "designer sunglasses and silk robes each"
+      ]
+    },
+    "inside job vs. lucky break": {
+      "locs": [
+        "a tailor's shop with a hidden door",
+        "a smoky back room with blueprints pinned to the wall",
+        "a rooftop above the city with a model of the plan"
+      ],
+      "poses": [
+        "both pulling on black gloves in perfect sync",
+        "both clinking glasses over the plan, eyes sparkling",
+        "both leaning over blueprints, a wicked glint in their eyes"
+      ],
+      "looks": [
+        "chalk-stripe suits and fedoras each",
+        "black turtlenecks and tailored coats each",
+        "rolled sleeves, dark waistcoats and gloves each"
+      ]
+    },
+    "poker face vs. grin": {
+      "locs": [
+        "a roulette table ringed with onlookers",
+        "a champagne bar in a grand hotel lobby",
+        "a penthouse suite with a city view and a hidden safe"
+      ],
+      "poses": [
+        "one placing a bet, the other whispering a plan, both smirking",
+        "both leaning on the table, chips stacked, utterly poised",
+        "both toasting with champagne, eyes on the room"
+      ],
+      "looks": [
+        "tuxedo and sequin gown each",
+        "white dinner jacket and silk gown each",
+        "velvet jacket and cocktail dress each"
+      ]
+    },
+    "blueprint vs. bravado": {
+      "locs": [
+        "a jazz bar corner booth with a conspiratorial candle",
+        "a workshop of gadgets and gloves",
+        "a diner booth at 3am with coffee and a map"
+      ],
+      "poses": [
+        "both clinking glasses over the plan, eyes sparkling",
+        "both leaning over blueprints, a wicked glint in their eyes",
+        "one tapping the map, the other smiling slow and sly"
+      ],
+      "looks": [
+        "black turtlenecks and tailored coats each",
+        "rolled sleeves, dark waistcoats and gloves each",
+        "chalk-stripe suits and fedoras each"
+      ]
+    },
+    "sleight vs. spectacle": {
+      "locs": [
+        "a ski chalet with a roaring fire",
+        "a masquerade ballroom with swirling gowns",
+        "a backstage dressing room full of wigs and costumes"
+      ],
+      "poses": [
+        "one adjusting the other's bow tie, both mischievous",
+        "both waltzing, one slipping a key from a pocket",
+        "both sweeping into the room in disguise, chins high"
+      ],
+      "looks": [
+        "embassy-formal with a flash of jewels each",
+        "masquerade masks and ball gowns each",
+        "wigs and elaborate disguises each"
+      ]
+    },
+    "charm vs. code": {
+      "locs": [
+        "a neon-lit tunnel with tail lights streaking",
+        "a train carriage at night with a stolen case",
+        "a speedboat cutting across a harbour at night"
+      ],
+      "poses": [
+        "both leaning out of the window, laughing at the sirens behind them",
+        "both sprinting toward the waiting car, bags swinging",
+        "both leaping onto the moving train, hands reaching"
+      ],
+      "looks": [
+        "driving gloves and silk scarves each",
+        "bomber jackets and cool shades each",
+        "leather jackets and aviator sunglasses each"
+      ]
+    },
+    "the score vs. the style": {
+      "locs": [
+        "a balcony in Monaco overlooking the sea",
+        "a fountain at night with confetti falling",
+        "an alpine pass with a convertible"
+      ],
+      "poses": [
+        "both toasting the sunrise, feet up",
+        "both tossing confetti-money in the air",
+        "both leaning on the car, sunglasses on, victory grins"
+      ],
+      "looks": [
+        "white linen and sunglasses each",
+        "designer sunglasses and silk robes each",
+        "tuxedo with the bow tie undone and sequin gown each"
+      ]
+    },
+    "close call vs. clean getaway": {
+      "locs": [
+        "a dockside warehouse with a waiting van",
+        "a vintage convertible speeding along a coast road",
+        "a garage of gleaming sports cars"
+      ],
+      "poses": [
+        "both sprinting toward the waiting car, bags swinging",
+        "both leaping onto the moving train, hands reaching",
+        "both in a speeding car, hair streaming, whooping"
+      ],
+      "looks": [
+        "bomber jackets and cool shades each",
+        "leather jackets and aviator sunglasses each",
+        "driving gloves and silk scarves each"
+      ]
+    },
+    "last job vs. next adventure": {
+      "locs": [
+        "a Venice canal with a water taxi at sunrise",
+        "a rooftop under the stars with a suitcase of loot",
+        "a beach at dawn with a jeep and champagne"
+      ],
+      "poses": [
+        "both tossing confetti-money in the air",
+        "both leaning on the car, sunglasses on, victory grins",
+        "both lounging among piles of loot, laughing"
+      ],
+      "looks": [
+        "designer sunglasses and silk robes each",
+        "tuxedo with the bow tie undone and sequin gown each",
+        "white linen and sunglasses each"
+      ]
+    }
+  },
+  "translations": {},
+  "locTypes": {
+    "a bank vault with criss-crossing laser beams": "indoor",
+    "a museum gallery with a velvet-roped diamond": "indoor",
+    "a jewellery store at midnight, one display glowing": "indoor",
+    "an air duct above a glittering casino floor": "both",
+    "a control room of blinking security monitors": "indoor",
+    "a private bank's marble lobby after hours": "indoor",
+    "a safe-deposit corridor with a door ajar": "indoor",
+    "a casino floor in full roar": "both",
+    "a high-roller room with green baize and chandeliers": "indoor",
+    "a roulette table ringed with onlookers": "both",
+    "a champagne bar in a grand hotel lobby": "indoor",
+    "a penthouse suite with a city view and a hidden safe": "indoor",
+    "a yacht deck at a billionaire's party": "both",
+    "an opera box with a view of the target": "both",
+    "a vintage convertible speeding along a coast road": "outdoor",
+    "a garage of gleaming sports cars": "both",
+    "a helicopter pad on a skyscraper roof at dusk": "outdoor",
+    "a neon-lit tunnel with tail lights streaking": "both",
+    "a train carriage at night with a stolen case": "both",
+    "a speedboat cutting across a harbour at night": "outdoor",
+    "a dockside warehouse with a waiting van": "outdoor",
+    "a smoky back room with blueprints pinned to the wall": "indoor",
+    "a rooftop above the city with a model of the plan": "outdoor",
+    "a jazz bar corner booth with a conspiratorial candle": "indoor",
+    "a workshop of gadgets and gloves": "indoor",
+    "a diner booth at 3am with coffee and a map": "indoor",
+    "a boxing gym office with a chalkboard plan": "indoor",
+    "a tailor's shop with a hidden door": "indoor",
+    "a masquerade ballroom with swirling gowns": "indoor",
+    "a backstage dressing room full of wigs and costumes": "indoor",
+    "a fashion show catwalk used as cover": "both",
+    "an embassy reception under chandeliers": "both",
+    "a gala dinner beneath a dome of lights": "both",
+    "a film premiere on the red carpet": "both",
+    "a ski chalet with a roaring fire": "both",
+    "a rooftop under the stars with a suitcase of loot": "outdoor",
+    "a beach at dawn with a jeep and champagne": "outdoor",
+    "a private jet cabin with feet up": "both",
+    "a balcony in Monaco overlooking the sea": "outdoor",
+    "a fountain at night with confetti falling": "both",
+    "an alpine pass with a convertible": "both",
+    "a Venice canal with a water taxi at sunrise": "both"
+  },
+  "connectors": [
+    "at",
+    "amid",
+    "in"
+  ]
+}

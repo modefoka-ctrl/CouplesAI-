@@ -1,0 +1,511 @@
+{
+  "id": "festival",
+  "name": "THE FESTIVAL",
+  "sub": "Colour, Lanterns & Wild Celebration",
+  "color": "#ff7a3d",
+  "tensions": [
+    "colour vs. cloud",
+    "lantern vs. moon",
+    "splash vs. spark",
+    "drum vs. dance",
+    "petal vs. powder",
+    "crowd vs. pair",
+    "wish vs. wonder",
+    "wild vs. warm",
+    "sunrise vs. spotlight",
+    "bonfire vs. blossom",
+    "rhythm vs. rain",
+    "float vs. fly",
+    "tradition vs. tonight",
+    "parade vs. picnic",
+    "glitter vs. mud",
+    "fire vs. foam",
+    "feast vs. festival",
+    "joy vs. noise",
+    "once a year vs. right now",
+    "dusk vs. dawn"
+  ],
+  "locs": [
+    "a Holi celebration in a cloud of pink and orange powder",
+    "a colour run finish line under a rainbow arch",
+    "a temple courtyard splashed with coloured powder",
+    "a rooftop with water balloons and powder",
+    "a village square of drums and dancers dusted in colour",
+    "a meadow of rainbow smoke",
+    "a paint-splattered festival gate at sunrise",
+    "a river of floating lanterns at night",
+    "a sky filled with released paper lanterns",
+    "a Hoi An street strung with silk lanterns",
+    "a temple festival glowing with thousands of candles",
+    "a lantern-lit bridge over a still canal",
+    "a night market under red lanterns",
+    "a mountain lake scattered with floating lights",
+    "a Songkran street water fight",
+    "a tomato-splattered street festival",
+    "a mud festival pit with grinning crowds",
+    "a foam party in a stadium of bubbles",
+    "a river tubing festival with colourful floats",
+    "a lakeside jump at a summer festival",
+    "a waterfall pool festival with banners",
+    "a desert festival with giant art installations at sunset",
+    "a field of tents and fairy lights",
+    "a main stage with a roaring crowd and confetti cannons",
+    "a silent disco under the stars",
+    "a lakeside festival with fire dancers",
+    "a campsite at sunrise with flags",
+    "a glow-in-the-dark forest rave",
+    "a cherry blossom picnic under pink petals",
+    "a tulip field in full bloom",
+    "a lavender field at golden hour",
+    "a flower parade float covered in blooms",
+    "a shrine lane under a blossom canopy",
+    "a mountain meadow of wildflowers with a festival banner",
+    "a sunflower field with a straw-hatted crowd",
+    "a samba parade of feathers and drums",
+    "a dragon dance weaving through a street",
+    "a street parade with giant puppets",
+    "a masked carnival on a Venetian canal",
+    "a street party with sound systems and steel drums",
+    "a beer festival tent with long tables and an oompah band",
+    "a second line parade with umbrellas and brass"
+  ],
+  "poses": [
+    "both with arms flung wide, a cloud of colour exploding around them",
+    "both throwing powder at the sky, laughing",
+    "both dusted head to toe, grinning through the pigment",
+    "both dancing, hands high, colour swirling",
+    "both releasing a glowing lantern, faces lit gold",
+    "both sitting at the water's edge, lanterns drifting past",
+    "both walking arm in arm beneath the lights, eyes wide",
+    "both making a wish, hands cupped around the flame",
+    "both drenched and shrieking with joy, water flying",
+    "both flinging tomatoes, laughing",
+    "both sliding through the mud, arms wide",
+    "both lost in a cloud of foam, hair full of bubbles",
+    "both on each other's shoulders, hands in the air",
+    "both dancing in the crowd, confetti raining down",
+    "both lying in the grass, watching the lights",
+    "both leaping together, hair flying",
+    "both lying among the blossoms, petals falling",
+    "both twirling in the flowers, arms out",
+    "both sharing a picnic beneath the canopy, laughing",
+    "both walking through the rows, hand in hand",
+    "both marching in the parade, grinning, feathers swaying",
+    "both dancing the samba, hips swinging",
+    "both peeking out from behind giant puppets",
+    "both waving from a float, confetti flying"
+  ],
+  "looks": [
+    "white clothes dusted with colour each",
+    "white cotton kurta and white dress each",
+    "white tees and shorts, splashed with colour each",
+    "silk jackets and flowing dresses in warm tones each",
+    "traditional ao dai and long tunic each",
+    "cosy coats and bright scarves each",
+    "swim shorts and bright shirts each",
+    "old clothes and goggles each",
+    "swimsuits and sunglasses each",
+    "glitter, denim cut-offs and flower crowns each",
+    "tie-dye and bucket hats each",
+    "metallic outfits and face gems each",
+    "linen dresses and straw hats each",
+    "pastel kimono-style jackets and flowing skirts each",
+    "floral shirts and sundresses each",
+    "feathered headdresses and sequinned costumes each",
+    "traditional festival costumes in bright colours each",
+    "lederhosen and dirndl each"
+  ],
+  "promptSuffix": "Colour grade: saturated, joyful festival colour, the glow of the day or the night it happens in.",
+  "affinities": {
+    "colour vs. cloud": {
+      "locs": [
+        "a Holi celebration in a cloud of pink and orange powder",
+        "a colour run finish line under a rainbow arch",
+        "a temple courtyard splashed with coloured powder"
+      ],
+      "poses": [
+        "both with arms flung wide, a cloud of colour exploding around them",
+        "both throwing powder at the sky, laughing",
+        "both dusted head to toe, grinning through the pigment"
+      ],
+      "looks": [
+        "white clothes dusted with colour each",
+        "white cotton kurta and white dress each",
+        "white tees and shorts, splashed with colour each"
+      ]
+    },
+    "lantern vs. moon": {
+      "locs": [
+        "a river of floating lanterns at night",
+        "a sky filled with released paper lanterns",
+        "a Hoi An street strung with silk lanterns"
+      ],
+      "poses": [
+        "both releasing a glowing lantern, faces lit gold",
+        "both sitting at the water's edge, lanterns drifting past",
+        "both walking arm in arm beneath the lights, eyes wide"
+      ],
+      "looks": [
+        "silk jackets and flowing dresses in warm tones each",
+        "traditional ao dai and long tunic each",
+        "cosy coats and bright scarves each"
+      ]
+    },
+    "splash vs. spark": {
+      "locs": [
+        "a Songkran street water fight",
+        "a tomato-splattered street festival",
+        "a mud festival pit with grinning crowds"
+      ],
+      "poses": [
+        "both drenched and shrieking with joy, water flying",
+        "both flinging tomatoes, laughing",
+        "both sliding through the mud, arms wide"
+      ],
+      "looks": [
+        "swim shorts and bright shirts each",
+        "old clothes and goggles each",
+        "swimsuits and sunglasses each"
+      ]
+    },
+    "drum vs. dance": {
+      "locs": [
+        "a samba parade of feathers and drums",
+        "a dragon dance weaving through a street",
+        "a street parade with giant puppets"
+      ],
+      "poses": [
+        "both marching in the parade, grinning, feathers swaying",
+        "both dancing the samba, hips swinging",
+        "both peeking out from behind giant puppets"
+      ],
+      "looks": [
+        "feathered headdresses and sequinned costumes each",
+        "traditional festival costumes in bright colours each",
+        "lederhosen and dirndl each"
+      ]
+    },
+    "petal vs. powder": {
+      "locs": [
+        "a rooftop with water balloons and powder",
+        "a village square of drums and dancers dusted in colour",
+        "a meadow of rainbow smoke"
+      ],
+      "poses": [
+        "both throwing powder at the sky, laughing",
+        "both dusted head to toe, grinning through the pigment",
+        "both dancing, hands high, colour swirling"
+      ],
+      "looks": [
+        "white cotton kurta and white dress each",
+        "white tees and shorts, splashed with colour each",
+        "white clothes dusted with colour each"
+      ]
+    },
+    "crowd vs. pair": {
+      "locs": [
+        "a desert festival with giant art installations at sunset",
+        "a field of tents and fairy lights",
+        "a main stage with a roaring crowd and confetti cannons"
+      ],
+      "poses": [
+        "both on each other's shoulders, hands in the air",
+        "both dancing in the crowd, confetti raining down",
+        "both lying in the grass, watching the lights"
+      ],
+      "looks": [
+        "glitter, denim cut-offs and flower crowns each",
+        "tie-dye and bucket hats each",
+        "metallic outfits and face gems each"
+      ]
+    },
+    "wish vs. wonder": {
+      "locs": [
+        "a temple festival glowing with thousands of candles",
+        "a lantern-lit bridge over a still canal",
+        "a night market under red lanterns"
+      ],
+      "poses": [
+        "both sitting at the water's edge, lanterns drifting past",
+        "both walking arm in arm beneath the lights, eyes wide",
+        "both making a wish, hands cupped around the flame"
+      ],
+      "looks": [
+        "traditional ao dai and long tunic each",
+        "cosy coats and bright scarves each",
+        "silk jackets and flowing dresses in warm tones each"
+      ]
+    },
+    "wild vs. warm": {
+      "locs": [
+        "a silent disco under the stars",
+        "a lakeside festival with fire dancers",
+        "a campsite at sunrise with flags"
+      ],
+      "poses": [
+        "both dancing in the crowd, confetti raining down",
+        "both lying in the grass, watching the lights",
+        "both leaping together, hair flying"
+      ],
+      "looks": [
+        "tie-dye and bucket hats each",
+        "metallic outfits and face gems each",
+        "glitter, denim cut-offs and flower crowns each"
+      ]
+    },
+    "sunrise vs. spotlight": {
+      "locs": [
+        "a glow-in-the-dark forest rave",
+        "a desert festival with giant art installations at sunset",
+        "a field of tents and fairy lights"
+      ],
+      "poses": [
+        "both lying in the grass, watching the lights",
+        "both leaping together, hair flying",
+        "both on each other's shoulders, hands in the air"
+      ],
+      "looks": [
+        "metallic outfits and face gems each",
+        "glitter, denim cut-offs and flower crowns each",
+        "tie-dye and bucket hats each"
+      ]
+    },
+    "bonfire vs. blossom": {
+      "locs": [
+        "a cherry blossom picnic under pink petals",
+        "a tulip field in full bloom",
+        "a lavender field at golden hour"
+      ],
+      "poses": [
+        "both lying among the blossoms, petals falling",
+        "both twirling in the flowers, arms out",
+        "both sharing a picnic beneath the canopy, laughing"
+      ],
+      "looks": [
+        "linen dresses and straw hats each",
+        "pastel kimono-style jackets and flowing skirts each",
+        "floral shirts and sundresses each"
+      ]
+    },
+    "rhythm vs. rain": {
+      "locs": [
+        "a foam party in a stadium of bubbles",
+        "a river tubing festival with colourful floats",
+        "a lakeside jump at a summer festival"
+      ],
+      "poses": [
+        "both flinging tomatoes, laughing",
+        "both sliding through the mud, arms wide",
+        "both lost in a cloud of foam, hair full of bubbles"
+      ],
+      "looks": [
+        "old clothes and goggles each",
+        "swimsuits and sunglasses each",
+        "swim shorts and bright shirts each"
+      ]
+    },
+    "float vs. fly": {
+      "locs": [
+        "a masked carnival on a Venetian canal",
+        "a street party with sound systems and steel drums",
+        "a beer festival tent with long tables and an oompah band"
+      ],
+      "poses": [
+        "both dancing the samba, hips swinging",
+        "both peeking out from behind giant puppets",
+        "both waving from a float, confetti flying"
+      ],
+      "looks": [
+        "traditional festival costumes in bright colours each",
+        "lederhosen and dirndl each",
+        "feathered headdresses and sequinned costumes each"
+      ]
+    },
+    "tradition vs. tonight": {
+      "locs": [
+        "a mountain lake scattered with floating lights",
+        "a river of floating lanterns at night",
+        "a sky filled with released paper lanterns"
+      ],
+      "poses": [
+        "both walking arm in arm beneath the lights, eyes wide",
+        "both making a wish, hands cupped around the flame",
+        "both releasing a glowing lantern, faces lit gold"
+      ],
+      "looks": [
+        "cosy coats and bright scarves each",
+        "silk jackets and flowing dresses in warm tones each",
+        "traditional ao dai and long tunic each"
+      ]
+    },
+    "parade vs. picnic": {
+      "locs": [
+        "a flower parade float covered in blooms",
+        "a shrine lane under a blossom canopy",
+        "a mountain meadow of wildflowers with a festival banner"
+      ],
+      "poses": [
+        "both twirling in the flowers, arms out",
+        "both sharing a picnic beneath the canopy, laughing",
+        "both walking through the rows, hand in hand"
+      ],
+      "looks": [
+        "pastel kimono-style jackets and flowing skirts each",
+        "floral shirts and sundresses each",
+        "linen dresses and straw hats each"
+      ]
+    },
+    "glitter vs. mud": {
+      "locs": [
+        "a waterfall pool festival with banners",
+        "a Songkran street water fight",
+        "a tomato-splattered street festival"
+      ],
+      "poses": [
+        "both sliding through the mud, arms wide",
+        "both lost in a cloud of foam, hair full of bubbles",
+        "both drenched and shrieking with joy, water flying"
+      ],
+      "looks": [
+        "swimsuits and sunglasses each",
+        "swim shorts and bright shirts each",
+        "old clothes and goggles each"
+      ]
+    },
+    "fire vs. foam": {
+      "locs": [
+        "a mud festival pit with grinning crowds",
+        "a foam party in a stadium of bubbles",
+        "a river tubing festival with colourful floats"
+      ],
+      "poses": [
+        "both lost in a cloud of foam, hair full of bubbles",
+        "both drenched and shrieking with joy, water flying",
+        "both flinging tomatoes, laughing"
+      ],
+      "looks": [
+        "swim shorts and bright shirts each",
+        "old clothes and goggles each",
+        "swimsuits and sunglasses each"
+      ]
+    },
+    "feast vs. festival": {
+      "locs": [
+        "a second line parade with umbrellas and brass",
+        "a samba parade of feathers and drums",
+        "a dragon dance weaving through a street"
+      ],
+      "poses": [
+        "both peeking out from behind giant puppets",
+        "both waving from a float, confetti flying",
+        "both marching in the parade, grinning, feathers swaying"
+      ],
+      "looks": [
+        "lederhosen and dirndl each",
+        "feathered headdresses and sequinned costumes each",
+        "traditional festival costumes in bright colours each"
+      ]
+    },
+    "joy vs. noise": {
+      "locs": [
+        "a main stage with a roaring crowd and confetti cannons",
+        "a silent disco under the stars",
+        "a lakeside festival with fire dancers"
+      ],
+      "poses": [
+        "both leaping together, hair flying",
+        "both on each other's shoulders, hands in the air",
+        "both dancing in the crowd, confetti raining down"
+      ],
+      "looks": [
+        "glitter, denim cut-offs and flower crowns each",
+        "tie-dye and bucket hats each",
+        "metallic outfits and face gems each"
+      ]
+    },
+    "once a year vs. right now": {
+      "locs": [
+        "a paint-splattered festival gate at sunrise",
+        "a Holi celebration in a cloud of pink and orange powder",
+        "a colour run finish line under a rainbow arch"
+      ],
+      "poses": [
+        "both dusted head to toe, grinning through the pigment",
+        "both dancing, hands high, colour swirling",
+        "both with arms flung wide, a cloud of colour exploding around them"
+      ],
+      "looks": [
+        "white tees and shorts, splashed with colour each",
+        "white clothes dusted with colour each",
+        "white cotton kurta and white dress each"
+      ]
+    },
+    "dusk vs. dawn": {
+      "locs": [
+        "a Hoi An street strung with silk lanterns",
+        "a temple festival glowing with thousands of candles",
+        "a lantern-lit bridge over a still canal"
+      ],
+      "poses": [
+        "both making a wish, hands cupped around the flame",
+        "both releasing a glowing lantern, faces lit gold",
+        "both sitting at the water's edge, lanterns drifting past"
+      ],
+      "looks": [
+        "silk jackets and flowing dresses in warm tones each",
+        "traditional ao dai and long tunic each",
+        "cosy coats and bright scarves each"
+      ]
+    }
+  },
+  "translations": {},
+  "locTypes": {
+    "a Holi celebration in a cloud of pink and orange powder": "both",
+    "a colour run finish line under a rainbow arch": "both",
+    "a temple courtyard splashed with coloured powder": "outdoor",
+    "a rooftop with water balloons and powder": "outdoor",
+    "a village square of drums and dancers dusted in colour": "outdoor",
+    "a meadow of rainbow smoke": "outdoor",
+    "a paint-splattered festival gate at sunrise": "both",
+    "a river of floating lanterns at night": "outdoor",
+    "a sky filled with released paper lanterns": "outdoor",
+    "a Hoi An street strung with silk lanterns": "outdoor",
+    "a temple festival glowing with thousands of candles": "both",
+    "a lantern-lit bridge over a still canal": "outdoor",
+    "a night market under red lanterns": "outdoor",
+    "a mountain lake scattered with floating lights": "outdoor",
+    "a Songkran street water fight": "outdoor",
+    "a tomato-splattered street festival": "outdoor",
+    "a mud festival pit with grinning crowds": "both",
+    "a foam party in a stadium of bubbles": "both",
+    "a river tubing festival with colourful floats": "outdoor",
+    "a lakeside jump at a summer festival": "outdoor",
+    "a waterfall pool festival with banners": "outdoor",
+    "a desert festival with giant art installations at sunset": "outdoor",
+    "a field of tents and fairy lights": "indoor",
+    "a main stage with a roaring crowd and confetti cannons": "indoor",
+    "a silent disco under the stars": "both",
+    "a lakeside festival with fire dancers": "outdoor",
+    "a campsite at sunrise with flags": "both",
+    "a glow-in-the-dark forest rave": "outdoor",
+    "a cherry blossom picnic under pink petals": "both",
+    "a tulip field in full bloom": "outdoor",
+    "a lavender field at golden hour": "outdoor",
+    "a flower parade float covered in blooms": "outdoor",
+    "a shrine lane under a blossom canopy": "both",
+    "a mountain meadow of wildflowers with a festival banner": "outdoor",
+    "a sunflower field with a straw-hatted crowd": "outdoor",
+    "a samba parade of feathers and drums": "outdoor",
+    "a dragon dance weaving through a street": "outdoor",
+    "a street parade with giant puppets": "outdoor",
+    "a masked carnival on a Venetian canal": "both",
+    "a street party with sound systems and steel drums": "outdoor",
+    "a beer festival tent with long tables and an oompah band": "indoor",
+    "a second line parade with umbrellas and brass": "outdoor"
+  },
+  "connectors": [
+    "amid",
+    "at",
+    "in"
+  ]
+}
