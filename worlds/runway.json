@@ -1,28 +1,28 @@
 {
   "id": "runway",
   "name": "THE RUNWAY",
-  "sub": "Fashion & Editorial",
+  "sub": "Tailoring, Silk & Quiet Luxury",
   "color": "#cc44aa",
   "tensions": [
-    "clothes vs. body",
-    "editorial vs. commercial",
+    "cut vs. drape",
+    "editorial vs. everyday",
     "trend vs. timeless",
-    "dressed vs. undone",
+    "polished vs. effortless",
     "camera vs. mirror",
     "season vs. off-season",
-    "designer vs. street",
+    "tailor vs. street",
     "front row vs. backstage",
-    "beauty vs. bizarre",
-    "high fashion vs. wearable",
-    "styled vs. raw",
-    "model vs. character",
+    "beauty vs. restraint",
+    "couture vs. everyday elegance",
+    "styled vs. unstudied",
+    "poise vs. personality",
     "motion vs. pose",
     "haute couture vs. ready-to-wear",
     "collection vs. single look",
-    "luxury vs. accessible",
-    "theatrical vs. minimal",
+    "luxury vs. ease",
+    "ornate vs. minimal",
     "body vs. silhouette",
-    "brand vs. person",
+    "label vs. person",
     "moment vs. campaign"
   ],
   "locs": [
@@ -74,63 +74,73 @@
     "LCF MA show London"
   ],
   "poses": [
-    "one pinning the other's hem, both perfectly still",
-    "one dressing the other from behind, a final touch",
-    "both checking their reflection in the mirror, shoulders squared",
-    "both laughing, caught between looks, hair half done",
-    "both in a confident stride, mid-step, coats flaring",
-    "back to back, garments spilling into the space",
-    "one reaching back, a gesture the other answers",
-    "both standing in a pool of space, deadpan and tall",
-    "both posed as statues, fabric frozen in motion",
-    "mirrored poses, symmetrical and still",
+    "one adjusting the other's lapel, both composed and polished",
+    "one smoothing the other's collar from behind, a final touch",
+    "both checking their reflection in the mirror, shoulders squared, elegant",
+    "both laughing softly, caught between looks, perfectly put together",
+    "both in a confident stride, mid-step, coats falling in clean lines",
+    "back to back, coats falling in clean lines",
+    "one reaching back, a gesture the other answers, easy and elegant",
+    "both standing tall in a pool of space, composed and poised",
+    "both posed with quiet confidence, fabric falling just so",
+    "both standing in elegant symmetry, perfectly poised",
     "both looking over their shoulders, exactly in sync",
     "one stepping forward, the other holding the hem behind",
-    "both striding through, hair and fabric streaming",
+    "both striding through, hair and fabric flowing",
     "both seated on the steps, feet hanging, composed",
-    "both in a final-look tableau, arms by their sides",
+    "both in a final-look pose, arms by their sides, elegant",
     "one fanning the other's train, both hiding a smile",
     "both mid-laugh, brief and genuine",
     "one holding a garment detail up, the other examining it",
     "both reading a stylist's notes, absorbed",
-    "both in identical looks, with one tiny difference"
+    "both in matching looks, with one tiny difference"
   ],
   "looks": [
-    "avant-garde structured pieces each",
-    "all-black high fashion each",
-    "couture gown and sharp suit each",
-    "deconstructed suits each",
-    "oversized architectural silhouettes each",
-    "sculptural pieces in matte black each",
-    "sculptural three-dimensional garments each",
-    "monochrome statement colour each",
-    "sheer and opaque layers combined each",
-    "couture gowns and tailored suits each",
-    "dramatic capes and wide-leg trousers each",
-    "volume and constraint, contrasting each",
-    "raw-edge finish, intentional each",
-    "repurposed luxury materials each",
-    "hand-sewn details, visible each"
+    "fitted black wool suit with a crisp white shirt each",
+    "silk slip dress under a tailored camel coat each",
+    "navy double-breasted blazer and cream trousers each",
+    "black tuxedo with satin lapels and a bias-cut silk gown each",
+    "charcoal three-piece suit and a satin evening dress each",
+    "tailored grey suit with a fine-knit polo each",
+    "long black coat over a cashmere turtleneck each",
+    "slim black trousers, white shirt and leather loafers each",
+    "charcoal pinstripe suit and a silk blouse each",
+    "black lace dress with a corseted bodice and a sharp black suit each",
+    "ivory tailoring and a silk shirt in soft neutrals each",
+    "deep green velvet blazer and a cream silk dress each",
+    "camel overcoat, cashmere knit and tailored trousers each",
+    "black column gown and a sharply cut dinner jacket each",
+    "nipped-waist jacket and full midi skirt each",
+    "trench coat over a tailored suit each",
+    "structured wool coat and silk scarf each",
+    "fitted tweed-trimmed jacket and a pleated skirt each",
+    "white shirt, navy blazer and gold-buttoned details each",
+    "evening gown with a fitted bodice and a black tuxedo each",
+    "crisp white shirt, fitted waistcoat and black trousers each",
+    "minimal black dress and a tailored blazer each",
+    "soft cashmere layers in oatmeal and grey each",
+    "wool coat, silk shirt and polished leather shoes each",
+    "rich burgundy tailoring and a silk shirt each"
   ],
   "affinities": {
-    "clothes vs. body": {
+    "cut vs. drape": {
       "locs": [
         "London Somerset House courtyard show",
         "Palais de Tokyo Paris show",
         "Grand Palais Paris interior nave"
       ],
       "poses": [
-        "both posed as statues, fabric frozen in motion",
-        "mirrored poses, symmetrical and still",
+        "both posed with quiet confidence, fabric falling just so",
+        "both standing in elegant symmetry, perfectly poised",
         "both looking over their shoulders, exactly in sync"
       ],
       "looks": [
-        "sculptural three-dimensional garments each",
-        "monochrome statement colour each",
-        "sheer and opaque layers combined each"
+        "ivory tailoring and a silk shirt in soft neutrals each",
+        "deep green velvet blazer and a cream silk dress each",
+        "camel overcoat, cashmere knit and tailored trousers each"
       ]
     },
-    "editorial vs. commercial": {
+    "editorial vs. everyday": {
       "locs": [
         "BAFTA 195 Piccadilly show London",
         "Selfridges rooftop show London",
@@ -142,9 +152,9 @@
         "both reading a stylist's notes, absorbed"
       ],
       "looks": [
-        "raw-edge finish, intentional each",
-        "repurposed luxury materials each",
-        "hand-sewn details, visible each"
+        "crisp white shirt, fitted waistcoat and black trousers each",
+        "minimal black dress and a tailored blazer each",
+        "soft cashmere layers in oatmeal and grey each"
       ]
     },
     "trend vs. timeless": {
@@ -154,31 +164,31 @@
         "Whitney Biennial adjacent show"
       ],
       "poses": [
-        "mirrored poses, symmetrical and still",
+        "both standing in elegant symmetry, perfectly poised",
         "both looking over their shoulders, exactly in sync",
         "one stepping forward, the other holding the hem behind"
       ],
       "looks": [
-        "monochrome statement colour each",
-        "sheer and opaque layers combined each",
-        "sculptural three-dimensional garments each"
+        "deep green velvet blazer and a cream silk dress each",
+        "camel overcoat, cashmere knit and tailored trousers each",
+        "black column gown and a sharply cut dinner jacket each"
       ]
     },
-    "dressed vs. undone": {
+    "polished vs. effortless": {
       "locs": [
         "Paris fashion week backstage Palais Royal",
         "empty runway post-show dust settling",
         "Milan Brera showroom white space"
       ],
       "poses": [
-        "one pinning the other's hem, both perfectly still",
-        "one dressing the other from behind, a final touch",
-        "both checking their reflection in the mirror, shoulders squared"
+        "one adjusting the other's lapel, both composed and polished",
+        "one smoothing the other's collar from behind, a final touch",
+        "both checking their reflection in the mirror, shoulders squared, elegant"
       ],
       "looks": [
-        "avant-garde structured pieces each",
-        "all-black high fashion each",
-        "couture gown and sharp suit each"
+        "fitted black wool suit with a crisp white shirt each",
+        "silk slip dress under a tailored camel coat each",
+        "navy double-breasted blazer and cream trousers each"
       ]
     },
     "camera vs. mirror": {
@@ -188,14 +198,14 @@
         "Lagos Lagos Fashion Week backstage"
       ],
       "poses": [
-        "one dressing the other from behind, a final touch",
-        "both checking their reflection in the mirror, shoulders squared",
-        "both laughing, caught between looks, hair half done"
+        "one smoothing the other's collar from behind, a final touch",
+        "both checking their reflection in the mirror, shoulders squared, elegant",
+        "both laughing softly, caught between looks, perfectly put together"
       ],
       "looks": [
-        "all-black high fashion each",
-        "couture gown and sharp suit each",
-        "avant-garde structured pieces each"
+        "silk slip dress under a tailored camel coat each",
+        "navy double-breasted blazer and cream trousers each",
+        "black tuxedo with satin lapels and a bias-cut silk gown each"
       ]
     },
     "season vs. off-season": {
@@ -207,29 +217,29 @@
       "poses": [
         "one holding a garment detail up, the other examining it",
         "both reading a stylist's notes, absorbed",
-        "both in identical looks, with one tiny difference"
+        "both in matching looks, with one tiny difference"
       ],
       "looks": [
-        "repurposed luxury materials each",
-        "hand-sewn details, visible each",
-        "raw-edge finish, intentional each"
+        "minimal black dress and a tailored blazer each",
+        "soft cashmere layers in oatmeal and grey each",
+        "wool coat, silk shirt and polished leather shoes each"
       ]
     },
-    "designer vs. street": {
+    "tailor vs. street": {
       "locs": [
         "Copenhagen show space industrial",
         "Berlin show space former power plant",
         "Shanghai former factory show space"
       ],
       "poses": [
-        "both in a confident stride, mid-step, coats flaring",
-        "back to back, garments spilling into the space",
-        "one reaching back, a gesture the other answers"
+        "both in a confident stride, mid-step, coats falling in clean lines",
+        "back to back, coats falling in clean lines",
+        "one reaching back, a gesture the other answers, easy and elegant"
       ],
       "looks": [
-        "deconstructed suits each",
-        "oversized architectural silhouettes each",
-        "sculptural pieces in matte black each"
+        "tailored grey suit with a fine-knit polo each",
+        "long black coat over a cashmere turtleneck each",
+        "slim black trousers, white shirt and leather loafers each"
       ]
     },
     "front row vs. backstage": {
@@ -239,51 +249,51 @@
         "Milan Brera showroom white space"
       ],
       "poses": [
-        "both checking their reflection in the mirror, shoulders squared",
-        "both laughing, caught between looks, hair half done",
-        "one pinning the other's hem, both perfectly still"
+        "both checking their reflection in the mirror, shoulders squared, elegant",
+        "both laughing softly, caught between looks, perfectly put together",
+        "one adjusting the other's lapel, both composed and polished"
       ],
       "looks": [
-        "couture gown and sharp suit each",
-        "avant-garde structured pieces each",
-        "all-black high fashion each"
+        "navy double-breasted blazer and cream trousers each",
+        "black tuxedo with satin lapels and a bias-cut silk gown each",
+        "charcoal three-piece suit and a satin evening dress each"
       ]
     },
-    "beauty vs. bizarre": {
+    "beauty vs. restraint": {
       "locs": [
         "Seoul DDP show exterior",
         "Tokyo Rainbow Bridge show exterior",
         "Champs-Elysées midnight show"
       ],
       "poses": [
-        "both striding through, hair and fabric streaming",
+        "both striding through, hair and fabric flowing",
         "both seated on the steps, feet hanging, composed",
-        "both in a final-look tableau, arms by their sides"
+        "both in a final-look pose, arms by their sides, elegant"
       ],
       "looks": [
-        "couture gowns and tailored suits each",
-        "dramatic capes and wide-leg trousers each",
-        "volume and constraint, contrasting each"
+        "trench coat over a tailored suit each",
+        "structured wool coat and silk scarf each",
+        "fitted tweed-trimmed jacket and a pleated skirt each"
       ]
     },
-    "high fashion vs. wearable": {
+    "couture vs. everyday elegance": {
       "locs": [
         "Brooklyn Navy Yard show space",
         "BFI Southbank show London",
         "Barbican Centre show London"
       ],
       "poses": [
-        "back to back, garments spilling into the space",
-        "one reaching back, a gesture the other answers",
-        "both standing in a pool of space, deadpan and tall"
+        "back to back, coats falling in clean lines",
+        "one reaching back, a gesture the other answers, easy and elegant",
+        "both standing tall in a pool of space, composed and poised"
       ],
       "looks": [
-        "oversized architectural silhouettes each",
-        "sculptural pieces in matte black each",
-        "deconstructed suits each"
+        "long black coat over a cashmere turtleneck each",
+        "slim black trousers, white shirt and leather loafers each",
+        "charcoal pinstripe suit and a silk blouse each"
       ]
     },
-    "styled vs. raw": {
+    "styled vs. unstudied": {
       "locs": [
         "LCF MA show London",
         "BAFTA 195 Piccadilly show London",
@@ -291,16 +301,16 @@
       ],
       "poses": [
         "both reading a stylist's notes, absorbed",
-        "both in identical looks, with one tiny difference",
+        "both in matching looks, with one tiny difference",
         "both mid-laugh, brief and genuine"
       ],
       "looks": [
-        "hand-sewn details, visible each",
-        "raw-edge finish, intentional each",
-        "repurposed luxury materials each"
+        "soft cashmere layers in oatmeal and grey each",
+        "wool coat, silk shirt and polished leather shoes each",
+        "rich burgundy tailoring and a silk shirt each"
       ]
     },
-    "model vs. character": {
+    "poise vs. personality": {
       "locs": [
         "Eiffel Tower platform show Paris",
         "Versailles garden show Paris",
@@ -308,13 +318,13 @@
       ],
       "poses": [
         "both seated on the steps, feet hanging, composed",
-        "both in a final-look tableau, arms by their sides",
+        "both in a final-look pose, arms by their sides, elegant",
         "one fanning the other's train, both hiding a smile"
       ],
       "looks": [
-        "dramatic capes and wide-leg trousers each",
-        "volume and constraint, contrasting each",
-        "couture gowns and tailored suits each"
+        "structured wool coat and silk scarf each",
+        "fitted tweed-trimmed jacket and a pleated skirt each",
+        "white shirt, navy blazer and gold-buttoned details each"
       ]
     },
     "motion vs. pose": {
@@ -324,14 +334,14 @@
         "Manchester Victoria Warehouse show"
       ],
       "poses": [
-        "one reaching back, a gesture the other answers",
-        "both standing in a pool of space, deadpan and tall",
-        "both in a confident stride, mid-step, coats flaring"
+        "one reaching back, a gesture the other answers, easy and elegant",
+        "both standing tall in a pool of space, composed and poised",
+        "both in a confident stride, mid-step, coats falling in clean lines"
       ],
       "looks": [
-        "sculptural pieces in matte black each",
-        "deconstructed suits each",
-        "oversized architectural silhouettes each"
+        "slim black trousers, white shirt and leather loafers each",
+        "charcoal pinstripe suit and a silk blouse each",
+        "black lace dress with a corseted bodice and a sharp black suit each"
       ]
     },
     "haute couture vs. ready-to-wear": {
@@ -343,12 +353,12 @@
       "poses": [
         "both looking over their shoulders, exactly in sync",
         "one stepping forward, the other holding the hem behind",
-        "both posed as statues, fabric frozen in motion"
+        "both posed with quiet confidence, fabric falling just so"
       ],
       "looks": [
-        "sheer and opaque layers combined each",
-        "sculptural three-dimensional garments each",
-        "monochrome statement colour each"
+        "camel overcoat, cashmere knit and tailored trousers each",
+        "black column gown and a sharply cut dinner jacket each",
+        "nipped-waist jacket and full midi skirt each"
       ]
     },
     "collection vs. single look": {
@@ -358,34 +368,34 @@
         "Met Stairs show New York"
       ],
       "poses": [
-        "both in a final-look tableau, arms by their sides",
+        "both in a final-look pose, arms by their sides, elegant",
         "one fanning the other's train, both hiding a smile",
-        "both striding through, hair and fabric streaming"
+        "both striding through, hair and fabric flowing"
       ],
       "looks": [
-        "volume and constraint, contrasting each",
-        "couture gowns and tailored suits each",
-        "dramatic capes and wide-leg trousers each"
+        "fitted tweed-trimmed jacket and a pleated skirt each",
+        "white shirt, navy blazer and gold-buttoned details each",
+        "evening gown with a fitted bodice and a black tuxedo each"
       ]
     },
-    "luxury vs. accessible": {
+    "luxury vs. ease": {
       "locs": [
         "Glasgow SWG3 show",
         "Lisbon LX Factory show",
         "Barcelona Palo Alto show"
       ],
       "poses": [
-        "both standing in a pool of space, deadpan and tall",
-        "both in a confident stride, mid-step, coats flaring",
-        "back to back, garments spilling into the space"
+        "both standing tall in a pool of space, composed and poised",
+        "both in a confident stride, mid-step, coats falling in clean lines",
+        "back to back, coats falling in clean lines"
       ],
       "looks": [
-        "deconstructed suits each",
-        "oversized architectural silhouettes each",
-        "sculptural pieces in matte black each"
+        "charcoal pinstripe suit and a silk blouse each",
+        "black lace dress with a corseted bodice and a sharp black suit each",
+        "tailored grey suit with a fine-knit polo each"
       ]
     },
-    "theatrical vs. minimal": {
+    "ornate vs. minimal": {
       "locs": [
         "Natural History Museum London show",
         "Edinburgh Dovecot Studios show",
@@ -393,13 +403,13 @@
       ],
       "poses": [
         "one stepping forward, the other holding the hem behind",
-        "both posed as statues, fabric frozen in motion",
-        "mirrored poses, symmetrical and still"
+        "both posed with quiet confidence, fabric falling just so",
+        "both standing in elegant symmetry, perfectly poised"
       ],
       "looks": [
-        "sculptural three-dimensional garments each",
-        "monochrome statement colour each",
-        "sheer and opaque layers combined each"
+        "black column gown and a sharply cut dinner jacket each",
+        "nipped-waist jacket and full midi skirt each",
+        "ivory tailoring and a silk shirt in soft neutrals each"
       ]
     },
     "body vs. silhouette": {
@@ -410,30 +420,30 @@
       ],
       "poses": [
         "one fanning the other's train, both hiding a smile",
-        "both striding through, hair and fabric streaming",
+        "both striding through, hair and fabric flowing",
         "both seated on the steps, feet hanging, composed"
       ],
       "looks": [
-        "couture gowns and tailored suits each",
-        "dramatic capes and wide-leg trousers each",
-        "volume and constraint, contrasting each"
+        "white shirt, navy blazer and gold-buttoned details each",
+        "evening gown with a fitted bodice and a black tuxedo each",
+        "trench coat over a tailored suit each"
       ]
     },
-    "brand vs. person": {
+    "label vs. person": {
       "locs": [
         "Fashion East venue London",
         "Goldsmiths show London",
         "Central Saint Martins BA show"
       ],
       "poses": [
-        "both in identical looks, with one tiny difference",
+        "both in matching looks, with one tiny difference",
         "both mid-laugh, brief and genuine",
         "one holding a garment detail up, the other examining it"
       ],
       "looks": [
-        "raw-edge finish, intentional each",
-        "repurposed luxury materials each",
-        "hand-sewn details, visible each"
+        "wool coat, silk shirt and polished leather shoes each",
+        "rich burgundy tailoring and a silk shirt each",
+        "crisp white shirt, fitted waistcoat and black trousers each"
       ]
     },
     "moment vs. campaign": {
@@ -443,44 +453,34 @@
         "Shanghai former factory show space"
       ],
       "poses": [
-        "both in a confident stride, mid-step, coats flaring",
-        "back to back, garments spilling into the space",
-        "one reaching back, a gesture the other answers"
+        "both in a confident stride, mid-step, coats falling in clean lines",
+        "back to back, coats falling in clean lines",
+        "one reaching back, a gesture the other answers, easy and elegant"
       ],
       "looks": [
-        "oversized architectural silhouettes each",
-        "sculptural pieces in matte black each",
-        "deconstructed suits each"
+        "black lace dress with a corseted bodice and a sharp black suit each",
+        "tailored grey suit with a fine-knit polo each",
+        "long black coat over a cashmere turtleneck each"
       ]
     }
   },
-  "promptPrefix": "High fashion editorial photograph, fashion week or luxury magazine quality — ",
-  "promptSuffix": "Every element of the frame is considered: the garments are the protagonist, the lighting deliberate and sculptural.",
+  "promptPrefix": "Refined luxury fashion editorial photograph, quiet-luxury elegance, impeccable tailoring, fashion house campaign quality — ",
+  "promptSuffix": "Every element of the frame is considered: impeccable tailoring and fine fabrics are the protagonist, the lighting soft, rich and flattering.",
   "variantDirectives": [
     "Wide runway frame, the figures small within the show space: ",
     "Full-length editorial frame, movement and posture carry the mood: ",
     "Tight beauty close-up, faces fill the frame: ",
-    "One hard light on a bare set, stark and minimal: ",
+    "One soft key light on a clean set, quiet and minimal: ",
     "The set and architecture dominate the frame, the figures secondary: ",
     "Full-length lookbook frame, every detail of the garments visible: "
   ],
   "translations": {
-    "clothes vs. body": "clothes as architecture for the body beneath",
-    "editorial vs. commercial": "editorial vision against commercial demand",
-    "dressed vs. undone": "dressed to a point then deliberately undone",
     "camera vs. mirror": "performing for the camera or only for the mirror",
     "season vs. off-season": "in season and already moving toward what comes next",
-    "designer vs. street": "designer language spoken back in street terms",
     "front row vs. backstage": "the front row watching what backstage already knows",
-    "beauty vs. bizarre": "beauty pushed one degree past into the bizarre",
-    "high fashion vs. wearable": "high fashion translated into something almost wearable",
-    "styled vs. raw": "styled to the edge of raw",
-    "model vs. character": "the model dissolving into the character",
     "motion vs. pose": "motion caught and held as pose",
     "haute couture vs. ready-to-wear": "the couture ideal against ready-to-wear reality",
     "collection vs. single look": "the collection distilled into one single look",
-    "luxury vs. accessible": "luxury pressed against what is actually accessible",
-    "theatrical vs. minimal": "theatrical excess against radical minimalism",
     "body vs. silhouette": "the body against the silhouette it makes",
     "moment vs. campaign": "the unrepeatable moment against the manufactured campaign"
   },
