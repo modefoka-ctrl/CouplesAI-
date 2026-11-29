@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="description" content="Advanced AI portrait prompt builder for couples. Choose from 52 cinematic worlds, 1000+ locations, poses and wardrobe options to craft the perfect Midjourney or Gemini prompt.">
 <meta name="keywords" content="AI portrait prompt generator, couples portrait AI, Midjourney couples prompt, AI photo prompt, portrait photography prompt, cinematic AI prompt">
 <meta name="author" content="CouplesAI">
 <meta name="robots" content="index, follow">
@@ -12,14 +11,14 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://couplesai.netlify.app/full.html">
 <meta property="og:title" content="CouplesAI — Full Portrait Prompt Builder">
-<meta property="og:description" content="Advanced AI portrait prompt builder. 52 worlds, 1000+ locations, poses and wardrobe options. Generate the perfect Midjourney or Gemini couples portrait prompt.">
+<meta property="og:description" content="Advanced AI portrait prompt builder. 50 worlds, 1000+ locations, poses and wardrobe options. Generate the perfect Midjourney or Gemini couples portrait prompt.">
 <meta property="og:image" content="https://couplesai.netlify.app/og-image.png">
 <meta property="og:site_name" content="CouplesAI">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CouplesAI — Full Portrait Prompt Builder">
-<meta name="twitter:description" content="Advanced AI portrait prompt builder. 52 worlds, 1000+ locations, poses and wardrobe options.">
+<meta name="twitter:description" content="Advanced AI portrait prompt builder. 50 worlds, 1000+ locations, poses and wardrobe options.">
 <meta name="twitter:image" content="https://couplesai.netlify.app/og-image.png">
 
 <!-- Structured Data -->
@@ -29,7 +28,7 @@
   "@type": "WebApplication",
   "name": "CouplesAI Portrait Generator — Full Builder",
   "url": "https://couplesai.netlify.app/full.html",
-  "description": "Advanced AI portrait prompt builder for couples with 52 cinematic worlds, 1000+ locations, poses and wardrobe combinations.",
+  "description": "Advanced AI portrait prompt builder for couples, friends and solo portraits with 50 cinematic worlds, 1000+ locations, poses and wardrobe combinations.",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Web",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -515,7 +514,7 @@ footer a:hover{color:var(--gold)}
     <span class="logo-sub">Portrait Generator</span>
   </div>
   <div class="mode-toggle">
-    <a class="mode-btn" href="index.html">Quick</a>
+    <a class="mode-btn" href="index.html" onclick="track('to_quick',{})">Quick</a>
     <span class="mode-btn active">Full</span>
   </div>
   <div class="hdr-btns">
@@ -809,6 +808,7 @@ footer a:hover{color:var(--gold)}
   <a href="https://www.instagram.com/couplesai3" target="_blank">Instagram</a></p>
 </footer>
 
+<script src="analytics.js"></script>
 <script src="data.js"></script>
 <script>
 const AFFINITY_RATE=1; // 1 = randomize/spin always use the tension's matched set (the original design used 0.7, which scatters scenes)
@@ -2028,6 +2028,11 @@ if(hadURL){
 if(typeof buildPromptString==='function'){var __bps=buildPromptString; buildPromptString=function(){return withSubject(__bps,arguments,this);};}
 if(typeof refineLocal==='function'){var __rl=refineLocal; refineLocal=function(){return withSubject(__rl,arguments,this);};}
 if(typeof populateDial==='function'&&!populateDial.__s){var __pd=populateDial; populateDial=subjectDial(__pd); populateDial.__s=1;}
+
+if(typeof track==='undefined'){var track=function(){};}
+if(typeof copyPrompt==='function'){var __t_copyPrompt=copyPrompt; copyPrompt=function(){track('copy',{page:'full',world:S.world||'',subject:S.subject||'couple'});return __t_copyPrompt.apply(this,arguments);};}
+if(typeof copyShareURL==='function'){var __t_copyShareURL=copyShareURL; copyShareURL=function(){track('share_link',{page:'full',world:S.world||'',subject:S.subject||'couple'});return __t_copyShareURL.apply(this,arguments);};}
+if(typeof randomizeAll==='function'){var __t_ra=randomizeAll; randomizeAll=function(){track('randomize',{page:'full',world:S.world||'',subject:S.subject||'couple'});return __t_ra.apply(this,arguments);};}
 </script>
 <!-- Buy Me a Coffee Widget -->
 <script data-name="BMC-Widget" data-cfasync="false"

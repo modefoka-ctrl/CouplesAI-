@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="description" content="Free AI portrait prompt generator for couples. Instantly generate 6 cinematic prompt variations for Midjourney, Gemini, Flux and other AI image generators. No sign-up required.">
-<meta name="keywords" content="AI portrait prompt generator, couples portrait AI, Midjourney couples prompt, AI photo prompt, portrait photography prompt, AI image prompt tool, couples photography AI">
+<meta name="description" content="Free AI portrait prompt generator for couples, friends and solo portraits. Instantly generate 6 cinematic prompt variations for Midjourney, Gemini, Flux and other AI image generators. No sign-up required.">
+<meta name="keywords" content="AI portrait prompt generator, couples portrait AI, Midjourney couples prompt, AI photo prompt, portrait photography prompt, AI image prompt tool, couples photography AI, friends portrait AI prompt, solo portrait AI prompt">
 <meta name="author" content="CouplesAI">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://couplesai.netlify.app/">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://couplesai.netlify.app/">
 <meta property="og:title" content="CouplesAI — AI Portrait Prompt Generator">
-<meta property="og:description" content="Instantly generate 6 cinematic AI portrait prompts for couples. Works with Midjourney, Gemini, Flux and more. Free, no sign-up.">
+<meta property="og:description" content="Instantly generate 6 cinematic AI portrait prompts for couples, friends or solo. Works with Midjourney, Gemini, Flux and more. Free, no sign-up.">
 <meta property="og:image" content="https://couplesai.netlify.app/og-image.png">
 <meta property="og:site_name" content="CouplesAI">
 
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://couplesai.netlify.app/">
 <meta name="twitter:title" content="CouplesAI — AI Portrait Prompt Generator">
-<meta name="twitter:description" content="Instantly generate 6 cinematic AI portrait prompts for couples. Works with Midjourney, Gemini, Flux and more. Free, no sign-up.">
+<meta name="twitter:description" content="Instantly generate 6 cinematic AI portrait prompts for couples, friends or solo. Works with Midjourney, Gemini, Flux and more. Free, no sign-up.">
 <meta name="twitter:image" content="https://couplesai.netlify.app/og-image.png">
 
 <!-- Structured Data -->
@@ -30,7 +30,7 @@
   "@type": "WebApplication",
   "name": "CouplesAI Portrait Generator",
   "url": "https://couplesai.netlify.app",
-  "description": "Free AI portrait prompt generator for couples. Instantly generate 6 cinematic prompt variations for Midjourney, Gemini, Flux and other AI image generators.",
+  "description": "Free AI portrait prompt generator for couples, friends and solo portraits. Instantly generate 6 cinematic prompt variations for Midjourney, Gemini, Flux and other AI image generators.",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Web",
   "offers": {
@@ -39,7 +39,8 @@
     "priceCurrency": "USD"
   },
   "featureList": [
-    "52 cinematic worlds",
+    "50 cinematic worlds",
+    "Solo, couple and group portrait prompts",
     "6 photographic variant strategies per prompt",
     "Works with Midjourney, Gemini, Flux, DALL-E",
     "Instant generation, no sign-up required"
@@ -47,7 +48,7 @@
 }
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CouplesAI — Free AI Portrait Prompt Generator for Couples</title>
+<title>CouplesAI — Free AI Portrait Prompt Generator for Couples, Friends & Solo Portraits</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -176,6 +177,16 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
 .subj-toggle{display:flex;gap:4px;background:var(--raise);border:1px solid var(--rim);border-radius:20px;padding:3px;margin:0 0 14px;width:max-content;max-width:100%}
 .subj-btn{border:0;background:transparent;color:var(--sub);font:600 12px "Inter",sans-serif;padding:6px 16px;border-radius:16px;cursor:pointer;transition:all var(--t)}
 .subj-btn.active{background:var(--gold);color:var(--ink)}
+.ctl-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.ctl-row .subj-toggle{margin:0}
+.world-pick{background:var(--raise);color:var(--text);border:1px solid var(--rim);border-radius:20px;padding:7px 14px;font:600 12px "Inter",sans-serif;max-width:100%;cursor:pointer}
+.howto{display:flex;gap:8px;list-style:none;padding:0;margin:0 0 16px;flex-wrap:wrap;counter-reset:s}
+.howto li{counter-increment:s;background:var(--lift);border:1px solid var(--rim);border-radius:12px;padding:8px 12px;font-size:12px;color:var(--sub);flex:1 1 150px;line-height:1.4}
+.howto li::before{content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:700;font-size:11px;margin-right:8px}
+.howto b{color:var(--text)}
+.btn-custom{background:transparent;color:var(--gold);border:1px solid var(--gold);border-radius:var(--r-lg);padding:12px 20px;font-weight:600;cursor:pointer;margin-left:10px}
+.about{margin:28px 0 0;color:var(--sub);font-size:13px;line-height:1.6}
+.about h2{font-size:15px;color:var(--text);margin:0 0 8px}
 </style>
 </head>
 <body>
@@ -188,7 +199,7 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
   </div>
   <div class="mode-toggle">
     <span class="mode-btn active">Quick</span>
-    <a class="mode-btn" href="full.html">Full</a>
+    <a class="mode-btn" href="full.html" onclick="track('to_full',{from:'toggle'})">Full</a>
   </div>
 </header>
 
@@ -196,15 +207,19 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
   <div class="wb-dot" id="wb-dot"></div>
   <span class="wb-name" id="wb-name">Generating...</span>
   <span class="wb-sub" id="wb-sub"></span>
-  <button class="wb-refresh" onclick="generate()">↻ New prompt</button>
+  <button class="wb-refresh" onclick="newPrompt()">↻ New prompt</button>
 </div>
 
 <main class="main">
+  <div class="ctl-row">
   <div class="subj-toggle" role="group" aria-label="Who is in the portrait">
     <button type="button" class="subj-btn" data-s="solo" onclick="setSubject('solo')">Solo</button>
     <button type="button" class="subj-btn active" data-s="couple" onclick="setSubject('couple')">Couple</button>
     <button type="button" class="subj-btn" data-s="group" onclick="setSubject('group')">Group</button>
   </div>
+  <select id="world-pick" class="world-pick" aria-label="Choose a world" onchange="pickWorld(this.value)"><option value="">✦ Surprise me</option></select>
+  </div>
+  <ol class="howto"><li><b>Copy</b> a prompt below</li><li><b>Upload your photo</b> to an AI image generator (Midjourney, Gemini, ChatGPT&hellip;)</li><li><b>Paste</b> the prompt and generate</li></ol>
   <div class="intro" id="intro" style="display:none;margin-bottom:16px;background:var(--lift);border-radius:var(--r-lg);border:1px solid var(--rim);padding:14px 16px">
     <div style="font-size:12px;color:var(--sub);line-height:1.7;margin-bottom:10px">A random world, tension, location, pose and wardrobe are selected automatically. Each variant is a different photographic strategy for the same scene. Pick Solo, Couple or Group above, then copy any prompt and paste it directly into your AI image generator.</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
@@ -222,10 +237,12 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
   </div>
   <div class="variants" id="variants" style="display:none"></div>
   <div class="regen-wrap" id="regen-wrap" style="display:none">
-    <button class="btn-regen" onclick="generate()">✦ Generate New Prompt</button>
+    <button class="btn-regen" onclick="newPrompt()">✦ Generate New Prompt</button>
+    <button class="btn-custom" onclick="customiseScene()">✎ Customise this scene</button>
   </div>
 </main>
 
+<script src="analytics.js"></script>
 <script src="data.js"></script>
 <script>
 // S and LOCKS defined in data.js
@@ -320,7 +337,7 @@ function buildPromptString(){
 // ── Random selection ──────────────────────────────────────────
 function randomize(){
   // Pick world
-  var world=pick(WORLDS);
+  var world=(S.forceWorld&&WORLDS.filter(function(w){return w.id===S.forceWorld;})[0])||pick(WORLDS);
   S.world=world.id;
   // Pick tension
   var tensions=world.tensions||[];
@@ -415,6 +432,7 @@ function escHtml(s){
 }
 
 function copyVariant(btn){
+  track('copy',{page:'quick',world:S.world||'',subject:S.subject||'couple'});
   var card=btn.closest('.vcard');
   var text=card?card.dataset.prompt:'';
   if(!text) return;
@@ -464,14 +482,14 @@ function generate(){
 window.addEventListener('load', function(){
   // Wait for data.js globals to be available
   if(typeof WORLDS !== 'undefined' && WORLDS.length){
-    S.ratio='4:5'; S.subject='couple'; generate();
+    S.ratio='4:5'; S.subject='couple'; _initPicker(); generate();
   } else {
     var tries=0;
     var check=setInterval(function(){
       tries++;
       if(typeof WORLDS !== 'undefined' && WORLDS.length){
         clearInterval(check);
-        S.ratio='4:5'; S.subject='couple'; generate();
+        S.ratio='4:5'; S.subject='couple'; _initPicker(); generate();
       }
       if(tries>20) clearInterval(check);
     },100);
@@ -481,6 +499,7 @@ window.addEventListener('load', function(){
 
 function setSubject(k){
   S.subject=k;
+  track('subject',{page:'quick',subject:k});
   var bs=document.querySelectorAll('.subj-btn');
   for(var i=0;i<bs.length;i++) bs[i].classList.toggle('active',bs[i].getAttribute('data-s')===k);
   generate();
@@ -489,6 +508,39 @@ function setSubject(k){
 if(typeof buildVariants==='function'){var __bv=buildVariants; buildVariants=function(){return withSubject(__bv,arguments,this);};}
 if(typeof buildPromptString==='function'){var __bpi=buildPromptString; buildPromptString=function(){return withSubject(__bpi,arguments,this);};}
 if(typeof populateDial==='function'&&!populateDial.__s){var __pdi=populateDial; populateDial=subjectDial(__pdi); populateDial.__s=1;}
+
+if(typeof track==='undefined'){var track=function(){};}
+function _prettyWorld(n){return String(n).replace(/^THE /,'').toLowerCase().replace(/(^|[\s-])([a-zà-ÿ])/g,function(m,a,b){return a+b.toUpperCase();});}
+function buildWorldPicker(){
+  var sel=document.getElementById('world-pick'); if(!sel||typeof WORLD_GROUPS==='undefined') return;
+  var by={}; WORLDS.forEach(function(w){by[w.id]=w;});
+  WORLD_GROUPS.forEach(function(c){
+    var og=document.createElement('optgroup'); og.label=String(c.name).replace(/^[^A-Za-z0-9]+/,'').trim();
+    c.worlds.forEach(function(id){var w=by[id]; if(!w) return; var o=document.createElement('option'); o.value=id; o.textContent=_prettyWorld(w.name); og.appendChild(o);});
+    sel.appendChild(og);
+  });
+}
+var _pickerBuilt=false;
+function _initPicker(){
+  if(!_pickerBuilt){buildWorldPicker();_pickerBuilt=true;}
+  var h=(typeof location!=='undefined'&&location.hash)?location.hash.slice(1):'';
+  if(h&&WORLDS.some(function(w){return w.id===h;})){S.forceWorld=h; var sel=document.getElementById('world-pick'); if(sel) sel.value=h;}
+}
+function pickWorld(id){
+  S.forceWorld=id||null;
+  var sel=document.getElementById('world-pick'); if(sel) sel.value=id||'';
+  try{ if(typeof history!=='undefined'&&history.replaceState) history.replaceState(null,'',id?('#'+id):(location.pathname+location.search)); }catch(e){}
+  track('world_pick',{page:'quick',world:id||'surprise'});
+  generate();
+}
+function newPrompt(){ track('new_prompt',{page:'quick',world:S.forceWorld||'surprise',subject:S.subject||'couple'}); generate(); }
+function customiseScene(){
+  var e=encodeURIComponent, p=[];
+  var add=function(k,v){ if(v!==undefined&&v!==null&&v!=='') p.push(k+'='+e(v)); };
+  add('w',S.world); add('t',S.tension); add('l',S.loc); add('p',S.pose); add('k',S.look); add('li',S.lighting); add('sh',S.shot); add('e',S.era); add('r',S.ratio); add('su',S.subject);
+  track('to_full',{from:'customise',world:S.world||''});
+  window.location.href='full.html#'+p.join('&');
+}
 </script>
 <!-- Buy Me a Coffee Widget -->
 <script data-name="BMC-Widget" data-cfasync="false"
@@ -501,6 +553,9 @@ if(typeof populateDial==='function'&&!populateDial.__s){var __pdi=populateDial; 
   data-x_margin="18"
   data-y_margin="18">
 </script>
-<div style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">CouplesAI is a free AI portrait prompt generator for couples. Choose from 52 cinematic worlds including romance, mystery, desert, studio, CCTV surveillance, space, and more. Generate 6 photographic variant prompts instantly — cinematic scale, human scale, intimacy, essential, location-led, and wardrobe-led. Works with Midjourney, Adobe Firefly, Google Gemini, Flux, DALL-E and other AI image generators. No sign-up required. Free to use.</div>
+<section class="about">
+  <h2>Free AI portrait prompts for couples, friends and solo shots</h2>
+  <p>CouplesAI writes the prompt; you bring the photo. Pick one of 50 cinematic worlds, from romance, mystery and heist caper to desert, festival, space and Day of the Dead, then choose Solo, Couple or Group. Every click gives you six prompt variations (cinematic scale, human scale, intimacy, essential, location-led and wardrobe-led) that work with Midjourney, Gemini, ChatGPT, Flux and other image generators. Free, no sign-up.</p>
+</section>
 </body>
 </html>

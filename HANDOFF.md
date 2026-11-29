@@ -26,6 +26,7 @@ A static website (HTML + JavaScript; no framework, no server, nothing to build i
 | `tools/build.py` | worlds/ + template -> `data.js` (`--check` detects drift) |
 | `tools/check.py` | the validation suite (run it before every commit) |
 | `tools/scene_lib.py` | helpers for scripted edits, the test harness, atomic multi-file commits |
+| `analytics.js` | Umami Cloud snippet and `track()`; **off until you paste a Website ID** |
 | `og-image.png`, `robots.txt`, `sitemap.xml`, `_redirects` | site assets |
 
 ## 3. The one workflow
@@ -72,6 +73,11 @@ Per-world fields: `id, name, sub, color, tensions[], locs[], poses[], looks[], a
 ## 7b. Solo, Couple and Group
 `S.subject` is `couple` (default), a solo id or a group id (read from `SUBJECTS`). Both pages have a selector (the quick page's sits above the intro). All world text is written for couples; `withSubject()` wraps `buildPromptString`, `buildVariants` and `refineLocal` so they see an adapted pose, wardrobe, location, directive and suffix (`both` -> nothing / `everyone`, `one X, the other Y` -> `X` / `one X, the others Y`, `... each` -> nothing, `the figures` -> `the figure`, `double portrait` -> `portrait` / `group portrait`). `pickPose()` makes the randomizers choose only poses that fit: first from the tension's matched set, then from the world, then from the generic `SOLO_POSES` / `GROUP_POSES`. Couple output is untouched by all of this.
 
+## 7c. Landing page and analytics
+The quick page is the landing page: six prompts on load, a **Solo / Couple / Group** selector, a **world picker** (default "Surprise me"; `index.html#wedding` opens a world directly), a three-step "what to do" strip, and **Customise this scene**, which opens `full.html#w=...&t=...` with the same scene. `WORLD_GROUPS` (generated from `worlds/_manifest.json`) feeds the picker.
+
+**Analytics (Umami Cloud, cookieless, no personal data):** create a free account at cloud.umami.is, add the site, copy the Website ID and paste it into `analytics.js` (`var UMAMI_WEBSITE_ID = '';`). Until then every `track()` call is a no-op. Events: `copy` (the key conversion, with page, world, subject), `new_prompt`, `world_pick`, `subject`, `to_full` (toggle or customise), `to_quick`, `randomize`, `share_link`. Questions to answer with it: copy rate per visit, how often people leave for Full, which worlds and subjects get used, which worlds get picked versus surprised.
+
 ## 8. Testing
 `python3 tools/check.py` runs: syntax of all scripts; every world in exactly one category; world structure, matched sets, repetition, sensitive places, prefix-world rules; **the real prompt builder for all ~750 world x tension pairs** (no `null`, double period, double article, repeated instruction; six distinct variants); the quick page's random picks (100% from matched sets) and card rendering (Copy button works); the full generator's `randomizeAll` / `spinUnlocked` (100% from matched sets, run in a stub DOM); Solo and Group: every prompt and variant reads correctly for the subject and the randomizers only pick poses that fit it; and that `data.js` equals what `build.py` produces. Warnings are advisory.
 
@@ -103,6 +109,7 @@ Started with 52 worlds. **Removed:** kitchen, farm, pier, dusk, spring, summer, 
 - Carnival contains "fire eater" and "fireworks"; a user once saw a fiery image from it (the cause was never established).
 - Some locations lack a `locTypes` entry (the lighting filter then allows indoor and outdoor lighting).
 - Solo and Group poses are derived by rewording the couple text, so a few read slightly oddly (for example `everyone small figures walking`). Roughly 79% of poses fit Solo and 95% fit Group as written; the rest are filtered out, and a scene with none falls back to other poses from the same world.
+- Analytics is wired but **off** until a Website ID is pasted into `analytics.js`; there is no data until then.
 
 ## 13. Owner's intent
 The test for any change: *"will this render an image most people will find interesting enough to create it and want to post on their social media?"* The owner dislikes boring or generic worlds, repeated words, redundant instructions, mismatched wardrobe/location, and reference lists inside prompts. The owner likes specific, active, slightly quirky scenes. The central idea: someone makes an image with their partner or friends and wants to print, frame or post it, so every pose must look joyful or flattering, never like an argument, a confession or a mood piece.

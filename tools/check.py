@@ -215,6 +215,44 @@ try:
 except Exception as ex:
     warn("could not run the full page's randomizers in the stub DOM: " + str(ex)[:200])
 
+print("\n9. Landing page, picker, Customise link and analytics")
+_an = raw("analytics.js")
+check("UMAMI_WEBSITE_ID" in _an and "window.track" in _an, "analytics.js exists and defines track()")
+_AN = r"""
+;(function(){
+ function run(code,host){var added=[];var win={};var doc={createElement:function(){return {setAttribute:function(k,v){this[k]=v;}};},head:{appendChild:function(n){added.push(n);}}};
+   (new Function('window','document','location',code))(win,doc,{hostname:host});return {n:added.length,src:added[0]&&added[0].src,id:added[0]&&added[0]['data-website-id'],dnt:added[0]&&added[0]['data-do-not-track'],track:typeof win.track};}
+ var code=__CODE__; var on=code.replace("var UMAMI_WEBSITE_ID = '';","var UMAMI_WEBSITE_ID = 'abc123';");
+ console.log('@@A@@'+JSON.stringify({off:run(code,'couplesai.netlify.app'),on:run(on,'couplesai.netlify.app'),local:run(on,'localhost'),replaced:on!==code}));process.exit(0);})();
+""".replace("__CODE__", json.dumps(_an))
+_a = run_js(_AN, "@@A@@")
+check(_a["replaced"], "analytics.js has the single line you edit to switch it on")
+check(_a["off"]["n"] == 0 and _a["off"]["track"] == "function", "analytics is off by default: no script added, track() is a safe no-op")
+check(_a["on"]["n"] == 1 and _a["on"]["src"] == "https://cloud.umami.is/script.js" and _a["on"]["id"] == "abc123" and _a["on"]["dnt"] == "true", "with an ID set it loads Umami, cookieless, honouring Do Not Track")
+check(_a["local"]["n"] == 0, "it never tracks on localhost")
+_g = run_js(STUBS + data + ";console.log('@@G@@'+JSON.stringify({g:[].concat.apply([],WORLD_GROUPS.map(function(c){return c.worlds;})),w:WORLDS.map(function(w){return w.id;})}));process.exit(0);", "@@G@@")
+check(sorted(_g["g"]) == sorted(_g["w"]), "the quick page's world picker lists every world exactly once")
+_QP = r"""
+;(function(){var res={bad:0,n:0};
+ WORLDS.forEach(function(w){S.forceWorld=w.id;for(var i=0;i<3;i++){randomize();res.n++;if(S.world!==w.id)res.bad++;}});
+ S.forceWorld=null;var seen={};for(var i=0;i<500;i++){randomize();seen[S.world]=1;}res.surprise=Object.keys(seen).length;
+ S.world='romance';S.tension=WORLDS.filter(function(x){return x.id==='romance';})[0].tensions[0];S.loc='a b';S.pose='c d';S.look='e f';S.subject='solo';
+ window.location={href:''};customiseScene();res.url=window.location.href;
+ console.log('@@Q@@'+JSON.stringify(res));process.exit(0);})();
+"""
+_q2 = run_js(STUBS + data + "\n" + inline_of(index, "function generate()") + _QP, "@@Q@@")
+check(_q2["bad"] == 0, f"picking a world keeps every random prompt inside it ({_q2['n']} draws)")
+check(_q2["surprise"] >= 40, f"'Surprise me' still reaches the whole catalogue ({_q2['surprise']} of {len(W)} worlds in 500 draws)")
+check(_q2["url"].startswith("full.html#w=romance") and "su=solo" in _q2["url"] and "p=c%20d" in _q2["url"], "Customise opens the Full generator with the same scene (world, tension, location, pose, look, subject)")
+_lu = full[full.index("function loadFromURL"):]
+check(all(re.search(r"params\.%s\b" % k, _lu[:2500]) for k in ("w","t","l","p","k","li","sh","e","r","su")), "the Customise link uses the exact keys the Full page reads")
+for _p, _t in (("index.html", index), ("full.html", full)):
+    _nums = set(re.findall(r"(\d+) (?:cinematic )?worlds", _t))
+    check(_nums <= {str(len(W))}, f"{_p}: every stated world count matches the data ({len(W)}); found {sorted(_nums)}")
+    check(len(re.findall(r'<meta name="description"', _t)) == 1, f"{_p}: exactly one meta description")
+check("track('copy'" in index and "track('world_pick'" in index and "track('to_full'" in index, "the quick page reports copy, world pick and Quick-to-Full")
+check("track('copy'" in full, "the Full page reports copy")
+
 print("\n7. Sources (worlds/ -> data.js)")
 wdir = os.path.join(ROOT, "worlds")
 if not os.path.isdir(wdir):

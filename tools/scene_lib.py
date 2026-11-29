@@ -119,7 +119,7 @@ def inline_of(page, marker):
 
 STUBS = """
 var __cards=[]; var __el={style:{},innerHTML:'',textContent:'',dataset:{},classList:{add(){},remove(){},toggle(){}},appendChild(c){__cards.push(c);},closest(){return null}};
-var document={getElementById:()=>__el,createElement:()=>({className:'',style:{},dataset:{},innerHTML:'',classList:{add(){},remove(){}}}),querySelector:()=>__el,addEventListener(){},body:{style:{}}};
+var document={getElementById:()=>__el,createElement:()=>({className:'',style:{},dataset:{},innerHTML:'',classList:{add(){},remove(){}},appendChild(){},setAttribute(){}}),querySelector:()=>__el,addEventListener(){},body:{style:{}}};
 var window={addEventListener(){}};var navigator={clipboard:{writeText:()=>Promise.resolve()},vibrate(){}};
 """
 HARN = r"""

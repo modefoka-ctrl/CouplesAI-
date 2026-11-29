@@ -515,3 +515,4 @@ function subjectDial(_pd){
     return r;
   };
 }
+var WORLD_GROUPS=__WORLD_GROUPS__;

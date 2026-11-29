@@ -51,7 +51,7 @@ def build():
     conn = "{" + ",".join("%s:[%s]" % (k, ",".join(js_str(x) for x in v)) for k, v in CONN.items()) + "}"
     out = tpl
     for token, text in (("__TRANSLATIONS__", json.dumps(TT, ensure_ascii=False, indent=2)), ("__LOC_TYPES__", json.dumps(LT, ensure_ascii=False)),
-                        ("__CONNECTORS__", conn), ("__WORLD_CATS__", cats), ("__WORLDS__", json.dumps(worlds, ensure_ascii=False, indent=2))):
+                        ("__CONNECTORS__", conn), ("__WORLD_CATS__", cats), ("__WORLD_GROUPS__", json.dumps(man["categories"], ensure_ascii=False)), ("__WORLDS__", json.dumps(worlds, ensure_ascii=False, indent=2))):
         assert out.count(token) == 1, f"template must contain {token} exactly once"
         out = out.replace(token, text)
     return out
