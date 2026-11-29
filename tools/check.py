@@ -222,12 +222,14 @@ _AN = r"""
 ;(function(){
  function run(code,host){var added=[];var win={};var doc={createElement:function(){return {setAttribute:function(k,v){this[k]=v;}};},head:{appendChild:function(n){added.push(n);}}};
    (new Function('window','document','location',code))(win,doc,{hostname:host});return {n:added.length,src:added[0]&&added[0].src,id:added[0]&&added[0]['data-website-id'],dnt:added[0]&&added[0]['data-do-not-track'],track:typeof win.track};}
- var code=__CODE__; var on=code.replace("var UMAMI_WEBSITE_ID = '';","var UMAMI_WEBSITE_ID = 'abc123';");
- console.log('@@A@@'+JSON.stringify({off:run(code,'couplesai.netlify.app'),on:run(on,'couplesai.netlify.app'),local:run(on,'localhost'),replaced:on!==code}));process.exit(0);})();
+ var code=__CODE__; var re=/var UMAMI_WEBSITE_ID = '[^']*';/; var off=code.replace(re,"var UMAMI_WEBSITE_ID = '';"); var on=code.replace(re,"var UMAMI_WEBSITE_ID = 'abc123';");
+ console.log('@@A@@'+JSON.stringify({off:run(off,'couplesai.netlify.app'),on:run(on,'couplesai.netlify.app'),local:run(on,'localhost'),replaced:re.test(code)}));process.exit(0);})();
 """.replace("__CODE__", json.dumps(_an))
 _a = run_js(_AN, "@@A@@")
-check(_a["replaced"], "analytics.js has the single line you edit to switch it on")
-check(_a["off"]["n"] == 0 and _a["off"]["track"] == "function", "analytics is off by default: no script added, track() is a safe no-op")
+check(_a["replaced"], "analytics.js has the single line you edit to change or switch off the site ID")
+_id = re.search(r"var UMAMI_WEBSITE_ID = '([^']*)';", _an).group(1)
+check(_id == "" or re.fullmatch(r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}", _id) is not None, f"UMAMI_WEBSITE_ID is empty or a valid website id ({'set' if _id else 'empty: analytics off'})")
+check(_a["off"]["n"] == 0 and _a["off"]["track"] == "function", "with no ID, analytics stays off: no script added, track() is a safe no-op")
 check(_a["on"]["n"] == 1 and _a["on"]["src"] == "https://cloud.umami.is/script.js" and _a["on"]["id"] == "abc123" and _a["on"]["dnt"] == "true", "with an ID set it loads Umami, cookieless, honouring Do Not Track")
 check(_a["local"]["n"] == 0, "it never tracks on localhost")
 _g = run_js(STUBS + data + ";console.log('@@G@@'+JSON.stringify({g:[].concat.apply([],WORLD_GROUPS.map(function(c){return c.worlds;})),w:WORLDS.map(function(w){return w.id;})}));process.exit(0);", "@@G@@")

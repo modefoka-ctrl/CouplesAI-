@@ -1,7 +1,7 @@
-// CouplesAI analytics: Umami Cloud (free, cookieless, no personal data). DISABLED until you paste a Website ID.
-//   1. Sign up free at https://cloud.umami.is   2. Add website   3. Copy its Website ID   4. Paste it between the quotes below, commit.
+// CouplesAI analytics: Umami Cloud (free, cookieless, no personal data). ON: the Website ID below belongs to this site.
+// To point it at another Umami site, change the ID; set it to '' to switch analytics off. It never tracks on localhost.
 // Events sent: copy, new_prompt, world_pick, subject, to_full, to_quick, randomize, share_link (with world and subject only).
-var UMAMI_WEBSITE_ID = '';
+var UMAMI_WEBSITE_ID = '29aef75c-aa3f-499c-a0d5-4568146483eb';
 (function () {
   var noop = function () {};
   var host = (typeof location !== 'undefined' && location.hostname) ? location.hostname : '';
