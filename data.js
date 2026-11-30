@@ -15147,7 +15147,7 @@ const WORLDS = [
       "bathing suit and sunglasses each"
     ],
     "promptPrefix": "Vintage B-movie film still, Technicolor or grainy monochrome, theatrical lighting — ",
-    "promptSuffix": "A frame from a real 1950s–1970s genre film: theatrical, deliberately camp, rubber-suit monsters and painted backdrops. The subjects may be heroes, villains, mad scientists, creatures or aliens.",
+    "promptSuffix": "A frame from a real 1950s–1970s genre film: theatrical, deliberately camp, earnest acting and the cheerful, slightly cheesy charm of low-budget filmmaking.",
     "variantDirectives": [
       "Wide set frame showing the whole painted backdrop, the figures small: ",
       "Full-length theatrical pose, camp gesture carries the drama: ",
@@ -19512,7 +19512,7 @@ function adaptWords(text,kind){
   if(kind==='group') return t.replace(/double portrait/gi,'group portrait');
   return t.replace(/double portrait/gi,'portrait')
     .replace(/subjects are the witnesses/gi,'subject is the witness').replace(/subjects are the heroes/gi,'subject is the hero')
-    .replace(/subjects may be heroes, villains, mad scientists, creatures or aliens/gi,'subject may be a hero, villain, mad scientist, creature or alien')
+    
     .replace(/\bsubjects are\b/gi,'subject is').replace(/\bsubjects do not\b/gi,'subject does not').replace(/\bsubjects exist\b/gi,'subject exists').replace(/\bsubjects\b/gi,'subject')
     .replace(/\bthe figures\b/gi,'the figure').replace(/\bthe sitters\b/gi,'the sitter')
     .replace(/\bfaces fill\b/gi,'face fills').replace(/\bfaces\b/gi,'face').replace(/\bfull bodies\b/gi,'full body').replace(/\bbodies as canvas\b/gi,'body as canvas');

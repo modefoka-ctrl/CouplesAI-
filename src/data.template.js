@@ -466,7 +466,7 @@ function adaptWords(text,kind){
   if(kind==='group') return t.replace(/double portrait/gi,'group portrait');
   return t.replace(/double portrait/gi,'portrait')
     .replace(/subjects are the witnesses/gi,'subject is the witness').replace(/subjects are the heroes/gi,'subject is the hero')
-    .replace(/subjects may be heroes, villains, mad scientists, creatures or aliens/gi,'subject may be a hero, villain, mad scientist, creature or alien')
+    
     .replace(/\bsubjects are\b/gi,'subject is').replace(/\bsubjects do not\b/gi,'subject does not').replace(/\bsubjects exist\b/gi,'subject exists').replace(/\bsubjects\b/gi,'subject')
     .replace(/\bthe figures\b/gi,'the figure').replace(/\bthe sitters\b/gi,'the sitter')
     .replace(/\bfaces fill\b/gi,'face fills').replace(/\bfaces\b/gi,'face').replace(/\bfull bodies\b/gi,'full body').replace(/\bbodies as canvas\b/gi,'body as canvas');
