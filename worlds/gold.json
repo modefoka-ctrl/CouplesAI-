@@ -1,271 +1,513 @@
 {
   "id": "gold",
   "name": "THE GOLD",
-  "sub": "Excess, Power & the Price of Everything",
+  "sub": "Blasé Opulence & Morning-After Luxury",
   "color": "#c8a800",
   "tensions": [
-    "wealth vs. whimsy",
-    "power vs. play",
-    "excess vs. elegance",
-    "the gilded vs. the real",
-    "new money vs. old",
-    "bought vs. earned",
-    "the surface vs. what's beneath",
-    "luxury vs. laughter",
-    "having everything vs. wanting more",
-    "the golden cage vs. freedom"
+    "excess vs. ease",
+    "champagne vs. cereal",
+    "diamonds vs. denim",
+    "ritz vs. rumpled",
+    "gold vs. glitter",
+    "caviar vs. crisps",
+    "penthouse vs. pyjamas",
+    "couture vs. comfy",
+    "blasé vs. bold",
+    "party vs. afterparty",
+    "dawn vs. do-not-disturb",
+    "spoiled vs. delighted",
+    "oysters vs. omelette",
+    "jet vs. jammies",
+    "sparkle vs. sprawl",
+    "chic vs. chaos",
+    "silk vs. sweatpants",
+    "gilded vs. giggling",
+    "heirloom vs. hoodie",
+    "more vs. more please"
   ],
   "affinities": {
-    "wealth vs. whimsy": {
+    "excess vs. ease": {
       "locs": [
-        "Dubai penthouse glass tower night city spread",
-        "Hong Kong Peninsula hotel lobby formal",
-        "Saudi royal palace reception hall formal"
+        "private yacht sundeck at dawn, deflated balloons and empty flutes",
+        "yacht saloon after the party, canapés and confetti underfoot",
+        "yacht back deck with a jacuzzi and floating champagne bottles"
       ],
       "poses": [
-        "both gazing out of a vast window, small against the glass",
-        "both seated at opposite ends of a long table",
-        "both walking a polished corridor, heels echoing"
+        "both sprawled on the deck, a bottle within reach",
+        "both squinting at the sunrise, hair wild, grinning",
+        "one asleep on a lounger with a flute still in hand, the other laughing and taking a photo"
       ],
       "looks": [
-        "immaculate white robe and gold watch each",
-        "couture gown and tailored suit each",
-        "designer coat and sunglasses each"
+        "tuxedo shirt half unbuttoned and a loosened bow tie each",
+        "last night's evening dress under a rumpled blazer each",
+        "silk robe, sunglasses and gold jewellery each"
       ]
     },
-    "power vs. play": {
+    "champagne vs. cereal": {
       "locs": [
-        "1920s Wall Street private club oak panelling whiskey",
-        "Mayfair private members club 1990s dark wood",
-        "Venetian palazzo canal view evening candlelight"
+        "a huge hotel bed with a lobster dinner on a silver tray",
+        "a penthouse bed covered in room service and champagne",
+        "a suite's marble bathtub with a bottle on the edge"
       ],
       "poses": [
-        "both lounging in leather chairs, glasses raised",
-        "both standing together, a knowing smile on each face",
-        "one whispering to the other behind a raised glass"
+        "both propped on the pillows, cracking open claws, laughing",
+        "one feeding the other a forkful, both a complete mess",
+        "both lounging, a tray across their knees, utterly unbothered"
       ],
       "looks": [
-        "dark three-piece suit and pearl necklace each",
-        "tailored dinner jacket and satin gown each",
-        "charcoal suit and silk dress each"
+        "silk pyjamas and a diamond necklace each",
+        "terry robe over swimwear, sunglasses on each",
+        "silk slip dress and an oversized cardigan each"
       ]
     },
-    "excess vs. elegance": {
+    "diamonds vs. denim": {
       "locs": [
-        "1980s Texas oil money ranch interior excess gilt",
-        "1980s Wall Street trading floor chaos excess",
-        "New York Plaza Hotel suite excess gold"
+        "a penthouse living room after the party, a toppled ice bucket",
+        "a mansion staircase with a trail of shoes and a tuxedo jacket",
+        "a sunken lounge of cushions and half-eaten desserts"
       ],
       "poses": [
-        "both lounging among piles of cash and gilt, grinning",
-        "both on the phone, grinning like they've just won",
-        "both posing with glasses, shoulders squared"
+        "both slumped on the sofa, shoes off, mid-yawn",
+        "both raiding the fridge, grinning",
+        "both perched on the stairs, laughing at nothing"
       ],
       "looks": [
-        "power suit with huge shoulder pads each",
-        "gold jewellery and a shiny suit each",
-        "sequined jacket and big hair each"
+        "tuxedo trousers and an untucked white shirt each",
+        "sequin gown with bare feet and a man's coat each",
+        "evening wear worn like pyjamas each"
       ]
     },
-    "the gilded vs. the real": {
+    "ritz vs. rumpled": {
       "locs": [
-        "Las Vegas high roller suite gold fixtures midnight",
-        "Monte Carlo casino floor evening gowns",
-        "Monaco grand prix paddock exclusive 1970s"
+        "an infinity pool with a floating champagne bar",
+        "a villa terrace with a half-eaten brunch spread",
+        "a hot tub strung with fairy lights and a bottle in a bucket"
       ],
       "poses": [
-        "both leaning over a table, chips stacked high",
-        "both stepping out of a limousine, flashbulbs popping",
-        "both toasting with champagne, eyes on someone else"
+        "both floating on inflatables, champagne held high",
+        "both sprawled on loungers, arms flung wide",
+        "both cannonballing in, mid-air, shrieking with joy"
       ],
       "looks": [
-        "tuxedo and sequin evening gown each",
-        "glittering cocktail dress and bow tie each",
-        "white dinner jacket and silk gown each"
+        "tennis whites and a diamond bracelet each",
+        "linen shirt and silk shorts with gold chains each",
+        "sundress and oversized sunglasses each"
       ]
     },
-    "new money vs. old": {
+    "gold vs. glitter": {
       "locs": [
-        "Swiss bank vault interior cold formal",
-        "1920s Wall Street private club oak panelling whiskey",
-        "Mayfair private members club 1990s dark wood"
+        "a private jet cabin with a caviar spread",
+        "a convertible parked on a clifftop road, champagne in the cup holders",
+        "a helicopter pad at sunrise"
       ],
       "poses": [
-        "both lounging in leather chairs, glasses raised",
-        "both standing together, a knowing smile on each face",
-        "one whispering to the other behind a raised glass"
+        "both with their shoes off, feet up, a caviar tin open on a knee",
+        "both leaning out of the car, hair flying, laughing at the road",
+        "both stepping off the jet, rumpled and unbothered, sunglasses on"
       ],
       "looks": [
-        "dark three-piece suit and pearl necklace each",
-        "tailored dinner jacket and satin gown each",
-        "charcoal suit and silk dress each"
+        "cashmere tracksuit and oversized sunglasses each",
+        "rolled-up trousers, loafers without socks and a gold chain each",
+        "silk scarf, trench coat and big sunglasses each"
       ]
     },
-    "bought vs. earned": {
+    "caviar vs. crisps": {
       "locs": [
-        "Beverly Hills mansion pool twilight excess",
-        "Hamptons waterfront estate summer",
-        "Marbella villa pool afternoon Spain excess"
+        "a casino lounge at 5am, chips scattered and a loosened bow tie",
+        "a rooftop bar at closing time, glasses abandoned",
+        "a boutique after hours, trying on everything with champagne"
       ],
       "poses": [
-        "both stretched out on loungers, sunglasses on",
-        "both posing by the water, unsmiling",
-        "both walking barefoot across marble, drinks in hand"
+        "both slumped in the booth, eyes half closed, grinning",
+        "both barefoot, shoes in hand, arm in arm",
+        "both trying on hats, champagne in hand, giggling"
       ],
       "looks": [
-        "white linen and oversized sunglasses each",
-        "designer swimwear and silk robes each",
-        "pastel polo and loose silk dress each"
+        "last night's black tie, a little wrecked each",
+        "sequin dress and a borrowed leather jacket each",
+        "velvet blazer with the shirt open each"
       ]
     },
-    "the surface vs. what's beneath": {
+    "penthouse vs. pyjamas": {
       "locs": [
-        "Dubai penthouse glass tower night city spread",
-        "Hong Kong Peninsula hotel lobby formal",
-        "Saudi royal palace reception hall formal"
+        "a tender speeding to shore at sunrise, glitter still on their skin",
+        "yacht galley at 4am, raiding the lobster tails",
+        "yacht bow at golden hour, towels and sunglasses strewn about"
       ],
       "poses": [
-        "both gazing out of a vast window, small against the glass",
-        "both seated at opposite ends of a long table",
-        "both walking a polished corridor, heels echoing"
+        "both squinting at the sunrise, hair wild, grinning",
+        "one asleep on a lounger with a flute still in hand, the other laughing and taking a photo",
+        "both dangling their feet off the edge, a bottle open beside them, mid-laugh"
       ],
       "looks": [
-        "immaculate white robe and gold watch each",
-        "couture gown and tailored suit each",
-        "designer coat and sunglasses each"
+        "last night's evening dress under a rumpled blazer each",
+        "silk robe, sunglasses and gold jewellery each",
+        "linen shirt open to the chest and a gold watch each"
       ]
     },
-    "luxury vs. laughter": {
+    "couture vs. comfy": {
       "locs": [
-        "Russian oligarch yacht Mediterranean afternoon",
-        "Aspen ski lodge excess fireplace wealthy",
-        "Beverly Hills mansion pool twilight excess"
+        "a hotel balcony laid for a breakfast of caviar on toast",
+        "a four-poster bed with rumpled silk sheets and a tray of oysters",
+        "a hotel corridor with a trolley of abandoned champagne bottles"
       ],
       "poses": [
-        "both stretched out on loungers, sunglasses on",
-        "both posing by the water, unsmiling",
-        "both walking barefoot across marble, drinks in hand"
+        "one feeding the other a forkful, both a complete mess",
+        "both lounging, a tray across their knees, utterly unbothered",
+        "both in the bath with champagne on the edge, bubbles up to their chins"
       ],
       "looks": [
-        "white linen and oversized sunglasses each",
-        "designer swimwear and silk robes each",
-        "pastel polo and loose silk dress each"
+        "terry robe over swimwear, sunglasses on each",
+        "silk slip dress and an oversized cardigan each",
+        "cashmere loungewear and pearls each"
       ]
     },
-    "having everything vs. wanting more": {
+    "blasé vs. bold": {
       "locs": [
-        "Cannes film festival yacht harbour evening",
-        "Las Vegas high roller suite gold fixtures midnight",
-        "Monte Carlo casino floor evening gowns"
+        "a billiard room at dawn, the table covered in glasses",
+        "a library with a chandelier and a pizza box on the antique desk",
+        "a ballroom emptied of guests, serving trays still full"
       ],
       "poses": [
-        "both leaning over a table, chips stacked high",
-        "both stepping out of a limousine, flashbulbs popping",
-        "both toasting with champagne, eyes on someone else"
+        "both raiding the fridge, grinning",
+        "both perched on the stairs, laughing at nothing",
+        "both with their feet up, eating cereal from the box"
       ],
       "looks": [
-        "tuxedo and sequin evening gown each",
-        "glittering cocktail dress and bow tie each",
-        "white dinner jacket and silk gown each"
+        "sequin gown with bare feet and a man's coat each",
+        "evening wear worn like pyjamas each",
+        "designer tracksuit and pearls each"
       ]
     },
-    "the golden cage vs. freedom": {
+    "party vs. afterparty": {
       "locs": [
-        "1970s Studio 54 excess night velvet gold",
-        "1980s Texas oil money ranch interior excess gilt",
-        "1980s Wall Street trading floor chaos excess"
+        "a cabana with sunhats, tennis whites and an upturned bottle",
+        "a Riviera lawn with croquet mallets and a toppled champagne tower",
+        "a tennis bench with champagne instead of water"
       ],
       "poses": [
-        "both lounging among piles of cash and gilt, grinning",
-        "both on the phone, grinning like they've just won",
-        "both posing with glasses, shoulders squared"
+        "both sprawled on loungers, arms flung wide",
+        "both cannonballing in, mid-air, shrieking with joy",
+        "both eating a late brunch, hair wild, wonderfully unbothered"
       ],
       "looks": [
-        "power suit with huge shoulder pads each",
-        "gold jewellery and a shiny suit each",
-        "sequined jacket and big hair each"
+        "linen shirt and silk shorts with gold chains each",
+        "sundress and oversized sunglasses each",
+        "terry robe and bold sunglasses each"
+      ]
+    },
+    "dawn vs. do-not-disturb": {
+      "locs": [
+        "a first-class lounge with a silver trolley of snacks",
+        "the open boot of a vintage car laid out as a picnic",
+        "a speedboat's seats strewn with designer bags"
+      ],
+      "poses": [
+        "both leaning out of the car, hair flying, laughing at the road",
+        "both stepping off the jet, rumpled and unbothered, sunglasses on",
+        "both eating lobster from the boot of a vintage car, napkins tucked in"
+      ],
+      "looks": [
+        "rolled-up trousers, loafers without socks and a gold chain each",
+        "silk scarf, trench coat and big sunglasses each",
+        "designer jeans and a silk shirt each"
+      ]
+    },
+    "spoiled vs. delighted": {
+      "locs": [
+        "an opera box with feet on the rail and chocolates",
+        "a gallery after-party on the floor",
+        "a nightclub booth at dawn, sparklers burnt out"
+      ],
+      "poses": [
+        "both barefoot, shoes in hand, arm in arm",
+        "both trying on hats, champagne in hand, giggling",
+        "both with their feet on the rail, eating chocolates, unbothered"
+      ],
+      "looks": [
+        "sequin dress and a borrowed leather jacket each",
+        "velvet blazer with the shirt open each",
+        "silk shirt, tuxedo trousers and bare feet each"
+      ]
+    },
+    "oysters vs. omelette": {
+      "locs": [
+        "a swim platform with feet dangling in the sea and a bottle of champagne",
+        "private yacht sundeck at dawn, deflated balloons and empty flutes",
+        "yacht saloon after the party, canapés and confetti underfoot"
+      ],
+      "poses": [
+        "one asleep on a lounger with a flute still in hand, the other laughing and taking a photo",
+        "both dangling their feet off the edge, a bottle open beside them, mid-laugh",
+        "both slumped in deck chairs, out of energy and smiling"
+      ],
+      "looks": [
+        "silk robe, sunglasses and gold jewellery each",
+        "linen shirt open to the chest and a gold watch each",
+        "tuxedo shirt half unbuttoned and a loosened bow tie each"
+      ]
+    },
+    "jet vs. jammies": {
+      "locs": [
+        "a private jet bedroom with croissants and sunglasses",
+        "a huge hotel bed with a lobster dinner on a silver tray",
+        "a penthouse bed covered in room service and champagne"
+      ],
+      "poses": [
+        "both lounging, a tray across their knees, utterly unbothered",
+        "both in the bath with champagne on the edge, bubbles up to their chins",
+        "both sprawled in wicker chairs, hair a mess, sipping coffee"
+      ],
+      "looks": [
+        "silk slip dress and an oversized cardigan each",
+        "cashmere loungewear and pearls each",
+        "silk pyjamas and a diamond necklace each"
+      ]
+    },
+    "sparkle vs. sprawl": {
+      "locs": [
+        "a kitchen island strewn with caviar tins and a box of cereal",
+        "a penthouse living room after the party, a toppled ice bucket",
+        "a mansion staircase with a trail of shoes and a tuxedo jacket"
+      ],
+      "poses": [
+        "both perched on the stairs, laughing at nothing",
+        "both with their feet up, eating cereal from the box",
+        "both sitting on the floor against the sofa, half asleep and happy"
+      ],
+      "looks": [
+        "evening wear worn like pyjamas each",
+        "designer tracksuit and pearls each",
+        "tuxedo trousers and an untucked white shirt each"
+      ]
+    },
+    "chic vs. chaos": {
+      "locs": [
+        "an infinity pool with a floating champagne bar",
+        "a villa terrace with a half-eaten brunch spread",
+        "a hot tub strung with fairy lights and a bottle in a bucket"
+      ],
+      "poses": [
+        "both cannonballing in, mid-air, shrieking with joy",
+        "both eating a late brunch, hair wild, wonderfully unbothered",
+        "both lying on the grass among the mallets, laughing at the sky"
+      ],
+      "looks": [
+        "sundress and oversized sunglasses each",
+        "terry robe and bold sunglasses each",
+        "tennis whites and a diamond bracelet each"
+      ]
+    },
+    "silk vs. sweatpants": {
+      "locs": [
+        "a private jet cabin with a caviar spread",
+        "a convertible parked on a clifftop road, champagne in the cup holders",
+        "a helicopter pad at sunrise"
+      ],
+      "poses": [
+        "both stepping off the jet, rumpled and unbothered, sunglasses on",
+        "both eating lobster from the boot of a vintage car, napkins tucked in",
+        "both lounging in the leather seats, arms behind their heads"
+      ],
+      "looks": [
+        "silk scarf, trench coat and big sunglasses each",
+        "designer jeans and a silk shirt each",
+        "cashmere tracksuit and oversized sunglasses each"
+      ]
+    },
+    "gilded vs. giggling": {
+      "locs": [
+        "a casino lounge at 5am, chips scattered and a loosened bow tie",
+        "a rooftop bar at closing time, glasses abandoned",
+        "a boutique after hours, trying on everything with champagne"
+      ],
+      "poses": [
+        "both trying on hats, champagne in hand, giggling",
+        "both with their feet on the rail, eating chocolates, unbothered",
+        "both dancing slowly in an empty room, one shoe on, one off"
+      ],
+      "looks": [
+        "velvet blazer with the shirt open each",
+        "silk shirt, tuxedo trousers and bare feet each",
+        "last night's black tie, a little wrecked each"
+      ]
+    },
+    "heirloom vs. hoodie": {
+      "locs": [
+        "yacht back deck with a jacuzzi and floating champagne bottles",
+        "a tender speeding to shore at sunrise, glitter still on their skin",
+        "yacht galley at 4am, raiding the lobster tails"
+      ],
+      "poses": [
+        "both dangling their feet off the edge, a bottle open beside them, mid-laugh",
+        "both slumped in deck chairs, out of energy and smiling",
+        "both sprawled on the deck, a bottle within reach"
+      ],
+      "looks": [
+        "linen shirt open to the chest and a gold watch each",
+        "tuxedo shirt half unbuttoned and a loosened bow tie each",
+        "last night's evening dress under a rumpled blazer each"
+      ]
+    },
+    "more vs. more please": {
+      "locs": [
+        "a suite's marble bathtub with a bottle on the edge",
+        "a hotel balcony laid for a breakfast of caviar on toast",
+        "a four-poster bed with rumpled silk sheets and a tray of oysters"
+      ],
+      "poses": [
+        "both in the bath with champagne on the edge, bubbles up to their chins",
+        "both sprawled in wicker chairs, hair a mess, sipping coffee",
+        "both propped on the pillows, cracking open claws, laughing"
+      ],
+      "looks": [
+        "cashmere loungewear and pearls each",
+        "silk pyjamas and a diamond necklace each",
+        "terry robe over swimwear, sunglasses on each"
       ]
     }
   },
   "locs": [
-    "1920s Wall Street private club oak panelling whiskey",
-    "Mayfair private members club 1990s dark wood",
-    "Venetian palazzo canal view evening candlelight",
-    "Swiss bank vault interior cold formal",
-    "1980s Texas oil money ranch interior excess gilt",
-    "1980s Wall Street trading floor chaos excess",
-    "New York Plaza Hotel suite excess gold",
-    "1970s Studio 54 excess night velvet gold",
-    "Dubai penthouse glass tower night city spread",
-    "Hong Kong Peninsula hotel lobby formal",
-    "Saudi royal palace reception hall formal",
-    "Las Vegas high roller suite gold fixtures midnight",
-    "Monte Carlo casino floor evening gowns",
-    "Monaco grand prix paddock exclusive 1970s",
-    "Cannes film festival yacht harbour evening",
-    "Beverly Hills mansion pool twilight excess",
-    "Hamptons waterfront estate summer",
-    "Marbella villa pool afternoon Spain excess",
-    "Russian oligarch yacht Mediterranean afternoon",
-    "Aspen ski lodge excess fireplace wealthy"
+    "private yacht sundeck at dawn, deflated balloons and empty flutes",
+    "yacht saloon after the party, canapés and confetti underfoot",
+    "yacht back deck with a jacuzzi and floating champagne bottles",
+    "a tender speeding to shore at sunrise, glitter still on their skin",
+    "yacht galley at 4am, raiding the lobster tails",
+    "yacht bow at golden hour, towels and sunglasses strewn about",
+    "a swim platform with feet dangling in the sea and a bottle of champagne",
+    "a huge hotel bed with a lobster dinner on a silver tray",
+    "a penthouse bed covered in room service and champagne",
+    "a suite's marble bathtub with a bottle on the edge",
+    "a hotel balcony laid for a breakfast of caviar on toast",
+    "a four-poster bed with rumpled silk sheets and a tray of oysters",
+    "a hotel corridor with a trolley of abandoned champagne bottles",
+    "a private jet bedroom with croissants and sunglasses",
+    "a penthouse living room after the party, a toppled ice bucket",
+    "a mansion staircase with a trail of shoes and a tuxedo jacket",
+    "a sunken lounge of cushions and half-eaten desserts",
+    "a billiard room at dawn, the table covered in glasses",
+    "a library with a chandelier and a pizza box on the antique desk",
+    "a ballroom emptied of guests, serving trays still full",
+    "a kitchen island strewn with caviar tins and a box of cereal",
+    "an infinity pool with a floating champagne bar",
+    "a villa terrace with a half-eaten brunch spread",
+    "a hot tub strung with fairy lights and a bottle in a bucket",
+    "a cabana with sunhats, tennis whites and an upturned bottle",
+    "a Riviera lawn with croquet mallets and a toppled champagne tower",
+    "a tennis bench with champagne instead of water",
+    "a private jet cabin with a caviar spread",
+    "a convertible parked on a clifftop road, champagne in the cup holders",
+    "a helicopter pad at sunrise",
+    "a first-class lounge with a silver trolley of snacks",
+    "the open boot of a vintage car laid out as a picnic",
+    "a speedboat's seats strewn with designer bags",
+    "a casino lounge at 5am, chips scattered and a loosened bow tie",
+    "a rooftop bar at closing time, glasses abandoned",
+    "a boutique after hours, trying on everything with champagne",
+    "an opera box with feet on the rail and chocolates",
+    "a gallery after-party on the floor",
+    "a nightclub booth at dawn, sparklers burnt out"
   ],
   "poses": [
-    "both lounging in leather chairs, glasses raised",
-    "both standing together, a knowing smile on each face",
-    "one whispering to the other behind a raised glass",
-    "both lounging among piles of cash and gilt, grinning",
-    "both on the phone, grinning like they've just won",
-    "both posing with glasses, shoulders squared",
-    "both gazing out of a vast window, small against the glass",
-    "both seated at opposite ends of a long table",
-    "both walking a polished corridor, heels echoing",
-    "both leaning over a table, chips stacked high",
-    "both stepping out of a limousine, flashbulbs popping",
-    "both toasting with champagne, eyes on someone else",
-    "both stretched out on loungers, sunglasses on",
-    "both posing by the water, unsmiling",
-    "both walking barefoot across marble, drinks in hand"
+    "both sprawled on the deck, a bottle within reach",
+    "both squinting at the sunrise, hair wild, grinning",
+    "one asleep on a lounger with a flute still in hand, the other laughing and taking a photo",
+    "both dangling their feet off the edge, a bottle open beside them, mid-laugh",
+    "both slumped in deck chairs, out of energy and smiling",
+    "both propped on the pillows, cracking open claws, laughing",
+    "one feeding the other a forkful, both a complete mess",
+    "both lounging, a tray across their knees, utterly unbothered",
+    "both in the bath with champagne on the edge, bubbles up to their chins",
+    "both sprawled in wicker chairs, hair a mess, sipping coffee",
+    "both slumped on the sofa, shoes off, mid-yawn",
+    "both raiding the fridge, grinning",
+    "both perched on the stairs, laughing at nothing",
+    "both with their feet up, eating cereal from the box",
+    "both sitting on the floor against the sofa, half asleep and happy",
+    "both floating on inflatables, champagne held high",
+    "both sprawled on loungers, arms flung wide",
+    "both cannonballing in, mid-air, shrieking with joy",
+    "both eating a late brunch, hair wild, wonderfully unbothered",
+    "both lying on the grass among the mallets, laughing at the sky",
+    "both with their shoes off, feet up, a caviar tin open on a knee",
+    "both leaning out of the car, hair flying, laughing at the road",
+    "both stepping off the jet, rumpled and unbothered, sunglasses on",
+    "both eating lobster from the boot of a vintage car, napkins tucked in",
+    "both lounging in the leather seats, arms behind their heads",
+    "both slumped in the booth, eyes half closed, grinning",
+    "both barefoot, shoes in hand, arm in arm",
+    "both trying on hats, champagne in hand, giggling",
+    "both with their feet on the rail, eating chocolates, unbothered",
+    "both dancing slowly in an empty room, one shoe on, one off"
   ],
   "looks": [
-    "dark three-piece suit and pearl necklace each",
-    "tailored dinner jacket and satin gown each",
-    "charcoal suit and silk dress each",
-    "power suit with huge shoulder pads each",
-    "gold jewellery and a shiny suit each",
-    "sequined jacket and big hair each",
-    "immaculate white robe and gold watch each",
-    "couture gown and tailored suit each",
-    "designer coat and sunglasses each",
-    "tuxedo and sequin evening gown each",
-    "glittering cocktail dress and bow tie each",
-    "white dinner jacket and silk gown each",
-    "white linen and oversized sunglasses each",
-    "designer swimwear and silk robes each",
-    "pastel polo and loose silk dress each"
+    "tuxedo shirt half unbuttoned and a loosened bow tie each",
+    "last night's evening dress under a rumpled blazer each",
+    "silk robe, sunglasses and gold jewellery each",
+    "linen shirt open to the chest and a gold watch each",
+    "silk pyjamas and a diamond necklace each",
+    "terry robe over swimwear, sunglasses on each",
+    "silk slip dress and an oversized cardigan each",
+    "cashmere loungewear and pearls each",
+    "tuxedo trousers and an untucked white shirt each",
+    "sequin gown with bare feet and a man's coat each",
+    "evening wear worn like pyjamas each",
+    "designer tracksuit and pearls each",
+    "tennis whites and a diamond bracelet each",
+    "linen shirt and silk shorts with gold chains each",
+    "sundress and oversized sunglasses each",
+    "terry robe and bold sunglasses each",
+    "cashmere tracksuit and oversized sunglasses each",
+    "rolled-up trousers, loafers without socks and a gold chain each",
+    "silk scarf, trench coat and big sunglasses each",
+    "designer jeans and a silk shirt each",
+    "last night's black tie, a little wrecked each",
+    "sequin dress and a borrowed leather jacket each",
+    "velvet blazer with the shirt open each",
+    "silk shirt, tuxedo trousers and bare feet each"
   ],
-  "promptSuffix": "Colour grade: gold, dark wood, cold glass tower gleam at night. Warm and cold at once.",
+  "promptSuffix": "Colour grade: warm golden light and sun-washed luxury, candid and lived-in, nothing staged.",
   "translations": {},
   "locTypes": {
-    "1920s Wall Street private club oak panelling whiskey": "indoor",
-    "Mayfair private members club 1990s dark wood": "indoor",
-    "Venetian palazzo canal view evening candlelight": "both",
-    "Swiss bank vault interior cold formal": "indoor",
-    "1980s Texas oil money ranch interior excess gilt": "indoor",
-    "1980s Wall Street trading floor chaos excess": "outdoor",
-    "New York Plaza Hotel suite excess gold": "indoor",
-    "1970s Studio 54 excess night velvet gold": "indoor",
-    "Dubai penthouse glass tower night city spread": "both",
-    "Hong Kong Peninsula hotel lobby formal": "indoor",
-    "Saudi royal palace reception hall formal": "indoor",
-    "Las Vegas high roller suite gold fixtures midnight": "indoor",
-    "Monte Carlo casino floor evening gowns": "indoor",
-    "Monaco grand prix paddock exclusive 1970s": "outdoor",
-    "Cannes film festival yacht harbour evening": "outdoor",
-    "Beverly Hills mansion pool twilight excess": "both",
-    "Hamptons waterfront estate summer": "both",
-    "Marbella villa pool afternoon Spain excess": "both",
-    "Russian oligarch yacht Mediterranean afternoon": "both",
-    "Aspen ski lodge excess fireplace wealthy": "both"
+    "private yacht sundeck at dawn, deflated balloons and empty flutes": "both",
+    "yacht saloon after the party, canapés and confetti underfoot": "both",
+    "yacht back deck with a jacuzzi and floating champagne bottles": "both",
+    "a tender speeding to shore at sunrise, glitter still on their skin": "both",
+    "yacht galley at 4am, raiding the lobster tails": "outdoor",
+    "yacht bow at golden hour, towels and sunglasses strewn about": "both",
+    "a swim platform with feet dangling in the sea and a bottle of champagne": "outdoor",
+    "a huge hotel bed with a lobster dinner on a silver tray": "both",
+    "a penthouse bed covered in room service and champagne": "indoor",
+    "a suite's marble bathtub with a bottle on the edge": "indoor",
+    "a hotel balcony laid for a breakfast of caviar on toast": "both",
+    "a four-poster bed with rumpled silk sheets and a tray of oysters": "both",
+    "a hotel corridor with a trolley of abandoned champagne bottles": "indoor",
+    "a private jet bedroom with croissants and sunglasses": "indoor",
+    "a penthouse living room after the party, a toppled ice bucket": "indoor",
+    "a mansion staircase with a trail of shoes and a tuxedo jacket": "outdoor",
+    "a sunken lounge of cushions and half-eaten desserts": "indoor",
+    "a billiard room at dawn, the table covered in glasses": "indoor",
+    "a library with a chandelier and a pizza box on the antique desk": "indoor",
+    "a ballroom emptied of guests, serving trays still full": "indoor",
+    "a kitchen island strewn with caviar tins and a box of cereal": "indoor",
+    "an infinity pool with a floating champagne bar": "indoor",
+    "a villa terrace with a half-eaten brunch spread": "both",
+    "a hot tub strung with fairy lights and a bottle in a bucket": "both",
+    "a cabana with sunhats, tennis whites and an upturned bottle": "both",
+    "a Riviera lawn with croquet mallets and a toppled champagne tower": "both",
+    "a tennis bench with champagne instead of water": "both",
+    "a private jet cabin with a caviar spread": "both",
+    "a convertible parked on a clifftop road, champagne in the cup holders": "outdoor",
+    "a helicopter pad at sunrise": "both",
+    "a first-class lounge with a silver trolley of snacks": "indoor",
+    "the open boot of a vintage car laid out as a picnic": "both",
+    "a speedboat's seats strewn with designer bags": "outdoor",
+    "a casino lounge at 5am, chips scattered and a loosened bow tie": "indoor",
+    "a rooftop bar at closing time, glasses abandoned": "indoor",
+    "a boutique after hours, trying on everything with champagne": "both",
+    "an opera box with feet on the rail and chocolates": "both",
+    "a gallery after-party on the floor": "indoor",
+    "a nightclub booth at dawn, sparklers burnt out": "indoor"
   },
   "connectors": [
     "in",
