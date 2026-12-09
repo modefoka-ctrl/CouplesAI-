@@ -98,7 +98,7 @@ The quick page is the landing page: six prompts on load, a **Solo / Couple / Gro
 10. A prefix world without `variantDirectives` gives six near-identical variants.
 
 ## 11. History (summary)
-Started with 52 worlds. **Removed:** kitchen, farm, pier, dusk, spring, summer, autumn, winter, travel, market, monastery, concrete, dust, diner, still, absurd, glass, iron. **Added:** studio, bmovie, carnival, archive (now "THE PHOTOGRAPH", id unchanged), eleven single-holiday worlds. **Rebuilt** around scenes: art (35 artists, tension = artist), underground (subculture scenes; it was briefly turned into subways by mistake), hero (10 action genres), cctv, space, expedition and every other world (all 50 are now scene-built; the 15 original worlds went last). Protest and Underworld were replaced by Retro and Legend, and Romance, Mystery, Stage, B-Movie, Art and about 20 others were rewritten, because a product for images people frame or post cannot rest on arguments, confessions, grief or gloom. Later, CCTV and Stage were replaced by Heist and Festival (both were bland: a staged moment in an everyday place has a low ceiling), and Mystery was restored to its original darker thriller form (the tone fix had turned it into a polite caper), now organised in scenes. Suspense is welcome; distress between the two people and gloom are not. Gold was moved from staged, formal wealth to blasé, candid opulence (morning-after yachts, lobster in bed). Runway was moved from avant-garde to quiet luxury (sharp tailoring, wool, cashmere, silk; described by cut and fabric, never by label name). The Pollinations.ai image preview was removed from the quick page (unreliable and slow). `data.js` was split into `worlds/` and stale entries were pruned (about 15% smaller).
+Started with 52 worlds. **Removed:** kitchen, farm, pier, dusk, spring, summer, autumn, winter, travel, market, monastery, concrete, dust, diner, still, absurd, glass, iron. **Added:** studio, bmovie, carnival, archive (now "THE PHOTOGRAPH", id unchanged), eleven single-holiday worlds. **Rebuilt** around scenes: art (35 artists, tension = artist), underground (subculture scenes; it was briefly turned into subways by mistake), hero (10 action genres), cctv, space, expedition and every other world (all 50 are now scene-built; the 15 original worlds went last). Protest and Underworld were replaced by Retro and Legend, and Romance, Mystery, Stage, B-Movie, Art and about 20 others were rewritten, because a product for images people frame or post cannot rest on arguments, confessions, grief or gloom. Later, CCTV and Stage were replaced by Heist and Festival (both were bland: a staged moment in an everyday place has a low ceiling), and Mystery was restored to its original darker thriller form (the tone fix had turned it into a polite caper), now organised in scenes. Suspense is welcome; distress between the two people and gloom are not. Five worlds were added: Mediterranean Summer, Japan, The Dance Floor, Storybook and The Crew (the last one is built for friend groups; all work Solo, Couple and Group). Gold was moved from staged, formal wealth to blasé, candid opulence (morning-after yachts, lobster in bed). Runway was moved from avant-garde to quiet luxury (sharp tailoring, wool, cashmere, silk; described by cut and fabric, never by label name). The Pollinations.ai image preview was removed from the quick page (unreliable and slow). `data.js` was split into `worlds/` and stale entries were pruned (about 15% smaller).
 
 ## 12. Known issues and unverified
 - **No rendered images have been reviewed.** Everything above was judged from the text of the prompts and from tests; how the image generators respond is unknown.
@@ -147,12 +147,16 @@ The test for any change: *"will this render an image most people will find inter
 | mexico | THE MEXICO | 20 | 42 | 28 | 21 |  |
 | usa | THE USA | 20 | 45 | 24 | 18 |  |
 | rooftop | THE ROOFTOP | 10 | 30 | 21 | 21 |  |
+| mediterranean | MEDITERRANEAN SUMMER | 20 | 36 | 30 | 24 |  |
+| japan | JAPAN | 20 | 36 | 30 | 24 |  |
 | music | THE MUSIC | 20 | 55 | 32 | 24 |  |
 | court | THE COURT | 10 | 20 | 18 | 18 |  |
 | circus | THE CIRCUS | 10 | 20 | 15 | 15 |  |
 | hero | THE HERO | 10 | 30 | 30 | 30 | prefix world |
 | carnival | THE CARNIVAL | 20 | 50 | 24 | 24 |  |
 | heist | THE HEIST | 20 | 42 | 24 | 18 |  |
+| dancefloor | THE DANCE FLOOR | 20 | 36 | 30 | 24 |  |
+| crew | THE CREW | 20 | 36 | 30 | 24 |  |
 | gold | THE GOLD | 20 | 39 | 30 | 24 |  |
 | art | THE ART | 35 | 105 | 105 | 105 | prefix world, tension = style |
 | runway | THE RUNWAY | 20 | 46 | 20 | 25 | prefix world |
@@ -165,6 +169,7 @@ The test for any change: *"will this render an image most people will find inter
 | expedition | THE EXPEDITION | 10 | 30 | 30 | 30 | prefix world |
 | bmovie | THE B-MOVIE | 20 | 54 | 32 | 32 | prefix world |
 | legend | THE LEGEND | 20 | 36 | 24 | 18 | prefix world |
+| storybook | STORYBOOK | 20 | 36 | 30 | 24 |  |
 | valentines | VALENTINE'S DAY | 15 | 30 | 15 | 15 |  |
 | mothersday | MOTHER'S DAY | 10 | 20 | 12 | 12 |  |
 | fourthofjuly | FOURTH OF JULY | 10 | 20 | 12 | 12 |  |

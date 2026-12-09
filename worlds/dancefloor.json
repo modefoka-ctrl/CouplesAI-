@@ -1,0 +1,511 @@
+{
+  "id": "dancefloor",
+  "name": "THE DANCE FLOOR",
+  "sub": "Salsa, Swing & Spotlights",
+  "color": "#ff3d6e",
+  "tensions": [
+    "rhythm vs. rapture",
+    "spin vs. stillness",
+    "footwork vs. feeling",
+    "spotlight vs. sweat",
+    "lead vs. follow",
+    "beat vs. breath",
+    "swing vs. sway",
+    "heels vs. bare feet",
+    "drum vs. dazzle",
+    "step vs. spark",
+    "twirl vs. tumble",
+    "mirror vs. moment",
+    "applause vs. afterglow",
+    "jazz vs. joy",
+    "slow song vs. fast song",
+    "stage vs. street",
+    "practice vs. party",
+    "leap vs. land",
+    "clap vs. stomp",
+    "last dance vs. encore"
+  ],
+  "locs": [
+    "a courtyard with a live horn band and strings of bulbs",
+    "a candlelit dance hall with polished wooden floors",
+    "a rooftop night under string lights with a salsa band",
+    "a street corner with a speaker and a gathering crowd",
+    "a colourful plaza with drummers",
+    "a dance hall with red velvet curtains and a mirror ball",
+    "a 1940s hall with a big band on stage",
+    "a grand ballroom with a chandelier and a sprung floor",
+    "a rooftop jazz terrace with lanterns",
+    "an art-deco club with a checkerboard floor",
+    "a town hall dance with bunting",
+    "a vintage cruise-ship ballroom with porthole windows",
+    "an airport terminal turned flash mob, luggage everywhere",
+    "a library aisle with books flying",
+    "a rain-soaked street where everyone is dancing under umbrellas",
+    "a laundromat with spinning machines and soap bubbles",
+    "a supermarket aisle at midnight with a boombox",
+    "an empty swimming pool with echoing music",
+    "a concrete plaza with a speaker and a circle of dancers",
+    "a graffiti-covered underpass with a cardboard floor",
+    "a rooftop dance battle at sunset",
+    "a warehouse studio with a mirror wall",
+    "a basketball court turned dance floor at dusk",
+    "a metro station with a busker and echo",
+    "a disco with a mirror ball and a glittering floor",
+    "a neon-lit club with a smoke machine and lasers",
+    "a beach party at sunset with a DJ on the sand",
+    "a silent disco under the stars with glowing headphones",
+    "a roller rink with disco lights and polished boards",
+    "a festival tent swaying with confetti and bass",
+    "a ballet studio with a barre and tall windows",
+    "a sun-filled rehearsal room with a wooden floor",
+    "a theatre stage with a spotlight and a velvet curtain",
+    "a dance school corridor of mirrors and posters",
+    "an open-air amphitheatre at golden hour",
+    "a quiet empty stage lit by a single bulb"
+  ],
+  "poses": [
+    "both mid-spin, laughing, arms wide",
+    "both stepping with sharp precision, chins high",
+    "both laughing, hips swaying to the horns",
+    "both striking a dramatic pose, heads snapped to the side",
+    "both clapping to the beat, shoulders rolling",
+    "both swinging into a turn, laughing",
+    "both kicking up their heels, arms swinging",
+    "both gliding across the floor, light as air",
+    "both bowing to applause, flushed and grinning",
+    "both twirling under the lights, delighted",
+    "both spinning with their luggage, grinning",
+    "both sliding along the aisle in socks, arms wide",
+    "both splashing in time with the rain, whooping",
+    "both leaping over puddles, hair streaming",
+    "both dancing wildly, bubbles floating around them",
+    "both freezing mid-move, one leg kicked high",
+    "both dropping low, then springing up, laughing",
+    "both rolling their shoulders to the beat, cool as ice",
+    "both throwing their arms wide, mid-jump",
+    "both busting a move, big grins",
+    "both with arms in the air, lost in the beat",
+    "both jumping in time, hair flying",
+    "both gliding on skates, spinning under the lights",
+    "both bouncing in a sea of dancers, grinning",
+    "both dancing in the confetti, eyes shut with joy",
+    "both rising on tiptoe, arms lifted gracefully",
+    "both leaping, legs stretched wide, hair streaming",
+    "both stretching at the barre, smiling",
+    "both holding a pose, perfectly poised",
+    "both bowing deeply, glowing from the applause"
+  ],
+  "looks": [
+    "red satin dress and a fitted black suit each",
+    "white linen shirts and flowing skirts each",
+    "sequin tops and high-waisted trousers each",
+    "black dance outfits with a flash of red each",
+    "vintage swing dresses and braces each",
+    "dinner jackets and swirling evening gowns each",
+    "polka-dot dresses and two-tone shoes each",
+    "high-waisted trousers and shirts with rolled sleeves each",
+    "travel clothes and sneakers each",
+    "pyjamas and big coats each",
+    "smart-casual office clothes each",
+    "raincoats and boots each",
+    "oversized hoodies and cargo trousers each",
+    "bomber jackets and white sneakers each",
+    "tracksuits and bucket hats each",
+    "cropped jackets and baggy jeans each",
+    "sequin tops and glittering trousers each",
+    "satin jumpsuits and platform shoes each",
+    "neon sportswear and mesh each",
+    "metallic dresses and shiny jackets each",
+    "leotards and wrap skirts each",
+    "tailored rehearsal clothes and soft shoes each",
+    "flowing practice dresses and leg warmers each",
+    "black tights and loose white shirts each"
+  ],
+  "promptSuffix": "Colour grade: warm stage light, motion and colour, joyful and alive.",
+  "affinities": {
+    "rhythm vs. rapture": {
+      "locs": [
+        "a courtyard with a live horn band and strings of bulbs",
+        "a candlelit dance hall with polished wooden floors",
+        "a rooftop night under string lights with a salsa band"
+      ],
+      "poses": [
+        "both mid-spin, laughing, arms wide",
+        "both stepping with sharp precision, chins high",
+        "both laughing, hips swaying to the horns"
+      ],
+      "looks": [
+        "red satin dress and a fitted black suit each",
+        "white linen shirts and flowing skirts each",
+        "sequin tops and high-waisted trousers each"
+      ]
+    },
+    "spin vs. stillness": {
+      "locs": [
+        "a ballet studio with a barre and tall windows",
+        "a sun-filled rehearsal room with a wooden floor",
+        "a theatre stage with a spotlight and a velvet curtain"
+      ],
+      "poses": [
+        "both rising on tiptoe, arms lifted gracefully",
+        "both leaping, legs stretched wide, hair streaming",
+        "both stretching at the barre, smiling"
+      ],
+      "looks": [
+        "leotards and wrap skirts each",
+        "tailored rehearsal clothes and soft shoes each",
+        "flowing practice dresses and leg warmers each"
+      ]
+    },
+    "footwork vs. feeling": {
+      "locs": [
+        "a street corner with a speaker and a gathering crowd",
+        "a colourful plaza with drummers",
+        "a dance hall with red velvet curtains and a mirror ball"
+      ],
+      "poses": [
+        "both stepping with sharp precision, chins high",
+        "both laughing, hips swaying to the horns",
+        "both striking a dramatic pose, heads snapped to the side"
+      ],
+      "looks": [
+        "white linen shirts and flowing skirts each",
+        "sequin tops and high-waisted trousers each",
+        "black dance outfits with a flash of red each"
+      ]
+    },
+    "spotlight vs. sweat": {
+      "locs": [
+        "a dance school corridor of mirrors and posters",
+        "an open-air amphitheatre at golden hour",
+        "a quiet empty stage lit by a single bulb"
+      ],
+      "poses": [
+        "both leaping, legs stretched wide, hair streaming",
+        "both stretching at the barre, smiling",
+        "both holding a pose, perfectly poised"
+      ],
+      "looks": [
+        "tailored rehearsal clothes and soft shoes each",
+        "flowing practice dresses and leg warmers each",
+        "black tights and loose white shirts each"
+      ]
+    },
+    "lead vs. follow": {
+      "locs": [
+        "a courtyard with a live horn band and strings of bulbs",
+        "a candlelit dance hall with polished wooden floors",
+        "a rooftop night under string lights with a salsa band"
+      ],
+      "poses": [
+        "both laughing, hips swaying to the horns",
+        "both striking a dramatic pose, heads snapped to the side",
+        "both clapping to the beat, shoulders rolling"
+      ],
+      "looks": [
+        "sequin tops and high-waisted trousers each",
+        "black dance outfits with a flash of red each",
+        "red satin dress and a fitted black suit each"
+      ]
+    },
+    "beat vs. breath": {
+      "locs": [
+        "a disco with a mirror ball and a glittering floor",
+        "a neon-lit club with a smoke machine and lasers",
+        "a beach party at sunset with a DJ on the sand"
+      ],
+      "poses": [
+        "both with arms in the air, lost in the beat",
+        "both jumping in time, hair flying",
+        "both gliding on skates, spinning under the lights"
+      ],
+      "looks": [
+        "sequin tops and glittering trousers each",
+        "satin jumpsuits and platform shoes each",
+        "neon sportswear and mesh each"
+      ]
+    },
+    "swing vs. sway": {
+      "locs": [
+        "a 1940s hall with a big band on stage",
+        "a grand ballroom with a chandelier and a sprung floor",
+        "a rooftop jazz terrace with lanterns"
+      ],
+      "poses": [
+        "both swinging into a turn, laughing",
+        "both kicking up their heels, arms swinging",
+        "both gliding across the floor, light as air"
+      ],
+      "looks": [
+        "vintage swing dresses and braces each",
+        "dinner jackets and swirling evening gowns each",
+        "polka-dot dresses and two-tone shoes each"
+      ]
+    },
+    "heels vs. bare feet": {
+      "locs": [
+        "an airport terminal turned flash mob, luggage everywhere",
+        "a library aisle with books flying",
+        "a rain-soaked street where everyone is dancing under umbrellas"
+      ],
+      "poses": [
+        "both spinning with their luggage, grinning",
+        "both sliding along the aisle in socks, arms wide",
+        "both splashing in time with the rain, whooping"
+      ],
+      "looks": [
+        "travel clothes and sneakers each",
+        "pyjamas and big coats each",
+        "smart-casual office clothes each"
+      ]
+    },
+    "drum vs. dazzle": {
+      "locs": [
+        "a laundromat with spinning machines and soap bubbles",
+        "a supermarket aisle at midnight with a boombox",
+        "an empty swimming pool with echoing music"
+      ],
+      "poses": [
+        "both sliding along the aisle in socks, arms wide",
+        "both splashing in time with the rain, whooping",
+        "both leaping over puddles, hair streaming"
+      ],
+      "looks": [
+        "pyjamas and big coats each",
+        "smart-casual office clothes each",
+        "raincoats and boots each"
+      ]
+    },
+    "step vs. spark": {
+      "locs": [
+        "a concrete plaza with a speaker and a circle of dancers",
+        "a graffiti-covered underpass with a cardboard floor",
+        "a rooftop dance battle at sunset"
+      ],
+      "poses": [
+        "both freezing mid-move, one leg kicked high",
+        "both dropping low, then springing up, laughing",
+        "both rolling their shoulders to the beat, cool as ice"
+      ],
+      "looks": [
+        "oversized hoodies and cargo trousers each",
+        "bomber jackets and white sneakers each",
+        "tracksuits and bucket hats each"
+      ]
+    },
+    "twirl vs. tumble": {
+      "locs": [
+        "an art-deco club with a checkerboard floor",
+        "a town hall dance with bunting",
+        "a vintage cruise-ship ballroom with porthole windows"
+      ],
+      "poses": [
+        "both kicking up their heels, arms swinging",
+        "both gliding across the floor, light as air",
+        "both bowing to applause, flushed and grinning"
+      ],
+      "looks": [
+        "dinner jackets and swirling evening gowns each",
+        "polka-dot dresses and two-tone shoes each",
+        "high-waisted trousers and shirts with rolled sleeves each"
+      ]
+    },
+    "mirror vs. moment": {
+      "locs": [
+        "a ballet studio with a barre and tall windows",
+        "a sun-filled rehearsal room with a wooden floor",
+        "a theatre stage with a spotlight and a velvet curtain"
+      ],
+      "poses": [
+        "both stretching at the barre, smiling",
+        "both holding a pose, perfectly poised",
+        "both bowing deeply, glowing from the applause"
+      ],
+      "looks": [
+        "flowing practice dresses and leg warmers each",
+        "black tights and loose white shirts each",
+        "leotards and wrap skirts each"
+      ]
+    },
+    "applause vs. afterglow": {
+      "locs": [
+        "a 1940s hall with a big band on stage",
+        "a grand ballroom with a chandelier and a sprung floor",
+        "a rooftop jazz terrace with lanterns"
+      ],
+      "poses": [
+        "both gliding across the floor, light as air",
+        "both bowing to applause, flushed and grinning",
+        "both twirling under the lights, delighted"
+      ],
+      "looks": [
+        "polka-dot dresses and two-tone shoes each",
+        "high-waisted trousers and shirts with rolled sleeves each",
+        "vintage swing dresses and braces each"
+      ]
+    },
+    "jazz vs. joy": {
+      "locs": [
+        "a silent disco under the stars with glowing headphones",
+        "a roller rink with disco lights and polished boards",
+        "a festival tent swaying with confetti and bass"
+      ],
+      "poses": [
+        "both jumping in time, hair flying",
+        "both gliding on skates, spinning under the lights",
+        "both bouncing in a sea of dancers, grinning"
+      ],
+      "looks": [
+        "satin jumpsuits and platform shoes each",
+        "neon sportswear and mesh each",
+        "metallic dresses and shiny jackets each"
+      ]
+    },
+    "slow song vs. fast song": {
+      "locs": [
+        "a street corner with a speaker and a gathering crowd",
+        "a colourful plaza with drummers",
+        "a dance hall with red velvet curtains and a mirror ball"
+      ],
+      "poses": [
+        "both striking a dramatic pose, heads snapped to the side",
+        "both clapping to the beat, shoulders rolling",
+        "both mid-spin, laughing, arms wide"
+      ],
+      "looks": [
+        "black dance outfits with a flash of red each",
+        "red satin dress and a fitted black suit each",
+        "white linen shirts and flowing skirts each"
+      ]
+    },
+    "stage vs. street": {
+      "locs": [
+        "a warehouse studio with a mirror wall",
+        "a basketball court turned dance floor at dusk",
+        "a metro station with a busker and echo"
+      ],
+      "poses": [
+        "both dropping low, then springing up, laughing",
+        "both rolling their shoulders to the beat, cool as ice",
+        "both throwing their arms wide, mid-jump"
+      ],
+      "looks": [
+        "bomber jackets and white sneakers each",
+        "tracksuits and bucket hats each",
+        "cropped jackets and baggy jeans each"
+      ]
+    },
+    "practice vs. party": {
+      "locs": [
+        "a disco with a mirror ball and a glittering floor",
+        "a neon-lit club with a smoke machine and lasers",
+        "a beach party at sunset with a DJ on the sand"
+      ],
+      "poses": [
+        "both gliding on skates, spinning under the lights",
+        "both bouncing in a sea of dancers, grinning",
+        "both dancing in the confetti, eyes shut with joy"
+      ],
+      "looks": [
+        "neon sportswear and mesh each",
+        "metallic dresses and shiny jackets each",
+        "sequin tops and glittering trousers each"
+      ]
+    },
+    "leap vs. land": {
+      "locs": [
+        "a concrete plaza with a speaker and a circle of dancers",
+        "a graffiti-covered underpass with a cardboard floor",
+        "a rooftop dance battle at sunset"
+      ],
+      "poses": [
+        "both rolling their shoulders to the beat, cool as ice",
+        "both throwing their arms wide, mid-jump",
+        "both busting a move, big grins"
+      ],
+      "looks": [
+        "tracksuits and bucket hats each",
+        "cropped jackets and baggy jeans each",
+        "oversized hoodies and cargo trousers each"
+      ]
+    },
+    "clap vs. stomp": {
+      "locs": [
+        "an airport terminal turned flash mob, luggage everywhere",
+        "a library aisle with books flying",
+        "a rain-soaked street where everyone is dancing under umbrellas"
+      ],
+      "poses": [
+        "both splashing in time with the rain, whooping",
+        "both leaping over puddles, hair streaming",
+        "both dancing wildly, bubbles floating around them"
+      ],
+      "looks": [
+        "smart-casual office clothes each",
+        "raincoats and boots each",
+        "travel clothes and sneakers each"
+      ]
+    },
+    "last dance vs. encore": {
+      "locs": [
+        "a silent disco under the stars with glowing headphones",
+        "a roller rink with disco lights and polished boards",
+        "a festival tent swaying with confetti and bass"
+      ],
+      "poses": [
+        "both bouncing in a sea of dancers, grinning",
+        "both dancing in the confetti, eyes shut with joy",
+        "both with arms in the air, lost in the beat"
+      ],
+      "looks": [
+        "metallic dresses and shiny jackets each",
+        "sequin tops and glittering trousers each",
+        "satin jumpsuits and platform shoes each"
+      ]
+    }
+  },
+  "translations": {},
+  "locTypes": {
+    "a courtyard with a live horn band and strings of bulbs": "outdoor",
+    "a candlelit dance hall with polished wooden floors": "indoor",
+    "a rooftop night under string lights with a salsa band": "outdoor",
+    "a street corner with a speaker and a gathering crowd": "outdoor",
+    "a colourful plaza with drummers": "outdoor",
+    "a dance hall with red velvet curtains and a mirror ball": "indoor",
+    "a 1940s hall with a big band on stage": "indoor",
+    "a grand ballroom with a chandelier and a sprung floor": "indoor",
+    "a rooftop jazz terrace with lanterns": "outdoor",
+    "an art-deco club with a checkerboard floor": "indoor",
+    "a town hall dance with bunting": "indoor",
+    "a vintage cruise-ship ballroom with porthole windows": "indoor",
+    "an airport terminal turned flash mob, luggage everywhere": "both",
+    "a library aisle with books flying": "indoor",
+    "a rain-soaked street where everyone is dancing under umbrellas": "outdoor",
+    "a laundromat with spinning machines and soap bubbles": "both",
+    "a supermarket aisle at midnight with a boombox": "outdoor",
+    "an empty swimming pool with echoing music": "both",
+    "a concrete plaza with a speaker and a circle of dancers": "outdoor",
+    "a graffiti-covered underpass with a cardboard floor": "both",
+    "a rooftop dance battle at sunset": "outdoor",
+    "a warehouse studio with a mirror wall": "indoor",
+    "a basketball court turned dance floor at dusk": "both",
+    "a metro station with a busker and echo": "both",
+    "a disco with a mirror ball and a glittering floor": "both",
+    "a neon-lit club with a smoke machine and lasers": "indoor",
+    "a beach party at sunset with a DJ on the sand": "outdoor",
+    "a silent disco under the stars with glowing headphones": "both",
+    "a roller rink with disco lights and polished boards": "both",
+    "a festival tent swaying with confetti and bass": "indoor",
+    "a ballet studio with a barre and tall windows": "indoor",
+    "a sun-filled rehearsal room with a wooden floor": "indoor",
+    "a theatre stage with a spotlight and a velvet curtain": "indoor",
+    "a dance school corridor of mirrors and posters": "indoor",
+    "an open-air amphitheatre at golden hour": "indoor",
+    "a quiet empty stage lit by a single bulb": "indoor"
+  },
+  "connectors": [
+    "in",
+    "amid",
+    "at"
+  ]
+}

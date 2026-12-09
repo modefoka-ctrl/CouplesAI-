@@ -38,7 +38,9 @@
         "caribbean",
         "mexico",
         "usa",
-        "rooftop"
+        "rooftop",
+        "mediterranean",
+        "japan"
       ]
     },
     {
@@ -49,7 +51,9 @@
         "circus",
         "hero",
         "carnival",
-        "heist"
+        "heist",
+        "dancefloor",
+        "crew"
       ]
     },
     {
@@ -71,7 +75,8 @@
         "underground",
         "expedition",
         "bmovie",
-        "legend"
+        "legend",
+        "storybook"
       ]
     },
     {

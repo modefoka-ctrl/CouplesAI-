@@ -1,0 +1,511 @@
+{
+  "id": "japan",
+  "name": "JAPAN",
+  "sub": "Neon, Lanterns & Bullet Trains",
+  "color": "#d6455d",
+  "tensions": [
+    "neon vs. rain",
+    "bullet train vs. back alley",
+    "lantern vs. laser",
+    "drum vs. dazzle",
+    "fireworks vs. fireflies",
+    "skyline vs. summit",
+    "robot vs. blossom",
+    "steam vs. snow",
+    "sprint vs. stroll",
+    "crossing vs. crater",
+    "arcade vs. avenue",
+    "giant vs. tiny",
+    "float vs. fireworks",
+    "tuna vs. tempura",
+    "pachinko vs. paper lantern",
+    "snowstorm vs. spotlight",
+    "capsule vs. castle",
+    "umbrella vs. ice sculpture",
+    "blossom vs. blaze",
+    "one more train vs. one more bowl"
+  ],
+  "locs": [
+    "the Shibuya crossing in a downpour of neon and umbrellas",
+    "a tiny-bar alley of glowing doors, crowds spilling out",
+    "an electronics street of flashing screens and giant robots",
+    "a Shinjuku street of towering signs and steam from the grates",
+    "a robot cabaret of lasers and shimmering costumes",
+    "a rooftop with the whole electric skyline blazing",
+    "a bullet train rocketing past Mount Fuji",
+    "a midnight express platform lit like a movie set",
+    "a mountain pass road with a car cornering above the clouds",
+    "a ferry crossing in a roaring spray at dawn",
+    "a capsule hotel corridor of glowing pods",
+    "a lakeside cycle path with a bridge and bikes",
+    "a night parade of enormous glowing lantern floats",
+    "a summer fireworks night with the sky exploding over a river",
+    "a drum festival with enormous drums pounding in a village square",
+    "a snow festival of towering ice sculptures glowing blue",
+    "a festival street of floats and lanterns",
+    "a lantern-lit gate path during a night festival",
+    "an immersive digital art room of falling light blossoms",
+    "a mirrored infinity room of floating lanterns",
+    "a giant robot statue towering over a port at dusk",
+    "a pachinko hall of rushing silver balls and neon",
+    "a themed café of cats and cartoon cakes",
+    "a rainy neon alley reflected in puddles",
+    "a snowy hot-spring valley with steaming snow monkeys",
+    "a volcanic crater rim at sunrise with Mount Fuji beyond",
+    "a rope bridge across a deep gorge in a blaze of autumn colour",
+    "a coastal cliff with a lone lighthouse and crashing waves",
+    "a thundering waterfall in a mossy ravine",
+    "a blizzard-swept ski slope with a lone chairlift",
+    "a canal glittering with giant food signs",
+    "a fish market at dawn with tuna on ice and shouting vendors",
+    "a ramen alley of steaming bowls and queues",
+    "a rooftop skewer grill with smoke and lanterns",
+    "a vending-machine street at midnight blazing in colour",
+    "a dessert street of towering cream crepes"
+  ],
+  "poses": [
+    "both leaping across the crossing, arms wide, neon smearing behind",
+    "both squeezing into the tiny bar, laughing",
+    "both mashing the arcade buttons, shrieking with glee",
+    "both striding through the steam, hair flying",
+    "both with arms raised to the glowing skyline",
+    "both pressed to the window, wide-eyed, as the world blurs",
+    "both sprinting down the platform, bags flying",
+    "both leaning into the bend, laughing",
+    "both riding bikes, hands off the bars, whooping",
+    "both peeking out of the glowing pods, grinning",
+    "both craning up at the giant floats, faces glowing",
+    "both shouting with the crowd, fists raised",
+    "both clapping to the thundering drums",
+    "both running through the lantern light, hair flying",
+    "both sliding down the ice, shrieking",
+    "both reaching out to touch the falling light, delighted",
+    "both spinning in the mirrored room, arms wide",
+    "both staring up at the giant robot, jaws dropped, grinning",
+    "both mashing buttons in the glow, laughing",
+    "both splashing through the puddles, neon scattering",
+    "both grinning at the monkeys, breath steaming",
+    "both thrusting their arms wide at the sunrise",
+    "both crossing the bridge, laughing and wobbling",
+    "both braced against the wind, hair streaming",
+    "both sliding down the powder, whooping",
+    "both grabbing steaming skewers, laughing with their mouths full",
+    "both wide-eyed at the huge tuna, delighted",
+    "both slurping noodles, cheeks bulging",
+    "both fanning the smoke, grinning",
+    "both holding impossibly tall crepes, cream everywhere"
+  ],
+  "looks": [
+    "oversized streetwear jackets and bold sneakers each",
+    "techwear layers and silver accents each",
+    "anime-inspired outfits and bright wigs each",
+    "pastel puffers and platform shoes each",
+    "sleek travel jackets and trainers each",
+    "trench coats and canvas sneakers each",
+    "sporty windbreakers and caps each",
+    "long coats and silk scarves each",
+    "bright festival coats and headbands each",
+    "summer robes with bold prints each",
+    "padded winter jackets and bobble hats each",
+    "festival happi coats and sashes each",
+    "white clothes that catch the light each",
+    "futuristic metallics and clear plastic each",
+    "pastel streetwear and cartoon accessories each",
+    "dark layers with neon accents each",
+    "thick winter parkas and snow goggles each",
+    "hiking jackets and sturdy boots each",
+    "bright windbreakers and beanies each",
+    "warm knit layers and thermal gloves each",
+    "cosy jackets and scarves each",
+    "denim jackets and bold sneakers each",
+    "bomber jackets and baggy trousers each",
+    "soft knits and long skirts each"
+  ],
+  "promptSuffix": "Colour grade: deep lantern reds, neon pinks and electric blues against clean light, vivid and alive.",
+  "affinities": {
+    "neon vs. rain": {
+      "locs": [
+        "the Shibuya crossing in a downpour of neon and umbrellas",
+        "a tiny-bar alley of glowing doors, crowds spilling out",
+        "an electronics street of flashing screens and giant robots"
+      ],
+      "poses": [
+        "both leaping across the crossing, arms wide, neon smearing behind",
+        "both squeezing into the tiny bar, laughing",
+        "both mashing the arcade buttons, shrieking with glee"
+      ],
+      "looks": [
+        "oversized streetwear jackets and bold sneakers each",
+        "techwear layers and silver accents each",
+        "anime-inspired outfits and bright wigs each"
+      ]
+    },
+    "bullet train vs. back alley": {
+      "locs": [
+        "a bullet train rocketing past Mount Fuji",
+        "a midnight express platform lit like a movie set",
+        "a mountain pass road with a car cornering above the clouds"
+      ],
+      "poses": [
+        "both pressed to the window, wide-eyed, as the world blurs",
+        "both sprinting down the platform, bags flying",
+        "both leaning into the bend, laughing"
+      ],
+      "looks": [
+        "sleek travel jackets and trainers each",
+        "trench coats and canvas sneakers each",
+        "sporty windbreakers and caps each"
+      ]
+    },
+    "lantern vs. laser": {
+      "locs": [
+        "an immersive digital art room of falling light blossoms",
+        "a mirrored infinity room of floating lanterns",
+        "a giant robot statue towering over a port at dusk"
+      ],
+      "poses": [
+        "both reaching out to touch the falling light, delighted",
+        "both spinning in the mirrored room, arms wide",
+        "both staring up at the giant robot, jaws dropped, grinning"
+      ],
+      "looks": [
+        "white clothes that catch the light each",
+        "futuristic metallics and clear plastic each",
+        "pastel streetwear and cartoon accessories each"
+      ]
+    },
+    "drum vs. dazzle": {
+      "locs": [
+        "a night parade of enormous glowing lantern floats",
+        "a summer fireworks night with the sky exploding over a river",
+        "a drum festival with enormous drums pounding in a village square"
+      ],
+      "poses": [
+        "both craning up at the giant floats, faces glowing",
+        "both shouting with the crowd, fists raised",
+        "both clapping to the thundering drums"
+      ],
+      "looks": [
+        "bright festival coats and headbands each",
+        "summer robes with bold prints each",
+        "padded winter jackets and bobble hats each"
+      ]
+    },
+    "fireworks vs. fireflies": {
+      "locs": [
+        "a snow festival of towering ice sculptures glowing blue",
+        "a festival street of floats and lanterns",
+        "a lantern-lit gate path during a night festival"
+      ],
+      "poses": [
+        "both shouting with the crowd, fists raised",
+        "both clapping to the thundering drums",
+        "both running through the lantern light, hair flying"
+      ],
+      "looks": [
+        "summer robes with bold prints each",
+        "padded winter jackets and bobble hats each",
+        "festival happi coats and sashes each"
+      ]
+    },
+    "skyline vs. summit": {
+      "locs": [
+        "a snowy hot-spring valley with steaming snow monkeys",
+        "a volcanic crater rim at sunrise with Mount Fuji beyond",
+        "a rope bridge across a deep gorge in a blaze of autumn colour"
+      ],
+      "poses": [
+        "both grinning at the monkeys, breath steaming",
+        "both thrusting their arms wide at the sunrise",
+        "both crossing the bridge, laughing and wobbling"
+      ],
+      "looks": [
+        "thick winter parkas and snow goggles each",
+        "hiking jackets and sturdy boots each",
+        "bright windbreakers and beanies each"
+      ]
+    },
+    "robot vs. blossom": {
+      "locs": [
+        "a pachinko hall of rushing silver balls and neon",
+        "a themed café of cats and cartoon cakes",
+        "a rainy neon alley reflected in puddles"
+      ],
+      "poses": [
+        "both spinning in the mirrored room, arms wide",
+        "both staring up at the giant robot, jaws dropped, grinning",
+        "both mashing buttons in the glow, laughing"
+      ],
+      "looks": [
+        "futuristic metallics and clear plastic each",
+        "pastel streetwear and cartoon accessories each",
+        "dark layers with neon accents each"
+      ]
+    },
+    "steam vs. snow": {
+      "locs": [
+        "a coastal cliff with a lone lighthouse and crashing waves",
+        "a thundering waterfall in a mossy ravine",
+        "a blizzard-swept ski slope with a lone chairlift"
+      ],
+      "poses": [
+        "both thrusting their arms wide at the sunrise",
+        "both crossing the bridge, laughing and wobbling",
+        "both braced against the wind, hair streaming"
+      ],
+      "looks": [
+        "hiking jackets and sturdy boots each",
+        "bright windbreakers and beanies each",
+        "warm knit layers and thermal gloves each"
+      ]
+    },
+    "sprint vs. stroll": {
+      "locs": [
+        "a ferry crossing in a roaring spray at dawn",
+        "a capsule hotel corridor of glowing pods",
+        "a lakeside cycle path with a bridge and bikes"
+      ],
+      "poses": [
+        "both sprinting down the platform, bags flying",
+        "both leaning into the bend, laughing",
+        "both riding bikes, hands off the bars, whooping"
+      ],
+      "looks": [
+        "trench coats and canvas sneakers each",
+        "sporty windbreakers and caps each",
+        "long coats and silk scarves each"
+      ]
+    },
+    "crossing vs. crater": {
+      "locs": [
+        "a Shinjuku street of towering signs and steam from the grates",
+        "a robot cabaret of lasers and shimmering costumes",
+        "a rooftop with the whole electric skyline blazing"
+      ],
+      "poses": [
+        "both squeezing into the tiny bar, laughing",
+        "both mashing the arcade buttons, shrieking with glee",
+        "both striding through the steam, hair flying"
+      ],
+      "looks": [
+        "techwear layers and silver accents each",
+        "anime-inspired outfits and bright wigs each",
+        "pastel puffers and platform shoes each"
+      ]
+    },
+    "arcade vs. avenue": {
+      "locs": [
+        "the Shibuya crossing in a downpour of neon and umbrellas",
+        "a tiny-bar alley of glowing doors, crowds spilling out",
+        "an electronics street of flashing screens and giant robots"
+      ],
+      "poses": [
+        "both mashing the arcade buttons, shrieking with glee",
+        "both striding through the steam, hair flying",
+        "both with arms raised to the glowing skyline"
+      ],
+      "looks": [
+        "anime-inspired outfits and bright wigs each",
+        "pastel puffers and platform shoes each",
+        "oversized streetwear jackets and bold sneakers each"
+      ]
+    },
+    "giant vs. tiny": {
+      "locs": [
+        "an immersive digital art room of falling light blossoms",
+        "a mirrored infinity room of floating lanterns",
+        "a giant robot statue towering over a port at dusk"
+      ],
+      "poses": [
+        "both staring up at the giant robot, jaws dropped, grinning",
+        "both mashing buttons in the glow, laughing",
+        "both splashing through the puddles, neon scattering"
+      ],
+      "looks": [
+        "pastel streetwear and cartoon accessories each",
+        "dark layers with neon accents each",
+        "white clothes that catch the light each"
+      ]
+    },
+    "float vs. fireworks": {
+      "locs": [
+        "a night parade of enormous glowing lantern floats",
+        "a summer fireworks night with the sky exploding over a river",
+        "a drum festival with enormous drums pounding in a village square"
+      ],
+      "poses": [
+        "both clapping to the thundering drums",
+        "both running through the lantern light, hair flying",
+        "both sliding down the ice, shrieking"
+      ],
+      "looks": [
+        "padded winter jackets and bobble hats each",
+        "festival happi coats and sashes each",
+        "bright festival coats and headbands each"
+      ]
+    },
+    "tuna vs. tempura": {
+      "locs": [
+        "a canal glittering with giant food signs",
+        "a fish market at dawn with tuna on ice and shouting vendors",
+        "a ramen alley of steaming bowls and queues"
+      ],
+      "poses": [
+        "both grabbing steaming skewers, laughing with their mouths full",
+        "both wide-eyed at the huge tuna, delighted",
+        "both slurping noodles, cheeks bulging"
+      ],
+      "looks": [
+        "cosy jackets and scarves each",
+        "denim jackets and bold sneakers each",
+        "bomber jackets and baggy trousers each"
+      ]
+    },
+    "pachinko vs. paper lantern": {
+      "locs": [
+        "a rooftop skewer grill with smoke and lanterns",
+        "a vending-machine street at midnight blazing in colour",
+        "a dessert street of towering cream crepes"
+      ],
+      "poses": [
+        "both wide-eyed at the huge tuna, delighted",
+        "both slurping noodles, cheeks bulging",
+        "both fanning the smoke, grinning"
+      ],
+      "looks": [
+        "denim jackets and bold sneakers each",
+        "bomber jackets and baggy trousers each",
+        "soft knits and long skirts each"
+      ]
+    },
+    "snowstorm vs. spotlight": {
+      "locs": [
+        "a snowy hot-spring valley with steaming snow monkeys",
+        "a volcanic crater rim at sunrise with Mount Fuji beyond",
+        "a rope bridge across a deep gorge in a blaze of autumn colour"
+      ],
+      "poses": [
+        "both crossing the bridge, laughing and wobbling",
+        "both braced against the wind, hair streaming",
+        "both sliding down the powder, whooping"
+      ],
+      "looks": [
+        "bright windbreakers and beanies each",
+        "warm knit layers and thermal gloves each",
+        "thick winter parkas and snow goggles each"
+      ]
+    },
+    "capsule vs. castle": {
+      "locs": [
+        "a bullet train rocketing past Mount Fuji",
+        "a midnight express platform lit like a movie set",
+        "a mountain pass road with a car cornering above the clouds"
+      ],
+      "poses": [
+        "both leaning into the bend, laughing",
+        "both riding bikes, hands off the bars, whooping",
+        "both peeking out of the glowing pods, grinning"
+      ],
+      "looks": [
+        "sporty windbreakers and caps each",
+        "long coats and silk scarves each",
+        "sleek travel jackets and trainers each"
+      ]
+    },
+    "umbrella vs. ice sculpture": {
+      "locs": [
+        "a snow festival of towering ice sculptures glowing blue",
+        "a festival street of floats and lanterns",
+        "a lantern-lit gate path during a night festival"
+      ],
+      "poses": [
+        "both running through the lantern light, hair flying",
+        "both sliding down the ice, shrieking",
+        "both craning up at the giant floats, faces glowing"
+      ],
+      "looks": [
+        "festival happi coats and sashes each",
+        "bright festival coats and headbands each",
+        "summer robes with bold prints each"
+      ]
+    },
+    "blossom vs. blaze": {
+      "locs": [
+        "a Shinjuku street of towering signs and steam from the grates",
+        "a robot cabaret of lasers and shimmering costumes",
+        "a rooftop with the whole electric skyline blazing"
+      ],
+      "poses": [
+        "both striding through the steam, hair flying",
+        "both with arms raised to the glowing skyline",
+        "both leaping across the crossing, arms wide, neon smearing behind"
+      ],
+      "looks": [
+        "pastel puffers and platform shoes each",
+        "oversized streetwear jackets and bold sneakers each",
+        "techwear layers and silver accents each"
+      ]
+    },
+    "one more train vs. one more bowl": {
+      "locs": [
+        "a canal glittering with giant food signs",
+        "a fish market at dawn with tuna on ice and shouting vendors",
+        "a ramen alley of steaming bowls and queues"
+      ],
+      "poses": [
+        "both slurping noodles, cheeks bulging",
+        "both fanning the smoke, grinning",
+        "both holding impossibly tall crepes, cream everywhere"
+      ],
+      "looks": [
+        "bomber jackets and baggy trousers each",
+        "soft knits and long skirts each",
+        "cosy jackets and scarves each"
+      ]
+    }
+  },
+  "translations": {},
+  "locTypes": {
+    "the Shibuya crossing in a downpour of neon and umbrellas": "both",
+    "a tiny-bar alley of glowing doors, crowds spilling out": "indoor",
+    "an electronics street of flashing screens and giant robots": "outdoor",
+    "a Shinjuku street of towering signs and steam from the grates": "outdoor",
+    "a robot cabaret of lasers and shimmering costumes": "indoor",
+    "a rooftop with the whole electric skyline blazing": "outdoor",
+    "a bullet train rocketing past Mount Fuji": "both",
+    "a midnight express platform lit like a movie set": "both",
+    "a mountain pass road with a car cornering above the clouds": "outdoor",
+    "a ferry crossing in a roaring spray at dawn": "both",
+    "a capsule hotel corridor of glowing pods": "indoor",
+    "a lakeside cycle path with a bridge and bikes": "outdoor",
+    "a night parade of enormous glowing lantern floats": "outdoor",
+    "a summer fireworks night with the sky exploding over a river": "outdoor",
+    "a drum festival with enormous drums pounding in a village square": "outdoor",
+    "a snow festival of towering ice sculptures glowing blue": "both",
+    "a festival street of floats and lanterns": "outdoor",
+    "a lantern-lit gate path during a night festival": "outdoor",
+    "an immersive digital art room of falling light blossoms": "indoor",
+    "a mirrored infinity room of floating lanterns": "indoor",
+    "a giant robot statue towering over a port at dusk": "both",
+    "a pachinko hall of rushing silver balls and neon": "indoor",
+    "a themed café of cats and cartoon cakes": "both",
+    "a rainy neon alley reflected in puddles": "outdoor",
+    "a snowy hot-spring valley with steaming snow monkeys": "outdoor",
+    "a volcanic crater rim at sunrise with Mount Fuji beyond": "both",
+    "a rope bridge across a deep gorge in a blaze of autumn colour": "outdoor",
+    "a coastal cliff with a lone lighthouse and crashing waves": "outdoor",
+    "a thundering waterfall in a mossy ravine": "outdoor",
+    "a blizzard-swept ski slope with a lone chairlift": "both",
+    "a canal glittering with giant food signs": "both",
+    "a fish market at dawn with tuna on ice and shouting vendors": "outdoor",
+    "a ramen alley of steaming bowls and queues": "outdoor",
+    "a rooftop skewer grill with smoke and lanterns": "outdoor",
+    "a vending-machine street at midnight blazing in colour": "outdoor",
+    "a dessert street of towering cream crepes": "outdoor"
+  },
+  "connectors": [
+    "in",
+    "amid",
+    "at"
+  ]
+}

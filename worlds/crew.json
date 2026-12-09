@@ -1,0 +1,511 @@
+{
+  "id": "crew",
+  "name": "THE CREW",
+  "sub": "Friends, Fun & Full Throttle",
+  "color": "#ff9f1c",
+  "tensions": [
+    "chaos vs. comfort",
+    "karaoke vs. quiet",
+    "snack vs. feast",
+    "group chat vs. face to face",
+    "plan vs. spontaneity",
+    "ride vs. rest",
+    "drop vs. dive",
+    "bonfire vs. blanket",
+    "cheer vs. chill",
+    "good vibes vs. great stories",
+    "playlist vs. silence",
+    "road vs. roof",
+    "mess vs. memory",
+    "one more round vs. one more song",
+    "laughs vs. leftovers",
+    "bestie vs. buddy",
+    "front row vs. back row",
+    "inside joke vs. outside adventure",
+    "speed vs. splash",
+    "pizza vs. pancakes"
+  ],
+  "locs": [
+    "a neon karaoke room with a glowing screen and tambourines",
+    "a living room game night with board games and snacks everywhere",
+    "a bowling alley with glowing lanes and a messy scoreboard",
+    "an arcade with air hockey and claw machines",
+    "a pub quiz table with a chalkboard and pints",
+    "a pizza-night kitchen with flour everywhere",
+    "a battered camper van at a lookout with the doors flung open",
+    "a convertible on an open road with the radio blaring",
+    "a petrol station snack run at midnight",
+    "a desert roadside with a picnic table and a cooler",
+    "a ferry deck with wind in the hair and bags of crisps",
+    "a mountain pass viewpoint with a thermos and a map",
+    "a go-kart track with tyre walls and a chequered flag",
+    "a trampoline park mid-air with foam pits",
+    "a water park slide launching into a splash",
+    "a zipline platform above a green canyon",
+    "a roller coaster front row at the top of the drop",
+    "a laser-tag arena of fog and neon",
+    "a house party with fairy lights and a crowded kitchen",
+    "a rooftop birthday with balloons and a cake",
+    "a long dinner table with candles, wine and too many dishes",
+    "a dinner-party hallway with coats piled everywhere",
+    "a picnic in the park with a speaker and bunting",
+    "a cosy pub corner with a fire and a basket of chips",
+    "a rooftop with a skyline view and takeaway boxes",
+    "a street food market with steam and string lights",
+    "a thrift store with racks of silly hats",
+    "a photo booth with a curtain and four frames",
+    "a fairground carousel at dusk",
+    "a graffiti alley with a boombox and chalk",
+    "a festival crowd at sunset with confetti cannons and hands in the air",
+    "a concert barrier with lights and a roaring stage",
+    "a street party with a brass band and flying streamers",
+    "a stadium stand with flags, face paint and chanting",
+    "a rooftop pool party with neon floats and a DJ",
+    "a bonfire night on the beach with fire spinners"
+  ],
+  "poses": [
+    "both belting into microphones, eyes shut, hearts in it",
+    "both slamming down a winning card, shrieking with glee",
+    "both celebrating a strike, arms up, bouncing",
+    "both ducking behind the cushions, giggling",
+    "both licking cheese off their fingers, grinning",
+    "both singing at the top of their lungs, hair flying",
+    "both leaning out of the window, whooping",
+    "both sprawled on the bonnet, eating snacks",
+    "both squinting at the map, entirely lost and delighted",
+    "both dancing at the pump, music blasting",
+    "both screaming with joy at the top of the drop, arms up",
+    "both bouncing sky-high, hair flying",
+    "both crossing the finish line, fists in the air",
+    "both launching into the splash, mid-air",
+    "both crouching behind a neon barrier, grinning",
+    "both raising glasses, mouths open mid-cheer",
+    "both blowing out candles, cheeks puffed",
+    "both laughing so hard they can't stand",
+    "both dancing in the kitchen, mid-spin",
+    "both leaning back in their chairs, belly-laughing",
+    "both modelling absurd finds, mugging for the camera",
+    "both squeezing into the booth, pulling faces",
+    "both spinning round, arms wide",
+    "both eating from paper trays, delighted",
+    "both dancing to the boombox, grinning",
+    "both on each other's shoulders, hands in the air",
+    "both belting along, arms around the crowd",
+    "both waving flags, faces painted, roaring",
+    "both cannonballing into the pool, shrieking",
+    "both dancing around the bonfire, sparks flying"
+  ],
+  "looks": [
+    "retro bowling shirts and sneakers each",
+    "cosy hoodies and joggers each",
+    "vintage band tees and jeans each",
+    "oversized jumpers and bright socks each",
+    "denim jackets and retro sunglasses each",
+    "tie-dye tees and cut-off shorts each",
+    "flannel shirts and beanies each",
+    "windbreakers and bucket hats each",
+    "racing jackets and trainers each",
+    "bright sports gear and headbands each",
+    "swimwear and goggles each",
+    "hoodies and sneakers, ready for anything each",
+    "party shirts and bright dresses each",
+    "smart-casual with a statement piece each",
+    "glittery tops and denim each",
+    "knitwear and good jeans each",
+    "thrifted jackets and mismatched colours each",
+    "streetwear and chunky trainers each",
+    "vintage dresses and leather jackets each",
+    "bright puffers and beanies each",
+    "festival outfits and glitter each",
+    "team shirts and face paint each",
+    "tie-dye and bucket hats each",
+    "swimwear and bright shirts each"
+  ],
+  "promptSuffix": "Colour grade: warm, bright and candid: the energy of friends having the time of their lives.",
+  "affinities": {
+    "chaos vs. comfort": {
+      "locs": [
+        "a festival crowd at sunset with confetti cannons and hands in the air",
+        "a concert barrier with lights and a roaring stage",
+        "a street party with a brass band and flying streamers"
+      ],
+      "poses": [
+        "both on each other's shoulders, hands in the air",
+        "both belting along, arms around the crowd",
+        "both waving flags, faces painted, roaring"
+      ],
+      "looks": [
+        "festival outfits and glitter each",
+        "team shirts and face paint each",
+        "tie-dye and bucket hats each"
+      ]
+    },
+    "karaoke vs. quiet": {
+      "locs": [
+        "a neon karaoke room with a glowing screen and tambourines",
+        "a living room game night with board games and snacks everywhere",
+        "a bowling alley with glowing lanes and a messy scoreboard"
+      ],
+      "poses": [
+        "both belting into microphones, eyes shut, hearts in it",
+        "both slamming down a winning card, shrieking with glee",
+        "both celebrating a strike, arms up, bouncing"
+      ],
+      "looks": [
+        "retro bowling shirts and sneakers each",
+        "cosy hoodies and joggers each",
+        "vintage band tees and jeans each"
+      ]
+    },
+    "snack vs. feast": {
+      "locs": [
+        "a house party with fairy lights and a crowded kitchen",
+        "a rooftop birthday with balloons and a cake",
+        "a long dinner table with candles, wine and too many dishes"
+      ],
+      "poses": [
+        "both raising glasses, mouths open mid-cheer",
+        "both blowing out candles, cheeks puffed",
+        "both laughing so hard they can't stand"
+      ],
+      "looks": [
+        "party shirts and bright dresses each",
+        "smart-casual with a statement piece each",
+        "glittery tops and denim each"
+      ]
+    },
+    "group chat vs. face to face": {
+      "locs": [
+        "an arcade with air hockey and claw machines",
+        "a pub quiz table with a chalkboard and pints",
+        "a pizza-night kitchen with flour everywhere"
+      ],
+      "poses": [
+        "both slamming down a winning card, shrieking with glee",
+        "both celebrating a strike, arms up, bouncing",
+        "both ducking behind the cushions, giggling"
+      ],
+      "looks": [
+        "cosy hoodies and joggers each",
+        "vintage band tees and jeans each",
+        "oversized jumpers and bright socks each"
+      ]
+    },
+    "plan vs. spontaneity": {
+      "locs": [
+        "a battered camper van at a lookout with the doors flung open",
+        "a convertible on an open road with the radio blaring",
+        "a petrol station snack run at midnight"
+      ],
+      "poses": [
+        "both singing at the top of their lungs, hair flying",
+        "both leaning out of the window, whooping",
+        "both sprawled on the bonnet, eating snacks"
+      ],
+      "looks": [
+        "denim jackets and retro sunglasses each",
+        "tie-dye tees and cut-off shorts each",
+        "flannel shirts and beanies each"
+      ]
+    },
+    "ride vs. rest": {
+      "locs": [
+        "a desert roadside with a picnic table and a cooler",
+        "a ferry deck with wind in the hair and bags of crisps",
+        "a mountain pass viewpoint with a thermos and a map"
+      ],
+      "poses": [
+        "both leaning out of the window, whooping",
+        "both sprawled on the bonnet, eating snacks",
+        "both squinting at the map, entirely lost and delighted"
+      ],
+      "looks": [
+        "tie-dye tees and cut-off shorts each",
+        "flannel shirts and beanies each",
+        "windbreakers and bucket hats each"
+      ]
+    },
+    "drop vs. dive": {
+      "locs": [
+        "a stadium stand with flags, face paint and chanting",
+        "a rooftop pool party with neon floats and a DJ",
+        "a bonfire night on the beach with fire spinners"
+      ],
+      "poses": [
+        "both belting along, arms around the crowd",
+        "both waving flags, faces painted, roaring",
+        "both cannonballing into the pool, shrieking"
+      ],
+      "looks": [
+        "team shirts and face paint each",
+        "tie-dye and bucket hats each",
+        "swimwear and bright shirts each"
+      ]
+    },
+    "bonfire vs. blanket": {
+      "locs": [
+        "a go-kart track with tyre walls and a chequered flag",
+        "a trampoline park mid-air with foam pits",
+        "a water park slide launching into a splash"
+      ],
+      "poses": [
+        "both screaming with joy at the top of the drop, arms up",
+        "both bouncing sky-high, hair flying",
+        "both crossing the finish line, fists in the air"
+      ],
+      "looks": [
+        "racing jackets and trainers each",
+        "bright sports gear and headbands each",
+        "swimwear and goggles each"
+      ]
+    },
+    "cheer vs. chill": {
+      "locs": [
+        "a dinner-party hallway with coats piled everywhere",
+        "a picnic in the park with a speaker and bunting",
+        "a cosy pub corner with a fire and a basket of chips"
+      ],
+      "poses": [
+        "both blowing out candles, cheeks puffed",
+        "both laughing so hard they can't stand",
+        "both dancing in the kitchen, mid-spin"
+      ],
+      "looks": [
+        "smart-casual with a statement piece each",
+        "glittery tops and denim each",
+        "knitwear and good jeans each"
+      ]
+    },
+    "good vibes vs. great stories": {
+      "locs": [
+        "a rooftop with a skyline view and takeaway boxes",
+        "a street food market with steam and string lights",
+        "a thrift store with racks of silly hats"
+      ],
+      "poses": [
+        "both modelling absurd finds, mugging for the camera",
+        "both squeezing into the booth, pulling faces",
+        "both spinning round, arms wide"
+      ],
+      "looks": [
+        "thrifted jackets and mismatched colours each",
+        "streetwear and chunky trainers each",
+        "vintage dresses and leather jackets each"
+      ]
+    },
+    "playlist vs. silence": {
+      "locs": [
+        "a neon karaoke room with a glowing screen and tambourines",
+        "a living room game night with board games and snacks everywhere",
+        "a bowling alley with glowing lanes and a messy scoreboard"
+      ],
+      "poses": [
+        "both celebrating a strike, arms up, bouncing",
+        "both ducking behind the cushions, giggling",
+        "both licking cheese off their fingers, grinning"
+      ],
+      "looks": [
+        "vintage band tees and jeans each",
+        "oversized jumpers and bright socks each",
+        "retro bowling shirts and sneakers each"
+      ]
+    },
+    "road vs. roof": {
+      "locs": [
+        "a battered camper van at a lookout with the doors flung open",
+        "a convertible on an open road with the radio blaring",
+        "a petrol station snack run at midnight"
+      ],
+      "poses": [
+        "both sprawled on the bonnet, eating snacks",
+        "both squinting at the map, entirely lost and delighted",
+        "both dancing at the pump, music blasting"
+      ],
+      "looks": [
+        "flannel shirts and beanies each",
+        "windbreakers and bucket hats each",
+        "denim jackets and retro sunglasses each"
+      ]
+    },
+    "mess vs. memory": {
+      "locs": [
+        "a house party with fairy lights and a crowded kitchen",
+        "a rooftop birthday with balloons and a cake",
+        "a long dinner table with candles, wine and too many dishes"
+      ],
+      "poses": [
+        "both laughing so hard they can't stand",
+        "both dancing in the kitchen, mid-spin",
+        "both leaning back in their chairs, belly-laughing"
+      ],
+      "looks": [
+        "glittery tops and denim each",
+        "knitwear and good jeans each",
+        "party shirts and bright dresses each"
+      ]
+    },
+    "one more round vs. one more song": {
+      "locs": [
+        "an arcade with air hockey and claw machines",
+        "a pub quiz table with a chalkboard and pints",
+        "a pizza-night kitchen with flour everywhere"
+      ],
+      "poses": [
+        "both ducking behind the cushions, giggling",
+        "both licking cheese off their fingers, grinning",
+        "both belting into microphones, eyes shut, hearts in it"
+      ],
+      "looks": [
+        "oversized jumpers and bright socks each",
+        "retro bowling shirts and sneakers each",
+        "cosy hoodies and joggers each"
+      ]
+    },
+    "laughs vs. leftovers": {
+      "locs": [
+        "a zipline platform above a green canyon",
+        "a roller coaster front row at the top of the drop",
+        "a laser-tag arena of fog and neon"
+      ],
+      "poses": [
+        "both bouncing sky-high, hair flying",
+        "both crossing the finish line, fists in the air",
+        "both launching into the splash, mid-air"
+      ],
+      "looks": [
+        "bright sports gear and headbands each",
+        "swimwear and goggles each",
+        "hoodies and sneakers, ready for anything each"
+      ]
+    },
+    "bestie vs. buddy": {
+      "locs": [
+        "a photo booth with a curtain and four frames",
+        "a fairground carousel at dusk",
+        "a graffiti alley with a boombox and chalk"
+      ],
+      "poses": [
+        "both squeezing into the booth, pulling faces",
+        "both spinning round, arms wide",
+        "both eating from paper trays, delighted"
+      ],
+      "looks": [
+        "streetwear and chunky trainers each",
+        "vintage dresses and leather jackets each",
+        "bright puffers and beanies each"
+      ]
+    },
+    "front row vs. back row": {
+      "locs": [
+        "a festival crowd at sunset with confetti cannons and hands in the air",
+        "a concert barrier with lights and a roaring stage",
+        "a street party with a brass band and flying streamers"
+      ],
+      "poses": [
+        "both waving flags, faces painted, roaring",
+        "both cannonballing into the pool, shrieking",
+        "both dancing around the bonfire, sparks flying"
+      ],
+      "looks": [
+        "tie-dye and bucket hats each",
+        "swimwear and bright shirts each",
+        "festival outfits and glitter each"
+      ]
+    },
+    "inside joke vs. outside adventure": {
+      "locs": [
+        "a rooftop with a skyline view and takeaway boxes",
+        "a street food market with steam and string lights",
+        "a thrift store with racks of silly hats"
+      ],
+      "poses": [
+        "both spinning round, arms wide",
+        "both eating from paper trays, delighted",
+        "both dancing to the boombox, grinning"
+      ],
+      "looks": [
+        "vintage dresses and leather jackets each",
+        "bright puffers and beanies each",
+        "thrifted jackets and mismatched colours each"
+      ]
+    },
+    "speed vs. splash": {
+      "locs": [
+        "a go-kart track with tyre walls and a chequered flag",
+        "a trampoline park mid-air with foam pits",
+        "a water park slide launching into a splash"
+      ],
+      "poses": [
+        "both crossing the finish line, fists in the air",
+        "both launching into the splash, mid-air",
+        "both crouching behind a neon barrier, grinning"
+      ],
+      "looks": [
+        "swimwear and goggles each",
+        "hoodies and sneakers, ready for anything each",
+        "racing jackets and trainers each"
+      ]
+    },
+    "pizza vs. pancakes": {
+      "locs": [
+        "a dinner-party hallway with coats piled everywhere",
+        "a picnic in the park with a speaker and bunting",
+        "a cosy pub corner with a fire and a basket of chips"
+      ],
+      "poses": [
+        "both dancing in the kitchen, mid-spin",
+        "both leaning back in their chairs, belly-laughing",
+        "both raising glasses, mouths open mid-cheer"
+      ],
+      "looks": [
+        "knitwear and good jeans each",
+        "party shirts and bright dresses each",
+        "smart-casual with a statement piece each"
+      ]
+    }
+  },
+  "translations": {},
+  "locTypes": {
+    "a neon karaoke room with a glowing screen and tambourines": "indoor",
+    "a living room game night with board games and snacks everywhere": "indoor",
+    "a bowling alley with glowing lanes and a messy scoreboard": "outdoor",
+    "an arcade with air hockey and claw machines": "both",
+    "a pub quiz table with a chalkboard and pints": "both",
+    "a pizza-night kitchen with flour everywhere": "indoor",
+    "a battered camper van at a lookout with the doors flung open": "both",
+    "a convertible on an open road with the radio blaring": "outdoor",
+    "a petrol station snack run at midnight": "both",
+    "a desert roadside with a picnic table and a cooler": "outdoor",
+    "a ferry deck with wind in the hair and bags of crisps": "both",
+    "a mountain pass viewpoint with a thermos and a map": "outdoor",
+    "a go-kart track with tyre walls and a chequered flag": "both",
+    "a trampoline park mid-air with foam pits": "outdoor",
+    "a water park slide launching into a splash": "outdoor",
+    "a zipline platform above a green canyon": "both",
+    "a roller coaster front row at the top of the drop": "outdoor",
+    "a laser-tag arena of fog and neon": "both",
+    "a house party with fairy lights and a crowded kitchen": "indoor",
+    "a rooftop birthday with balloons and a cake": "outdoor",
+    "a long dinner table with candles, wine and too many dishes": "both",
+    "a dinner-party hallway with coats piled everywhere": "indoor",
+    "a picnic in the park with a speaker and bunting": "outdoor",
+    "a cosy pub corner with a fire and a basket of chips": "both",
+    "a rooftop with a skyline view and takeaway boxes": "outdoor",
+    "a street food market with steam and string lights": "outdoor",
+    "a thrift store with racks of silly hats": "indoor",
+    "a photo booth with a curtain and four frames": "indoor",
+    "a fairground carousel at dusk": "both",
+    "a graffiti alley with a boombox and chalk": "outdoor",
+    "a festival crowd at sunset with confetti cannons and hands in the air": "both",
+    "a concert barrier with lights and a roaring stage": "indoor",
+    "a street party with a brass band and flying streamers": "outdoor",
+    "a stadium stand with flags, face paint and chanting": "both",
+    "a rooftop pool party with neon floats and a DJ": "outdoor",
+    "a bonfire night on the beach with fire spinners": "outdoor"
+  },
+  "connectors": [
+    "in",
+    "amid",
+    "at"
+  ]
+}

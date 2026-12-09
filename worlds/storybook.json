@@ -1,0 +1,511 @@
+{
+  "id": "storybook",
+  "name": "STORYBOOK",
+  "sub": "Giants, Dragons & Midnight Magic",
+  "color": "#7fb069",
+  "tensions": [
+    "beanstalk vs. balloon",
+    "giant vs. gnome",
+    "cauldron vs. castle",
+    "dragon vs. daydream",
+    "crystal vs. cloud",
+    "pirate vs. prince",
+    "flying ship vs. sleigh",
+    "aurora vs. ember",
+    "spell vs. spark",
+    "treasure vs. tale",
+    "goblin vs. glimmer",
+    "storm vs. sparkle",
+    "mirror vs. maze",
+    "moat vs. moonlight",
+    "hoard vs. hearth",
+    "wish vs. whoosh",
+    "legend vs. lantern",
+    "ice vs. fire",
+    "tower vs. tide",
+    "once upon a time vs. right now"
+  ],
+  "locs": [
+    "a beanstalk spiralling into the clouds toward a castle",
+    "a giant's table with an enormous fork and a candle tall as a tower",
+    "a cloud village of rope bridges and floating lanterns",
+    "a hot-air balloon basket drifting through a golden sunrise",
+    "a clifftop of enormous pumpkins and giant sunflowers",
+    "a staircase made of giant stacked books",
+    "a goblin market of glowing jars and hanging lanterns",
+    "a witch's kitchen with bubbling cauldrons and flying brooms",
+    "a crooked potion shop with shelves of sparkling bottles",
+    "a midnight library of floating books",
+    "a mirror maze that bends light into rainbows",
+    "a lantern-lit bazaar of enchanted trinkets",
+    "a dragon's cave of glittering treasure and curls of smoke",
+    "a castle courtyard with a banner storm and cheering crowds",
+    "a drawbridge as a great shadow passes overhead",
+    "a mountain pass with an ancient stone dragon statue",
+    "a jousting field of thundering hooves and flags",
+    "a tower top with the dragon circling in a fiery sunset",
+    "a pirate ship deck in a gale of spray and sails",
+    "a flying ship sailing above a sea of clouds",
+    "a mermaid lagoon with glowing shells and coral towers",
+    "a lighthouse on a storm-lashed rock beaming across the waves",
+    "a treasure island beach with a map-marked X",
+    "a cave of glowing crystals beneath the waves",
+    "an ice palace of glittering towers and snow-blown banners",
+    "a snowy forest with a runaway sleigh and a lantern",
+    "a frozen lake rink of mirrored light",
+    "a polar night of dancing aurora over a village",
+    "a snow-laden bridge beside a waterfall frozen midair",
+    "a snow cave of glowing ice",
+    "a candle-lit ballroom with a thousand floating lights",
+    "a turret room of books and a spiral stair",
+    "a banquet hall of golden goblets and living candelabra",
+    "a rose-covered balcony above a misty valley",
+    "a clock-tower with giant spinning gears",
+    "a secret garden door in a high wall"
+  ],
+  "poses": [
+    "both climbing the vine, hair whipping, whooping",
+    "both tiny against the huge fork, wide-eyed, grinning",
+    "both leaping between clouds, arms wide",
+    "both leaning out of the basket, laughing at the wind",
+    "both marching up the stairs, determined and grinning",
+    "both leaning over the cauldron, eyes sparkling",
+    "both ducking a flying broom, shrieking with laughter",
+    "both holding up a glowing jar, delighted",
+    "both reaching for a floating book, grinning",
+    "both peering into the glass, mischievous",
+    "both grinning at the huge treasure, coins at their feet",
+    "both waving banners, shouting with the crowd",
+    "both pointing at the sky, awestruck",
+    "both striding forward, chins high, banners snapping",
+    "both leaning on the battlements, hair whipped by the wind",
+    "both gripping the ropes, whooping into the wind",
+    "both leaning over the rail, laughing at the clouds below",
+    "both diving into the glowing water, grinning",
+    "both digging with their hands, delighted",
+    "both holding up a glittering crystal, wide-eyed",
+    "both sliding on the ice, arms wide, shrieking with joy",
+    "both clinging to the sleigh, laughing as it speeds",
+    "both twirling beneath the sky's green fire, breath steaming",
+    "both catching glittering snow, delighted",
+    "both racing across the lake, hair flying",
+    "both waltzing under the floating lights, delighted",
+    "both climbing the spiral, trailing a hand along the wall",
+    "both raising goblets, toasting the night",
+    "both leaning from the balcony, waving at the valley",
+    "both peering through the secret door, grinning"
+  ],
+  "looks": [
+    "adventurer jackets and sturdy boots each",
+    "patched waistcoats and wide trousers each",
+    "explorer coats and goggles each",
+    "bright capes and leather satchels each",
+    "velvet cloaks and pointed hats each",
+    "patchwork coats and silver jewellery each",
+    "dark robes with star embroidery each",
+    "long waistcoats and mismatched gloves each",
+    "knightly armour with flowing capes each",
+    "royal tunics and leather boots each",
+    "velvet gowns and embroidered coats each",
+    "adventurer leathers and furs each",
+    "swashbuckling coats and wide belts each",
+    "sailor tops and rolled trousers each",
+    "bright waistcoats and bandanas each",
+    "sea-green cloaks and shell jewellery each",
+    "fur-trimmed coats and hats each",
+    "long capes and thick boots each",
+    "patterned jumpers and woolly mittens each",
+    "white and silver coats with glittering trim each",
+    "velvet gowns and embroidered waistcoats each",
+    "royal-blue capes with gold trim each",
+    "flowing dresses and jewelled circlets each",
+    "brocade jackets and silk shirts each"
+  ],
+  "promptSuffix": "Colour grade: storybook colour with glowing magical light, adventurous and whimsical.",
+  "affinities": {
+    "beanstalk vs. balloon": {
+      "locs": [
+        "a beanstalk spiralling into the clouds toward a castle",
+        "a giant's table with an enormous fork and a candle tall as a tower",
+        "a cloud village of rope bridges and floating lanterns"
+      ],
+      "poses": [
+        "both climbing the vine, hair whipping, whooping",
+        "both tiny against the huge fork, wide-eyed, grinning",
+        "both leaping between clouds, arms wide"
+      ],
+      "looks": [
+        "adventurer jackets and sturdy boots each",
+        "patched waistcoats and wide trousers each",
+        "explorer coats and goggles each"
+      ]
+    },
+    "giant vs. gnome": {
+      "locs": [
+        "a hot-air balloon basket drifting through a golden sunrise",
+        "a clifftop of enormous pumpkins and giant sunflowers",
+        "a staircase made of giant stacked books"
+      ],
+      "poses": [
+        "both tiny against the huge fork, wide-eyed, grinning",
+        "both leaping between clouds, arms wide",
+        "both leaning out of the basket, laughing at the wind"
+      ],
+      "looks": [
+        "patched waistcoats and wide trousers each",
+        "explorer coats and goggles each",
+        "bright capes and leather satchels each"
+      ]
+    },
+    "cauldron vs. castle": {
+      "locs": [
+        "a goblin market of glowing jars and hanging lanterns",
+        "a witch's kitchen with bubbling cauldrons and flying brooms",
+        "a crooked potion shop with shelves of sparkling bottles"
+      ],
+      "poses": [
+        "both leaning over the cauldron, eyes sparkling",
+        "both ducking a flying broom, shrieking with laughter",
+        "both holding up a glowing jar, delighted"
+      ],
+      "looks": [
+        "velvet cloaks and pointed hats each",
+        "patchwork coats and silver jewellery each",
+        "dark robes with star embroidery each"
+      ]
+    },
+    "dragon vs. daydream": {
+      "locs": [
+        "a dragon's cave of glittering treasure and curls of smoke",
+        "a castle courtyard with a banner storm and cheering crowds",
+        "a drawbridge as a great shadow passes overhead"
+      ],
+      "poses": [
+        "both grinning at the huge treasure, coins at their feet",
+        "both waving banners, shouting with the crowd",
+        "both pointing at the sky, awestruck"
+      ],
+      "looks": [
+        "knightly armour with flowing capes each",
+        "royal tunics and leather boots each",
+        "velvet gowns and embroidered coats each"
+      ]
+    },
+    "crystal vs. cloud": {
+      "locs": [
+        "a pirate ship deck in a gale of spray and sails",
+        "a flying ship sailing above a sea of clouds",
+        "a mermaid lagoon with glowing shells and coral towers"
+      ],
+      "poses": [
+        "both gripping the ropes, whooping into the wind",
+        "both leaning over the rail, laughing at the clouds below",
+        "both diving into the glowing water, grinning"
+      ],
+      "looks": [
+        "swashbuckling coats and wide belts each",
+        "sailor tops and rolled trousers each",
+        "bright waistcoats and bandanas each"
+      ]
+    },
+    "pirate vs. prince": {
+      "locs": [
+        "a lighthouse on a storm-lashed rock beaming across the waves",
+        "a treasure island beach with a map-marked X",
+        "a cave of glowing crystals beneath the waves"
+      ],
+      "poses": [
+        "both leaning over the rail, laughing at the clouds below",
+        "both diving into the glowing water, grinning",
+        "both digging with their hands, delighted"
+      ],
+      "looks": [
+        "sailor tops and rolled trousers each",
+        "bright waistcoats and bandanas each",
+        "sea-green cloaks and shell jewellery each"
+      ]
+    },
+    "flying ship vs. sleigh": {
+      "locs": [
+        "an ice palace of glittering towers and snow-blown banners",
+        "a snowy forest with a runaway sleigh and a lantern",
+        "a frozen lake rink of mirrored light"
+      ],
+      "poses": [
+        "both sliding on the ice, arms wide, shrieking with joy",
+        "both clinging to the sleigh, laughing as it speeds",
+        "both twirling beneath the sky's green fire, breath steaming"
+      ],
+      "looks": [
+        "fur-trimmed coats and hats each",
+        "long capes and thick boots each",
+        "patterned jumpers and woolly mittens each"
+      ]
+    },
+    "aurora vs. ember": {
+      "locs": [
+        "a polar night of dancing aurora over a village",
+        "a snow-laden bridge beside a waterfall frozen midair",
+        "a snow cave of glowing ice"
+      ],
+      "poses": [
+        "both clinging to the sleigh, laughing as it speeds",
+        "both twirling beneath the sky's green fire, breath steaming",
+        "both catching glittering snow, delighted"
+      ],
+      "looks": [
+        "long capes and thick boots each",
+        "patterned jumpers and woolly mittens each",
+        "white and silver coats with glittering trim each"
+      ]
+    },
+    "spell vs. spark": {
+      "locs": [
+        "a midnight library of floating books",
+        "a mirror maze that bends light into rainbows",
+        "a lantern-lit bazaar of enchanted trinkets"
+      ],
+      "poses": [
+        "both ducking a flying broom, shrieking with laughter",
+        "both holding up a glowing jar, delighted",
+        "both reaching for a floating book, grinning"
+      ],
+      "looks": [
+        "patchwork coats and silver jewellery each",
+        "dark robes with star embroidery each",
+        "long waistcoats and mismatched gloves each"
+      ]
+    },
+    "treasure vs. tale": {
+      "locs": [
+        "a mountain pass with an ancient stone dragon statue",
+        "a jousting field of thundering hooves and flags",
+        "a tower top with the dragon circling in a fiery sunset"
+      ],
+      "poses": [
+        "both waving banners, shouting with the crowd",
+        "both pointing at the sky, awestruck",
+        "both striding forward, chins high, banners snapping"
+      ],
+      "looks": [
+        "royal tunics and leather boots each",
+        "velvet gowns and embroidered coats each",
+        "adventurer leathers and furs each"
+      ]
+    },
+    "goblin vs. glimmer": {
+      "locs": [
+        "a goblin market of glowing jars and hanging lanterns",
+        "a witch's kitchen with bubbling cauldrons and flying brooms",
+        "a crooked potion shop with shelves of sparkling bottles"
+      ],
+      "poses": [
+        "both holding up a glowing jar, delighted",
+        "both reaching for a floating book, grinning",
+        "both peering into the glass, mischievous"
+      ],
+      "looks": [
+        "dark robes with star embroidery each",
+        "long waistcoats and mismatched gloves each",
+        "velvet cloaks and pointed hats each"
+      ]
+    },
+    "storm vs. sparkle": {
+      "locs": [
+        "a pirate ship deck in a gale of spray and sails",
+        "a flying ship sailing above a sea of clouds",
+        "a mermaid lagoon with glowing shells and coral towers"
+      ],
+      "poses": [
+        "both diving into the glowing water, grinning",
+        "both digging with their hands, delighted",
+        "both holding up a glittering crystal, wide-eyed"
+      ],
+      "looks": [
+        "bright waistcoats and bandanas each",
+        "sea-green cloaks and shell jewellery each",
+        "swashbuckling coats and wide belts each"
+      ]
+    },
+    "mirror vs. maze": {
+      "locs": [
+        "a candle-lit ballroom with a thousand floating lights",
+        "a turret room of books and a spiral stair",
+        "a banquet hall of golden goblets and living candelabra"
+      ],
+      "poses": [
+        "both waltzing under the floating lights, delighted",
+        "both climbing the spiral, trailing a hand along the wall",
+        "both raising goblets, toasting the night"
+      ],
+      "looks": [
+        "velvet gowns and embroidered waistcoats each",
+        "royal-blue capes with gold trim each",
+        "flowing dresses and jewelled circlets each"
+      ]
+    },
+    "moat vs. moonlight": {
+      "locs": [
+        "a rose-covered balcony above a misty valley",
+        "a clock-tower with giant spinning gears",
+        "a secret garden door in a high wall"
+      ],
+      "poses": [
+        "both climbing the spiral, trailing a hand along the wall",
+        "both raising goblets, toasting the night",
+        "both leaning from the balcony, waving at the valley"
+      ],
+      "looks": [
+        "royal-blue capes with gold trim each",
+        "flowing dresses and jewelled circlets each",
+        "brocade jackets and silk shirts each"
+      ]
+    },
+    "hoard vs. hearth": {
+      "locs": [
+        "a dragon's cave of glittering treasure and curls of smoke",
+        "a castle courtyard with a banner storm and cheering crowds",
+        "a drawbridge as a great shadow passes overhead"
+      ],
+      "poses": [
+        "both pointing at the sky, awestruck",
+        "both striding forward, chins high, banners snapping",
+        "both leaning on the battlements, hair whipped by the wind"
+      ],
+      "looks": [
+        "velvet gowns and embroidered coats each",
+        "adventurer leathers and furs each",
+        "knightly armour with flowing capes each"
+      ]
+    },
+    "wish vs. whoosh": {
+      "locs": [
+        "a beanstalk spiralling into the clouds toward a castle",
+        "a giant's table with an enormous fork and a candle tall as a tower",
+        "a cloud village of rope bridges and floating lanterns"
+      ],
+      "poses": [
+        "both leaping between clouds, arms wide",
+        "both leaning out of the basket, laughing at the wind",
+        "both marching up the stairs, determined and grinning"
+      ],
+      "looks": [
+        "explorer coats and goggles each",
+        "bright capes and leather satchels each",
+        "adventurer jackets and sturdy boots each"
+      ]
+    },
+    "legend vs. lantern": {
+      "locs": [
+        "a candle-lit ballroom with a thousand floating lights",
+        "a turret room of books and a spiral stair",
+        "a banquet hall of golden goblets and living candelabra"
+      ],
+      "poses": [
+        "both raising goblets, toasting the night",
+        "both leaning from the balcony, waving at the valley",
+        "both peering through the secret door, grinning"
+      ],
+      "looks": [
+        "flowing dresses and jewelled circlets each",
+        "brocade jackets and silk shirts each",
+        "velvet gowns and embroidered waistcoats each"
+      ]
+    },
+    "ice vs. fire": {
+      "locs": [
+        "an ice palace of glittering towers and snow-blown banners",
+        "a snowy forest with a runaway sleigh and a lantern",
+        "a frozen lake rink of mirrored light"
+      ],
+      "poses": [
+        "both twirling beneath the sky's green fire, breath steaming",
+        "both catching glittering snow, delighted",
+        "both racing across the lake, hair flying"
+      ],
+      "looks": [
+        "patterned jumpers and woolly mittens each",
+        "white and silver coats with glittering trim each",
+        "fur-trimmed coats and hats each"
+      ]
+    },
+    "tower vs. tide": {
+      "locs": [
+        "a lighthouse on a storm-lashed rock beaming across the waves",
+        "a treasure island beach with a map-marked X",
+        "a cave of glowing crystals beneath the waves"
+      ],
+      "poses": [
+        "both digging with their hands, delighted",
+        "both holding up a glittering crystal, wide-eyed",
+        "both gripping the ropes, whooping into the wind"
+      ],
+      "looks": [
+        "sea-green cloaks and shell jewellery each",
+        "swashbuckling coats and wide belts each",
+        "sailor tops and rolled trousers each"
+      ]
+    },
+    "once upon a time vs. right now": {
+      "locs": [
+        "a mountain pass with an ancient stone dragon statue",
+        "a jousting field of thundering hooves and flags",
+        "a tower top with the dragon circling in a fiery sunset"
+      ],
+      "poses": [
+        "both striding forward, chins high, banners snapping",
+        "both leaning on the battlements, hair whipped by the wind",
+        "both grinning at the huge treasure, coins at their feet"
+      ],
+      "looks": [
+        "adventurer leathers and furs each",
+        "knightly armour with flowing capes each",
+        "royal tunics and leather boots each"
+      ]
+    }
+  },
+  "translations": {},
+  "locTypes": {
+    "a beanstalk spiralling into the clouds toward a castle": "both",
+    "a giant's table with an enormous fork and a candle tall as a tower": "both",
+    "a cloud village of rope bridges and floating lanterns": "outdoor",
+    "a hot-air balloon basket drifting through a golden sunrise": "both",
+    "a clifftop of enormous pumpkins and giant sunflowers": "outdoor",
+    "a staircase made of giant stacked books": "both",
+    "a goblin market of glowing jars and hanging lanterns": "outdoor",
+    "a witch's kitchen with bubbling cauldrons and flying brooms": "indoor",
+    "a crooked potion shop with shelves of sparkling bottles": "indoor",
+    "a midnight library of floating books": "indoor",
+    "a mirror maze that bends light into rainbows": "both",
+    "a lantern-lit bazaar of enchanted trinkets": "both",
+    "a dragon's cave of glittering treasure and curls of smoke": "both",
+    "a castle courtyard with a banner storm and cheering crowds": "outdoor",
+    "a drawbridge as a great shadow passes overhead": "outdoor",
+    "a mountain pass with an ancient stone dragon statue": "outdoor",
+    "a jousting field of thundering hooves and flags": "outdoor",
+    "a tower top with the dragon circling in a fiery sunset": "both",
+    "a pirate ship deck in a gale of spray and sails": "both",
+    "a flying ship sailing above a sea of clouds": "outdoor",
+    "a mermaid lagoon with glowing shells and coral towers": "both",
+    "a lighthouse on a storm-lashed rock beaming across the waves": "both",
+    "a treasure island beach with a map-marked X": "outdoor",
+    "a cave of glowing crystals beneath the waves": "both",
+    "an ice palace of glittering towers and snow-blown banners": "both",
+    "a snowy forest with a runaway sleigh and a lantern": "outdoor",
+    "a frozen lake rink of mirrored light": "outdoor",
+    "a polar night of dancing aurora over a village": "outdoor",
+    "a snow-laden bridge beside a waterfall frozen midair": "outdoor",
+    "a snow cave of glowing ice": "both",
+    "a candle-lit ballroom with a thousand floating lights": "indoor",
+    "a turret room of books and a spiral stair": "indoor",
+    "a banquet hall of golden goblets and living candelabra": "indoor",
+    "a rose-covered balcony above a misty valley": "outdoor",
+    "a clock-tower with giant spinning gears": "both",
+    "a secret garden door in a high wall": "outdoor"
+  },
+  "connectors": [
+    "in",
+    "amid",
+    "at"
+  ]
+}
