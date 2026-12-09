@@ -255,6 +255,27 @@ for _p, _t in (("index.html", index), ("full.html", full)):
 check("track('copy'" in index and "track('world_pick'" in index and "track('to_full'" in index, "the quick page reports copy, world pick and Quick-to-Full")
 check("track('copy'" in full, "the Full page reports copy")
 
+print("\n10. Help text")
+_tips = re.findall(r'<div class="tip-label"[^>]*>(\d+) —', full)
+check(len(_tips) >= 12 and _tips == [str(i) for i in range(1, len(_tips) + 1)], f"the Full page's Tips are numbered in order ({len(_tips)} tips)")
+_tp = full[full.index('id="modal-bg"'):full.index('id="howto-bg"')]
+_ht = full[full.index('id="howto-bg"'):full.index("<!-- HEADER -->")]
+check("Solo" in _tp and "Group" in _tp and "Solo" in _ht, "the Full page's modals explain Solo, Couple and Group")
+check(not re.search(r"\b5 variants\b", _tp + _ht) and "6 variants" in _ht, "the Full page's modals say six variants, not five")
+check("Gemini 2.5" not in full and "Gemini 2.5" not in index, "no outdated model name is recommended")
+_qh = re.search(r'id="qh-bg".*?qh-footer', index, re.S)
+check(bool(_qh) and 'role="dialog"' in index and 'onclick="openHelp()"' in index, "the quick page has a help button and a help dialog")
+if _qh:
+    check("Solo" in _qh.group(0) and "Customise" in _qh.group(0), "the quick page's help covers Solo/Couple/Group and Customise")
+    _ex = re.findall(r"index\.html#(\w+)", _qh.group(0))
+    check(bool(_ex) and all(e in W for e in _ex), f"the quick page's example link names a real world ({_ex})")
+_HT = r"""
+;(function(){var ok=true;try{openHelp();closeHelp();}catch(e){ok=String(e);}
+ console.log('@@H@@'+JSON.stringify({ok:ok,fn:typeof openHelp==='function'&&typeof closeHelp==='function'}));process.exit(0);})();
+"""
+_h = run_js(STUBS + data + "\n" + inline_of(index, "function generate()") + _HT, "@@H@@")
+check(_h["fn"] and _h["ok"] is True, "the quick page's help opens and closes without errors")
+
 print("\n7. Sources (worlds/ -> data.js)")
 wdir = os.path.join(ROOT, "worlds")
 if not os.path.isdir(wdir):
