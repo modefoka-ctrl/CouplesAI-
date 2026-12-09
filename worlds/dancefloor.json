@@ -74,11 +74,11 @@
     "both gliding across the floor, light as air",
     "both bowing to applause, flushed and grinning",
     "both twirling under the lights, delighted",
-    "both spinning with their luggage, grinning",
-    "both sliding along the aisle in socks, arms wide",
-    "both splashing in time with the rain, whooping",
-    "both leaping over puddles, hair streaming",
-    "both dancing wildly, bubbles floating around them",
+    "both spinning, arms wide, grinning",
+    "both sliding across the floor in socks, arms wide",
+    "both stomping and splashing, whooping",
+    "both leaping, hair streaming",
+    "both dancing in the chaos, laughing",
     "both freezing mid-move, one leg kicked high",
     "both dropping low, then springing up, laughing",
     "both rolling their shoulders to the beat, cool as ice",
@@ -249,9 +249,9 @@
         "a rain-soaked street where everyone is dancing under umbrellas"
       ],
       "poses": [
-        "both spinning with their luggage, grinning",
-        "both sliding along the aisle in socks, arms wide",
-        "both splashing in time with the rain, whooping"
+        "both spinning, arms wide, grinning",
+        "both sliding across the floor in socks, arms wide",
+        "both stomping and splashing, whooping"
       ],
       "looks": [
         "travel clothes and sneakers each",
@@ -266,9 +266,9 @@
         "an empty swimming pool with echoing music"
       ],
       "poses": [
-        "both sliding along the aisle in socks, arms wide",
-        "both splashing in time with the rain, whooping",
-        "both leaping over puddles, hair streaming"
+        "both sliding across the floor in socks, arms wide",
+        "both stomping and splashing, whooping",
+        "both leaping, hair streaming"
       ],
       "looks": [
         "pyjamas and big coats each",
@@ -436,9 +436,9 @@
         "a rain-soaked street where everyone is dancing under umbrellas"
       ],
       "poses": [
-        "both splashing in time with the rain, whooping",
-        "both leaping over puddles, hair streaming",
-        "both dancing wildly, bubbles floating around them"
+        "both stomping and splashing, whooping",
+        "both leaping, hair streaming",
+        "both dancing in the chaos, laughing"
       ],
       "looks": [
         "smart-casual office clothes each",

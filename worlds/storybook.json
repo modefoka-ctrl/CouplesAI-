@@ -64,31 +64,31 @@
     "a secret garden door in a high wall"
   ],
   "poses": [
-    "both climbing the vine, hair whipping, whooping",
-    "both tiny against the huge fork, wide-eyed, grinning",
+    "both climbing, hair whipping, whooping",
+    "both tiny in a giant world, wide-eyed, grinning",
     "both leaping between clouds, arms wide",
-    "both leaning out of the basket, laughing at the wind",
-    "both marching up the stairs, determined and grinning",
-    "both leaning over the cauldron, eyes sparkling",
-    "both ducking a flying broom, shrieking with laughter",
-    "both holding up a glowing jar, delighted",
+    "both leaning out into the wind, laughing",
+    "both marching onward, determined and grinning",
+    "both leaning in, eyes sparkling",
+    "both ducking something flying, shrieking with laughter",
+    "both holding up something glowing, delighted",
     "both reaching for a floating book, grinning",
     "both peering into the glass, mischievous",
-    "both grinning at the huge treasure, coins at their feet",
-    "both waving banners, shouting with the crowd",
+    "both grinning at the glittering sight, wide-eyed",
+    "both waving, shouting with the crowd",
     "both pointing at the sky, awestruck",
     "both striding forward, chins high, banners snapping",
-    "both leaning on the battlements, hair whipped by the wind",
-    "both gripping the ropes, whooping into the wind",
-    "both leaning over the rail, laughing at the clouds below",
-    "both diving into the glowing water, grinning",
-    "both digging with their hands, delighted",
-    "both holding up a glittering crystal, wide-eyed",
+    "both leaning on the stone, hair whipped by the wind",
+    "both gripping tight, whooping into the wind",
+    "both leaning over the edge, laughing at the view below",
+    "both diving, grinning",
+    "both reaching down, delighted",
+    "both holding up a glittering find, wide-eyed",
     "both sliding on the ice, arms wide, shrieking with joy",
-    "both clinging to the sleigh, laughing as it speeds",
+    "both clinging on, laughing as they speed",
     "both twirling beneath the sky's green fire, breath steaming",
     "both catching glittering snow, delighted",
-    "both racing across the lake, hair flying",
+    "both racing, hair flying",
     "both waltzing under the floating lights, delighted",
     "both climbing the spiral, trailing a hand along the wall",
     "both raising goblets, toasting the night",
@@ -99,7 +99,7 @@
     "adventurer jackets and sturdy boots each",
     "patched waistcoats and wide trousers each",
     "explorer coats and goggles each",
-    "bright capes and leather satchels each",
+    "bright capes and a leather satchel each",
     "velvet cloaks and pointed hats each",
     "patchwork coats and silver jewellery each",
     "dark robes with star embroidery each",
@@ -108,9 +108,9 @@
     "royal tunics and leather boots each",
     "velvet gowns and embroidered coats each",
     "adventurer leathers and furs each",
-    "swashbuckling coats and wide belts each",
+    "swashbuckling coats and a wide belt each",
     "sailor tops and rolled trousers each",
-    "bright waistcoats and bandanas each",
+    "bright waistcoats and a bandana each",
     "sea-green cloaks and shell jewellery each",
     "fur-trimmed coats and hats each",
     "long capes and thick boots each",
@@ -130,8 +130,8 @@
         "a cloud village of rope bridges and floating lanterns"
       ],
       "poses": [
-        "both climbing the vine, hair whipping, whooping",
-        "both tiny against the huge fork, wide-eyed, grinning",
+        "both climbing, hair whipping, whooping",
+        "both tiny in a giant world, wide-eyed, grinning",
         "both leaping between clouds, arms wide"
       ],
       "looks": [
@@ -147,14 +147,14 @@
         "a staircase made of giant stacked books"
       ],
       "poses": [
-        "both tiny against the huge fork, wide-eyed, grinning",
+        "both tiny in a giant world, wide-eyed, grinning",
         "both leaping between clouds, arms wide",
-        "both leaning out of the basket, laughing at the wind"
+        "both leaning out into the wind, laughing"
       ],
       "looks": [
         "patched waistcoats and wide trousers each",
         "explorer coats and goggles each",
-        "bright capes and leather satchels each"
+        "bright capes and a leather satchel each"
       ]
     },
     "cauldron vs. castle": {
@@ -164,9 +164,9 @@
         "a crooked potion shop with shelves of sparkling bottles"
       ],
       "poses": [
-        "both leaning over the cauldron, eyes sparkling",
-        "both ducking a flying broom, shrieking with laughter",
-        "both holding up a glowing jar, delighted"
+        "both leaning in, eyes sparkling",
+        "both ducking something flying, shrieking with laughter",
+        "both holding up something glowing, delighted"
       ],
       "looks": [
         "velvet cloaks and pointed hats each",
@@ -181,8 +181,8 @@
         "a drawbridge as a great shadow passes overhead"
       ],
       "poses": [
-        "both grinning at the huge treasure, coins at their feet",
-        "both waving banners, shouting with the crowd",
+        "both grinning at the glittering sight, wide-eyed",
+        "both waving, shouting with the crowd",
         "both pointing at the sky, awestruck"
       ],
       "looks": [
@@ -198,14 +198,14 @@
         "a mermaid lagoon with glowing shells and coral towers"
       ],
       "poses": [
-        "both gripping the ropes, whooping into the wind",
-        "both leaning over the rail, laughing at the clouds below",
-        "both diving into the glowing water, grinning"
+        "both gripping tight, whooping into the wind",
+        "both leaning over the edge, laughing at the view below",
+        "both diving, grinning"
       ],
       "looks": [
-        "swashbuckling coats and wide belts each",
+        "swashbuckling coats and a wide belt each",
         "sailor tops and rolled trousers each",
-        "bright waistcoats and bandanas each"
+        "bright waistcoats and a bandana each"
       ]
     },
     "pirate vs. prince": {
@@ -215,13 +215,13 @@
         "a cave of glowing crystals beneath the waves"
       ],
       "poses": [
-        "both leaning over the rail, laughing at the clouds below",
-        "both diving into the glowing water, grinning",
-        "both digging with their hands, delighted"
+        "both leaning over the edge, laughing at the view below",
+        "both diving, grinning",
+        "both reaching down, delighted"
       ],
       "looks": [
         "sailor tops and rolled trousers each",
-        "bright waistcoats and bandanas each",
+        "bright waistcoats and a bandana each",
         "sea-green cloaks and shell jewellery each"
       ]
     },
@@ -233,7 +233,7 @@
       ],
       "poses": [
         "both sliding on the ice, arms wide, shrieking with joy",
-        "both clinging to the sleigh, laughing as it speeds",
+        "both clinging on, laughing as they speed",
         "both twirling beneath the sky's green fire, breath steaming"
       ],
       "looks": [
@@ -249,7 +249,7 @@
         "a snow cave of glowing ice"
       ],
       "poses": [
-        "both clinging to the sleigh, laughing as it speeds",
+        "both clinging on, laughing as they speed",
         "both twirling beneath the sky's green fire, breath steaming",
         "both catching glittering snow, delighted"
       ],
@@ -266,8 +266,8 @@
         "a lantern-lit bazaar of enchanted trinkets"
       ],
       "poses": [
-        "both ducking a flying broom, shrieking with laughter",
-        "both holding up a glowing jar, delighted",
+        "both ducking something flying, shrieking with laughter",
+        "both holding up something glowing, delighted",
         "both reaching for a floating book, grinning"
       ],
       "looks": [
@@ -283,7 +283,7 @@
         "a tower top with the dragon circling in a fiery sunset"
       ],
       "poses": [
-        "both waving banners, shouting with the crowd",
+        "both waving, shouting with the crowd",
         "both pointing at the sky, awestruck",
         "both striding forward, chins high, banners snapping"
       ],
@@ -300,7 +300,7 @@
         "a crooked potion shop with shelves of sparkling bottles"
       ],
       "poses": [
-        "both holding up a glowing jar, delighted",
+        "both holding up something glowing, delighted",
         "both reaching for a floating book, grinning",
         "both peering into the glass, mischievous"
       ],
@@ -317,14 +317,14 @@
         "a mermaid lagoon with glowing shells and coral towers"
       ],
       "poses": [
-        "both diving into the glowing water, grinning",
-        "both digging with their hands, delighted",
-        "both holding up a glittering crystal, wide-eyed"
+        "both diving, grinning",
+        "both reaching down, delighted",
+        "both holding up a glittering find, wide-eyed"
       ],
       "looks": [
-        "bright waistcoats and bandanas each",
+        "bright waistcoats and a bandana each",
         "sea-green cloaks and shell jewellery each",
-        "swashbuckling coats and wide belts each"
+        "swashbuckling coats and a wide belt each"
       ]
     },
     "mirror vs. maze": {
@@ -370,7 +370,7 @@
       "poses": [
         "both pointing at the sky, awestruck",
         "both striding forward, chins high, banners snapping",
-        "both leaning on the battlements, hair whipped by the wind"
+        "both leaning on the stone, hair whipped by the wind"
       ],
       "looks": [
         "velvet gowns and embroidered coats each",
@@ -386,12 +386,12 @@
       ],
       "poses": [
         "both leaping between clouds, arms wide",
-        "both leaning out of the basket, laughing at the wind",
-        "both marching up the stairs, determined and grinning"
+        "both leaning out into the wind, laughing",
+        "both marching onward, determined and grinning"
       ],
       "looks": [
         "explorer coats and goggles each",
-        "bright capes and leather satchels each",
+        "bright capes and a leather satchel each",
         "adventurer jackets and sturdy boots each"
       ]
     },
@@ -421,7 +421,7 @@
       "poses": [
         "both twirling beneath the sky's green fire, breath steaming",
         "both catching glittering snow, delighted",
-        "both racing across the lake, hair flying"
+        "both racing, hair flying"
       ],
       "looks": [
         "patterned jumpers and woolly mittens each",
@@ -436,13 +436,13 @@
         "a cave of glowing crystals beneath the waves"
       ],
       "poses": [
-        "both digging with their hands, delighted",
-        "both holding up a glittering crystal, wide-eyed",
-        "both gripping the ropes, whooping into the wind"
+        "both reaching down, delighted",
+        "both holding up a glittering find, wide-eyed",
+        "both gripping tight, whooping into the wind"
       ],
       "looks": [
         "sea-green cloaks and shell jewellery each",
-        "swashbuckling coats and wide belts each",
+        "swashbuckling coats and a wide belt each",
         "sailor tops and rolled trousers each"
       ]
     },
@@ -454,8 +454,8 @@
       ],
       "poses": [
         "both striding forward, chins high, banners snapping",
-        "both leaning on the battlements, hair whipped by the wind",
-        "both grinning at the huge treasure, coins at their feet"
+        "both leaning on the stone, hair whipped by the wind",
+        "both grinning at the glittering sight, wide-eyed"
       ],
       "looks": [
         "adventurer leathers and furs each",

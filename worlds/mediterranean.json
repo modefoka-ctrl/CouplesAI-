@@ -64,15 +64,15 @@
     "a windy hilltop with kites and a flapping sail"
   ],
   "poses": [
-    "both leaping off the rock, mid-air, mouths open in a whoop",
-    "both paddling hard through the arch, spray flying",
-    "both clinging to the rail as the boat slams over a wave, whooping",
-    "both diving headfirst into the glowing water",
-    "both arms flung out on the edge, the sea roaring below",
-    "both riding fast, hair streaming, laughing into the wind",
-    "both leaning into the corner, grinning wildly",
-    "both bouncing in the open car, hands in the air",
-    "both racing along the quay, arms pumping",
+    "both leaping, mid-air, mouths open in a whoop",
+    "both hauling themselves up, laughing and dripping",
+    "both gripping tight as the spray hits, whooping",
+    "both diving headfirst, grinning",
+    "both arms flung out, the sea roaring below",
+    "both holding on tight, hair streaming, laughing into the wind",
+    "both leaning into the turn, grinning wildly",
+    "both bouncing along, hands in the air",
+    "both racing, arms pumping",
     "both waving wildly at passing strangers",
     "both with arms raised, faces lit by the fireworks",
     "both swirling through the crowd, laughing and whirling",
@@ -80,20 +80,20 @@
     "both waving flags, shouting along",
     "both dancing on a table, hair flying",
     "both dancing as the sun breaks, arms spread wide",
-    "both grinning as fire swirls around them",
+    "both lit gold by the flames, grinning",
     "both bouncing in a crowd of friends, hair flying",
     "both lit neon blue and pink, shouting over the music",
-    "both running into the glowing surf, shrieking",
-    "both leaning on the rail, watching the cars blur past",
+    "both running toward the water, shrieking",
+    "both leaning on the rail, watching it all blur past",
     "both striding out like they own the place",
-    "both tossing their heads back, laughing at the party",
-    "both mid-dive into the glowing pool, grinning",
-    "both waving from the plane, beaming",
-    "both stomping grapes, laughing, juice flying",
-    "both ducking a flying tomato, grinning",
-    "both hoisting a gleaming fish, delighted",
+    "both tossing their heads back, laughing",
+    "both mid-leap, grinning",
+    "both waving to the crowd, beaming",
+    "both caught mid-laugh, juice and spray flying",
+    "both ducking something flying, grinning",
+    "both hoisting a prize, delighted",
     "both raising glasses over the feast, mid-roar",
-    "both holding a kite high, hair whipped by the wind"
+    "both holding on tight, hair whipped by the wind"
   ],
   "looks": [
     "swimwear and rash guards each",
@@ -130,9 +130,9 @@
         "a catamaran speeding across white-capped water"
       ],
       "poses": [
-        "both leaping off the rock, mid-air, mouths open in a whoop",
-        "both paddling hard through the arch, spray flying",
-        "both clinging to the rail as the boat slams over a wave, whooping"
+        "both leaping, mid-air, mouths open in a whoop",
+        "both hauling themselves up, laughing and dripping",
+        "both gripping tight as the spray hits, whooping"
       ],
       "looks": [
         "swimwear and rash guards each",
@@ -147,9 +147,9 @@
         "a vintage Fiat bouncing down a cobbled Amalfi lane"
       ],
       "poses": [
-        "both riding fast, hair streaming, laughing into the wind",
-        "both leaning into the corner, grinning wildly",
-        "both bouncing in the open car, hands in the air"
+        "both holding on tight, hair streaming, laughing into the wind",
+        "both leaning into the turn, grinning wildly",
+        "both bouncing along, hands in the air"
       ],
       "looks": [
         "vintage racing jackets and sunglasses each",
@@ -182,7 +182,7 @@
       ],
       "poses": [
         "both dancing as the sun breaks, arms spread wide",
-        "both grinning as fire swirls around them",
+        "both lit gold by the flames, grinning",
         "both bouncing in a crowd of friends, hair flying"
       ],
       "looks": [
@@ -198,9 +198,9 @@
         "a rope swing off a rocky ledge into the sea"
       ],
       "poses": [
-        "both paddling hard through the arch, spray flying",
-        "both clinging to the rail as the boat slams over a wave, whooping",
-        "both diving headfirst into the glowing water"
+        "both hauling themselves up, laughing and dripping",
+        "both gripping tight as the spray hits, whooping",
+        "both diving headfirst, grinning"
       ],
       "looks": [
         "bikinis and board shorts each",
@@ -215,9 +215,9 @@
         "a ferry ramp as the engines roar"
       ],
       "poses": [
-        "both leaning into the corner, grinning wildly",
-        "both bouncing in the open car, hands in the air",
-        "both racing along the quay, arms pumping"
+        "both leaning into the turn, grinning wildly",
+        "both bouncing along, hands in the air",
+        "both racing, arms pumping"
       ],
       "looks": [
         "silk scarves, driving gloves and aviators each",
@@ -249,9 +249,9 @@
         "a superyacht deck at a lively sunset party"
       ],
       "poses": [
-        "both leaning on the rail, watching the cars blur past",
+        "both leaning on the rail, watching it all blur past",
         "both striding out like they own the place",
-        "both tossing their heads back, laughing at the party"
+        "both tossing their heads back, laughing"
       ],
       "looks": [
         "tuxedos and bright silk gowns each",
@@ -266,8 +266,8 @@
         "a vintage Fiat bouncing down a cobbled Amalfi lane"
       ],
       "poses": [
-        "both bouncing in the open car, hands in the air",
-        "both racing along the quay, arms pumping",
+        "both bouncing along, hands in the air",
+        "both racing, arms pumping",
         "both waving wildly at passing strangers"
       ],
       "looks": [
@@ -283,7 +283,7 @@
         "a midnight beach with glowing waves and torches"
       ],
       "poses": [
-        "both grinning as fire swirls around them",
+        "both lit gold by the flames, grinning",
         "both bouncing in a crowd of friends, hair flying",
         "both lit neon blue and pink, shouting over the music"
       ],
@@ -300,9 +300,9 @@
         "a catamaran speeding across white-capped water"
       ],
       "poses": [
-        "both clinging to the rail as the boat slams over a wave, whooping",
-        "both diving headfirst into the glowing water",
-        "both arms flung out on the edge, the sea roaring below"
+        "both gripping tight as the spray hits, whooping",
+        "both diving headfirst, grinning",
+        "both arms flung out, the sea roaring below"
       ],
       "looks": [
         "wet linen shirts and rolled shorts each",
@@ -318,8 +318,8 @@
       ],
       "poses": [
         "both striding out like they own the place",
-        "both tossing their heads back, laughing at the party",
-        "both mid-dive into the glowing pool, grinning"
+        "both tossing their heads back, laughing",
+        "both mid-leap, grinning"
       ],
       "looks": [
         "white dinner jackets and cocktail dresses each",
@@ -336,7 +336,7 @@
       "poses": [
         "both bouncing in a crowd of friends, hair flying",
         "both lit neon blue and pink, shouting over the music",
-        "both running into the glowing surf, shrieking"
+        "both running toward the water, shrieking"
       ],
       "looks": [
         "dark party clothes with gold accessories each",
@@ -351,9 +351,9 @@
         "a long-table feast with raised glasses and flying napkins"
       ],
       "poses": [
-        "both stomping grapes, laughing, juice flying",
-        "both ducking a flying tomato, grinning",
-        "both hoisting a gleaming fish, delighted"
+        "both caught mid-laugh, juice and spray flying",
+        "both ducking something flying, grinning",
+        "both hoisting a prize, delighted"
       ],
       "looks": [
         "aprons over bright shirts each",
@@ -368,9 +368,9 @@
         "a rope swing off a rocky ledge into the sea"
       ],
       "poses": [
-        "both diving headfirst into the glowing water",
-        "both arms flung out on the edge, the sea roaring below",
-        "both leaping off the rock, mid-air, mouths open in a whoop"
+        "both diving headfirst, grinning",
+        "both arms flung out, the sea roaring below",
+        "both leaping, mid-air, mouths open in a whoop"
       ],
       "looks": [
         "wetsuit tops and bright shorts each",
@@ -386,7 +386,7 @@
       ],
       "poses": [
         "both lit neon blue and pink, shouting over the music",
-        "both running into the glowing surf, shrieking",
+        "both running toward the water, shrieking",
         "both dancing as the sun breaks, arms spread wide"
       ],
       "looks": [
@@ -402,8 +402,8 @@
         "a windy hilltop with kites and a flapping sail"
       ],
       "poses": [
-        "both ducking a flying tomato, grinning",
-        "both hoisting a gleaming fish, delighted",
+        "both ducking something flying, grinning",
+        "both hoisting a prize, delighted",
         "both raising glasses over the feast, mid-roar"
       ],
       "looks": [
@@ -419,9 +419,9 @@
         "a superyacht deck at a lively sunset party"
       ],
       "poses": [
-        "both tossing their heads back, laughing at the party",
-        "both mid-dive into the glowing pool, grinning",
-        "both waving from the plane, beaming"
+        "both tossing their heads back, laughing",
+        "both mid-leap, grinning",
+        "both waving to the crowd, beaming"
       ],
       "looks": [
         "bold tailoring and statement sunglasses each",
@@ -453,9 +453,9 @@
         "a long-table feast with raised glasses and flying napkins"
       ],
       "poses": [
-        "both hoisting a gleaming fish, delighted",
+        "both hoisting a prize, delighted",
         "both raising glasses over the feast, mid-roar",
-        "both holding a kite high, hair whipped by the wind"
+        "both holding on tight, hair whipped by the wind"
       ],
       "looks": [
         "stained white shirts, grinning each",

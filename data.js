@@ -7731,15 +7731,15 @@ const WORLDS = [
       "a windy hilltop with kites and a flapping sail"
     ],
     "poses": [
-      "both leaping off the rock, mid-air, mouths open in a whoop",
-      "both paddling hard through the arch, spray flying",
-      "both clinging to the rail as the boat slams over a wave, whooping",
-      "both diving headfirst into the glowing water",
-      "both arms flung out on the edge, the sea roaring below",
-      "both riding fast, hair streaming, laughing into the wind",
-      "both leaning into the corner, grinning wildly",
-      "both bouncing in the open car, hands in the air",
-      "both racing along the quay, arms pumping",
+      "both leaping, mid-air, mouths open in a whoop",
+      "both hauling themselves up, laughing and dripping",
+      "both gripping tight as the spray hits, whooping",
+      "both diving headfirst, grinning",
+      "both arms flung out, the sea roaring below",
+      "both holding on tight, hair streaming, laughing into the wind",
+      "both leaning into the turn, grinning wildly",
+      "both bouncing along, hands in the air",
+      "both racing, arms pumping",
       "both waving wildly at passing strangers",
       "both with arms raised, faces lit by the fireworks",
       "both swirling through the crowd, laughing and whirling",
@@ -7747,20 +7747,20 @@ const WORLDS = [
       "both waving flags, shouting along",
       "both dancing on a table, hair flying",
       "both dancing as the sun breaks, arms spread wide",
-      "both grinning as fire swirls around them",
+      "both lit gold by the flames, grinning",
       "both bouncing in a crowd of friends, hair flying",
       "both lit neon blue and pink, shouting over the music",
-      "both running into the glowing surf, shrieking",
-      "both leaning on the rail, watching the cars blur past",
+      "both running toward the water, shrieking",
+      "both leaning on the rail, watching it all blur past",
       "both striding out like they own the place",
-      "both tossing their heads back, laughing at the party",
-      "both mid-dive into the glowing pool, grinning",
-      "both waving from the plane, beaming",
-      "both stomping grapes, laughing, juice flying",
-      "both ducking a flying tomato, grinning",
-      "both hoisting a gleaming fish, delighted",
+      "both tossing their heads back, laughing",
+      "both mid-leap, grinning",
+      "both waving to the crowd, beaming",
+      "both caught mid-laugh, juice and spray flying",
+      "both ducking something flying, grinning",
+      "both hoisting a prize, delighted",
       "both raising glasses over the feast, mid-roar",
-      "both holding a kite high, hair whipped by the wind"
+      "both holding on tight, hair whipped by the wind"
     ],
     "looks": [
       "swimwear and rash guards each",
@@ -7797,9 +7797,9 @@ const WORLDS = [
           "a catamaran speeding across white-capped water"
         ],
         "poses": [
-          "both leaping off the rock, mid-air, mouths open in a whoop",
-          "both paddling hard through the arch, spray flying",
-          "both clinging to the rail as the boat slams over a wave, whooping"
+          "both leaping, mid-air, mouths open in a whoop",
+          "both hauling themselves up, laughing and dripping",
+          "both gripping tight as the spray hits, whooping"
         ],
         "looks": [
           "swimwear and rash guards each",
@@ -7814,9 +7814,9 @@ const WORLDS = [
           "a vintage Fiat bouncing down a cobbled Amalfi lane"
         ],
         "poses": [
-          "both riding fast, hair streaming, laughing into the wind",
-          "both leaning into the corner, grinning wildly",
-          "both bouncing in the open car, hands in the air"
+          "both holding on tight, hair streaming, laughing into the wind",
+          "both leaning into the turn, grinning wildly",
+          "both bouncing along, hands in the air"
         ],
         "looks": [
           "vintage racing jackets and sunglasses each",
@@ -7849,7 +7849,7 @@ const WORLDS = [
         ],
         "poses": [
           "both dancing as the sun breaks, arms spread wide",
-          "both grinning as fire swirls around them",
+          "both lit gold by the flames, grinning",
           "both bouncing in a crowd of friends, hair flying"
         ],
         "looks": [
@@ -7865,9 +7865,9 @@ const WORLDS = [
           "a rope swing off a rocky ledge into the sea"
         ],
         "poses": [
-          "both paddling hard through the arch, spray flying",
-          "both clinging to the rail as the boat slams over a wave, whooping",
-          "both diving headfirst into the glowing water"
+          "both hauling themselves up, laughing and dripping",
+          "both gripping tight as the spray hits, whooping",
+          "both diving headfirst, grinning"
         ],
         "looks": [
           "bikinis and board shorts each",
@@ -7882,9 +7882,9 @@ const WORLDS = [
           "a ferry ramp as the engines roar"
         ],
         "poses": [
-          "both leaning into the corner, grinning wildly",
-          "both bouncing in the open car, hands in the air",
-          "both racing along the quay, arms pumping"
+          "both leaning into the turn, grinning wildly",
+          "both bouncing along, hands in the air",
+          "both racing, arms pumping"
         ],
         "looks": [
           "silk scarves, driving gloves and aviators each",
@@ -7916,9 +7916,9 @@ const WORLDS = [
           "a superyacht deck at a lively sunset party"
         ],
         "poses": [
-          "both leaning on the rail, watching the cars blur past",
+          "both leaning on the rail, watching it all blur past",
           "both striding out like they own the place",
-          "both tossing their heads back, laughing at the party"
+          "both tossing their heads back, laughing"
         ],
         "looks": [
           "tuxedos and bright silk gowns each",
@@ -7933,8 +7933,8 @@ const WORLDS = [
           "a vintage Fiat bouncing down a cobbled Amalfi lane"
         ],
         "poses": [
-          "both bouncing in the open car, hands in the air",
-          "both racing along the quay, arms pumping",
+          "both bouncing along, hands in the air",
+          "both racing, arms pumping",
           "both waving wildly at passing strangers"
         ],
         "looks": [
@@ -7950,7 +7950,7 @@ const WORLDS = [
           "a midnight beach with glowing waves and torches"
         ],
         "poses": [
-          "both grinning as fire swirls around them",
+          "both lit gold by the flames, grinning",
           "both bouncing in a crowd of friends, hair flying",
           "both lit neon blue and pink, shouting over the music"
         ],
@@ -7967,9 +7967,9 @@ const WORLDS = [
           "a catamaran speeding across white-capped water"
         ],
         "poses": [
-          "both clinging to the rail as the boat slams over a wave, whooping",
-          "both diving headfirst into the glowing water",
-          "both arms flung out on the edge, the sea roaring below"
+          "both gripping tight as the spray hits, whooping",
+          "both diving headfirst, grinning",
+          "both arms flung out, the sea roaring below"
         ],
         "looks": [
           "wet linen shirts and rolled shorts each",
@@ -7985,8 +7985,8 @@ const WORLDS = [
         ],
         "poses": [
           "both striding out like they own the place",
-          "both tossing their heads back, laughing at the party",
-          "both mid-dive into the glowing pool, grinning"
+          "both tossing their heads back, laughing",
+          "both mid-leap, grinning"
         ],
         "looks": [
           "white dinner jackets and cocktail dresses each",
@@ -8003,7 +8003,7 @@ const WORLDS = [
         "poses": [
           "both bouncing in a crowd of friends, hair flying",
           "both lit neon blue and pink, shouting over the music",
-          "both running into the glowing surf, shrieking"
+          "both running toward the water, shrieking"
         ],
         "looks": [
           "dark party clothes with gold accessories each",
@@ -8018,9 +8018,9 @@ const WORLDS = [
           "a long-table feast with raised glasses and flying napkins"
         ],
         "poses": [
-          "both stomping grapes, laughing, juice flying",
-          "both ducking a flying tomato, grinning",
-          "both hoisting a gleaming fish, delighted"
+          "both caught mid-laugh, juice and spray flying",
+          "both ducking something flying, grinning",
+          "both hoisting a prize, delighted"
         ],
         "looks": [
           "aprons over bright shirts each",
@@ -8035,9 +8035,9 @@ const WORLDS = [
           "a rope swing off a rocky ledge into the sea"
         ],
         "poses": [
-          "both diving headfirst into the glowing water",
-          "both arms flung out on the edge, the sea roaring below",
-          "both leaping off the rock, mid-air, mouths open in a whoop"
+          "both diving headfirst, grinning",
+          "both arms flung out, the sea roaring below",
+          "both leaping, mid-air, mouths open in a whoop"
         ],
         "looks": [
           "wetsuit tops and bright shorts each",
@@ -8053,7 +8053,7 @@ const WORLDS = [
         ],
         "poses": [
           "both lit neon blue and pink, shouting over the music",
-          "both running into the glowing surf, shrieking",
+          "both running toward the water, shrieking",
           "both dancing as the sun breaks, arms spread wide"
         ],
         "looks": [
@@ -8069,8 +8069,8 @@ const WORLDS = [
           "a windy hilltop with kites and a flapping sail"
         ],
         "poses": [
-          "both ducking a flying tomato, grinning",
-          "both hoisting a gleaming fish, delighted",
+          "both ducking something flying, grinning",
+          "both hoisting a prize, delighted",
           "both raising glasses over the feast, mid-roar"
         ],
         "looks": [
@@ -8086,9 +8086,9 @@ const WORLDS = [
           "a superyacht deck at a lively sunset party"
         ],
         "poses": [
-          "both tossing their heads back, laughing at the party",
-          "both mid-dive into the glowing pool, grinning",
-          "both waving from the plane, beaming"
+          "both tossing their heads back, laughing",
+          "both mid-leap, grinning",
+          "both waving to the crowd, beaming"
         ],
         "looks": [
           "bold tailoring and statement sunglasses each",
@@ -8120,9 +8120,9 @@ const WORLDS = [
           "a long-table feast with raised glasses and flying napkins"
         ],
         "poses": [
-          "both hoisting a gleaming fish, delighted",
+          "both hoisting a prize, delighted",
           "both raising glasses over the feast, mid-roar",
-          "both holding a kite high, hair whipped by the wind"
+          "both holding on tight, hair whipped by the wind"
         ],
         "looks": [
           "stained white shirts, grinning each",
@@ -8198,36 +8198,36 @@ const WORLDS = [
       "a dessert street of towering cream crepes"
     ],
     "poses": [
-      "both leaping across the crossing, arms wide, neon smearing behind",
-      "both squeezing into the tiny bar, laughing",
-      "both mashing the arcade buttons, shrieking with glee",
-      "both striding through the steam, hair flying",
-      "both with arms raised to the glowing skyline",
-      "both pressed to the window, wide-eyed, as the world blurs",
-      "both sprinting down the platform, bags flying",
+      "both leaping, arms wide, neon smearing behind",
+      "both squeezing through the crowd, laughing",
+      "both wide-eyed at the lights, shrieking with glee",
+      "both striding through the glow, hair flying",
+      "both with arms raised to the lights",
+      "both pressed to the glass, wide-eyed, as the world blurs",
+      "both sprinting, bags flying",
       "both leaning into the bend, laughing",
-      "both riding bikes, hands off the bars, whooping",
-      "both peeking out of the glowing pods, grinning",
+      "both whooping, arms out, hair streaming",
+      "both peeking out, grinning",
       "both craning up at the giant floats, faces glowing",
       "both shouting with the crowd, fists raised",
       "both clapping to the thundering drums",
       "both running through the lantern light, hair flying",
-      "both sliding down the ice, shrieking",
-      "both reaching out to touch the falling light, delighted",
-      "both spinning in the mirrored room, arms wide",
-      "both staring up at the giant robot, jaws dropped, grinning",
-      "both mashing buttons in the glow, laughing",
-      "both splashing through the puddles, neon scattering",
-      "both grinning at the monkeys, breath steaming",
-      "both thrusting their arms wide at the sunrise",
-      "both crossing the bridge, laughing and wobbling",
+      "both sliding, shrieking",
+      "both reaching out to the glow, delighted",
+      "both spinning, arms wide",
+      "both staring up, jaws dropped, grinning",
+      "both laughing, lit in neon",
+      "both splashing, neon scattering",
+      "both grinning, breath steaming",
+      "both thrusting their arms wide at the view",
+      "both wobbling and laughing",
       "both braced against the wind, hair streaming",
-      "both sliding down the powder, whooping",
-      "both grabbing steaming skewers, laughing with their mouths full",
-      "both wide-eyed at the huge tuna, delighted",
-      "both slurping noodles, cheeks bulging",
+      "both whooping, snow flying",
+      "both grabbing steaming food, laughing with their mouths full",
+      "both wide-eyed at the sight, delighted",
+      "both slurping, cheeks bulging",
       "both fanning the smoke, grinning",
-      "both holding impossibly tall crepes, cream everywhere"
+      "both holding impossibly tall treats, cream everywhere"
     ],
     "looks": [
       "oversized streetwear jackets and bold sneakers each",
@@ -8238,10 +8238,10 @@ const WORLDS = [
       "trench coats and canvas sneakers each",
       "sporty windbreakers and caps each",
       "long coats and silk scarves each",
-      "bright festival coats and headbands each",
+      "bright festival coats and a headband each",
       "summer robes with bold prints each",
       "padded winter jackets and bobble hats each",
-      "festival happi coats and sashes each",
+      "festival happi coats and a sash each",
       "white clothes that catch the light each",
       "futuristic metallics and clear plastic each",
       "pastel streetwear and cartoon accessories each",
@@ -8264,9 +8264,9 @@ const WORLDS = [
           "an electronics street of flashing screens and giant robots"
         ],
         "poses": [
-          "both leaping across the crossing, arms wide, neon smearing behind",
-          "both squeezing into the tiny bar, laughing",
-          "both mashing the arcade buttons, shrieking with glee"
+          "both leaping, arms wide, neon smearing behind",
+          "both squeezing through the crowd, laughing",
+          "both wide-eyed at the lights, shrieking with glee"
         ],
         "looks": [
           "oversized streetwear jackets and bold sneakers each",
@@ -8281,8 +8281,8 @@ const WORLDS = [
           "a mountain pass road with a car cornering above the clouds"
         ],
         "poses": [
-          "both pressed to the window, wide-eyed, as the world blurs",
-          "both sprinting down the platform, bags flying",
+          "both pressed to the glass, wide-eyed, as the world blurs",
+          "both sprinting, bags flying",
           "both leaning into the bend, laughing"
         ],
         "looks": [
@@ -8298,9 +8298,9 @@ const WORLDS = [
           "a giant robot statue towering over a port at dusk"
         ],
         "poses": [
-          "both reaching out to touch the falling light, delighted",
-          "both spinning in the mirrored room, arms wide",
-          "both staring up at the giant robot, jaws dropped, grinning"
+          "both reaching out to the glow, delighted",
+          "both spinning, arms wide",
+          "both staring up, jaws dropped, grinning"
         ],
         "looks": [
           "white clothes that catch the light each",
@@ -8320,7 +8320,7 @@ const WORLDS = [
           "both clapping to the thundering drums"
         ],
         "looks": [
-          "bright festival coats and headbands each",
+          "bright festival coats and a headband each",
           "summer robes with bold prints each",
           "padded winter jackets and bobble hats each"
         ]
@@ -8339,7 +8339,7 @@ const WORLDS = [
         "looks": [
           "summer robes with bold prints each",
           "padded winter jackets and bobble hats each",
-          "festival happi coats and sashes each"
+          "festival happi coats and a sash each"
         ]
       },
       "skyline vs. summit": {
@@ -8349,9 +8349,9 @@ const WORLDS = [
           "a rope bridge across a deep gorge in a blaze of autumn colour"
         ],
         "poses": [
-          "both grinning at the monkeys, breath steaming",
-          "both thrusting their arms wide at the sunrise",
-          "both crossing the bridge, laughing and wobbling"
+          "both grinning, breath steaming",
+          "both thrusting their arms wide at the view",
+          "both wobbling and laughing"
         ],
         "looks": [
           "thick winter parkas and snow goggles each",
@@ -8366,9 +8366,9 @@ const WORLDS = [
           "a rainy neon alley reflected in puddles"
         ],
         "poses": [
-          "both spinning in the mirrored room, arms wide",
-          "both staring up at the giant robot, jaws dropped, grinning",
-          "both mashing buttons in the glow, laughing"
+          "both spinning, arms wide",
+          "both staring up, jaws dropped, grinning",
+          "both laughing, lit in neon"
         ],
         "looks": [
           "futuristic metallics and clear plastic each",
@@ -8383,8 +8383,8 @@ const WORLDS = [
           "a blizzard-swept ski slope with a lone chairlift"
         ],
         "poses": [
-          "both thrusting their arms wide at the sunrise",
-          "both crossing the bridge, laughing and wobbling",
+          "both thrusting their arms wide at the view",
+          "both wobbling and laughing",
           "both braced against the wind, hair streaming"
         ],
         "looks": [
@@ -8400,9 +8400,9 @@ const WORLDS = [
           "a lakeside cycle path with a bridge and bikes"
         ],
         "poses": [
-          "both sprinting down the platform, bags flying",
+          "both sprinting, bags flying",
           "both leaning into the bend, laughing",
-          "both riding bikes, hands off the bars, whooping"
+          "both whooping, arms out, hair streaming"
         ],
         "looks": [
           "trench coats and canvas sneakers each",
@@ -8417,9 +8417,9 @@ const WORLDS = [
           "a rooftop with the whole electric skyline blazing"
         ],
         "poses": [
-          "both squeezing into the tiny bar, laughing",
-          "both mashing the arcade buttons, shrieking with glee",
-          "both striding through the steam, hair flying"
+          "both squeezing through the crowd, laughing",
+          "both wide-eyed at the lights, shrieking with glee",
+          "both striding through the glow, hair flying"
         ],
         "looks": [
           "techwear layers and silver accents each",
@@ -8434,9 +8434,9 @@ const WORLDS = [
           "an electronics street of flashing screens and giant robots"
         ],
         "poses": [
-          "both mashing the arcade buttons, shrieking with glee",
-          "both striding through the steam, hair flying",
-          "both with arms raised to the glowing skyline"
+          "both wide-eyed at the lights, shrieking with glee",
+          "both striding through the glow, hair flying",
+          "both with arms raised to the lights"
         ],
         "looks": [
           "anime-inspired outfits and bright wigs each",
@@ -8451,9 +8451,9 @@ const WORLDS = [
           "a giant robot statue towering over a port at dusk"
         ],
         "poses": [
-          "both staring up at the giant robot, jaws dropped, grinning",
-          "both mashing buttons in the glow, laughing",
-          "both splashing through the puddles, neon scattering"
+          "both staring up, jaws dropped, grinning",
+          "both laughing, lit in neon",
+          "both splashing, neon scattering"
         ],
         "looks": [
           "pastel streetwear and cartoon accessories each",
@@ -8470,12 +8470,12 @@ const WORLDS = [
         "poses": [
           "both clapping to the thundering drums",
           "both running through the lantern light, hair flying",
-          "both sliding down the ice, shrieking"
+          "both sliding, shrieking"
         ],
         "looks": [
           "padded winter jackets and bobble hats each",
-          "festival happi coats and sashes each",
-          "bright festival coats and headbands each"
+          "festival happi coats and a sash each",
+          "bright festival coats and a headband each"
         ]
       },
       "tuna vs. tempura": {
@@ -8485,9 +8485,9 @@ const WORLDS = [
           "a ramen alley of steaming bowls and queues"
         ],
         "poses": [
-          "both grabbing steaming skewers, laughing with their mouths full",
-          "both wide-eyed at the huge tuna, delighted",
-          "both slurping noodles, cheeks bulging"
+          "both grabbing steaming food, laughing with their mouths full",
+          "both wide-eyed at the sight, delighted",
+          "both slurping, cheeks bulging"
         ],
         "looks": [
           "cosy jackets and scarves each",
@@ -8502,8 +8502,8 @@ const WORLDS = [
           "a dessert street of towering cream crepes"
         ],
         "poses": [
-          "both wide-eyed at the huge tuna, delighted",
-          "both slurping noodles, cheeks bulging",
+          "both wide-eyed at the sight, delighted",
+          "both slurping, cheeks bulging",
           "both fanning the smoke, grinning"
         ],
         "looks": [
@@ -8519,9 +8519,9 @@ const WORLDS = [
           "a rope bridge across a deep gorge in a blaze of autumn colour"
         ],
         "poses": [
-          "both crossing the bridge, laughing and wobbling",
+          "both wobbling and laughing",
           "both braced against the wind, hair streaming",
-          "both sliding down the powder, whooping"
+          "both whooping, snow flying"
         ],
         "looks": [
           "bright windbreakers and beanies each",
@@ -8537,8 +8537,8 @@ const WORLDS = [
         ],
         "poses": [
           "both leaning into the bend, laughing",
-          "both riding bikes, hands off the bars, whooping",
-          "both peeking out of the glowing pods, grinning"
+          "both whooping, arms out, hair streaming",
+          "both peeking out, grinning"
         ],
         "looks": [
           "sporty windbreakers and caps each",
@@ -8554,12 +8554,12 @@ const WORLDS = [
         ],
         "poses": [
           "both running through the lantern light, hair flying",
-          "both sliding down the ice, shrieking",
+          "both sliding, shrieking",
           "both craning up at the giant floats, faces glowing"
         ],
         "looks": [
-          "festival happi coats and sashes each",
-          "bright festival coats and headbands each",
+          "festival happi coats and a sash each",
+          "bright festival coats and a headband each",
           "summer robes with bold prints each"
         ]
       },
@@ -8570,9 +8570,9 @@ const WORLDS = [
           "a rooftop with the whole electric skyline blazing"
         ],
         "poses": [
-          "both striding through the steam, hair flying",
-          "both with arms raised to the glowing skyline",
-          "both leaping across the crossing, arms wide, neon smearing behind"
+          "both striding through the glow, hair flying",
+          "both with arms raised to the lights",
+          "both leaping, arms wide, neon smearing behind"
         ],
         "looks": [
           "pastel puffers and platform shoes each",
@@ -8587,9 +8587,9 @@ const WORLDS = [
           "a ramen alley of steaming bowls and queues"
         ],
         "poses": [
-          "both slurping noodles, cheeks bulging",
+          "both slurping, cheeks bulging",
           "both fanning the smoke, grinning",
-          "both holding impossibly tall crepes, cream everywhere"
+          "both holding impossibly tall treats, cream everywhere"
         ],
         "looks": [
           "bomber jackets and baggy trousers each",
@@ -10892,11 +10892,11 @@ const WORLDS = [
       "both gliding across the floor, light as air",
       "both bowing to applause, flushed and grinning",
       "both twirling under the lights, delighted",
-      "both spinning with their luggage, grinning",
-      "both sliding along the aisle in socks, arms wide",
-      "both splashing in time with the rain, whooping",
-      "both leaping over puddles, hair streaming",
-      "both dancing wildly, bubbles floating around them",
+      "both spinning, arms wide, grinning",
+      "both sliding across the floor in socks, arms wide",
+      "both stomping and splashing, whooping",
+      "both leaping, hair streaming",
+      "both dancing in the chaos, laughing",
       "both freezing mid-move, one leg kicked high",
       "both dropping low, then springing up, laughing",
       "both rolling their shoulders to the beat, cool as ice",
@@ -11067,9 +11067,9 @@ const WORLDS = [
           "a rain-soaked street where everyone is dancing under umbrellas"
         ],
         "poses": [
-          "both spinning with their luggage, grinning",
-          "both sliding along the aisle in socks, arms wide",
-          "both splashing in time with the rain, whooping"
+          "both spinning, arms wide, grinning",
+          "both sliding across the floor in socks, arms wide",
+          "both stomping and splashing, whooping"
         ],
         "looks": [
           "travel clothes and sneakers each",
@@ -11084,9 +11084,9 @@ const WORLDS = [
           "an empty swimming pool with echoing music"
         ],
         "poses": [
-          "both sliding along the aisle in socks, arms wide",
-          "both splashing in time with the rain, whooping",
-          "both leaping over puddles, hair streaming"
+          "both sliding across the floor in socks, arms wide",
+          "both stomping and splashing, whooping",
+          "both leaping, hair streaming"
         ],
         "looks": [
           "pyjamas and big coats each",
@@ -11254,9 +11254,9 @@ const WORLDS = [
           "a rain-soaked street where everyone is dancing under umbrellas"
         ],
         "poses": [
-          "both splashing in time with the rain, whooping",
-          "both leaping over puddles, hair streaming",
-          "both dancing wildly, bubbles floating around them"
+          "both stomping and splashing, whooping",
+          "both leaping, hair streaming",
+          "both dancing in the chaos, laughing"
         ],
         "looks": [
           "smart-casual office clothes each",
@@ -11349,36 +11349,36 @@ const WORLDS = [
       "a bonfire night on the beach with fire spinners"
     ],
     "poses": [
-      "both belting into microphones, eyes shut, hearts in it",
-      "both slamming down a winning card, shrieking with glee",
-      "both celebrating a strike, arms up, bouncing",
-      "both ducking behind the cushions, giggling",
-      "both licking cheese off their fingers, grinning",
+      "both whooping, arms up, mid-celebration",
+      "both doubled over laughing, hands on their knees",
+      "both high-fiving, grinning wildly",
+      "both pulling ridiculous faces, eyes wide",
+      "both leaping up in triumph, fists in the air",
       "both singing at the top of their lungs, hair flying",
-      "both leaning out of the window, whooping",
-      "both sprawled on the bonnet, eating snacks",
-      "both squinting at the map, entirely lost and delighted",
-      "both dancing at the pump, music blasting",
-      "both screaming with joy at the top of the drop, arms up",
+      "both leaning out into the wind, whooping",
+      "both laughing, snacks in hand",
+      "both pointing at something wonderful, mouths open",
+      "both dancing wildly, music blasting",
+      "both screaming with joy, arms up",
       "both bouncing sky-high, hair flying",
-      "both crossing the finish line, fists in the air",
-      "both launching into the splash, mid-air",
-      "both crouching behind a neon barrier, grinning",
+      "both mid-air, whooping",
+      "both gripping tight, wide-eyed, grinning",
+      "both crouching low, grinning, ready to go",
       "both raising glasses, mouths open mid-cheer",
-      "both blowing out candles, cheeks puffed",
+      "both mid-toast, eyes bright",
       "both laughing so hard they can't stand",
-      "both dancing in the kitchen, mid-spin",
-      "both leaning back in their chairs, belly-laughing",
-      "both modelling absurd finds, mugging for the camera",
-      "both squeezing into the booth, pulling faces",
+      "both dancing, mid-spin",
+      "both leaning back, belly-laughing",
+      "both pulling faces, mugging for the camera",
+      "both squeezing close, pulling faces",
       "both spinning round, arms wide",
-      "both eating from paper trays, delighted",
-      "both dancing to the boombox, grinning",
+      "both eating, delighted, mouths full",
+      "both dancing to the music, grinning",
       "both on each other's shoulders, hands in the air",
       "both belting along, arms around the crowd",
       "both waving flags, faces painted, roaring",
-      "both cannonballing into the pool, shrieking",
-      "both dancing around the bonfire, sparks flying"
+      "both jumping in time, hair flying",
+      "both dancing, sparks and confetti flying"
     ],
     "looks": [
       "retro bowling shirts and sneakers each",
@@ -11432,9 +11432,9 @@ const WORLDS = [
           "a bowling alley with glowing lanes and a messy scoreboard"
         ],
         "poses": [
-          "both belting into microphones, eyes shut, hearts in it",
-          "both slamming down a winning card, shrieking with glee",
-          "both celebrating a strike, arms up, bouncing"
+          "both whooping, arms up, mid-celebration",
+          "both doubled over laughing, hands on their knees",
+          "both high-fiving, grinning wildly"
         ],
         "looks": [
           "retro bowling shirts and sneakers each",
@@ -11450,7 +11450,7 @@ const WORLDS = [
         ],
         "poses": [
           "both raising glasses, mouths open mid-cheer",
-          "both blowing out candles, cheeks puffed",
+          "both mid-toast, eyes bright",
           "both laughing so hard they can't stand"
         ],
         "looks": [
@@ -11466,9 +11466,9 @@ const WORLDS = [
           "a pizza-night kitchen with flour everywhere"
         ],
         "poses": [
-          "both slamming down a winning card, shrieking with glee",
-          "both celebrating a strike, arms up, bouncing",
-          "both ducking behind the cushions, giggling"
+          "both doubled over laughing, hands on their knees",
+          "both high-fiving, grinning wildly",
+          "both pulling ridiculous faces, eyes wide"
         ],
         "looks": [
           "cosy hoodies and joggers each",
@@ -11484,8 +11484,8 @@ const WORLDS = [
         ],
         "poses": [
           "both singing at the top of their lungs, hair flying",
-          "both leaning out of the window, whooping",
-          "both sprawled on the bonnet, eating snacks"
+          "both leaning out into the wind, whooping",
+          "both laughing, snacks in hand"
         ],
         "looks": [
           "denim jackets and retro sunglasses each",
@@ -11500,9 +11500,9 @@ const WORLDS = [
           "a mountain pass viewpoint with a thermos and a map"
         ],
         "poses": [
-          "both leaning out of the window, whooping",
-          "both sprawled on the bonnet, eating snacks",
-          "both squinting at the map, entirely lost and delighted"
+          "both leaning out into the wind, whooping",
+          "both laughing, snacks in hand",
+          "both pointing at something wonderful, mouths open"
         ],
         "looks": [
           "tie-dye tees and cut-off shorts each",
@@ -11519,7 +11519,7 @@ const WORLDS = [
         "poses": [
           "both belting along, arms around the crowd",
           "both waving flags, faces painted, roaring",
-          "both cannonballing into the pool, shrieking"
+          "both jumping in time, hair flying"
         ],
         "looks": [
           "team shirts and face paint each",
@@ -11534,9 +11534,9 @@ const WORLDS = [
           "a water park slide launching into a splash"
         ],
         "poses": [
-          "both screaming with joy at the top of the drop, arms up",
+          "both screaming with joy, arms up",
           "both bouncing sky-high, hair flying",
-          "both crossing the finish line, fists in the air"
+          "both mid-air, whooping"
         ],
         "looks": [
           "racing jackets and trainers each",
@@ -11551,9 +11551,9 @@ const WORLDS = [
           "a cosy pub corner with a fire and a basket of chips"
         ],
         "poses": [
-          "both blowing out candles, cheeks puffed",
+          "both mid-toast, eyes bright",
           "both laughing so hard they can't stand",
-          "both dancing in the kitchen, mid-spin"
+          "both dancing, mid-spin"
         ],
         "looks": [
           "smart-casual with a statement piece each",
@@ -11568,8 +11568,8 @@ const WORLDS = [
           "a thrift store with racks of silly hats"
         ],
         "poses": [
-          "both modelling absurd finds, mugging for the camera",
-          "both squeezing into the booth, pulling faces",
+          "both pulling faces, mugging for the camera",
+          "both squeezing close, pulling faces",
           "both spinning round, arms wide"
         ],
         "looks": [
@@ -11585,9 +11585,9 @@ const WORLDS = [
           "a bowling alley with glowing lanes and a messy scoreboard"
         ],
         "poses": [
-          "both celebrating a strike, arms up, bouncing",
-          "both ducking behind the cushions, giggling",
-          "both licking cheese off their fingers, grinning"
+          "both high-fiving, grinning wildly",
+          "both pulling ridiculous faces, eyes wide",
+          "both leaping up in triumph, fists in the air"
         ],
         "looks": [
           "vintage band tees and jeans each",
@@ -11602,9 +11602,9 @@ const WORLDS = [
           "a petrol station snack run at midnight"
         ],
         "poses": [
-          "both sprawled on the bonnet, eating snacks",
-          "both squinting at the map, entirely lost and delighted",
-          "both dancing at the pump, music blasting"
+          "both laughing, snacks in hand",
+          "both pointing at something wonderful, mouths open",
+          "both dancing wildly, music blasting"
         ],
         "looks": [
           "flannel shirts and beanies each",
@@ -11620,8 +11620,8 @@ const WORLDS = [
         ],
         "poses": [
           "both laughing so hard they can't stand",
-          "both dancing in the kitchen, mid-spin",
-          "both leaning back in their chairs, belly-laughing"
+          "both dancing, mid-spin",
+          "both leaning back, belly-laughing"
         ],
         "looks": [
           "glittery tops and denim each",
@@ -11636,9 +11636,9 @@ const WORLDS = [
           "a pizza-night kitchen with flour everywhere"
         ],
         "poses": [
-          "both ducking behind the cushions, giggling",
-          "both licking cheese off their fingers, grinning",
-          "both belting into microphones, eyes shut, hearts in it"
+          "both pulling ridiculous faces, eyes wide",
+          "both leaping up in triumph, fists in the air",
+          "both whooping, arms up, mid-celebration"
         ],
         "looks": [
           "oversized jumpers and bright socks each",
@@ -11654,8 +11654,8 @@ const WORLDS = [
         ],
         "poses": [
           "both bouncing sky-high, hair flying",
-          "both crossing the finish line, fists in the air",
-          "both launching into the splash, mid-air"
+          "both mid-air, whooping",
+          "both gripping tight, wide-eyed, grinning"
         ],
         "looks": [
           "bright sports gear and headbands each",
@@ -11670,9 +11670,9 @@ const WORLDS = [
           "a graffiti alley with a boombox and chalk"
         ],
         "poses": [
-          "both squeezing into the booth, pulling faces",
+          "both squeezing close, pulling faces",
           "both spinning round, arms wide",
-          "both eating from paper trays, delighted"
+          "both eating, delighted, mouths full"
         ],
         "looks": [
           "streetwear and chunky trainers each",
@@ -11688,8 +11688,8 @@ const WORLDS = [
         ],
         "poses": [
           "both waving flags, faces painted, roaring",
-          "both cannonballing into the pool, shrieking",
-          "both dancing around the bonfire, sparks flying"
+          "both jumping in time, hair flying",
+          "both dancing, sparks and confetti flying"
         ],
         "looks": [
           "tie-dye and bucket hats each",
@@ -11705,8 +11705,8 @@ const WORLDS = [
         ],
         "poses": [
           "both spinning round, arms wide",
-          "both eating from paper trays, delighted",
-          "both dancing to the boombox, grinning"
+          "both eating, delighted, mouths full",
+          "both dancing to the music, grinning"
         ],
         "looks": [
           "vintage dresses and leather jackets each",
@@ -11721,9 +11721,9 @@ const WORLDS = [
           "a water park slide launching into a splash"
         ],
         "poses": [
-          "both crossing the finish line, fists in the air",
-          "both launching into the splash, mid-air",
-          "both crouching behind a neon barrier, grinning"
+          "both mid-air, whooping",
+          "both gripping tight, wide-eyed, grinning",
+          "both crouching low, grinning, ready to go"
         ],
         "looks": [
           "swimwear and goggles each",
@@ -11738,8 +11738,8 @@ const WORLDS = [
           "a cosy pub corner with a fire and a basket of chips"
         ],
         "poses": [
-          "both dancing in the kitchen, mid-spin",
-          "both leaning back in their chairs, belly-laughing",
+          "both dancing, mid-spin",
+          "both leaning back, belly-laughing",
           "both raising glasses, mouths open mid-cheer"
         ],
         "looks": [
@@ -17778,31 +17778,31 @@ const WORLDS = [
       "a secret garden door in a high wall"
     ],
     "poses": [
-      "both climbing the vine, hair whipping, whooping",
-      "both tiny against the huge fork, wide-eyed, grinning",
+      "both climbing, hair whipping, whooping",
+      "both tiny in a giant world, wide-eyed, grinning",
       "both leaping between clouds, arms wide",
-      "both leaning out of the basket, laughing at the wind",
-      "both marching up the stairs, determined and grinning",
-      "both leaning over the cauldron, eyes sparkling",
-      "both ducking a flying broom, shrieking with laughter",
-      "both holding up a glowing jar, delighted",
+      "both leaning out into the wind, laughing",
+      "both marching onward, determined and grinning",
+      "both leaning in, eyes sparkling",
+      "both ducking something flying, shrieking with laughter",
+      "both holding up something glowing, delighted",
       "both reaching for a floating book, grinning",
       "both peering into the glass, mischievous",
-      "both grinning at the huge treasure, coins at their feet",
-      "both waving banners, shouting with the crowd",
+      "both grinning at the glittering sight, wide-eyed",
+      "both waving, shouting with the crowd",
       "both pointing at the sky, awestruck",
       "both striding forward, chins high, banners snapping",
-      "both leaning on the battlements, hair whipped by the wind",
-      "both gripping the ropes, whooping into the wind",
-      "both leaning over the rail, laughing at the clouds below",
-      "both diving into the glowing water, grinning",
-      "both digging with their hands, delighted",
-      "both holding up a glittering crystal, wide-eyed",
+      "both leaning on the stone, hair whipped by the wind",
+      "both gripping tight, whooping into the wind",
+      "both leaning over the edge, laughing at the view below",
+      "both diving, grinning",
+      "both reaching down, delighted",
+      "both holding up a glittering find, wide-eyed",
       "both sliding on the ice, arms wide, shrieking with joy",
-      "both clinging to the sleigh, laughing as it speeds",
+      "both clinging on, laughing as they speed",
       "both twirling beneath the sky's green fire, breath steaming",
       "both catching glittering snow, delighted",
-      "both racing across the lake, hair flying",
+      "both racing, hair flying",
       "both waltzing under the floating lights, delighted",
       "both climbing the spiral, trailing a hand along the wall",
       "both raising goblets, toasting the night",
@@ -17813,7 +17813,7 @@ const WORLDS = [
       "adventurer jackets and sturdy boots each",
       "patched waistcoats and wide trousers each",
       "explorer coats and goggles each",
-      "bright capes and leather satchels each",
+      "bright capes and a leather satchel each",
       "velvet cloaks and pointed hats each",
       "patchwork coats and silver jewellery each",
       "dark robes with star embroidery each",
@@ -17822,9 +17822,9 @@ const WORLDS = [
       "royal tunics and leather boots each",
       "velvet gowns and embroidered coats each",
       "adventurer leathers and furs each",
-      "swashbuckling coats and wide belts each",
+      "swashbuckling coats and a wide belt each",
       "sailor tops and rolled trousers each",
-      "bright waistcoats and bandanas each",
+      "bright waistcoats and a bandana each",
       "sea-green cloaks and shell jewellery each",
       "fur-trimmed coats and hats each",
       "long capes and thick boots each",
@@ -17844,8 +17844,8 @@ const WORLDS = [
           "a cloud village of rope bridges and floating lanterns"
         ],
         "poses": [
-          "both climbing the vine, hair whipping, whooping",
-          "both tiny against the huge fork, wide-eyed, grinning",
+          "both climbing, hair whipping, whooping",
+          "both tiny in a giant world, wide-eyed, grinning",
           "both leaping between clouds, arms wide"
         ],
         "looks": [
@@ -17861,14 +17861,14 @@ const WORLDS = [
           "a staircase made of giant stacked books"
         ],
         "poses": [
-          "both tiny against the huge fork, wide-eyed, grinning",
+          "both tiny in a giant world, wide-eyed, grinning",
           "both leaping between clouds, arms wide",
-          "both leaning out of the basket, laughing at the wind"
+          "both leaning out into the wind, laughing"
         ],
         "looks": [
           "patched waistcoats and wide trousers each",
           "explorer coats and goggles each",
-          "bright capes and leather satchels each"
+          "bright capes and a leather satchel each"
         ]
       },
       "cauldron vs. castle": {
@@ -17878,9 +17878,9 @@ const WORLDS = [
           "a crooked potion shop with shelves of sparkling bottles"
         ],
         "poses": [
-          "both leaning over the cauldron, eyes sparkling",
-          "both ducking a flying broom, shrieking with laughter",
-          "both holding up a glowing jar, delighted"
+          "both leaning in, eyes sparkling",
+          "both ducking something flying, shrieking with laughter",
+          "both holding up something glowing, delighted"
         ],
         "looks": [
           "velvet cloaks and pointed hats each",
@@ -17895,8 +17895,8 @@ const WORLDS = [
           "a drawbridge as a great shadow passes overhead"
         ],
         "poses": [
-          "both grinning at the huge treasure, coins at their feet",
-          "both waving banners, shouting with the crowd",
+          "both grinning at the glittering sight, wide-eyed",
+          "both waving, shouting with the crowd",
           "both pointing at the sky, awestruck"
         ],
         "looks": [
@@ -17912,14 +17912,14 @@ const WORLDS = [
           "a mermaid lagoon with glowing shells and coral towers"
         ],
         "poses": [
-          "both gripping the ropes, whooping into the wind",
-          "both leaning over the rail, laughing at the clouds below",
-          "both diving into the glowing water, grinning"
+          "both gripping tight, whooping into the wind",
+          "both leaning over the edge, laughing at the view below",
+          "both diving, grinning"
         ],
         "looks": [
-          "swashbuckling coats and wide belts each",
+          "swashbuckling coats and a wide belt each",
           "sailor tops and rolled trousers each",
-          "bright waistcoats and bandanas each"
+          "bright waistcoats and a bandana each"
         ]
       },
       "pirate vs. prince": {
@@ -17929,13 +17929,13 @@ const WORLDS = [
           "a cave of glowing crystals beneath the waves"
         ],
         "poses": [
-          "both leaning over the rail, laughing at the clouds below",
-          "both diving into the glowing water, grinning",
-          "both digging with their hands, delighted"
+          "both leaning over the edge, laughing at the view below",
+          "both diving, grinning",
+          "both reaching down, delighted"
         ],
         "looks": [
           "sailor tops and rolled trousers each",
-          "bright waistcoats and bandanas each",
+          "bright waistcoats and a bandana each",
           "sea-green cloaks and shell jewellery each"
         ]
       },
@@ -17947,7 +17947,7 @@ const WORLDS = [
         ],
         "poses": [
           "both sliding on the ice, arms wide, shrieking with joy",
-          "both clinging to the sleigh, laughing as it speeds",
+          "both clinging on, laughing as they speed",
           "both twirling beneath the sky's green fire, breath steaming"
         ],
         "looks": [
@@ -17963,7 +17963,7 @@ const WORLDS = [
           "a snow cave of glowing ice"
         ],
         "poses": [
-          "both clinging to the sleigh, laughing as it speeds",
+          "both clinging on, laughing as they speed",
           "both twirling beneath the sky's green fire, breath steaming",
           "both catching glittering snow, delighted"
         ],
@@ -17980,8 +17980,8 @@ const WORLDS = [
           "a lantern-lit bazaar of enchanted trinkets"
         ],
         "poses": [
-          "both ducking a flying broom, shrieking with laughter",
-          "both holding up a glowing jar, delighted",
+          "both ducking something flying, shrieking with laughter",
+          "both holding up something glowing, delighted",
           "both reaching for a floating book, grinning"
         ],
         "looks": [
@@ -17997,7 +17997,7 @@ const WORLDS = [
           "a tower top with the dragon circling in a fiery sunset"
         ],
         "poses": [
-          "both waving banners, shouting with the crowd",
+          "both waving, shouting with the crowd",
           "both pointing at the sky, awestruck",
           "both striding forward, chins high, banners snapping"
         ],
@@ -18014,7 +18014,7 @@ const WORLDS = [
           "a crooked potion shop with shelves of sparkling bottles"
         ],
         "poses": [
-          "both holding up a glowing jar, delighted",
+          "both holding up something glowing, delighted",
           "both reaching for a floating book, grinning",
           "both peering into the glass, mischievous"
         ],
@@ -18031,14 +18031,14 @@ const WORLDS = [
           "a mermaid lagoon with glowing shells and coral towers"
         ],
         "poses": [
-          "both diving into the glowing water, grinning",
-          "both digging with their hands, delighted",
-          "both holding up a glittering crystal, wide-eyed"
+          "both diving, grinning",
+          "both reaching down, delighted",
+          "both holding up a glittering find, wide-eyed"
         ],
         "looks": [
-          "bright waistcoats and bandanas each",
+          "bright waistcoats and a bandana each",
           "sea-green cloaks and shell jewellery each",
-          "swashbuckling coats and wide belts each"
+          "swashbuckling coats and a wide belt each"
         ]
       },
       "mirror vs. maze": {
@@ -18084,7 +18084,7 @@ const WORLDS = [
         "poses": [
           "both pointing at the sky, awestruck",
           "both striding forward, chins high, banners snapping",
-          "both leaning on the battlements, hair whipped by the wind"
+          "both leaning on the stone, hair whipped by the wind"
         ],
         "looks": [
           "velvet gowns and embroidered coats each",
@@ -18100,12 +18100,12 @@ const WORLDS = [
         ],
         "poses": [
           "both leaping between clouds, arms wide",
-          "both leaning out of the basket, laughing at the wind",
-          "both marching up the stairs, determined and grinning"
+          "both leaning out into the wind, laughing",
+          "both marching onward, determined and grinning"
         ],
         "looks": [
           "explorer coats and goggles each",
-          "bright capes and leather satchels each",
+          "bright capes and a leather satchel each",
           "adventurer jackets and sturdy boots each"
         ]
       },
@@ -18135,7 +18135,7 @@ const WORLDS = [
         "poses": [
           "both twirling beneath the sky's green fire, breath steaming",
           "both catching glittering snow, delighted",
-          "both racing across the lake, hair flying"
+          "both racing, hair flying"
         ],
         "looks": [
           "patterned jumpers and woolly mittens each",
@@ -18150,13 +18150,13 @@ const WORLDS = [
           "a cave of glowing crystals beneath the waves"
         ],
         "poses": [
-          "both digging with their hands, delighted",
-          "both holding up a glittering crystal, wide-eyed",
-          "both gripping the ropes, whooping into the wind"
+          "both reaching down, delighted",
+          "both holding up a glittering find, wide-eyed",
+          "both gripping tight, whooping into the wind"
         ],
         "looks": [
           "sea-green cloaks and shell jewellery each",
-          "swashbuckling coats and wide belts each",
+          "swashbuckling coats and a wide belt each",
           "sailor tops and rolled trousers each"
         ]
       },
@@ -18168,8 +18168,8 @@ const WORLDS = [
         ],
         "poses": [
           "both striding forward, chins high, banners snapping",
-          "both leaning on the battlements, hair whipped by the wind",
-          "both grinning at the huge treasure, coins at their feet"
+          "both leaning on the stone, hair whipped by the wind",
+          "both grinning at the glittering sight, wide-eyed"
         ],
         "looks": [
           "adventurer leathers and furs each",

@@ -64,36 +64,36 @@
     "a bonfire night on the beach with fire spinners"
   ],
   "poses": [
-    "both belting into microphones, eyes shut, hearts in it",
-    "both slamming down a winning card, shrieking with glee",
-    "both celebrating a strike, arms up, bouncing",
-    "both ducking behind the cushions, giggling",
-    "both licking cheese off their fingers, grinning",
+    "both whooping, arms up, mid-celebration",
+    "both doubled over laughing, hands on their knees",
+    "both high-fiving, grinning wildly",
+    "both pulling ridiculous faces, eyes wide",
+    "both leaping up in triumph, fists in the air",
     "both singing at the top of their lungs, hair flying",
-    "both leaning out of the window, whooping",
-    "both sprawled on the bonnet, eating snacks",
-    "both squinting at the map, entirely lost and delighted",
-    "both dancing at the pump, music blasting",
-    "both screaming with joy at the top of the drop, arms up",
+    "both leaning out into the wind, whooping",
+    "both laughing, snacks in hand",
+    "both pointing at something wonderful, mouths open",
+    "both dancing wildly, music blasting",
+    "both screaming with joy, arms up",
     "both bouncing sky-high, hair flying",
-    "both crossing the finish line, fists in the air",
-    "both launching into the splash, mid-air",
-    "both crouching behind a neon barrier, grinning",
+    "both mid-air, whooping",
+    "both gripping tight, wide-eyed, grinning",
+    "both crouching low, grinning, ready to go",
     "both raising glasses, mouths open mid-cheer",
-    "both blowing out candles, cheeks puffed",
+    "both mid-toast, eyes bright",
     "both laughing so hard they can't stand",
-    "both dancing in the kitchen, mid-spin",
-    "both leaning back in their chairs, belly-laughing",
-    "both modelling absurd finds, mugging for the camera",
-    "both squeezing into the booth, pulling faces",
+    "both dancing, mid-spin",
+    "both leaning back, belly-laughing",
+    "both pulling faces, mugging for the camera",
+    "both squeezing close, pulling faces",
     "both spinning round, arms wide",
-    "both eating from paper trays, delighted",
-    "both dancing to the boombox, grinning",
+    "both eating, delighted, mouths full",
+    "both dancing to the music, grinning",
     "both on each other's shoulders, hands in the air",
     "both belting along, arms around the crowd",
     "both waving flags, faces painted, roaring",
-    "both cannonballing into the pool, shrieking",
-    "both dancing around the bonfire, sparks flying"
+    "both jumping in time, hair flying",
+    "both dancing, sparks and confetti flying"
   ],
   "looks": [
     "retro bowling shirts and sneakers each",
@@ -147,9 +147,9 @@
         "a bowling alley with glowing lanes and a messy scoreboard"
       ],
       "poses": [
-        "both belting into microphones, eyes shut, hearts in it",
-        "both slamming down a winning card, shrieking with glee",
-        "both celebrating a strike, arms up, bouncing"
+        "both whooping, arms up, mid-celebration",
+        "both doubled over laughing, hands on their knees",
+        "both high-fiving, grinning wildly"
       ],
       "looks": [
         "retro bowling shirts and sneakers each",
@@ -165,7 +165,7 @@
       ],
       "poses": [
         "both raising glasses, mouths open mid-cheer",
-        "both blowing out candles, cheeks puffed",
+        "both mid-toast, eyes bright",
         "both laughing so hard they can't stand"
       ],
       "looks": [
@@ -181,9 +181,9 @@
         "a pizza-night kitchen with flour everywhere"
       ],
       "poses": [
-        "both slamming down a winning card, shrieking with glee",
-        "both celebrating a strike, arms up, bouncing",
-        "both ducking behind the cushions, giggling"
+        "both doubled over laughing, hands on their knees",
+        "both high-fiving, grinning wildly",
+        "both pulling ridiculous faces, eyes wide"
       ],
       "looks": [
         "cosy hoodies and joggers each",
@@ -199,8 +199,8 @@
       ],
       "poses": [
         "both singing at the top of their lungs, hair flying",
-        "both leaning out of the window, whooping",
-        "both sprawled on the bonnet, eating snacks"
+        "both leaning out into the wind, whooping",
+        "both laughing, snacks in hand"
       ],
       "looks": [
         "denim jackets and retro sunglasses each",
@@ -215,9 +215,9 @@
         "a mountain pass viewpoint with a thermos and a map"
       ],
       "poses": [
-        "both leaning out of the window, whooping",
-        "both sprawled on the bonnet, eating snacks",
-        "both squinting at the map, entirely lost and delighted"
+        "both leaning out into the wind, whooping",
+        "both laughing, snacks in hand",
+        "both pointing at something wonderful, mouths open"
       ],
       "looks": [
         "tie-dye tees and cut-off shorts each",
@@ -234,7 +234,7 @@
       "poses": [
         "both belting along, arms around the crowd",
         "both waving flags, faces painted, roaring",
-        "both cannonballing into the pool, shrieking"
+        "both jumping in time, hair flying"
       ],
       "looks": [
         "team shirts and face paint each",
@@ -249,9 +249,9 @@
         "a water park slide launching into a splash"
       ],
       "poses": [
-        "both screaming with joy at the top of the drop, arms up",
+        "both screaming with joy, arms up",
         "both bouncing sky-high, hair flying",
-        "both crossing the finish line, fists in the air"
+        "both mid-air, whooping"
       ],
       "looks": [
         "racing jackets and trainers each",
@@ -266,9 +266,9 @@
         "a cosy pub corner with a fire and a basket of chips"
       ],
       "poses": [
-        "both blowing out candles, cheeks puffed",
+        "both mid-toast, eyes bright",
         "both laughing so hard they can't stand",
-        "both dancing in the kitchen, mid-spin"
+        "both dancing, mid-spin"
       ],
       "looks": [
         "smart-casual with a statement piece each",
@@ -283,8 +283,8 @@
         "a thrift store with racks of silly hats"
       ],
       "poses": [
-        "both modelling absurd finds, mugging for the camera",
-        "both squeezing into the booth, pulling faces",
+        "both pulling faces, mugging for the camera",
+        "both squeezing close, pulling faces",
         "both spinning round, arms wide"
       ],
       "looks": [
@@ -300,9 +300,9 @@
         "a bowling alley with glowing lanes and a messy scoreboard"
       ],
       "poses": [
-        "both celebrating a strike, arms up, bouncing",
-        "both ducking behind the cushions, giggling",
-        "both licking cheese off their fingers, grinning"
+        "both high-fiving, grinning wildly",
+        "both pulling ridiculous faces, eyes wide",
+        "both leaping up in triumph, fists in the air"
       ],
       "looks": [
         "vintage band tees and jeans each",
@@ -317,9 +317,9 @@
         "a petrol station snack run at midnight"
       ],
       "poses": [
-        "both sprawled on the bonnet, eating snacks",
-        "both squinting at the map, entirely lost and delighted",
-        "both dancing at the pump, music blasting"
+        "both laughing, snacks in hand",
+        "both pointing at something wonderful, mouths open",
+        "both dancing wildly, music blasting"
       ],
       "looks": [
         "flannel shirts and beanies each",
@@ -335,8 +335,8 @@
       ],
       "poses": [
         "both laughing so hard they can't stand",
-        "both dancing in the kitchen, mid-spin",
-        "both leaning back in their chairs, belly-laughing"
+        "both dancing, mid-spin",
+        "both leaning back, belly-laughing"
       ],
       "looks": [
         "glittery tops and denim each",
@@ -351,9 +351,9 @@
         "a pizza-night kitchen with flour everywhere"
       ],
       "poses": [
-        "both ducking behind the cushions, giggling",
-        "both licking cheese off their fingers, grinning",
-        "both belting into microphones, eyes shut, hearts in it"
+        "both pulling ridiculous faces, eyes wide",
+        "both leaping up in triumph, fists in the air",
+        "both whooping, arms up, mid-celebration"
       ],
       "looks": [
         "oversized jumpers and bright socks each",
@@ -369,8 +369,8 @@
       ],
       "poses": [
         "both bouncing sky-high, hair flying",
-        "both crossing the finish line, fists in the air",
-        "both launching into the splash, mid-air"
+        "both mid-air, whooping",
+        "both gripping tight, wide-eyed, grinning"
       ],
       "looks": [
         "bright sports gear and headbands each",
@@ -385,9 +385,9 @@
         "a graffiti alley with a boombox and chalk"
       ],
       "poses": [
-        "both squeezing into the booth, pulling faces",
+        "both squeezing close, pulling faces",
         "both spinning round, arms wide",
-        "both eating from paper trays, delighted"
+        "both eating, delighted, mouths full"
       ],
       "looks": [
         "streetwear and chunky trainers each",
@@ -403,8 +403,8 @@
       ],
       "poses": [
         "both waving flags, faces painted, roaring",
-        "both cannonballing into the pool, shrieking",
-        "both dancing around the bonfire, sparks flying"
+        "both jumping in time, hair flying",
+        "both dancing, sparks and confetti flying"
       ],
       "looks": [
         "tie-dye and bucket hats each",
@@ -420,8 +420,8 @@
       ],
       "poses": [
         "both spinning round, arms wide",
-        "both eating from paper trays, delighted",
-        "both dancing to the boombox, grinning"
+        "both eating, delighted, mouths full",
+        "both dancing to the music, grinning"
       ],
       "looks": [
         "vintage dresses and leather jackets each",
@@ -436,9 +436,9 @@
         "a water park slide launching into a splash"
       ],
       "poses": [
-        "both crossing the finish line, fists in the air",
-        "both launching into the splash, mid-air",
-        "both crouching behind a neon barrier, grinning"
+        "both mid-air, whooping",
+        "both gripping tight, wide-eyed, grinning",
+        "both crouching low, grinning, ready to go"
       ],
       "looks": [
         "swimwear and goggles each",
@@ -453,8 +453,8 @@
         "a cosy pub corner with a fire and a basket of chips"
       ],
       "poses": [
-        "both dancing in the kitchen, mid-spin",
-        "both leaning back in their chairs, belly-laughing",
+        "both dancing, mid-spin",
+        "both leaning back, belly-laughing",
         "both raising glasses, mouths open mid-cheer"
       ],
       "looks": [
