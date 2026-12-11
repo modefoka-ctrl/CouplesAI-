@@ -207,17 +207,64 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
 .qh-footer{padding:14px 20px;border-top:1px solid var(--rim);display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(232,160,48,.04);font-size:12px;color:var(--sub)}
 .qh-btn{height:36px;padding:0 20px;border-radius:18px;border:none;background:var(--gold);color:var(--ink);font:600 13px "Inter",sans-serif;cursor:pointer}
 @media(max-width:420px){.logo-sub{display:none}}
+.ctl-row .subj-toggle{width:100%;border-radius:22px;padding:3px;gap:2px;box-sizing:border-box}
+.ctl-row .subj-btn{flex:1;height:44px;border-radius:19px;font-size:14px;padding:0}
+.wp-label{display:flex;align-items:baseline;justify-content:space-between;margin:2px 0 8px;font:700 10px "Inter",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.wp-label span:last-child{font-weight:400;letter-spacing:0;text-transform:none;font-size:12px}
+.wp-row{display:flex;align-items:center;gap:8px;margin:0 0 14px}
+.wp-scroll-wrap{position:relative;flex:1;min-width:0}
+.wp-scroll{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-right:44px}
+.wp-scroll::-webkit-scrollbar{display:none}
+.wp-fade{position:absolute;right:0;top:0;bottom:0;width:44px;background:linear-gradient(90deg,rgba(14,12,20,0),#0e0c14);pointer-events:none}
+.wp-chip{flex:none;height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border-radius:22px;border:1px solid var(--rim);background:var(--lift);color:var(--text);font:500 14px "Inter",sans-serif;white-space:nowrap;cursor:pointer}
+.wp-chip:hover{border-color:var(--gold)}
+.wp-chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.wp-dot{display:block;flex:none;width:8px;height:8px;border-radius:50%}
+.wp-chip[aria-pressed="true"] .wp-dot{background:var(--ink)!important}
+.wp-all{flex:none;height:44px;display:inline-flex;align-items:center;gap:4px;padding:0 12px 0 16px;border-radius:22px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 13px "Inter",sans-serif;cursor:pointer}
+.ws-bg{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9998;display:none;align-items:flex-end;justify-content:center}
+.ws-bg.open{display:flex}
+.ws{background:#17141f;border:1px solid #3d3558;border-bottom:0;border-radius:20px 20px 0 0;width:100%;max-width:560px;height:calc(100% - 64px);max-height:780px;display:flex;flex-direction:column;overflow:hidden}
+@media(min-width:640px){.ws-bg{align-items:center}.ws{border-radius:16px;border-bottom:1px solid #3d3558;height:80vh}}
+.ws-handle{flex:none;display:flex;justify-content:center;padding:10px 0 4px}
+.ws-handle i{display:block;width:36px;height:4px;border-radius:2px;background:#3d3558}
+.ws-hdr{flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 20px;height:48px}
+.ws-title{font-family:"DM Serif Display",serif;font-size:19px;color:var(--text)}
+.ws-close{width:44px;height:44px;border:0;background:transparent;color:var(--sub);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ws-close:hover{color:var(--gold)}
+.ws-search{flex:none;padding:4px 16px 0}
+.ws-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ws-sw{position:relative;display:flex;align-items:center}
+.ws-sw svg{position:absolute;left:14px;color:var(--sub);pointer-events:none}
+.ws-sw input{width:100%;box-sizing:border-box;height:44px;border-radius:22px;border:1px solid var(--rim);background:var(--raise);color:var(--text);padding:0 16px 0 42px;font:400 16px "Inter",sans-serif}
+.ws-sw input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.ws-list{flex:1;min-height:0;overflow-y:auto;padding:0 16px 16px;-webkit-overflow-scrolling:touch}
+.ws-cat{font:700 10px "Inter",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:16px 0 8px}
+.ws-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ws-empty{color:var(--sub);font-size:13px;padding:28px 0;text-align:center}
+.ws-foot{flex:none;padding:10px 16px max(16px,env(safe-area-inset-bottom));border-top:1px solid var(--rim);background:#17141f}
+.ws-surprise{width:100%;height:48px;border-radius:24px;border:0;background:var(--gold);color:var(--ink);font:600 15px "Inter",sans-serif;cursor:pointer}
 </style>
 </head>
 <body>
 
+<!-- WORLD SHEET -->
+<div class="ws-bg" id="ws-bg" onclick="closeWorldSheet()">
+  <div class="ws" role="dialog" aria-modal="true" aria-label="Choose a world" onclick="event.stopPropagation()">
+    <div class="ws-handle"><i></i></div>
+    <div class="ws-hdr"><span class="ws-title">Choose a world</span><button class="ws-close" id="ws-close" type="button" onclick="closeWorldSheet()" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="ws-search"><label class="ws-sr" for="ws-q">Search worlds</label><div class="ws-sw"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="ws-q" type="search" placeholder="Search worlds" autocomplete="off" oninput="renderWorldList(this.value)"></div></div>
+    <div class="ws-list" id="ws-list"></div>
+    <div class="ws-foot"><button class="ws-surprise" type="button" onclick="pickWorld('');closeWorldSheet()">✦ Surprise me</button></div>
+  </div>
+</div>
 <!-- HELP DIALOG -->
 <div class="qh-bg" id="qh-bg" onclick="closeHelp()">
   <div class="qh-modal" role="dialog" aria-modal="true" aria-labelledby="qh-title" onclick="event.stopPropagation()">
     <div class="qh-hdr"><span class="qh-title" id="qh-title">How CouplesAI works</span><button class="qh-close" id="qh-close" type="button" onclick="closeHelp()" aria-label="Close help">&#x2715;</button></div>
     <div class="qh-body">
       <div class="qh-step"><span class="qh-n">1</span><div><b>Pick who's in it.</b> Solo, Couple or Group. Poses, wardrobe and wording adapt to your choice.</div></div>
-      <div class="qh-step"><span class="qh-n">2</span><div><b>Pick a world, or be surprised.</b> Choose from 55 worlds in the dropdown, or leave it on Surprise me. Each new prompt is a fresh scene in that world. To link straight to one, add its name, like <code>index.html#heist</code>.</div></div>
+      <div class="qh-step"><span class="qh-n">2</span><div><b>Pick a world, or be surprised.</b> Swipe the world chips, or tap <b>All</b> to search and browse 55 worlds, or leave it on Surprise me. Each new prompt is a fresh scene in that world. To link straight to one, add its name, like <code>index.html#heist</code>.</div></div>
       <div class="qh-step"><span class="qh-n">3</span><div><b>Copy a prompt.</b> You get six takes on the same scene: cinematic scale, human scale, intimacy, essential, location-led and wardrobe-led. Tap Copy on the one you like.</div></div>
       <div class="qh-step"><span class="qh-n">4</span><div><b>Use it with your photo.</b> Upload a clear photo of the person or people to an AI image generator that accepts reference images (Gemini, ChatGPT, Midjourney, Flux), paste the prompt and generate.</div></div>
       <div class="qh-step"><span class="qh-n">5</span><div><b>Want more control?</b> Tap <b>Customise this scene</b> to open the Full generator with the same scene loaded, then change the location, pose, wardrobe, lighting and more.</div></div>
@@ -257,7 +304,11 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
     <button type="button" class="subj-btn active" data-s="couple" onclick="setSubject('couple')">Couple</button>
     <button type="button" class="subj-btn" data-s="group" onclick="setSubject('group')">Group</button>
   </div>
-  <select id="world-pick" class="world-pick" aria-label="Choose a world" onchange="pickWorld(this.value)"><option value="">✦ Surprise me</option></select>
+  </div>
+  <div class="wp-label"><span>World</span><span>Swipe, or tap All</span></div>
+  <div class="wp-row">
+    <div class="wp-scroll-wrap"><div class="wp-scroll" id="wp-scroll" role="group" aria-label="World"></div><div class="wp-fade"></div></div>
+    <button class="wp-all" id="wp-all" type="button" onclick="openWorldSheet()">All <span id="wp-count"></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>
   <ol class="howto"><li><b>Copy</b> a prompt below</li><li><b>Upload your photo</b> to an AI image generator (Midjourney, Gemini, ChatGPT&hellip;)</li><li><b>Paste</b> the prompt and generate</li></ol>
   <div class="intro" id="intro" style="display:none;margin-bottom:16px;background:var(--lift);border-radius:var(--r-lg);border:1px solid var(--rim);padding:14px 16px">
@@ -551,24 +602,78 @@ if(typeof populateDial==='function'&&!populateDial.__s){var __pdi=populateDial; 
 
 if(typeof track==='undefined'){var track=function(){};}
 function _prettyWorld(n){return String(n).replace(/^THE /,'').toLowerCase().replace(/(^|[\s-])([a-zà-ÿ])/g,function(m,a,b){return a+b.toUpperCase();});}
+function matchWorld(w,q,cat){
+  q=String(q||'').trim().toLowerCase(); if(!q) return true;
+  return (String(w.name)+' '+String(w.sub||'')+' '+String(cat||'')).toLowerCase().indexOf(q)>-1;
+}
+function _chipEl(label,id,color,inSheet){
+  var b=document.createElement('button'); b.type='button'; b.className='wp-chip';
+  b.setAttribute('data-world',id||''); b.setAttribute('aria-pressed','false');
+  var lead=document.createElement(color?'i':'span');
+  if(color){lead.className='wp-dot'; lead.style.background=color;} else {lead.setAttribute('aria-hidden','true'); lead.textContent='✦';}
+  b.appendChild(lead);
+  var t=document.createElement('span'); t.textContent=label; b.appendChild(t);
+  b.onclick=function(){ pickWorld(id); if(inSheet) closeWorldSheet(); };
+  return b;
+}
+function _worldMap(){var by={}; WORLDS.forEach(function(w){by[w.id]=w;}); return by;}
 function buildWorldPicker(){
-  var sel=document.getElementById('world-pick'); if(!sel||typeof WORLD_GROUPS==='undefined') return;
-  var by={}; WORLDS.forEach(function(w){by[w.id]=w;});
+  var sc=document.getElementById('wp-scroll'); if(!sc||typeof WORLD_GROUPS==='undefined') return;
+  var by=_worldMap(), cnt=document.getElementById('wp-count'); if(cnt) cnt.textContent=String(WORLDS.length);
+  sc.appendChild(_chipEl('Surprise me','',null,false));
+  WORLD_GROUPS.forEach(function(c){c.worlds.forEach(function(id){var w=by[id]; if(w) sc.appendChild(_chipEl(_prettyWorld(w.name),id,w.color,false));});});
+}
+function renderWorldList(q){
+  var ls=document.getElementById('ws-list'); if(!ls||typeof WORLD_GROUPS==='undefined') return 0;
+  ls.innerHTML=''; var by=_worldMap(), shown=0;
   WORLD_GROUPS.forEach(function(c){
-    var og=document.createElement('optgroup'); og.label=String(c.name).replace(/^[^A-Za-z0-9]+/,'').trim();
-    c.worlds.forEach(function(id){var w=by[id]; if(!w) return; var o=document.createElement('option'); o.value=id; o.textContent=_prettyWorld(w.name); og.appendChild(o);});
-    sel.appendChild(og);
+    var cn=String(c.name).replace(/^[^A-Za-z0-9]+/,'').trim();
+    var items=c.worlds.filter(function(id){return by[id]&&matchWorld(by[id],q,cn);});
+    if(!items.length) return; shown+=items.length;
+    var h=document.createElement('div'); h.className='ws-cat'; h.textContent=cn+' · '+items.length; ls.appendChild(h);
+    var row=document.createElement('div'); row.className='ws-chips';
+    items.forEach(function(id){row.appendChild(_chipEl(_prettyWorld(by[id].name),id,by[id].color,true));});
+    ls.appendChild(row);
   });
+  if(!shown){var em=document.createElement('div'); em.className='ws-empty'; em.textContent='No worlds match. Try a place, mood or style.'; ls.appendChild(em);}
+  _syncPicker(S.forceWorld||'');
+  return shown;
+}
+function _syncPicker(id){
+  var all=(typeof document.querySelectorAll==='function')?document.querySelectorAll('.wp-chip'):[], sel=null;
+  for(var i=0;i<all.length;i++){
+    var on=(all[i].getAttribute('data-world')||'')===(id||'');
+    all[i].setAttribute('aria-pressed',on?'true':'false');
+    if(on&&!sel&&all[i].parentNode&&all[i].parentNode.id==='wp-scroll') sel=all[i];
+  }
+  var sc=document.getElementById('wp-scroll');
+  if(sel&&sc&&typeof sc.scrollTo==='function'){ try{ sc.scrollTo({left:Math.max(0,sel.offsetLeft-12),behavior:'smooth'}); }catch(e){} }
+}
+var _wsOpener=null;
+function openWorldSheet(){
+  var bg=document.getElementById('ws-bg'); if(!bg) return;
+  var q=document.getElementById('ws-q'); if(q) q.value=''; renderWorldList('');
+  bg.classList.add('open'); if(document.body) document.body.style.overflow='hidden';
+  _wsOpener=(typeof document.activeElement!=='undefined')?document.activeElement:null;
+  var c=document.getElementById('ws-close'); if(c&&typeof c.focus==='function') c.focus();
+  track('world_sheet',{page:'quick'});
+}
+function closeWorldSheet(){
+  var bg=document.getElementById('ws-bg'); if(!bg) return;
+  bg.classList.remove('open'); if(document.body) document.body.style.overflow='';
+  if(_wsOpener&&typeof _wsOpener.focus==='function'){try{_wsOpener.focus();}catch(e){}}
+  _wsOpener=null;
 }
 var _pickerBuilt=false;
 function _initPicker(){
   if(!_pickerBuilt){buildWorldPicker();_pickerBuilt=true;}
   var h=(typeof location!=='undefined'&&location.hash)?location.hash.slice(1):'';
-  if(h&&WORLDS.some(function(w){return w.id===h;})){S.forceWorld=h; var sel=document.getElementById('world-pick'); if(sel) sel.value=h;}
+  if(h&&WORLDS.some(function(w){return w.id===h;})) S.forceWorld=h;
+  _syncPicker(S.forceWorld||'');
 }
 function pickWorld(id){
   S.forceWorld=id||null;
-  var sel=document.getElementById('world-pick'); if(sel) sel.value=id||'';
+  _syncPicker(id||'');
   try{ if(typeof history!=='undefined'&&history.replaceState) history.replaceState(null,'',id?('#'+id):(location.pathname+location.search)); }catch(e){}
   track('world_pick',{page:'quick',world:id||'surprise'});
   generate();
@@ -596,7 +701,7 @@ function closeHelp(){
   if(_helpOpener&&typeof _helpOpener.focus==='function'){try{_helpOpener.focus();}catch(e){}}
   _helpOpener=null;
 }
-if(typeof document.addEventListener==='function') document.addEventListener('keydown',function(e){ if(e&&e.key==='Escape') closeHelp(); });
+if(typeof document.addEventListener==='function') document.addEventListener('keydown',function(e){ if(e&&e.key==='Escape'){ closeHelp(); closeWorldSheet(); } });
 </script>
 <!-- Buy Me a Coffee Widget -->
 <script data-name="BMC-Widget" data-cfasync="false"

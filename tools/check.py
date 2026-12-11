@@ -255,6 +255,24 @@ for _p, _t in (("index.html", index), ("full.html", full)):
 check("track('copy'" in index and "track('world_pick'" in index and "track('to_full'" in index, "the quick page reports copy, world pick and Quick-to-Full")
 check("track('copy'" in full, "the Full page reports copy")
 
+print("\n9b. Chip world picker")
+check('id="wp-scroll"' in index and 'id="ws-bg"' in index and 'onclick="openWorldSheet()"' in index, "the quick page has the chip row and the all-worlds sheet")
+check('id="world-pick"' not in index, "the old dropdown is gone")
+check('role="dialog" aria-modal="true" aria-label="Choose a world"' in index, "the sheet is an accessible dialog")
+_WP = r"""
+;(function(){var r={};
+ r.all=WORLDS.filter(function(w){return matchWorld(w,'');}).length;
+ r.dance=WORLDS.filter(function(w){return matchWorld(w,'dance');}).map(function(w){return w.id;});
+ r.vault=WORLDS.filter(function(w){return matchWorld(w,'vault');}).map(function(w){return w.id;});
+ r.none=WORLDS.filter(function(w){return matchWorld(w,'zzzzqq');}).length;
+ var ok=true;try{buildWorldPicker();renderWorldList('hei');renderWorldList('zzzzqq');openWorldSheet();_syncPicker('heist');closeWorldSheet();}catch(e){ok=String(e);}
+ r.ok=ok;console.log('@@P@@'+JSON.stringify(r));process.exit(0);})();
+"""
+_p = run_js(STUBS + data + "\n" + inline_of(index, "function generate()") + _WP, "@@P@@")
+check(_p["all"] == len(W) and _p["none"] == 0, f"an empty search shows all {len(W)} worlds and a nonsense search shows none")
+check("dancefloor" in _p["dance"] and "heist" in _p["vault"], "search finds worlds by name and by subtitle (dance -> The Dance Floor, vault -> The Heist)")
+check(_p["ok"] is True, "building the chips, searching and opening or closing the sheet runs without errors")
+
 print("\n10. Help text")
 _tips = re.findall(r'<div class="tip-label"[^>]*>(\d+) —', full)
 check(len(_tips) >= 12 and _tips == [str(i) for i in range(1, len(_tips) + 1)], f"the Full page's Tips are numbered in order ({len(_tips)} tips)")
