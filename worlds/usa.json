@@ -67,7 +67,7 @@
     "Black Friday mall opening queue",
     "American diner any state any time",
     "Fourth of July fireworks open",
-    "Thanksgiving parade New York both",
+    "the Thanksgiving parade in New York",
     "county fair midway at dusk",
     "high school football stadium Friday night",
     "small-town Main Street parade"
@@ -326,7 +326,7 @@
     "tailgate vs. gallery opening": {
       "locs": [
         "Fourth of July fireworks open",
-        "Thanksgiving parade New York both",
+        "the Thanksgiving parade in New York",
         "county fair midway at dusk"
       ],
       "poses": [
@@ -504,7 +504,7 @@
     "Black Friday mall opening queue": "outdoor",
     "American diner any state any time": "outdoor",
     "Fourth of July fireworks open": "outdoor",
-    "Thanksgiving parade New York both": "outdoor",
+    "the Thanksgiving parade in New York": "outdoor",
     "county fair midway at dusk": "outdoor",
     "high school football stadium Friday night": "outdoor",
     "small-town Main Street parade": "outdoor"

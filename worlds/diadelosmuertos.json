@@ -7,7 +7,7 @@
     "colour vs. candlelight",
     "memory vs. forgetting",
     "joy vs. remembrance",
-    "here vs. gone",
+    "present vs. remembered",
     "the living vs. the remembered",
     "past vs. present",
     "love vs. loss",
@@ -18,9 +18,9 @@
   "affinities": {
     "colour vs. candlelight": {
       "locs": [
-        "parade dia de los muertos street costume night",
-        "calavera parade float street night elaborate",
-        "procession street candles elaborate costumes night"
+        "a Day of the Dead street parade in costume at night",
+        "an elaborate calavera parade float in the street at night",
+        "a candlelit street procession in elaborate costumes"
       ],
       "poses": [
         "both dancing in the procession, skirts swirling",
@@ -35,9 +35,9 @@
     },
     "memory vs. forgetting": {
       "locs": [
-        "day of the dead altar ofrenda marigolds candles photographs",
-        "ofrenda home altar photographs candles marigolds",
-        "altar community display photographs flowers"
+        "a Day of the Dead altar with marigolds, candles and photographs",
+        "a home altar with photographs, candles and marigolds",
+        "a community altar of photographs and flowers"
       ],
       "poses": [
         "both placing a photograph on the altar, hands touching",
@@ -52,9 +52,9 @@
     },
     "joy vs. remembrance": {
       "locs": [
-        "traditional dia de los muertos performance plaza",
-        "traditional dance dia de los muertos plaza",
-        "parade dia de los muertos street costume night"
+        "a Day of the Dead performance in the plaza",
+        "a traditional dance in the plaza",
+        "a Day of the Dead street parade in costume at night"
       ],
       "poses": [
         "both raised on a float, arms open to the crowd",
@@ -67,11 +67,11 @@
         "elaborate skeleton costume each"
       ]
     },
-    "here vs. gone": {
+    "present vs. remembered": {
       "locs": [
-        "home ofrenda setting photographs loved ones",
-        "town plaza altar community display",
-        "colonial church decorated marigolds night"
+        "a home ofrenda set with photographs of loved ones",
+        "a town plaza with a community altar",
+        "a colonial church decorated with marigolds at night"
       ],
       "poses": [
         "both standing before the altar, eyes closed, remembering",
@@ -86,9 +86,9 @@
     },
     "the living vs. the remembered": {
       "locs": [
-        "cemetery marigold path candles night procession",
-        "cemetery grave decorated marigolds candles night",
-        "cemetery night candles thousands marigolds"
+        "a marigold path lit by candles in a night procession",
+        "a decorated grave glowing with marigolds and candles",
+        "a cemetery glowing with thousands of candles and marigolds"
       ],
       "poses": [
         "both lighting candles among the marigolds, faces glowing",
@@ -103,9 +103,9 @@
     },
     "past vs. present": {
       "locs": [
-        "marigold market stalls cempasuchil october",
-        "traditional market dia de los muertos crafts",
-        "sugar skull making workshop table"
+        "a market of stalls heaped with marigolds",
+        "a market of Day of the Dead crafts",
+        "a workshop table of sugar skulls being decorated"
       ],
       "poses": [
         "both painting a sugar skull, heads together",
@@ -120,9 +120,9 @@
     },
     "love vs. loss": {
       "locs": [
-        "day of the dead altar ofrenda marigolds candles photographs",
-        "ofrenda home altar photographs candles marigolds",
-        "altar community display photographs flowers"
+        "a Day of the Dead altar with marigolds, candles and photographs",
+        "a home altar with photographs, candles and marigolds",
+        "a community altar of photographs and flowers"
       ],
       "poses": [
         "one lighting a candle, the other arranging flowers",
@@ -137,9 +137,9 @@
     },
     "colour vs. darkness": {
       "locs": [
-        "calavera parade float street night elaborate",
-        "procession street candles elaborate costumes night",
-        "traditional dia de los muertos performance plaza"
+        "an elaborate calavera parade float in the street at night",
+        "a candlelit street procession in elaborate costumes",
+        "a Day of the Dead performance in the plaza"
       ],
       "poses": [
         "both marching with candles, faces painted",
@@ -154,9 +154,9 @@
     },
     "sacred vs. festive": {
       "locs": [
-        "paper marigold decorating workshop",
-        "marigold market stalls cempasuchil october",
-        "traditional market dia de los muertos crafts"
+        "a workshop making paper marigolds",
+        "a market of stalls heaped with marigolds",
+        "a market of Day of the Dead crafts"
       ],
       "poses": [
         "both choosing flowers at the stall, delighted",
@@ -171,9 +171,9 @@
     },
     "held vs. let go": {
       "locs": [
-        "cemetery family gathering candles night",
-        "marigold petal path cemetery candles",
-        "cemetery marigold path candles night procession"
+        "a family gathering by candlelight",
+        "a path of marigold petals lined with candles",
+        "a marigold path lit by candles in a night procession"
       ],
       "poses": [
         "both walking the petal-strewn path, holding candles",
@@ -188,26 +188,26 @@
     }
   },
   "locs": [
-    "day of the dead altar ofrenda marigolds candles photographs",
-    "ofrenda home altar photographs candles marigolds",
-    "altar community display photographs flowers",
-    "home ofrenda setting photographs loved ones",
-    "town plaza altar community display",
-    "colonial church decorated marigolds night",
-    "cemetery marigold path candles night procession",
-    "cemetery grave decorated marigolds candles night",
-    "cemetery night candles thousands marigolds",
-    "cemetery family gathering candles night",
-    "marigold petal path cemetery candles",
-    "parade dia de los muertos street costume night",
-    "calavera parade float street night elaborate",
-    "procession street candles elaborate costumes night",
-    "traditional dia de los muertos performance plaza",
-    "traditional dance dia de los muertos plaza",
-    "marigold market stalls cempasuchil october",
-    "traditional market dia de los muertos crafts",
-    "sugar skull making workshop table",
-    "paper marigold decorating workshop"
+    "a Day of the Dead altar with marigolds, candles and photographs",
+    "a home altar with photographs, candles and marigolds",
+    "a community altar of photographs and flowers",
+    "a home ofrenda set with photographs of loved ones",
+    "a town plaza with a community altar",
+    "a colonial church decorated with marigolds at night",
+    "a marigold path lit by candles in a night procession",
+    "a decorated grave glowing with marigolds and candles",
+    "a cemetery glowing with thousands of candles and marigolds",
+    "a family gathering by candlelight",
+    "a path of marigold petals lined with candles",
+    "a Day of the Dead street parade in costume at night",
+    "an elaborate calavera parade float in the street at night",
+    "a candlelit street procession in elaborate costumes",
+    "a Day of the Dead performance in the plaza",
+    "a traditional dance in the plaza",
+    "a market of stalls heaped with marigolds",
+    "a market of Day of the Dead crafts",
+    "a workshop table of sugar skulls being decorated",
+    "a workshop making paper marigolds"
   ],
   "poses": [
     "both placing a photograph on the altar, hands touching",
@@ -240,31 +240,30 @@
   "promptSuffix": "Colour grade: marigold gold, deep purple, the warm flicker of hundreds of candles. Rich, saturated, deeply beautiful — this is death celebrated as colour.",
   "translations": {
     "memory vs. forgetting": "memory and the river that takes it",
-    "here vs. gone": "the person remembered on the altar and the fact of their absence",
     "colour vs. darkness": "the brightness of dia de los muertos against what it mourns",
     "held vs. let go": "held back from the sea and almost letting go"
   },
   "locTypes": {
-    "day of the dead altar ofrenda marigolds candles photographs": "both",
-    "ofrenda home altar photographs candles marigolds": "indoor",
-    "altar community display photographs flowers": "both",
-    "home ofrenda setting photographs loved ones": "indoor",
-    "town plaza altar community display": "outdoor",
-    "colonial church decorated marigolds night": "indoor",
-    "cemetery marigold path candles night procession": "outdoor",
-    "cemetery grave decorated marigolds candles night": "outdoor",
-    "cemetery night candles thousands marigolds": "outdoor",
-    "cemetery family gathering candles night": "outdoor",
-    "marigold petal path cemetery candles": "outdoor",
-    "parade dia de los muertos street costume night": "outdoor",
-    "calavera parade float street night elaborate": "indoor",
-    "procession street candles elaborate costumes night": "indoor",
-    "traditional dia de los muertos performance plaza": "outdoor",
-    "traditional dance dia de los muertos plaza": "outdoor",
-    "marigold market stalls cempasuchil october": "outdoor",
-    "traditional market dia de los muertos crafts": "both",
-    "sugar skull making workshop table": "indoor",
-    "paper marigold decorating workshop": "indoor"
+    "a Day of the Dead altar with marigolds, candles and photographs": "both",
+    "a home altar with photographs, candles and marigolds": "indoor",
+    "a community altar of photographs and flowers": "both",
+    "a home ofrenda set with photographs of loved ones": "indoor",
+    "a town plaza with a community altar": "outdoor",
+    "a colonial church decorated with marigolds at night": "indoor",
+    "a marigold path lit by candles in a night procession": "outdoor",
+    "a decorated grave glowing with marigolds and candles": "outdoor",
+    "a cemetery glowing with thousands of candles and marigolds": "outdoor",
+    "a family gathering by candlelight": "outdoor",
+    "a path of marigold petals lined with candles": "outdoor",
+    "a Day of the Dead street parade in costume at night": "outdoor",
+    "an elaborate calavera parade float in the street at night": "indoor",
+    "a candlelit street procession in elaborate costumes": "indoor",
+    "a Day of the Dead performance in the plaza": "outdoor",
+    "a traditional dance in the plaza": "outdoor",
+    "a market of stalls heaped with marigolds": "outdoor",
+    "a market of Day of the Dead crafts": "both",
+    "a workshop table of sugar skulls being decorated": "indoor",
+    "a workshop making paper marigolds": "indoor"
   },
   "connectors": [
     "in",

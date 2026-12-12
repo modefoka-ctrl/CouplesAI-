@@ -10,7 +10,7 @@
     "motion vs. ice",
     "alive vs. still",
     "soft vs. brittle",
-    "together vs. alone in cold",
+    "huddled vs. striding",
     "fire vs. white",
     "held vs. numb",
     "burning inside vs. frozen out",
@@ -18,7 +18,7 @@
     "thaw vs. freeze",
     "heartbeat vs. blizzard",
     "moving vs. hypothermic",
-    "found vs. lost in white",
+    "found vs. whiteout",
     "light vs. whiteout",
     "ice vs. skin",
     "body heat vs. cold air",
@@ -234,7 +234,7 @@
         "red wool coats and bobble hats each"
       ]
     },
-    "together vs. alone in cold": {
+    "huddled vs. striding": {
       "locs": [
         "Siberian taiga frozen river",
         "Antarctic research station exterior",
@@ -370,7 +370,7 @@
         "wool coats and fur hats each"
       ]
     },
-    "found vs. lost in white": {
+    "found vs. whiteout": {
       "locs": [
         "tundra flat under white sky",
         "Svalbard glacier calving edge",

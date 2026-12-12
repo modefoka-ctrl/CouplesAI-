@@ -18,9 +18,9 @@
   "affinities": {
     "joy vs. cosiness": {
       "locs": [
-        "snow exterior house christmas lights evening",
-        "snow street christmas lights evening town",
-        "christmas window shop lights snow exterior"
+        "a snowy house outlined in Christmas lights",
+        "a snowy town street strung with Christmas lights",
+        "a shop window glowing with Christmas lights in the snow"
       ],
       "poses": [
         "both bundled up, catching snowflakes",
@@ -35,9 +35,9 @@
     },
     "warmth vs. cold": {
       "locs": [
-        "snowy landscape christmas day quiet",
-        "christmas tree farm choosing morning snow",
-        "snow exterior house christmas lights evening"
+        "a quiet snowy landscape on Christmas Day",
+        "a Christmas tree farm in the snow, choosing a tree",
+        "a snowy house outlined in Christmas lights"
       ],
       "poses": [
         "both bundled up, catching snowflakes",
@@ -52,8 +52,8 @@
     },
     "together vs. tangled in lights": {
       "locs": [
-        "train station christmas arrival reunion",
-        "airport arrivals christmas reunion"
+        "a train station at Christmas, a joyful reunion",
+        "an airport arrivals hall at Christmas, a reunion"
       ],
       "poses": [
         "both hugging tightly, bags dropped at their feet",
@@ -68,14 +68,14 @@
     },
     "magic vs. commercial": {
       "locs": [
-        "christmas market stall mulled wine lights winter",
-        "carol singing exterior night lanterns",
-        "christmas fair outdoor stalls lights winter"
+        "a Christmas market stall with mulled wine and twinkling lights",
+        "a night of carol singing by lantern light",
+        "an outdoor Christmas fair of lit stalls"
       ],
       "poses": [
         "both clutching steaming mugs, cheeks red",
         "both singing from a shared sheet, mouths open",
-        "both holding candles, faces glowing"
+        "both holding candles, faces glowing, eyes wide with wonder"
       ],
       "looks": [
         "long winter coat and woollen scarf each",
@@ -85,9 +85,9 @@
     },
     "childhood vs. adulthood": {
       "locs": [
-        "christmas tree lights interior night warm",
-        "fireplace stockings interior christmas eve night",
-        "christmas morning unwrapping living room"
+        "a warm room lit by Christmas tree lights at night",
+        "a fireplace hung with stockings on Christmas Eve",
+        "a living room on Christmas morning, wrapping paper everywhere"
       ],
       "poses": [
         "both kneeling, tearing at wrapping paper",
@@ -102,9 +102,9 @@
     },
     "giving vs. receiving": {
       "locs": [
-        "bedroom christmas morning first light",
-        "christmas tree lights interior night warm",
-        "fireplace stockings interior christmas eve night"
+        "a bedroom at first light on Christmas morning",
+        "a warm room lit by Christmas tree lights at night",
+        "a fireplace hung with stockings on Christmas Eve"
       ],
       "poses": [
         "both kneeling, tearing at wrapping paper",
@@ -119,14 +119,14 @@
     },
     "sacred vs. secular": {
       "locs": [
-        "church midnight mass candles christmas eve",
-        "chapel candles christmas eve service",
-        "pub christmas eve fire interior warm"
+        "a candlelit church on Christmas Eve",
+        "a candlelit chapel on Christmas Eve",
+        "a warm pub with a fire on Christmas Eve"
       ],
       "poses": [
         "both clutching steaming mugs, cheeks red",
         "both singing from a shared sheet, mouths open",
-        "both holding candles, faces glowing"
+        "both holding candles, faces glowing, eyes wide with wonder"
       ],
       "looks": [
         "long winter coat and woollen scarf each",
@@ -136,14 +136,14 @@
     },
     "wish list vs. surprise": {
       "locs": [
-        "kitchen christmas cooking morning steam",
-        "christmas table set dinner candles formal",
-        "christmas dinner table full family afternoon"
+        "a steamy kitchen on Christmas morning",
+        "a formal Christmas table set with candles",
+        "a Christmas dinner table full of family"
       ],
       "poses": [
         "both stirring and tasting, flour on their noses",
         "both raising glasses over a laden table",
-        "both pulling a cracker, grinning"
+        "both pulling a cracker, shrieking as it bangs"
       ],
       "looks": [
         "festive apron over smart clothes each",
@@ -153,8 +153,8 @@
     },
     "home vs. elsewhere": {
       "locs": [
-        "airport arrivals christmas reunion",
-        "train station christmas arrival reunion"
+        "an airport arrivals hall at Christmas, a reunion",
+        "a train station at Christmas, a joyful reunion"
       ],
       "poses": [
         "both hugging tightly, bags dropped at their feet",
@@ -169,9 +169,9 @@
     },
     "past vs. present": {
       "locs": [
-        "christmas morning unwrapping living room",
-        "bedroom christmas morning first light",
-        "christmas tree lights interior night warm"
+        "a living room on Christmas morning, wrapping paper everywhere",
+        "a bedroom at first light on Christmas morning",
+        "a warm room lit by Christmas tree lights at night"
       ],
       "poses": [
         "both kneeling, tearing at wrapping paper",
@@ -186,26 +186,26 @@
     }
   },
   "locs": [
-    "christmas tree lights interior night warm",
-    "fireplace stockings interior christmas eve night",
-    "christmas morning unwrapping living room",
-    "bedroom christmas morning first light",
-    "snow exterior house christmas lights evening",
-    "snow street christmas lights evening town",
-    "christmas window shop lights snow exterior",
-    "snowy landscape christmas day quiet",
-    "christmas tree farm choosing morning snow",
-    "christmas market stall mulled wine lights winter",
-    "carol singing exterior night lanterns",
-    "christmas fair outdoor stalls lights winter",
-    "church midnight mass candles christmas eve",
-    "chapel candles christmas eve service",
-    "pub christmas eve fire interior warm",
-    "kitchen christmas cooking morning steam",
-    "christmas table set dinner candles formal",
-    "christmas dinner table full family afternoon",
-    "train station christmas arrival reunion",
-    "airport arrivals christmas reunion"
+    "a warm room lit by Christmas tree lights at night",
+    "a fireplace hung with stockings on Christmas Eve",
+    "a living room on Christmas morning, wrapping paper everywhere",
+    "a bedroom at first light on Christmas morning",
+    "a snowy house outlined in Christmas lights",
+    "a snowy town street strung with Christmas lights",
+    "a shop window glowing with Christmas lights in the snow",
+    "a quiet snowy landscape on Christmas Day",
+    "a Christmas tree farm in the snow, choosing a tree",
+    "a Christmas market stall with mulled wine and twinkling lights",
+    "a night of carol singing by lantern light",
+    "an outdoor Christmas fair of lit stalls",
+    "a candlelit church on Christmas Eve",
+    "a candlelit chapel on Christmas Eve",
+    "a warm pub with a fire on Christmas Eve",
+    "a steamy kitchen on Christmas morning",
+    "a formal Christmas table set with candles",
+    "a Christmas dinner table full of family",
+    "a train station at Christmas, a joyful reunion",
+    "an airport arrivals hall at Christmas, a reunion"
   ],
   "poses": [
     "both kneeling, tearing at wrapping paper",
@@ -216,10 +216,10 @@
     "both pulling a small fir tree on a sledge",
     "both clutching steaming mugs, cheeks red",
     "both singing from a shared sheet, mouths open",
-    "both holding candles, faces glowing",
+    "both holding candles, faces glowing, eyes wide with wonder",
     "both stirring and tasting, flour on their noses",
     "both raising glasses over a laden table",
-    "both pulling a cracker, grinning",
+    "both pulling a cracker, shrieking as it bangs",
     "both hugging tightly, bags dropped at their feet",
     "one running into the other's arms",
     "both laughing and hugging at the door"
@@ -249,26 +249,26 @@
     "home vs. elsewhere": "the place you left and the place you can’t find"
   },
   "locTypes": {
-    "christmas tree lights interior night warm": "indoor",
-    "fireplace stockings interior christmas eve night": "indoor",
-    "christmas morning unwrapping living room": "indoor",
-    "bedroom christmas morning first light": "indoor",
-    "snow exterior house christmas lights evening": "outdoor",
-    "snow street christmas lights evening town": "outdoor",
-    "christmas window shop lights snow exterior": "outdoor",
-    "snowy landscape christmas day quiet": "outdoor",
-    "christmas tree farm choosing morning snow": "outdoor",
-    "christmas market stall mulled wine lights winter": "outdoor",
-    "carol singing exterior night lanterns": "outdoor",
-    "christmas fair outdoor stalls lights winter": "outdoor",
-    "church midnight mass candles christmas eve": "indoor",
-    "chapel candles christmas eve service": "indoor",
-    "pub christmas eve fire interior warm": "indoor",
-    "kitchen christmas cooking morning steam": "indoor",
-    "christmas table set dinner candles formal": "both",
-    "christmas dinner table full family afternoon": "both",
-    "train station christmas arrival reunion": "outdoor",
-    "airport arrivals christmas reunion": "outdoor"
+    "a warm room lit by Christmas tree lights at night": "indoor",
+    "a fireplace hung with stockings on Christmas Eve": "indoor",
+    "a living room on Christmas morning, wrapping paper everywhere": "indoor",
+    "a bedroom at first light on Christmas morning": "indoor",
+    "a snowy house outlined in Christmas lights": "outdoor",
+    "a snowy town street strung with Christmas lights": "outdoor",
+    "a shop window glowing with Christmas lights in the snow": "outdoor",
+    "a quiet snowy landscape on Christmas Day": "outdoor",
+    "a Christmas tree farm in the snow, choosing a tree": "outdoor",
+    "a Christmas market stall with mulled wine and twinkling lights": "outdoor",
+    "a night of carol singing by lantern light": "outdoor",
+    "an outdoor Christmas fair of lit stalls": "outdoor",
+    "a candlelit church on Christmas Eve": "indoor",
+    "a candlelit chapel on Christmas Eve": "indoor",
+    "a warm pub with a fire on Christmas Eve": "indoor",
+    "a steamy kitchen on Christmas morning": "indoor",
+    "a formal Christmas table set with candles": "both",
+    "a Christmas dinner table full of family": "both",
+    "a train station at Christmas, a joyful reunion": "outdoor",
+    "an airport arrivals hall at Christmas, a reunion": "outdoor"
   },
   "connectors": [
     "in",

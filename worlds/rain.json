@@ -8,7 +8,7 @@
     "the umbrella vs. the giving up",
     "before vs. after",
     "the drizzle vs. the downpour",
-    "together in it vs. alone",
+    "together in it vs. sheltered",
     "refreshed vs. ruined",
     "the grey vs. the colour after",
     "rain as blessing vs. curse",
@@ -58,7 +58,7 @@
       ],
       "poses": [
         "both stepping through puddles, reflections at their feet",
-        "both looking up as the clouds break",
+        "both looking up as the clouds break, rain still on their faces, grinning",
         "both leaning on a lamp post, wet and smiling"
       ],
       "looks": [
@@ -84,11 +84,11 @@
         "raincoat and rubber boots each"
       ]
     },
-    "together in it vs. alone": {
+    "together in it vs. sheltered": {
       "locs": [
-        "Mumbai monsoon first rain flooding street joy dancing",
+        "a Mumbai street in the first monsoon rain, people dancing",
         "Kerala monsoon paddy field rain dramatic",
-        "Bangkok monsoon flood street motorbike spray"
+        "a Bangkok monsoon street, motorbikes throwing up spray"
       ],
       "poses": [
         "both arms open to the sky, drenched and laughing",
@@ -126,7 +126,7 @@
       ],
       "poses": [
         "both stepping through puddles, reflections at their feet",
-        "both looking up as the clouds break",
+        "both looking up as the clouds break, rain still on their faces, grinning",
         "both leaning on a lamp post, wet and smiling"
       ],
       "looks": [
@@ -188,9 +188,9 @@
     }
   },
   "locs": [
-    "Mumbai monsoon first rain flooding street joy dancing",
+    "a Mumbai street in the first monsoon rain, people dancing",
     "Kerala monsoon paddy field rain dramatic",
-    "Bangkok monsoon flood street motorbike spray",
+    "a Bangkok monsoon street, motorbikes throwing up spray",
     "Hanoi monsoon street rain dramatic tropical",
     "Kolkata monsoon street rain reflection puddle",
     "after monsoon street reflection India dramatic",
@@ -236,7 +236,7 @@
     "both standing with hoods up, watching the mist rise",
     "both facing the weather, hair whipping",
     "both stepping through puddles, reflections at their feet",
-    "both looking up as the clouds break",
+    "both looking up as the clouds break, rain still on their faces, grinning",
     "both leaning on a lamp post, wet and smiling"
   ],
   "looks": [
@@ -264,9 +264,9 @@
     "before vs. after": "the before and the after with the storm between"
   },
   "locTypes": {
-    "Mumbai monsoon first rain flooding street joy dancing": "outdoor",
+    "a Mumbai street in the first monsoon rain, people dancing": "outdoor",
     "Kerala monsoon paddy field rain dramatic": "both",
-    "Bangkok monsoon flood street motorbike spray": "outdoor",
+    "a Bangkok monsoon street, motorbikes throwing up spray": "outdoor",
     "Hanoi monsoon street rain dramatic tropical": "outdoor",
     "Kolkata monsoon street rain reflection puddle": "outdoor",
     "after monsoon street reflection India dramatic": "outdoor",

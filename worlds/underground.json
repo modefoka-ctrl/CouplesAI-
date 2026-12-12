@@ -16,7 +16,7 @@
     "old school vs. new wave",
     "pure vs. sold out",
     "insider vs. outsider",
-    "alone vs. together in it",
+    "crowd vs. crew",
     "signal vs. noise",
     "underground vs. above ground",
     "passion vs. cool",
@@ -148,7 +148,7 @@
     "night vs. day identity": {
       "locs": [
         "goth club fog machine dance floor candelabras",
-        "cemetery goth picnic among ruins at dusk",
+        "a goth picnic among old stone ruins at dusk",
         "dark fashion shop corset rack velvet curtains"
       ],
       "poses": [
@@ -169,9 +169,9 @@
         "scooter rally campsite Union Jack sunset"
       ],
       "poses": [
-        "both sitting on a parked Vespa shades on",
+        "both sitting on a parked scooter, grinning, relaxed and cool",
         "both skanking mid-step ska crowd behind",
-        "both posing on scooters covered in patches"
+        "both posing on scooters covered in patches, chins up, cool as ice"
       ],
       "looks": [
         "green parka covered in patches and target badges each mod",
@@ -213,7 +213,7 @@
         "team jersey and knee pads each derby"
       ]
     },
-    "alone vs. together in it": {
+    "crowd vs. crew": {
       "locs": [
         "concrete skate bowl DIY under a bridge covered in graffiti",
         "street skate spot handrail and stairs at dusk",
@@ -222,7 +222,7 @@
       "poses": [
         "one mid-air kickflip other watching from the ledge",
         "both dropping into the bowl side by side",
-        "both sitting on boards resting scraped knees laughing"
+        "both sitting on their skateboards, laughing, scraped knees and all"
       ],
       "looks": [
         "baggy cargo shorts and skate shoes each",
@@ -339,7 +339,7 @@
         "vintage car show pomade and flames paintwork"
       ],
       "poses": [
-        "both mid-jive lift dress flaring",
+        "both mid-jive, spinning out, laughing",
         "both leaning on a vintage car quiff comb in hand",
         "both slow dancing barefoot between sets"
       ],
@@ -390,7 +390,7 @@
     "boulevard cruising lowriders slow at sunset",
     "hydraulics hop contest crowd cheering",
     "goth club fog machine dance floor candelabras",
-    "cemetery goth picnic among ruins at dusk",
+    "a goth picnic among old stone ruins at dusk",
     "dark fashion shop corset rack velvet curtains",
     "seafront promenade scooters lined up mod rally",
     "ska club checkerboard floor skanking crowd",
@@ -454,9 +454,9 @@
     "both dancing slow in fog arms raised in silhouette",
     "both lounging on a gravestone with a picnic basket",
     "one lacing other's corset in the shop mirror",
-    "both sitting on a parked Vespa shades on",
+    "both sitting on a parked scooter, grinning, relaxed and cool",
     "both skanking mid-step ska crowd behind",
-    "both posing on scooters covered in patches",
+    "both posing on scooters covered in patches, chins up, cool as ice",
     "one getting tattooed gripping other's hand grinning",
     "both comparing fresh tattoos arms side by side",
     "both browsing the flash walls choosing a matching design",
@@ -465,7 +465,7 @@
     "both lacing skates on the bench pre-bout fist bump",
     "one mid-air kickflip other watching from the ledge",
     "both dropping into the bowl side by side",
-    "both sitting on boards resting scraped knees laughing",
+    "both sitting on their skateboards, laughing, scraped knees and all",
     "both feeling the bass against a speaker stack grinning",
     "both on the rooftop adjusting an aerial wire laughing",
     "one shouting over the music other cupping an ear",
@@ -484,7 +484,7 @@
     "both mid-spin in a cloud of talc",
     "one sliding across the floor other clapping in time",
     "both leaning on the wall after the dance holding sports bags",
-    "both mid-jive lift dress flaring",
+    "both mid-jive, spinning out, laughing",
     "both leaning on a vintage car quiff comb in hand",
     "both slow dancing barefoot between sets",
     "both mid-vogue dip one catching the other dramatic",
@@ -567,7 +567,6 @@
     "old school vs. new wave": "old school and the new wave that owes it everything",
     "pure vs. sold out": "pure and the argument about what that means",
     "insider vs. outsider": "inside and the outside pressing against the glass",
-    "alone vs. together in it": "alone in it and together in it at the same time",
     "signal vs. noise": "the signal and the noise you learn to ignore",
     "underground vs. above ground": "underground and the world above that doesn't know it exists",
     "passion vs. cool": "passion and the cool that tries to hide it",
@@ -599,7 +598,7 @@
     "boulevard cruising lowriders slow at sunset": "outdoor",
     "hydraulics hop contest crowd cheering": "outdoor",
     "goth club fog machine dance floor candelabras": "indoor",
-    "cemetery goth picnic among ruins at dusk": "outdoor",
+    "a goth picnic among old stone ruins at dusk": "outdoor",
     "dark fashion shop corset rack velvet curtains": "indoor",
     "seafront promenade scooters lined up mod rally": "outdoor",
     "ska club checkerboard floor skanking crowd": "indoor",

@@ -15,13 +15,13 @@
     "analog vs. digital",
     "lyrics vs. wordless",
     "stage vs. bedroom",
-    "tuned vs. broken",
+    "tuned vs. wild",
     "beat vs. breath",
     "record vs. live",
     "echo vs. origin",
     "high vs. low",
     "major vs. minor",
-    "crowd vs. empty room",
+    "crowd vs. soundcheck",
     "instrument vs. voice",
     "ending vs. encore"
   ],
@@ -33,7 +33,7 @@
     "acoustic session stairwell",
     "music school practice room",
     "recording studio control room",
-    "mixing desk session both",
+    "a mixing desk mid-session",
     "Abbey Road Studios crosswalk London",
     "Sun Studio Memphis empty",
     "Electric Lady Studio New York",
@@ -282,7 +282,7 @@
     "analog vs. digital": {
       "locs": [
         "recording studio control room",
-        "mixing desk session both",
+        "a mixing desk mid-session",
         "Abbey Road Studios crosswalk London"
       ],
       "poses": [
@@ -330,7 +330,7 @@
         "vintage cardigans and corduroys each"
       ]
     },
-    "tuned vs. broken": {
+    "tuned vs. wild": {
       "locs": [
         "King Tut's Glasgow stage",
         "live venue empty soundcheck",
@@ -432,7 +432,7 @@
         "vintage leather and denim each"
       ]
     },
-    "crowd vs. empty room": {
+    "crowd vs. soundcheck": {
       "locs": [
         "La Cigale Paris empty",
         "Olympia Paris empty",
@@ -494,7 +494,7 @@
     "acoustic session stairwell": "indoor",
     "music school practice room": "both",
     "recording studio control room": "indoor",
-    "mixing desk session both": "both",
+    "a mixing desk mid-session": "both",
     "Abbey Road Studios crosswalk London": "indoor",
     "Sun Studio Memphis empty": "indoor",
     "Electric Lady Studio New York": "indoor",

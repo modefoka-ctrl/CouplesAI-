@@ -29,7 +29,7 @@
     "thrill vs. romance": {
       "locs": [
         "motel room at night single lamp",
-        "roadside motel neon sign night",
+        "a roadside motel under a neon sign at night",
         "bowling alley at night empty"
       ],
       "poses": [
@@ -45,8 +45,8 @@
     },
     "mad vs. brilliant": {
       "locs": [
-        "fog-covered graveyard at night practical light",
-        "dark forest practical torch light",
+        "a fog-covered graveyard lit by torches",
+        "a dark forest lit by torches",
         "swamp at night fog mist"
       ],
       "poses": [
@@ -62,9 +62,9 @@
     },
     "human vs. other": {
       "locs": [
-        "abandoned space station corridor flickering",
-        "alien landscape matte painting sky",
-        "B-movie spaceship control room retro"
+        "a flickering corridor of an abandoned space station",
+        "an alien landscape under a painted sky",
+        "a retro B-movie spaceship control room"
       ],
       "poses": [
         "both pointing ray guns at something off-frame, chins high",
@@ -79,9 +79,9 @@
     },
     "dash vs. dare": {
       "locs": [
-        "abandoned factory night emergency exit green",
-        "power plant cooling towers night",
-        "quarry at night floodlit"
+        "a factory at night lit by a green emergency exit sign",
+        "power plant cooling towers at night",
+        "a floodlit quarry at night"
       ],
       "poses": [
         "both sprinting down the corridor, doors slamming behind",
@@ -96,9 +96,9 @@
     },
     "rational vs. ridiculous": {
       "locs": [
-        "1950s laboratory neon green glow",
-        "mad scientist laboratory bubbling tubes",
-        "underground bunker red emergency lighting"
+        "a 1950s laboratory glowing neon green",
+        "a mad scientist's laboratory of bubbling tubes",
+        "an underground bunker lit by red emergency lights"
       ],
       "poses": [
         "one with arms thrown wide, cackling over the switch, the other pretending to faint",
@@ -113,9 +113,9 @@
     },
     "known vs. unknown": {
       "locs": [
-        "retro rocket ship launch pad",
-        "alien mothership interior command deck retro blinking",
-        "crashed UFO crater smoking"
+        "a retro rocket on its launch pad",
+        "the blinking command deck of a retro alien mothership",
+        "a smoking crater around a crashed UFO"
       ],
       "poses": [
         "both examining a glowing object, baffled",
@@ -131,8 +131,8 @@
     "safety vs. thrill": {
       "locs": [
         "suburban house at night exterior one light on",
-        "1950s American street night creature approaching",
-        "small town main street deserted night"
+        "a 1950s American street at night, something approaching",
+        "a deserted small-town main street at night"
       ],
       "poses": [
         "both peering out through the curtains, flashlight in hand",
@@ -147,9 +147,9 @@
     },
     "sidekick vs. star": {
       "locs": [
-        "warehouse district night one lamp",
+        "a warehouse district at night under one lamp",
         "rooftop at night city glow below",
-        "hospital corridor night emergency red"
+        "a laboratory corridor under flashing red alarms"
       ],
       "poses": [
         "one carrying the other, rescued from danger",
@@ -164,9 +164,9 @@
     },
     "ordinary vs. monstrous": {
       "locs": [
-        "trailer park night one porch light",
-        "gas station night rural isolated",
-        "1960s diner night fluorescent"
+        "a trailer park at night with a single porch light",
+        "an isolated rural gas station at night",
+        "a 1960s diner glowing under fluorescent light"
       ],
       "poses": [
         "both running toward the camera, something looming behind",
@@ -182,7 +182,7 @@
     "love vs. adventure": {
       "locs": [
         "bowling alley night creature in shadows 1950s",
-        "high school gymnasium prom night monster gate-crashes",
+        "a high-school gym on prom night, a monster gate-crashing",
         "school corridor at night lockers"
       ],
       "poses": [
@@ -198,9 +198,9 @@
     },
     "science vs. nature": {
       "locs": [
-        "crumbling mansion exterior night",
-        "vintage observatory dome night",
-        "clock tower night storm"
+        "a crumbling mansion at night",
+        "a vintage observatory dome at night",
+        "a clock tower in a night storm"
       ],
       "poses": [
         "both leaning over a bubbling flask, eyes gleaming with discovery",
@@ -217,7 +217,7 @@
       "locs": [
         "beach at night bonfirelight",
         "pier at night fog horn",
-        "lighthouse beam night fog"
+        "a lighthouse beam cutting through night fog"
       ],
       "poses": [
         "both standing at the edge, staring at something rising from the water",
@@ -232,9 +232,9 @@
     },
     "chase vs. catch": {
       "locs": [
-        "cave entrance dark night fog",
+        "a foggy cave entrance at night",
         "corn field at night path through",
-        "giant spider web forest clearing silk glittering"
+        "a forest clearing strung with a giant glittering spider web"
       ],
       "poses": [
         "one pulling the other out of the muck",
@@ -249,9 +249,9 @@
     },
     "awake vs. dreaming": {
       "locs": [
-        "carnival haunted house entrance",
-        "carnival ferris wheel night neon",
-        "funfair ghost train entrance night"
+        "a carnival haunted house entrance",
+        "a neon Ferris wheel at a night carnival",
+        "a funfair ghost train entrance at night"
       ],
       "poses": [
         "both in theatrical costume, striking a dramatic tableau",
@@ -266,9 +266,9 @@
     },
     "duo vs. monster": {
       "locs": [
-        "old mill exterior night",
+        "an old mill at night",
         "church at night single candle interior",
-        "submarine interior cramped red light"
+        "a cramped submarine interior in red light"
       ],
       "poses": [
         "one reading from an ancient book, the other lighting a candle",
@@ -283,9 +283,9 @@
     },
     "gasp vs. grin": {
       "locs": [
-        "theatre balcony single spotlight",
-        "carnival haunted house entrance",
-        "carnival ferris wheel night neon"
+        "a theatre balcony under a single spotlight",
+        "a carnival haunted house entrance",
+        "a neon Ferris wheel at a night carnival"
       ],
       "poses": [
         "one swooning, the other catching them, Victorian-style",
@@ -300,9 +300,9 @@
     },
     "real vs. rubber suit": {
       "locs": [
-        "funfair ghost train entrance night",
-        "theatre balcony single spotlight",
-        "carnival haunted house entrance"
+        "a funfair ghost train entrance at night",
+        "a theatre balcony under a single spotlight",
+        "a carnival haunted house entrance"
       ],
       "poses": [
         "both doing a monster mash, capes flying",
@@ -317,9 +317,9 @@
     },
     "trust vs. plot twist": {
       "locs": [
-        "basement stairs single overhead bulb",
-        "1950s suburban basement den night",
-        "1950s laboratory neon green glow"
+        "basement stairs lit by a single bulb",
+        "a 1950s suburban basement den at night",
+        "a 1950s laboratory glowing neon green"
       ],
       "poses": [
         "one raising a glowing flask triumphantly, the other gasping in mock-alarm",
@@ -334,8 +334,8 @@
     },
     "retro vs. futuristic": {
       "locs": [
-        "fog-covered graveyard at night practical light",
-        "dark forest practical torch light",
+        "a fog-covered graveyard lit by torches",
+        "a dark forest lit by torches",
         "swamp at night fog mist"
       ],
       "poses": [
@@ -351,9 +351,9 @@
     },
     "escape vs. showdown": {
       "locs": [
-        "rural highway night headlights",
-        "abandoned factory night emergency exit green",
-        "power plant cooling towers night"
+        "a rural highway at night, headlights approaching",
+        "a factory at night lit by a green emergency exit sign",
+        "power plant cooling towers at night"
       ],
       "poses": [
         "both climbing a ladder, glancing back with comic alarm",
@@ -368,60 +368,60 @@
     }
   },
   "locs": [
-    "1950s laboratory neon green glow",
-    "mad scientist laboratory bubbling tubes",
-    "underground bunker red emergency lighting",
-    "crumbling mansion exterior night",
-    "vintage observatory dome night",
-    "clock tower night storm",
-    "basement stairs single overhead bulb",
-    "1950s suburban basement den night",
-    "abandoned space station corridor flickering",
-    "alien landscape matte painting sky",
-    "B-movie spaceship control room retro",
-    "retro rocket ship launch pad",
-    "alien mothership interior command deck retro blinking",
-    "crashed UFO crater smoking",
-    "nuclear test site restricted zone",
+    "a 1950s laboratory glowing neon green",
+    "a mad scientist's laboratory of bubbling tubes",
+    "an underground bunker lit by red emergency lights",
+    "a crumbling mansion at night",
+    "a vintage observatory dome at night",
+    "a clock tower in a night storm",
+    "basement stairs lit by a single bulb",
+    "a 1950s suburban basement den at night",
+    "a flickering corridor of an abandoned space station",
+    "an alien landscape under a painted sky",
+    "a retro B-movie spaceship control room",
+    "a retro rocket on its launch pad",
+    "the blinking command deck of a retro alien mothership",
+    "a smoking crater around a crashed UFO",
+    "a restricted desert test site with warning signs",
     "research station arctic storm outside",
-    "radio tower blink red night",
+    "a radio tower blinking red at night",
     "suburban house at night exterior one light on",
-    "1950s American street night creature approaching",
-    "small town main street deserted night",
-    "trailer park night one porch light",
-    "gas station night rural isolated",
-    "1960s diner night fluorescent",
+    "a 1950s American street at night, something approaching",
+    "a deserted small-town main street at night",
+    "a trailer park at night with a single porch light",
+    "an isolated rural gas station at night",
+    "a 1960s diner glowing under fluorescent light",
     "motel room at night single lamp",
-    "roadside motel neon sign night",
+    "a roadside motel under a neon sign at night",
     "bowling alley at night empty",
     "bowling alley night creature in shadows 1950s",
-    "high school gymnasium prom night monster gate-crashes",
+    "a high-school gym on prom night, a monster gate-crashing",
     "school corridor at night lockers",
     "drive-in movie screen at night",
     "drive-in car park night",
-    "fog-covered graveyard at night practical light",
-    "dark forest practical torch light",
+    "a fog-covered graveyard lit by torches",
+    "a dark forest lit by torches",
     "swamp at night fog mist",
-    "cave entrance dark night fog",
+    "a foggy cave entrance at night",
     "corn field at night path through",
-    "giant spider web forest clearing silk glittering",
-    "carnival haunted house entrance",
-    "carnival ferris wheel night neon",
-    "funfair ghost train entrance night",
-    "theatre balcony single spotlight",
-    "abandoned factory night emergency exit green",
-    "power plant cooling towers night",
-    "quarry at night floodlit",
-    "warehouse district night one lamp",
+    "a forest clearing strung with a giant glittering spider web",
+    "a carnival haunted house entrance",
+    "a neon Ferris wheel at a night carnival",
+    "a funfair ghost train entrance at night",
+    "a theatre balcony under a single spotlight",
+    "a factory at night lit by a green emergency exit sign",
+    "power plant cooling towers at night",
+    "a floodlit quarry at night",
+    "a warehouse district at night under one lamp",
     "rooftop at night city glow below",
-    "hospital corridor night emergency red",
-    "rural highway night headlights",
+    "a laboratory corridor under flashing red alarms",
+    "a rural highway at night, headlights approaching",
     "beach at night bonfirelight",
     "pier at night fog horn",
-    "lighthouse beam night fog",
-    "old mill exterior night",
+    "a lighthouse beam cutting through night fog",
+    "an old mill at night",
     "church at night single candle interior",
-    "submarine interior cramped red light"
+    "a cramped submarine interior in red light"
   ],
   "poses": [
     "one with arms thrown wide, cackling over the switch, the other pretending to faint",
@@ -508,60 +508,60 @@
     "science vs. nature": "the experiment that went further than intended"
   },
   "locTypes": {
-    "1950s laboratory neon green glow": "indoor",
-    "mad scientist laboratory bubbling tubes": "indoor",
-    "underground bunker red emergency lighting": "indoor",
-    "crumbling mansion exterior night": "outdoor",
-    "vintage observatory dome night": "indoor",
-    "clock tower night storm": "both",
-    "basement stairs single overhead bulb": "indoor",
-    "1950s suburban basement den night": "indoor",
-    "abandoned space station corridor flickering": "indoor",
-    "alien landscape matte painting sky": "outdoor",
-    "B-movie spaceship control room retro": "both",
-    "retro rocket ship launch pad": "outdoor",
-    "alien mothership interior command deck retro blinking": "indoor",
-    "crashed UFO crater smoking": "both",
-    "nuclear test site restricted zone": "outdoor",
+    "a 1950s laboratory glowing neon green": "indoor",
+    "a mad scientist's laboratory of bubbling tubes": "indoor",
+    "an underground bunker lit by red emergency lights": "indoor",
+    "a crumbling mansion at night": "outdoor",
+    "a vintage observatory dome at night": "indoor",
+    "a clock tower in a night storm": "both",
+    "basement stairs lit by a single bulb": "indoor",
+    "a 1950s suburban basement den at night": "indoor",
+    "a flickering corridor of an abandoned space station": "indoor",
+    "an alien landscape under a painted sky": "outdoor",
+    "a retro B-movie spaceship control room": "both",
+    "a retro rocket on its launch pad": "outdoor",
+    "the blinking command deck of a retro alien mothership": "indoor",
+    "a smoking crater around a crashed UFO": "both",
+    "a restricted desert test site with warning signs": "outdoor",
     "research station arctic storm outside": "indoor",
-    "radio tower blink red night": "both",
+    "a radio tower blinking red at night": "both",
     "suburban house at night exterior one light on": "outdoor",
-    "1950s American street night creature approaching": "both",
-    "small town main street deserted night": "both",
-    "trailer park night one porch light": "outdoor",
-    "gas station night rural isolated": "outdoor",
-    "1960s diner night fluorescent": "indoor",
+    "a 1950s American street at night, something approaching": "both",
+    "a deserted small-town main street at night": "both",
+    "a trailer park at night with a single porch light": "outdoor",
+    "an isolated rural gas station at night": "outdoor",
+    "a 1960s diner glowing under fluorescent light": "indoor",
     "motel room at night single lamp": "both",
-    "roadside motel neon sign night": "both",
+    "a roadside motel under a neon sign at night": "both",
     "bowling alley at night empty": "indoor",
     "bowling alley night creature in shadows 1950s": "both",
-    "high school gymnasium prom night monster gate-crashes": "indoor",
+    "a high-school gym on prom night, a monster gate-crashing": "indoor",
     "school corridor at night lockers": "indoor",
     "drive-in movie screen at night": "outdoor",
     "drive-in car park night": "both",
-    "fog-covered graveyard at night practical light": "outdoor",
-    "dark forest practical torch light": "both",
+    "a fog-covered graveyard lit by torches": "outdoor",
+    "a dark forest lit by torches": "both",
     "swamp at night fog mist": "outdoor",
-    "cave entrance dark night fog": "outdoor",
+    "a foggy cave entrance at night": "outdoor",
     "corn field at night path through": "outdoor",
-    "giant spider web forest clearing silk glittering": "indoor",
-    "carnival haunted house entrance": "both",
-    "carnival ferris wheel night neon": "outdoor",
-    "funfair ghost train entrance night": "both",
-    "theatre balcony single spotlight": "indoor",
-    "abandoned factory night emergency exit green": "both",
-    "power plant cooling towers night": "outdoor",
-    "quarry at night floodlit": "outdoor",
-    "warehouse district night one lamp": "indoor",
+    "a forest clearing strung with a giant glittering spider web": "indoor",
+    "a carnival haunted house entrance": "both",
+    "a neon Ferris wheel at a night carnival": "outdoor",
+    "a funfair ghost train entrance at night": "both",
+    "a theatre balcony under a single spotlight": "indoor",
+    "a factory at night lit by a green emergency exit sign": "both",
+    "power plant cooling towers at night": "outdoor",
+    "a floodlit quarry at night": "outdoor",
+    "a warehouse district at night under one lamp": "indoor",
     "rooftop at night city glow below": "outdoor",
-    "hospital corridor night emergency red": "indoor",
-    "rural highway night headlights": "outdoor",
+    "a laboratory corridor under flashing red alarms": "indoor",
+    "a rural highway at night, headlights approaching": "outdoor",
     "beach at night bonfirelight": "outdoor",
     "pier at night fog horn": "outdoor",
-    "lighthouse beam night fog": "outdoor",
-    "old mill exterior night": "both",
+    "a lighthouse beam cutting through night fog": "outdoor",
+    "an old mill at night": "both",
     "church at night single candle interior": "indoor",
-    "submarine interior cramped red light": "indoor"
+    "a cramped submarine interior in red light": "indoor"
   },
   "connectors": [
     "in",

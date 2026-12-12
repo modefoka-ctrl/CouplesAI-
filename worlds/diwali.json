@@ -6,7 +6,7 @@
   "tensions": [
     "light vs. darkness",
     "good vs. evil",
-    "together vs. apart",
+    "gathered vs. glowing",
     "old vs. new",
     "sacred vs. festive",
     "gift vs. gratitude",
@@ -18,8 +18,8 @@
   "affinities": {
     "light vs. darkness": {
       "locs": [
-        "rooftop fireworks diwali night city",
-        "diwali fireworks park night crowd",
+        "a rooftop with Diwali fireworks over the city",
+        "a park crowded for Diwali fireworks",
         "rooftop diyas city spread below diwali"
       ],
       "poses": [
@@ -35,9 +35,9 @@
     },
     "good vs. evil": {
       "locs": [
-        "diwali lantern release night sky",
-        "street diwali lights procession night",
-        "temple diwali celebration lights evening"
+        "a night sky filling with lanterns for Diwali",
+        "a street procession under Diwali lights",
+        "a temple glowing with Diwali lights"
       ],
       "poses": [
         "both releasing a lantern into the dark",
@@ -50,11 +50,11 @@
         "silk saree and bandhgala suit each"
       ]
     },
-    "together vs. apart": {
+    "gathered vs. glowing": {
       "locs": [
-        "home diwali lights decorations lanterns evening",
-        "home puja room diwali candles evening",
-        "home drawing room diwali decorations evening"
+        "a home glowing with Diwali lights and lanterns in the evening",
+        "a home prayer room lit with candles",
+        "a drawing room decorated for Diwali"
       ],
       "poses": [
         "both at the altar, hands pressed together in prayer",
@@ -69,9 +69,9 @@
     },
     "old vs. new": {
       "locs": [
-        "diwali diyas lit doorstep rangoli night",
-        "rangoli design doorstep diwali morning",
-        "street rangoli competition diwali morning"
+        "a doorstep of lit diyas and rangoli at night",
+        "a doorstep with a freshly made rangoli in the morning",
+        "a street rangoli competition in the morning"
       ],
       "poses": [
         "both crouched, carefully placing coloured powder",
@@ -86,9 +86,9 @@
     },
     "sacred vs. festive": {
       "locs": [
-        "traditional diwali puja table offerings",
-        "family home diwali gathering evening warm",
-        "community diwali celebration hall lights"
+        "a Diwali table of offerings",
+        "a warm family home gathered for Diwali",
+        "a community hall strung with Diwali lights"
       ],
       "poses": [
         "both sharing sweets, laughing around a full table",
@@ -104,8 +104,8 @@
     "gift vs. gratitude": {
       "locs": [
         "market diwali sweets and lights shopping",
-        "sweet shop diwali selection morning",
-        "diwali lights market shopping evening"
+        "a sweet shop piled with Diwali treats",
+        "a Diwali lights market in the evening"
       ],
       "poses": [
         "both choosing sweets, tasting and grinning",
@@ -121,8 +121,8 @@
     "the diya vs. the dark": {
       "locs": [
         "balcony diyas lit city lights below diwali",
-        "diwali diyas lit doorstep rangoli night",
-        "rangoli design doorstep diwali morning"
+        "a doorstep of lit diyas and rangoli at night",
+        "a doorstep with a freshly made rangoli in the morning"
       ],
       "poses": [
         "both lighting a row of small lamps, faces glowing",
@@ -137,8 +137,8 @@
     },
     "past vs. future": {
       "locs": [
-        "rooftop fireworks diwali night city",
-        "diwali fireworks park night crowd",
+        "a rooftop with Diwali fireworks over the city",
+        "a park crowded for Diwali fireworks",
         "rooftop diyas city spread below diwali"
       ],
       "poses": [
@@ -154,9 +154,9 @@
     },
     "family vs. change": {
       "locs": [
-        "home diwali lights decorations lanterns evening",
-        "home puja room diwali candles evening",
-        "home drawing room diwali decorations evening"
+        "a home glowing with Diwali lights and lanterns in the evening",
+        "a home prayer room lit with candles",
+        "a drawing room decorated for Diwali"
       ],
       "poses": [
         "both exchanging gifts, eyes bright",
@@ -171,9 +171,9 @@
     },
     "tradition vs. modernity": {
       "locs": [
-        "diwali mela fairground lights evening",
+        "a Diwali fair glittering with lights in the evening",
         "market diwali sweets and lights shopping",
-        "sweet shop diwali selection morning"
+        "a sweet shop piled with Diwali treats"
       ],
       "poses": [
         "both haggling cheerfully, arms full of lanterns",
@@ -188,26 +188,26 @@
     }
   },
   "locs": [
-    "home diwali lights decorations lanterns evening",
-    "home puja room diwali candles evening",
-    "home drawing room diwali decorations evening",
-    "traditional diwali puja table offerings",
-    "family home diwali gathering evening warm",
-    "community diwali celebration hall lights",
-    "diwali diyas lit doorstep rangoli night",
-    "rangoli design doorstep diwali morning",
-    "street rangoli competition diwali morning",
+    "a home glowing with Diwali lights and lanterns in the evening",
+    "a home prayer room lit with candles",
+    "a drawing room decorated for Diwali",
+    "a Diwali table of offerings",
+    "a warm family home gathered for Diwali",
+    "a community hall strung with Diwali lights",
+    "a doorstep of lit diyas and rangoli at night",
+    "a doorstep with a freshly made rangoli in the morning",
+    "a street rangoli competition in the morning",
     "balcony diyas lit city lights below diwali",
     "market diwali sweets and lights shopping",
-    "sweet shop diwali selection morning",
-    "diwali lights market shopping evening",
-    "diwali mela fairground lights evening",
-    "rooftop fireworks diwali night city",
-    "diwali fireworks park night crowd",
+    "a sweet shop piled with Diwali treats",
+    "a Diwali lights market in the evening",
+    "a Diwali fair glittering with lights in the evening",
+    "a rooftop with Diwali fireworks over the city",
+    "a park crowded for Diwali fireworks",
     "rooftop diyas city spread below diwali",
-    "diwali lantern release night sky",
-    "street diwali lights procession night",
-    "temple diwali celebration lights evening"
+    "a night sky filling with lanterns for Diwali",
+    "a street procession under Diwali lights",
+    "a temple glowing with Diwali lights"
   ],
   "poses": [
     "both at the altar, hands pressed together in prayer",
@@ -245,26 +245,26 @@
     "tradition vs. modernity": "the old way and the new year"
   },
   "locTypes": {
-    "home diwali lights decorations lanterns evening": "indoor",
-    "home puja room diwali candles evening": "indoor",
-    "home drawing room diwali decorations evening": "indoor",
-    "traditional diwali puja table offerings": "both",
-    "family home diwali gathering evening warm": "indoor",
-    "community diwali celebration hall lights": "both",
-    "diwali diyas lit doorstep rangoli night": "outdoor",
-    "rangoli design doorstep diwali morning": "outdoor",
-    "street rangoli competition diwali morning": "outdoor",
+    "a home glowing with Diwali lights and lanterns in the evening": "indoor",
+    "a home prayer room lit with candles": "indoor",
+    "a drawing room decorated for Diwali": "indoor",
+    "a Diwali table of offerings": "both",
+    "a warm family home gathered for Diwali": "indoor",
+    "a community hall strung with Diwali lights": "both",
+    "a doorstep of lit diyas and rangoli at night": "outdoor",
+    "a doorstep with a freshly made rangoli in the morning": "outdoor",
+    "a street rangoli competition in the morning": "outdoor",
     "balcony diyas lit city lights below diwali": "both",
     "market diwali sweets and lights shopping": "both",
-    "sweet shop diwali selection morning": "both",
-    "diwali lights market shopping evening": "both",
-    "diwali mela fairground lights evening": "both",
-    "rooftop fireworks diwali night city": "outdoor",
-    "diwali fireworks park night crowd": "outdoor",
+    "a sweet shop piled with Diwali treats": "both",
+    "a Diwali lights market in the evening": "both",
+    "a Diwali fair glittering with lights in the evening": "both",
+    "a rooftop with Diwali fireworks over the city": "outdoor",
+    "a park crowded for Diwali fireworks": "outdoor",
     "rooftop diyas city spread below diwali": "outdoor",
-    "diwali lantern release night sky": "both",
-    "street diwali lights procession night": "outdoor",
-    "temple diwali celebration lights evening": "both"
+    "a night sky filling with lanterns for Diwali": "both",
+    "a street procession under Diwali lights": "outdoor",
+    "a temple glowing with Diwali lights": "both"
   },
   "connectors": [
     "in",

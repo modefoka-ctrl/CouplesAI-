@@ -10,7 +10,7 @@
     "shelter vs. exposure",
     "power vs. fragility",
     "the eye vs. the edge",
-    "held vs. broken",
+    "held vs. whipped",
     "the sky vs. the earth",
     "inevitable vs. preventable",
     "the storm within vs. the storm without"
@@ -37,7 +37,7 @@
       "locs": [
         "storm aftermath debris calm eerie light",
         "storm drain rushing water urban aftermath",
-        "storm abandoned car park flooding dramatic"
+        "a car park glittering with storm water"
       ],
       "poses": [
         "both stepping through the puddles, grinning",
@@ -118,7 +118,7 @@
         "tweed coat and wool hat each"
       ]
     },
-    "held vs. broken": {
+    "held vs. whipped": {
       "locs": [
         "storm rainbow aftermath dramatic light field",
         "storm aftermath debris calm eerie light",
@@ -213,7 +213,7 @@
     "storm shelter doorway waiting dramatic light",
     "storm aftermath debris calm eerie light",
     "storm drain rushing water urban aftermath",
-    "storm abandoned car park flooding dramatic",
+    "a car park glittering with storm water",
     "storm rainbow aftermath dramatic light field",
     "storm light dramatic shafts through cloud dramatic countryside",
     "Turner painting storm sea ship dramatic",
@@ -290,7 +290,7 @@
     "storm shelter doorway waiting dramatic light": "both",
     "storm aftermath debris calm eerie light": "both",
     "storm drain rushing water urban aftermath": "both",
-    "storm abandoned car park flooding dramatic": "both",
+    "a car park glittering with storm water": "both",
     "storm rainbow aftermath dramatic light field": "both",
     "storm light dramatic shafts through cloud dramatic countryside": "both",
     "Turner painting storm sea ship dramatic": "both",

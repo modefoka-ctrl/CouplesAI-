@@ -30,42 +30,42 @@
     "staircase descending into ocean depth",
     "bed floating in dark space",
     "moon on ground everyone else ignores",
-    "sun underground ceiling window",
-    "horizon too close walking impossible",
+    "a window in an underground ceiling with the sun shining through",
+    "a horizon so close you can walk up to it",
     "sky below feet walking on clouds solid",
-    "two moons different sizes both checking",
+    "a sky with two moons of different sizes",
     "corridor of infinite identical doors",
     "library with books falling upward slowly",
     "kitchen with ocean instead of floor",
     "office with desert instead of carpet",
     "train arriving through bedroom wall",
     "telephone booth inside out ringing",
-    "spiral staircase going both up and down same",
+    "a spiral staircase that goes up and down at once",
     "window looking at same room from inside",
     "door knob too large to turn reasonable",
     "forest growing on ceiling roots up",
-    "giant flower field house-sized blooms",
+    "a field of house-sized flowers",
     "door in middle of open field nowhere",
-    "wedding beneath water both dry somehow",
+    "a wedding beneath the water, everyone somehow dry",
     "eye looking back from pond surface",
-    "tree growing sideways defying gravity",
-    "rain falling upward both normal about it",
+    "a tree growing sideways, defying gravity",
+    "rain falling upward",
     "snow falling in one spot only precision",
-    "clock face enormous walkable surface",
+    "an enormous clock face you can walk on",
     "mirror room reflecting into infinity",
-    "painting stepped into both inside art",
-    "shadows going wrong direction both",
-    "clocks all different times melting",
-    "crowd all moving same direction both still",
-    "two of the same place same time both",
+    "a painting you can step into",
+    "shadows that fall in the wrong direction",
+    "melting clocks all showing different times",
+    "a crowd all moving in one direction",
+    "two of the same place at the same time",
     "echo of selves visible slight delay",
-    "objects frozen mid-fall both normal",
-    "chess board landscape full size",
+    "objects frozen mid-fall",
+    "a full-size chessboard landscape",
     "city inverted above head walking",
     "mouth of cave that is a face enormous",
     "hands visible not the body they belong",
-    "animals acting human ignored by both",
-    "architecture bending around both normally"
+    "animals behaving like people",
+    "architecture bending around you"
   ],
   "poses": [
     "both floating, arms at their sides, completely calm",
@@ -144,8 +144,8 @@
     "gravity vs. float": {
       "locs": [
         "moon on ground everyone else ignores",
-        "sun underground ceiling window",
-        "horizon too close walking impossible"
+        "a window in an underground ceiling with the sun shining through",
+        "a horizon so close you can walk up to it"
       ],
       "poses": [
         "one sitting cross-legged on nothing, the other reading beside them",
@@ -177,7 +177,7 @@
     },
     "scaled vs. vast": {
       "locs": [
-        "chess board landscape full size",
+        "a full-size chessboard landscape",
         "city inverted above head walking",
         "mouth of cave that is a face enormous"
       ],
@@ -194,9 +194,9 @@
     },
     "whole vs. fragmented": {
       "locs": [
-        "clock face enormous walkable surface",
+        "an enormous clock face you can walk on",
         "mirror room reflecting into infinity",
-        "painting stepped into both inside art"
+        "a painting you can step into"
       ],
       "poses": [
         "one waving at themselves from across the room",
@@ -211,9 +211,9 @@
     },
     "visible vs. transparent": {
       "locs": [
-        "shadows going wrong direction both",
-        "clocks all different times melting",
-        "crowd all moving same direction both still"
+        "shadows that fall in the wrong direction",
+        "melting clocks all showing different times",
+        "a crowd all moving in one direction"
       ],
       "poses": [
         "both facing their own reflection, touching it",
@@ -228,9 +228,9 @@
     },
     "time vs. still": {
       "locs": [
-        "two of the same place same time both",
+        "two of the same place at the same time",
         "echo of selves visible slight delay",
-        "objects frozen mid-fall both normal"
+        "objects frozen mid-fall"
       ],
       "poses": [
         "one is the other's reflection, glitching slightly",
@@ -246,7 +246,7 @@
     "organic vs. geometric": {
       "locs": [
         "forest growing on ceiling roots up",
-        "giant flower field house-sized blooms",
+        "a field of house-sized flowers",
         "door in middle of open field nowhere"
       ],
       "poses": [
@@ -262,9 +262,9 @@
     },
     "self vs. mirror": {
       "locs": [
-        "clock face enormous walkable surface",
+        "an enormous clock face you can walk on",
         "mirror room reflecting into infinity",
-        "painting stepped into both inside art"
+        "a painting you can step into"
       ],
       "poses": [
         "both standing in two places, both versions visible",
@@ -280,7 +280,7 @@
     "light vs. sourceless": {
       "locs": [
         "sky below feet walking on clouds solid",
-        "two moons different sizes both checking",
+        "a sky with two moons of different sizes",
         "room floating in open sky above clouds"
       ],
       "poses": [
@@ -313,7 +313,7 @@
     },
     "familiar vs. wrong": {
       "locs": [
-        "spiral staircase going both up and down same",
+        "a spiral staircase that goes up and down at once",
         "window looking at same room from inside",
         "door knob too large to turn reasonable"
       ],
@@ -331,8 +331,8 @@
     "solid vs. dissolving": {
       "locs": [
         "hands visible not the body they belong",
-        "animals acting human ignored by both",
-        "architecture bending around both normally"
+        "animals behaving like people",
+        "architecture bending around you"
       ],
       "poses": [
         "one turning into a flock of birds, the other watching with interest",
@@ -347,9 +347,9 @@
     },
     "one vs. many selves": {
       "locs": [
-        "shadows going wrong direction both",
-        "clocks all different times melting",
-        "crowd all moving same direction both still"
+        "shadows that fall in the wrong direction",
+        "melting clocks all showing different times",
+        "a crowd all moving in one direction"
       ],
       "poses": [
         "one waving at themselves from across the room",
@@ -364,9 +364,9 @@
     },
     "memory vs. place": {
       "locs": [
-        "wedding beneath water both dry somehow",
+        "a wedding beneath the water, everyone somehow dry",
         "eye looking back from pond surface",
-        "tree growing sideways defying gravity"
+        "a tree growing sideways, defying gravity"
       ],
       "poses": [
         "one holding the sun like a balloon, the other holding the moon",
@@ -381,7 +381,7 @@
     },
     "above vs. below reversed": {
       "locs": [
-        "rain falling upward both normal about it",
+        "rain falling upward",
         "snow falling in one spot only precision",
         "forest growing on ceiling roots up"
       ],
@@ -415,9 +415,9 @@
     },
     "human vs. element": {
       "locs": [
-        "giant flower field house-sized blooms",
+        "a field of house-sized flowers",
         "door in middle of open field nowhere",
-        "wedding beneath water both dry somehow"
+        "a wedding beneath the water, everyone somehow dry"
       ],
       "poses": [
         "both eating something made of air, savouring it",
@@ -432,7 +432,7 @@
     },
     "silence vs. impossible sound": {
       "locs": [
-        "chess board landscape full size",
+        "a full-size chessboard landscape",
         "city inverted above head walking",
         "mouth of cave that is a face enormous"
       ],
@@ -485,42 +485,42 @@
     "staircase descending into ocean depth": "both",
     "bed floating in dark space": "both",
     "moon on ground everyone else ignores": "both",
-    "sun underground ceiling window": "both",
-    "horizon too close walking impossible": "both",
+    "a window in an underground ceiling with the sun shining through": "both",
+    "a horizon so close you can walk up to it": "both",
     "sky below feet walking on clouds solid": "both",
-    "two moons different sizes both checking": "both",
+    "a sky with two moons of different sizes": "both",
     "corridor of infinite identical doors": "both",
     "library with books falling upward slowly": "both",
     "kitchen with ocean instead of floor": "both",
     "office with desert instead of carpet": "both",
     "train arriving through bedroom wall": "both",
     "telephone booth inside out ringing": "both",
-    "spiral staircase going both up and down same": "both",
+    "a spiral staircase that goes up and down at once": "both",
     "window looking at same room from inside": "both",
     "door knob too large to turn reasonable": "both",
     "forest growing on ceiling roots up": "both",
-    "giant flower field house-sized blooms": "both",
+    "a field of house-sized flowers": "both",
     "door in middle of open field nowhere": "both",
-    "wedding beneath water both dry somehow": "both",
+    "a wedding beneath the water, everyone somehow dry": "both",
     "eye looking back from pond surface": "both",
-    "tree growing sideways defying gravity": "both",
-    "rain falling upward both normal about it": "both",
+    "a tree growing sideways, defying gravity": "both",
+    "rain falling upward": "both",
     "snow falling in one spot only precision": "both",
-    "clock face enormous walkable surface": "both",
+    "an enormous clock face you can walk on": "both",
     "mirror room reflecting into infinity": "both",
-    "painting stepped into both inside art": "both",
-    "shadows going wrong direction both": "both",
-    "clocks all different times melting": "both",
-    "crowd all moving same direction both still": "both",
-    "two of the same place same time both": "both",
+    "a painting you can step into": "both",
+    "shadows that fall in the wrong direction": "both",
+    "melting clocks all showing different times": "both",
+    "a crowd all moving in one direction": "both",
+    "two of the same place at the same time": "both",
     "echo of selves visible slight delay": "both",
-    "objects frozen mid-fall both normal": "both",
-    "chess board landscape full size": "both",
+    "objects frozen mid-fall": "both",
+    "a full-size chessboard landscape": "both",
     "city inverted above head walking": "both",
     "mouth of cave that is a face enormous": "both",
     "hands visible not the body they belong": "both",
-    "animals acting human ignored by both": "both",
-    "architecture bending around both normally": "both"
+    "animals behaving like people": "both",
+    "architecture bending around you": "both"
   },
   "connectors": [
     "in",

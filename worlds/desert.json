@@ -18,7 +18,7 @@
   "affinities": {
     "vastness vs. intimacy": {
       "locs": [
-        "Sahara dune sea sunset two figures tiny horizon",
+        "a Sahara dune sea at sunset, tiny figures on the horizon",
         "Moroccan desert Merzouga dune sea sunset gold",
         "Rub al Khali Empty Quarter dune sea endless"
       ],
@@ -188,7 +188,7 @@
     }
   },
   "locs": [
-    "Sahara dune sea sunset two figures tiny horizon",
+    "a Sahara dune sea at sunset, tiny figures on the horizon",
     "Moroccan desert Merzouga dune sea sunset gold",
     "Rub al Khali Empty Quarter dune sea endless",
     "Rub al Khali dune crest wind sand stream",
@@ -260,7 +260,7 @@
     "lost vs. found": "lost in the vast and then suddenly completely found"
   },
   "locTypes": {
-    "Sahara dune sea sunset two figures tiny horizon": "outdoor",
+    "a Sahara dune sea at sunset, tiny figures on the horizon": "outdoor",
     "Moroccan desert Merzouga dune sea sunset gold": "outdoor",
     "Rub al Khali Empty Quarter dune sea endless": "outdoor",
     "Rub al Khali dune crest wind sand stream": "outdoor",

@@ -16,7 +16,7 @@
     "alive vs. still",
     "searching vs. found",
     "open vs. closed",
-    "alone vs. watched",
+    "alone vs. noticed",
     "noise vs. quiet hour",
     "moving vs. paralyzed",
     "chasing vs. wandering",
@@ -29,7 +29,7 @@
     "street lamp cone of light empty",
     "predawn empty boulevard",
     "rain-soaked empty street lamp reflection",
-    "city bridge walking both sides empty",
+    "a city bridge, the walkways empty on either side",
     "underground car park empty level",
     "phone box interior lit",
     "underpass graffiti night colour",
@@ -45,7 +45,7 @@
     "arcade empty closing time",
     "bowling alley last game",
     "hotel lobby late night",
-    "hospital exterior 4am",
+    "a late-night pharmacy glowing at 4am",
     "harbour lights reflection water night",
     "ferry terminal last boat gone",
     "train station concourse empty night",
@@ -100,7 +100,7 @@
     "both reflected in the shop window, laughing",
     "both shouting over the noise, heads together",
     "both walking the strip, arms swinging, in sync",
-    "both posing in front of a glowing marquee",
+    "both striking a playful pose beneath a glowing marquee, lights fizzing overhead",
     "both leaning out of a taxi, laughing",
     "both dancing in the middle of the road",
     "both strolling the cobbles, collars up, close together",
@@ -152,7 +152,7 @@
     "awake vs. asleep": {
       "locs": [
         "hotel lobby late night",
-        "hospital exterior 4am",
+        "a late-night pharmacy glowing at 4am",
         "harbour lights reflection water night"
       ],
       "poses": [
@@ -168,7 +168,7 @@
     },
     "seen vs. unseen": {
       "locs": [
-        "city bridge walking both sides empty",
+        "a city bridge, the walkways empty on either side",
         "underground car park empty level",
         "phone box interior lit"
       ],
@@ -293,7 +293,7 @@
       ],
       "poses": [
         "both walking the strip, arms swinging, in sync",
-        "both posing in front of a glowing marquee",
+        "both striking a playful pose beneath a glowing marquee, lights fizzing overhead",
         "both leaning out of a taxi, laughing"
       ],
       "looks": [
@@ -336,7 +336,7 @@
         "tailored jackets and smart boots each"
       ]
     },
-    "alone vs. watched": {
+    "alone vs. noticed": {
       "locs": [
         "Hong Kong Mong Kok night dense",
         "Taipei night market open",
@@ -373,7 +373,7 @@
     "moving vs. paralyzed": {
       "locs": [
         "hotel lobby late night",
-        "hospital exterior 4am",
+        "a late-night pharmacy glowing at 4am",
         "harbour lights reflection water night"
       ],
       "poses": [
@@ -394,7 +394,7 @@
         "Nashville Broadway night"
       ],
       "poses": [
-        "both posing in front of a glowing marquee",
+        "both striking a playful pose beneath a glowing marquee, lights fizzing overhead",
         "both leaning out of a taxi, laughing",
         "both dancing in the middle of the road"
       ],
@@ -408,7 +408,7 @@
       "locs": [
         "predawn empty boulevard",
         "rain-soaked empty street lamp reflection",
-        "city bridge walking both sides empty"
+        "a city bridge, the walkways empty on either side"
       ],
       "poses": [
         "both lying on the empty tarmac, staring up",
@@ -481,7 +481,7 @@
     "street lamp cone of light empty": "outdoor",
     "predawn empty boulevard": "outdoor",
     "rain-soaked empty street lamp reflection": "outdoor",
-    "city bridge walking both sides empty": "outdoor",
+    "a city bridge, the walkways empty on either side": "outdoor",
     "underground car park empty level": "outdoor",
     "phone box interior lit": "indoor",
     "underpass graffiti night colour": "outdoor",
@@ -497,7 +497,7 @@
     "arcade empty closing time": "outdoor",
     "bowling alley last game": "outdoor",
     "hotel lobby late night": "indoor",
-    "hospital exterior 4am": "outdoor",
+    "a late-night pharmacy glowing at 4am": "outdoor",
     "harbour lights reflection water night": "outdoor",
     "ferry terminal last boat gone": "outdoor",
     "train station concourse empty night": "outdoor",

@@ -19,8 +19,8 @@
     "freedom vs. belonging": {
       "locs": [
         "fireworks over city harbour night",
-        "rooftop fireworks city view night",
-        "public park fireworks crowd night"
+        "a rooftop with fireworks over the city at night",
+        "a park crowd under fireworks at night"
       ],
       "poses": [
         "both gazing up, faces lit red white and blue",
@@ -35,9 +35,9 @@
     },
     "celebration vs. weight of history": {
       "locs": [
-        "small town parade main street day",
-        "small town main street flags bunting day",
-        "small town bandstand afternoon"
+        "a small-town parade down Main Street",
+        "a small-town Main Street hung with flags and bunting",
+        "a small-town bandstand in the afternoon"
       ],
       "poses": [
         "both waving to the crowd, flags in hand",
@@ -52,9 +52,9 @@
     },
     "together vs. divided": {
       "locs": [
-        "small town church steps afternoon",
-        "memorial park flags afternoon",
-        "small town parade main street day"
+        "small-town church steps in the afternoon",
+        "a park full of flags in the afternoon",
+        "a small-town parade down Main Street"
       ],
       "poses": [
         "both clapping along to the band, grinning",
@@ -69,9 +69,9 @@
     },
     "pride vs. complexity": {
       "locs": [
-        "small town main street flags bunting day",
-        "small town bandstand afternoon",
-        "small town church steps afternoon"
+        "a small-town Main Street hung with flags and bunting",
+        "a small-town bandstand in the afternoon",
+        "small-town church steps in the afternoon"
       ],
       "poses": [
         "both standing proud, hands over hearts",
@@ -88,7 +88,7 @@
       "locs": [
         "beach bonfire fourth of july night",
         "fairground fourth of july afternoon",
-        "carnival midway fourth afternoon"
+        "a carnival midway on the Fourth in the afternoon"
       ],
       "poses": [
         "both holding sparklers, writing in the dark",
@@ -103,9 +103,9 @@
     },
     "spectacle vs. meaning": {
       "locs": [
-        "lake fireworks reflection night",
-        "dock lake fireworks night",
-        "bridge fireworks city view night"
+        "a lake with fireworks reflected at night",
+        "a lake dock under fireworks at night",
+        "a bridge with fireworks over the city"
       ],
       "poses": [
         "both on a blanket, one's head on the other's shoulder, sparks above",
@@ -120,7 +120,7 @@
     },
     "red vs. blue": {
       "locs": [
-        "sunset beach american flags evening",
+        "a beach at sunset with flags flying",
         "beach bonfire fourth of july night",
         "fairground fourth of july afternoon"
       ],
@@ -137,9 +137,9 @@
     },
     "loud vs. quiet": {
       "locs": [
-        "backyard barbecue american flag bunting afternoon",
-        "suburban front porch american flag evening",
-        "suburban backyard pool afternoon"
+        "a backyard barbecue hung with flag bunting",
+        "a suburban porch with a flag in the evening",
+        "a suburban backyard pool in the afternoon"
       ],
       "poses": [
         "both laughing over the grill, tongs and paper plates",
@@ -154,9 +154,9 @@
     },
     "patriot vs. citizen": {
       "locs": [
-        "memorial park flags afternoon",
-        "small town parade main street day",
-        "small town main street flags bunting day"
+        "a park full of flags in the afternoon",
+        "a small-town parade down Main Street",
+        "a small-town Main Street hung with flags and bunting"
       ],
       "poses": [
         "both waving to the crowd, flags in hand",
@@ -173,7 +173,7 @@
       "locs": [
         "pier end fireworks over water night",
         "fireworks over city harbour night",
-        "rooftop fireworks city view night"
+        "a rooftop with fireworks over the city at night"
       ],
       "poses": [
         "both cheering as the sky bursts",
@@ -189,25 +189,25 @@
   },
   "locs": [
     "fireworks over city harbour night",
-    "rooftop fireworks city view night",
-    "public park fireworks crowd night",
-    "lake fireworks reflection night",
-    "dock lake fireworks night",
-    "bridge fireworks city view night",
+    "a rooftop with fireworks over the city at night",
+    "a park crowd under fireworks at night",
+    "a lake with fireworks reflected at night",
+    "a lake dock under fireworks at night",
+    "a bridge with fireworks over the city",
     "pier end fireworks over water night",
-    "small town parade main street day",
-    "small town main street flags bunting day",
-    "small town bandstand afternoon",
-    "small town church steps afternoon",
-    "memorial park flags afternoon",
-    "backyard barbecue american flag bunting afternoon",
-    "suburban front porch american flag evening",
-    "suburban backyard pool afternoon",
-    "baseball field small town afternoon",
+    "a small-town parade down Main Street",
+    "a small-town Main Street hung with flags and bunting",
+    "a small-town bandstand in the afternoon",
+    "small-town church steps in the afternoon",
+    "a park full of flags in the afternoon",
+    "a backyard barbecue hung with flag bunting",
+    "a suburban porch with a flag in the evening",
+    "a suburban backyard pool in the afternoon",
+    "a small-town baseball field in the afternoon",
     "beach bonfire fourth of july night",
     "fairground fourth of july afternoon",
-    "carnival midway fourth afternoon",
-    "sunset beach american flags evening"
+    "a carnival midway on the Fourth in the afternoon",
+    "a beach at sunset with flags flying"
   ],
   "poses": [
     "both gazing up, faces lit red white and blue",
@@ -251,25 +251,25 @@
   },
   "locTypes": {
     "fireworks over city harbour night": "outdoor",
-    "rooftop fireworks city view night": "outdoor",
-    "public park fireworks crowd night": "indoor",
-    "lake fireworks reflection night": "outdoor",
-    "dock lake fireworks night": "outdoor",
-    "bridge fireworks city view night": "outdoor",
+    "a rooftop with fireworks over the city at night": "outdoor",
+    "a park crowd under fireworks at night": "indoor",
+    "a lake with fireworks reflected at night": "outdoor",
+    "a lake dock under fireworks at night": "outdoor",
+    "a bridge with fireworks over the city": "outdoor",
     "pier end fireworks over water night": "outdoor",
-    "small town parade main street day": "outdoor",
-    "small town main street flags bunting day": "outdoor",
-    "small town bandstand afternoon": "both",
-    "small town church steps afternoon": "indoor",
-    "memorial park flags afternoon": "outdoor",
-    "backyard barbecue american flag bunting afternoon": "both",
-    "suburban front porch american flag evening": "outdoor",
-    "suburban backyard pool afternoon": "both",
-    "baseball field small town afternoon": "outdoor",
+    "a small-town parade down Main Street": "outdoor",
+    "a small-town Main Street hung with flags and bunting": "outdoor",
+    "a small-town bandstand in the afternoon": "both",
+    "small-town church steps in the afternoon": "indoor",
+    "a park full of flags in the afternoon": "outdoor",
+    "a backyard barbecue hung with flag bunting": "both",
+    "a suburban porch with a flag in the evening": "outdoor",
+    "a suburban backyard pool in the afternoon": "both",
+    "a small-town baseball field in the afternoon": "outdoor",
     "beach bonfire fourth of july night": "outdoor",
     "fairground fourth of july afternoon": "both",
-    "carnival midway fourth afternoon": "outdoor",
-    "sunset beach american flags evening": "outdoor"
+    "a carnival midway on the Fourth in the afternoon": "outdoor",
+    "a beach at sunset with flags flying": "outdoor"
   },
   "connectors": [
     "in",

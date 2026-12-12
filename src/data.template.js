@@ -256,6 +256,12 @@ function populateDials(){
   populateDial('loc'); populatePoseForSubject(); populateDial('look');
 }
 
+function locFitItems(w,loc,pool){
+  if(!w||!loc||loc==='__ai__'||!w.affinities) return [];
+  const out=[];
+  Object.keys(w.affinities).forEach(t=>{ const a=w.affinities[t]; if(a&&a.locs&&a.locs.includes(loc)) (a[pool]||[]).forEach(v=>{ if(!out.includes(v)) out.push(v); }); });
+  return out;
+}
 function populateDial(key){
   const sel = document.getElementById('s-'+key);
   const w = getWorld();
@@ -264,12 +270,23 @@ function populateDial(key){
   sel.disabled = !w;
   if(!w) return;
   const aff = S.tension && w.affinities && w.affinities[S.tension] ? (w.affinities[S.tension][pool]||[]) : [];
-  if(aff.length){
-    const sg=document.createElement('optgroup'); sg.label='▸ Best for this tension';
-    aff.forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;sg.appendChild(o); });
-    sel.appendChild(sg);
+  const fit0 = key==='loc' ? [] : locFitItems(w,S.loc,pool);
+  const fit = fit0.filter(v=>!aff.includes(v));
+  const affLocs = (S.tension && w.affinities && w.affinities[S.tension] && w.affinities[S.tension].locs) || [];
+  const mismatch = !!(S.loc && S.loc!=='__ai__' && affLocs.length && !affLocs.includes(S.loc));
+  const groups = [];
+  if(mismatch && fit.length) groups.push(['▸ Fits this location', fit]);
+  if(aff.length) groups.push(['▸ Best for this tension', aff]);
+  if(!mismatch && fit.length) groups.push(['▸ Fits this location', fit]);
+  if(groups.length){
+    const used = new Set(); groups.forEach(g=>g[1].forEach(v=>used.add(v)));
+    groups.forEach(g=>{
+      const og=document.createElement('optgroup'); og.label=g[0];
+      g[1].forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;og.appendChild(o); });
+      sel.appendChild(og);
+    });
     const ag=document.createElement('optgroup'); ag.label='▸ All options';
-    w[pool].filter(v=>!aff.includes(v)).forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;ag.appendChild(o); });
+    w[pool].filter(v=>!used.has(v)).forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;ag.appendChild(o); });
     sel.appendChild(ag);
   } else {
     w[pool].forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o); });
@@ -416,7 +433,12 @@ function _soloPose(text){
   var t=String(text).trim().replace(/the other (side|end|shore|bank|way|direction|room)\b/gi,'the far $1').replace(/\bmatching\s+/gi,''), m;
   if(/^one\b/i.test(t)&&(m=t.match(/^one\s+(.+?),\s+(?:and\s+)?(?:the\s+)?other\b/i))) t=m[1];
   else if(/^both\b/i.test(t)) t=t.replace(/^both\s+/i,'');
+  else if(/^one\b/i.test(t)&&(m=t.match(/^one\s+(.+?)\s+other\s+\w/i))&&!/\bthe other\b/i.test(m[1])) t=m[1];
   else if(/^one\b/i.test(t)) t=t.replace(/^one\s+/i,'');
+  t=t.replace(/\bsharing\s+(?=(?:(?:a|an|one|the)\s+)?(?:slice|thermos|joke|drink|bottle|stick|flask|sweets?|bread|picnic|funnel|horn|mango|taco|dessert|beer|bag|bowl|grapes|plate|meal|trail|milkshake|toast|cake|pie|mead|candy))/gi,'enjoying ');
+  t=t.replace(/\bwith clinking (?:(?:small|their|tall)\s+)?(glasses|mugs|cups|flutes|goblets)\b/gi,function(x,n){return 'with a '+n.replace(/s$/,'');});
+  t=t.replace(/\bclinking (?:(?:small|their|tall)\s+)?(glasses|mugs|cups|flutes|goblets)\b/gi,function(x,n){return 'raising a '+n.replace(/s$/,'');});
+  t=t.replace(/\b(a|one) shared\b/gi,'$1');
   t=_stripPartner(t);
   if(!t||t.split(/\s+/).length<2||REL_SOLO_HARD.test(t)) return null;
   for(var i=0;i<SINGULARS.length;i++) t=t.replace(SINGULARS[i][0],SINGULARS[i][1]);

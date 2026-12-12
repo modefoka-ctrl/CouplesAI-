@@ -10,7 +10,7 @@
     "childhood vs. adulthood",
     "winning vs. losing",
     "bright vs. dark",
-    "together vs. alone in a crowd",
+    "us vs. the crowd",
     "magical vs. mechanical",
     "freedom vs. routine",
     "laughter vs. thrills",
@@ -45,9 +45,9 @@
     },
     "real vs. performance": {
       "locs": [
-        "ghost train entrance carnival night",
+        "a ghost train entrance at the carnival at night",
         "hall of mirrors funfair interior",
-        "fortune teller caravan carnival exterior"
+        "a fortune teller's caravan at the carnival"
       ],
       "poses": [
         "both reflected a hundred times, startled",
@@ -62,9 +62,9 @@
     },
     "beautiful vs. ugly": {
       "locs": [
-        "ghost train car interior dark",
+        "inside a ghost train car in the dark",
         "hall of mirrors reflection infinite",
-        "carnival fire eater performance area"
+        "a carnival performance area with a fire eater"
       ],
       "poses": [
         "one hiding behind the other, laughing and scared",
@@ -79,9 +79,9 @@
     },
     "childhood vs. adulthood": {
       "locs": [
-        "candyfloss stall dusk light pink",
+        "a candyfloss stall glowing pink at dusk",
         "hook-a-duck stall fairground lights",
-        "coconut shy stall string lights"
+        "a coconut shy under string lights"
       ],
       "poses": [
         "both sharing a stick of candy, sticky-fingered and laughing",
@@ -96,9 +96,9 @@
     },
     "winning vs. losing": {
       "locs": [
-        "carnival food van candleapple dusk",
-        "toffee apple stall amber light",
-        "test your strength tower carnival"
+        "a carnival food van selling toffee apples at dusk",
+        "a toffee apple stall in amber light",
+        "a test-your-strength tower"
       ],
       "poses": [
         "one handing the other a giant prize, grinning",
@@ -113,9 +113,9 @@
     },
     "bright vs. dark": {
       "locs": [
-        "carnival midway night both sides lit",
-        "carnival entrance arch neon night",
-        "carnival crowd midway night"
+        "a carnival midway at night, lit along every side",
+        "a neon carnival entrance arch at night",
+        "a carnival crowd on the midway at night"
       ],
       "poses": [
         "both in the crowd, looking at each other, the world blurring",
@@ -128,10 +128,10 @@
         "hooded top and jeans, night chill each"
       ]
     },
-    "together vs. alone in a crowd": {
+    "us vs. the crowd": {
       "locs": [
-        "carnival ticket booth night queue",
-        "carnival arc lights full night",
+        "a carnival ticket booth with a queue at night",
+        "carnival arc lights blazing at full night",
         "carnival fireworks above ferris wheel"
       ],
       "poses": [
@@ -147,8 +147,8 @@
     },
     "magical vs. mechanical": {
       "locs": [
-        "ferris wheel top night city glow",
-        "waltzers spinning neon blur night",
+        "the top of a Ferris wheel above a glowing city at night",
+        "waltzers spinning in a neon blur at night",
         "big wheel base looking up night"
       ],
       "poses": [
@@ -165,8 +165,8 @@
     "freedom vs. routine": {
       "locs": [
         "carnival back lot behind rides",
-        "carnival generator truck back area",
-        "trailer park carnival workers housing"
+        "the back area of a carnival with a generator truck",
+        "the carnival workers' trailer park"
       ],
       "poses": [
         "both sitting on the steps, glowing, sharing a flask",
@@ -181,8 +181,8 @@
     },
     "laughter vs. thrills": {
       "locs": [
-        "carnival field last night season",
-        "funfair entrance gates daytime",
+        "a carnival field on the last night of the season",
+        "funfair entrance gates in the daytime",
         "carnival midway dawn packing up"
       ],
       "poses": [
@@ -198,8 +198,8 @@
     },
     "season vs. end of season": {
       "locs": [
-        "carnival field first light morning",
-        "fairground organ carousel music",
+        "a carnival field at first light",
+        "a fairground organ playing beside the carousel",
         "funfair at closing time lights going out"
       ],
       "poses": [
@@ -215,8 +215,8 @@
     },
     "spectacle vs. ordinary": {
       "locs": [
-        "carnival back lot empty evening",
-        "funfair field afternoon setup",
+        "an empty carnival back lot in the evening",
+        "a funfair field in the afternoon, rides being set up",
         "carnival back lot behind rides"
       ],
       "poses": [
@@ -232,9 +232,9 @@
     },
     "sugar vs. spice": {
       "locs": [
-        "shooting gallery neon prizes",
-        "prize soft toy stall overloaded",
-        "cotton candy machine spinning pink"
+        "a neon shooting gallery full of prizes",
+        "a prize stall piled high with soft toys",
+        "a cotton candy machine spinning pink"
       ],
       "poses": [
         "both competing fiercely, tongues out in concentration",
@@ -249,9 +249,9 @@
     },
     "anticipation vs. adrenaline": {
       "locs": [
-        "carousel horses night lights spinning",
-        "big wheel gondola night suspended",
-        "bumper cars overhead sparks night"
+        "carousel horses spinning under night lights",
+        "a big wheel gondola hanging high in the night",
+        "bumper cars with sparks flying overhead at night"
       ],
       "poses": [
         "both clinging to the rail, laughing, hair streaming",
@@ -268,7 +268,7 @@
       "locs": [
         "carnival field dawn before opening",
         "carousel empty morning after",
-        "carnival field last night season"
+        "a carnival field on the last night of the season"
       ],
       "poses": [
         "both standing at the gates, the day not yet begun",
@@ -283,9 +283,9 @@
     },
     "seen vs. overlooked in the crowd": {
       "locs": [
-        "ferris wheel reflection puddle rain",
-        "carnival midway night both sides lit",
-        "carnival entrance arch neon night"
+        "a Ferris wheel reflected in a rain puddle",
+        "a carnival midway at night, lit along every side",
+        "a neon carnival entrance arch at night"
       ],
       "poses": [
         "both waiting in the queue, hands entwined",
@@ -300,9 +300,9 @@
     },
     "love vs. midway magic": {
       "locs": [
-        "dodgems arena carnival neon",
-        "helter skelter base night",
-        "waltzer operator platform night"
+        "a neon dodgems arena",
+        "the base of a helter skelter at night",
+        "a waltzer operator's platform at night"
       ],
       "poses": [
         "both leaning together in the moving seat, neon smearing past",
@@ -317,9 +317,9 @@
     },
     "gaudy vs. sublime": {
       "locs": [
-        "carnival crowd midway night",
-        "carnival ticket booth night queue",
-        "carnival arc lights full night"
+        "a carnival crowd on the midway at night",
+        "a carnival ticket booth with a queue at night",
+        "carnival arc lights blazing at full night"
       ],
       "poses": [
         "both walking arm in arm, lights streaking past",
@@ -334,9 +334,9 @@
     },
     "passing vs. permanent": {
       "locs": [
-        "carnival generator truck back area",
-        "trailer park carnival workers housing",
-        "carnival back lot empty evening"
+        "the back area of a carnival with a generator truck",
+        "the carnival workers' trailer park",
+        "an empty carnival back lot in the evening"
       ],
       "poses": [
         "both leaning on a truck, grinning at the lights",
@@ -351,9 +351,9 @@
     },
     "innocent vs. knowing": {
       "locs": [
-        "candy stripe tent interior carnival",
-        "carnival stage performance area",
-        "ghost train entrance carnival night"
+        "inside a candy-striped carnival tent",
+        "a carnival stage",
+        "a ghost train entrance at the carnival at night"
       ],
       "poses": [
         "one having a palm read, the other sceptical",
@@ -368,56 +368,56 @@
     }
   },
   "locs": [
-    "ferris wheel top night city glow",
-    "waltzers spinning neon blur night",
+    "the top of a Ferris wheel above a glowing city at night",
+    "waltzers spinning in a neon blur at night",
     "big wheel base looking up night",
-    "carousel horses night lights spinning",
-    "big wheel gondola night suspended",
-    "bumper cars overhead sparks night",
-    "dodgems arena carnival neon",
-    "helter skelter base night",
-    "waltzer operator platform night",
-    "dodgem car stationary waiting",
+    "carousel horses spinning under night lights",
+    "a big wheel gondola hanging high in the night",
+    "bumper cars with sparks flying overhead at night",
+    "a neon dodgems arena",
+    "the base of a helter skelter at night",
+    "a waltzer operator's platform at night",
+    "a dodgem car parked and waiting",
     "waltzer stationary between rides",
-    "candyfloss stall dusk light pink",
+    "a candyfloss stall glowing pink at dusk",
     "hook-a-duck stall fairground lights",
-    "coconut shy stall string lights",
-    "carnival food van candleapple dusk",
-    "toffee apple stall amber light",
-    "test your strength tower carnival",
-    "shooting gallery neon prizes",
-    "prize soft toy stall overloaded",
-    "cotton candy machine spinning pink",
+    "a coconut shy under string lights",
+    "a carnival food van selling toffee apples at dusk",
+    "a toffee apple stall in amber light",
+    "a test-your-strength tower",
+    "a neon shooting gallery full of prizes",
+    "a prize stall piled high with soft toys",
+    "a cotton candy machine spinning pink",
     "hook-a-duck water reflection lights",
-    "prize wheel spin carnival neon",
-    "ghost train entrance carnival night",
+    "a neon prize wheel mid-spin",
+    "a ghost train entrance at the carnival at night",
     "hall of mirrors funfair interior",
-    "fortune teller caravan carnival exterior",
-    "ghost train car interior dark",
+    "a fortune teller's caravan at the carnival",
+    "inside a ghost train car in the dark",
     "hall of mirrors reflection infinite",
-    "carnival fire eater performance area",
-    "candy stripe tent interior carnival",
-    "carnival stage performance area",
-    "carnival midway night both sides lit",
-    "carnival entrance arch neon night",
-    "carnival crowd midway night",
-    "carnival ticket booth night queue",
-    "carnival arc lights full night",
+    "a carnival performance area with a fire eater",
+    "inside a candy-striped carnival tent",
+    "a carnival stage",
+    "a carnival midway at night, lit along every side",
+    "a neon carnival entrance arch at night",
+    "a carnival crowd on the midway at night",
+    "a carnival ticket booth with a queue at night",
+    "carnival arc lights blazing at full night",
     "carnival fireworks above ferris wheel",
-    "ferris wheel reflection puddle rain",
+    "a Ferris wheel reflected in a rain puddle",
     "carnival back lot behind rides",
-    "carnival generator truck back area",
-    "trailer park carnival workers housing",
-    "carnival back lot empty evening",
-    "funfair field afternoon setup",
+    "the back area of a carnival with a generator truck",
+    "the carnival workers' trailer park",
+    "an empty carnival back lot in the evening",
+    "a funfair field in the afternoon, rides being set up",
     "funfair at closing time lights going out",
     "carnival field dawn before opening",
     "carousel empty morning after",
-    "carnival field last night season",
-    "funfair entrance gates daytime",
+    "a carnival field on the last night of the season",
+    "funfair entrance gates in the daytime",
     "carnival midway dawn packing up",
-    "carnival field first light morning",
-    "fairground organ carousel music"
+    "a carnival field at first light",
+    "a fairground organ playing beside the carousel"
   ],
   "poses": [
     "both with arms in the air, mouths open in a scream of joy",
@@ -477,7 +477,6 @@
     "beautiful vs. ugly": "the thing that is both at once under carnival light",
     "winning vs. losing": "the prize and the walk home without it",
     "bright vs. dark": "the gap between the lit ride and the field beyond",
-    "together vs. alone in a crowd": "the loneliness of the midway",
     "magical vs. mechanical": "the ride and its engine",
     "season vs. end of season": "the carnival on its last night",
     "spectacle vs. ordinary": "the waltzer and the man who runs it",
@@ -488,56 +487,56 @@
     "innocent vs. knowing": "the child who believed and the adult who remembers"
   },
   "locTypes": {
-    "ferris wheel top night city glow": "outdoor",
-    "waltzers spinning neon blur night": "outdoor",
+    "the top of a Ferris wheel above a glowing city at night": "outdoor",
+    "waltzers spinning in a neon blur at night": "outdoor",
     "big wheel base looking up night": "both",
-    "carousel horses night lights spinning": "outdoor",
-    "big wheel gondola night suspended": "both",
-    "bumper cars overhead sparks night": "both",
-    "dodgems arena carnival neon": "both",
-    "helter skelter base night": "both",
-    "waltzer operator platform night": "both",
-    "dodgem car stationary waiting": "both",
+    "carousel horses spinning under night lights": "outdoor",
+    "a big wheel gondola hanging high in the night": "both",
+    "bumper cars with sparks flying overhead at night": "both",
+    "a neon dodgems arena": "both",
+    "the base of a helter skelter at night": "both",
+    "a waltzer operator's platform at night": "both",
+    "a dodgem car parked and waiting": "both",
     "waltzer stationary between rides": "both",
-    "candyfloss stall dusk light pink": "outdoor",
+    "a candyfloss stall glowing pink at dusk": "outdoor",
     "hook-a-duck stall fairground lights": "outdoor",
-    "coconut shy stall string lights": "outdoor",
-    "carnival food van candleapple dusk": "both",
-    "toffee apple stall amber light": "outdoor",
-    "test your strength tower carnival": "both",
-    "shooting gallery neon prizes": "both",
-    "prize soft toy stall overloaded": "both",
-    "cotton candy machine spinning pink": "both",
+    "a coconut shy under string lights": "outdoor",
+    "a carnival food van selling toffee apples at dusk": "both",
+    "a toffee apple stall in amber light": "outdoor",
+    "a test-your-strength tower": "both",
+    "a neon shooting gallery full of prizes": "both",
+    "a prize stall piled high with soft toys": "both",
+    "a cotton candy machine spinning pink": "both",
     "hook-a-duck water reflection lights": "both",
-    "prize wheel spin carnival neon": "both",
-    "ghost train entrance carnival night": "outdoor",
+    "a neon prize wheel mid-spin": "both",
+    "a ghost train entrance at the carnival at night": "outdoor",
     "hall of mirrors funfair interior": "both",
-    "fortune teller caravan carnival exterior": "outdoor",
-    "ghost train car interior dark": "indoor",
+    "a fortune teller's caravan at the carnival": "outdoor",
+    "inside a ghost train car in the dark": "indoor",
     "hall of mirrors reflection infinite": "both",
-    "carnival fire eater performance area": "both",
-    "candy stripe tent interior carnival": "indoor",
-    "carnival stage performance area": "both",
-    "carnival midway night both sides lit": "outdoor",
-    "carnival entrance arch neon night": "both",
-    "carnival crowd midway night": "both",
-    "carnival ticket booth night queue": "both",
-    "carnival arc lights full night": "both",
+    "a carnival performance area with a fire eater": "both",
+    "inside a candy-striped carnival tent": "indoor",
+    "a carnival stage": "both",
+    "a carnival midway at night, lit along every side": "outdoor",
+    "a neon carnival entrance arch at night": "both",
+    "a carnival crowd on the midway at night": "both",
+    "a carnival ticket booth with a queue at night": "both",
+    "carnival arc lights blazing at full night": "both",
     "carnival fireworks above ferris wheel": "outdoor",
-    "ferris wheel reflection puddle rain": "outdoor",
+    "a Ferris wheel reflected in a rain puddle": "outdoor",
     "carnival back lot behind rides": "both",
-    "carnival generator truck back area": "both",
-    "trailer park carnival workers housing": "outdoor",
-    "carnival back lot empty evening": "both",
-    "funfair field afternoon setup": "both",
+    "the back area of a carnival with a generator truck": "both",
+    "the carnival workers' trailer park": "outdoor",
+    "an empty carnival back lot in the evening": "both",
+    "a funfair field in the afternoon, rides being set up": "both",
     "funfair at closing time lights going out": "both",
     "carnival field dawn before opening": "outdoor",
     "carousel empty morning after": "outdoor",
-    "carnival field last night season": "outdoor",
-    "funfair entrance gates daytime": "both",
+    "a carnival field on the last night of the season": "outdoor",
+    "funfair entrance gates in the daytime": "both",
     "carnival midway dawn packing up": "outdoor",
-    "carnival field first light morning": "outdoor",
-    "fairground organ carousel music": "outdoor"
+    "a carnival field at first light": "outdoor",
+    "a fairground organ playing beside the carousel": "outdoor"
   },
   "connectors": [
     "in",

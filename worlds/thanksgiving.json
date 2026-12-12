@@ -6,7 +6,7 @@
   "tensions": [
     "gratitude vs. seconds",
     "abundance vs. appetite",
-    "together vs. apart",
+    "gathered vs. scattered",
     "tradition vs. change",
     "past vs. present",
     "the table vs. the game",
@@ -18,9 +18,9 @@
   "affinities": {
     "gratitude vs. seconds": {
       "locs": [
-        "thanksgiving table full harvest decorations afternoon",
-        "dining room set table thanksgiving anticipation",
-        "dining table empty setting thanksgiving anticipation"
+        "a Thanksgiving table laden with harvest decorations",
+        "a dining room with the Thanksgiving table set",
+        "a dining table with the places set, waiting for guests"
       ],
       "poses": [
         "both at the head of the table, hands clasped before the meal",
@@ -35,9 +35,9 @@
     },
     "abundance vs. appetite": {
       "locs": [
-        "dining room candles thanksgiving evening",
+        "a dining room with candles on Thanksgiving evening",
         "living room after dinner thanksgiving evening",
-        "thanksgiving table full harvest decorations afternoon"
+        "a Thanksgiving table laden with harvest decorations"
       ],
       "poses": [
         "both raising a glass over the laden feast",
@@ -50,11 +50,11 @@
         "autumn knitwear and smart trousers each"
       ]
     },
-    "together vs. apart": {
+    "gathered vs. scattered": {
       "locs": [
-        "parade crowd thanksgiving morning city",
-        "small town parade thanksgiving morning",
-        "airport arrival thanksgiving reunion"
+        "a city parade crowd on Thanksgiving morning",
+        "a small-town Thanksgiving parade",
+        "an airport arrivals hall, a Thanksgiving reunion"
       ],
       "poses": [
         "both hugging tightly, bags dropped at their feet",
@@ -69,9 +69,9 @@
     },
     "tradition vs. change": {
       "locs": [
-        "kitchen cooking thanksgiving morning steam",
-        "kitchen table morning coffee thanksgiving preparation",
-        "supermarket thanksgiving eve last minute"
+        "a steamy kitchen on Thanksgiving morning",
+        "a kitchen table with morning coffee, Thanksgiving preparations under way",
+        "a supermarket on Thanksgiving eve, a last-minute shop"
       ],
       "poses": [
         "both cooking, flour on their noses",
@@ -86,9 +86,9 @@
     },
     "past vs. present": {
       "locs": [
-        "front porch autumn leaves afternoon golden",
-        "front door wreath autumn thanksgiving",
-        "backyard afternoon thanksgiving football"
+        "a front porch with golden autumn leaves",
+        "a front door with an autumn wreath",
+        "a backyard on Thanksgiving afternoon, a football game under way"
       ],
       "poses": [
         "both walking arm in arm through falling leaves",
@@ -103,9 +103,9 @@
     },
     "the table vs. the game": {
       "locs": [
-        "dining room set table thanksgiving anticipation",
-        "dining table empty setting thanksgiving anticipation",
-        "dining room candles thanksgiving evening"
+        "a dining room with the Thanksgiving table set",
+        "a dining table with the places set, waiting for guests",
+        "a dining room with candles on Thanksgiving evening"
       ],
       "poses": [
         "both laughing, passing dishes around",
@@ -120,9 +120,9 @@
     },
     "warmth vs. obligation": {
       "locs": [
-        "autumn farm stand harvest thanksgiving morning",
+        "an autumn farm stand heaped with harvest",
         "kitchen sink washing up thanksgiving evening",
-        "kitchen cooking thanksgiving morning steam"
+        "a steamy kitchen on Thanksgiving morning"
       ],
       "poses": [
         "both washing up side by side, laughing",
@@ -138,8 +138,8 @@
     "feast vs. fun": {
       "locs": [
         "living room after dinner thanksgiving evening",
-        "thanksgiving table full harvest decorations afternoon",
-        "dining room set table thanksgiving anticipation"
+        "a Thanksgiving table laden with harvest decorations",
+        "a dining room with the Thanksgiving table set"
       ],
       "poses": [
         "both at the head of the table, hands clasped before the meal",
@@ -154,9 +154,9 @@
     },
     "family vs. chosen family": {
       "locs": [
-        "family living room thanksgiving afternoon football",
-        "parade crowd thanksgiving morning city",
-        "small town parade thanksgiving morning"
+        "a family living room with the football on, Thanksgiving afternoon",
+        "a city parade crowd on Thanksgiving morning",
+        "a small-town Thanksgiving parade"
       ],
       "poses": [
         "both cheering the passing floats",
@@ -171,9 +171,9 @@
     },
     "home vs. holiday": {
       "locs": [
-        "autumn park walk thanksgiving afternoon",
+        "an autumn park path on Thanksgiving afternoon",
         "backyard bonfire after thanksgiving evening",
-        "neighbourhood thanksgiving morning quiet"
+        "a quiet neighbourhood street on Thanksgiving morning"
       ],
       "poses": [
         "both tossing a ball, laughing",
@@ -188,26 +188,26 @@
     }
   },
   "locs": [
-    "kitchen cooking thanksgiving morning steam",
-    "kitchen table morning coffee thanksgiving preparation",
-    "supermarket thanksgiving eve last minute",
-    "autumn farm stand harvest thanksgiving morning",
+    "a steamy kitchen on Thanksgiving morning",
+    "a kitchen table with morning coffee, Thanksgiving preparations under way",
+    "a supermarket on Thanksgiving eve, a last-minute shop",
+    "an autumn farm stand heaped with harvest",
     "kitchen sink washing up thanksgiving evening",
-    "thanksgiving table full harvest decorations afternoon",
-    "dining room set table thanksgiving anticipation",
-    "dining table empty setting thanksgiving anticipation",
-    "dining room candles thanksgiving evening",
+    "a Thanksgiving table laden with harvest decorations",
+    "a dining room with the Thanksgiving table set",
+    "a dining table with the places set, waiting for guests",
+    "a dining room with candles on Thanksgiving evening",
     "living room after dinner thanksgiving evening",
-    "front porch autumn leaves afternoon golden",
-    "front door wreath autumn thanksgiving",
-    "backyard afternoon thanksgiving football",
-    "autumn park walk thanksgiving afternoon",
+    "a front porch with golden autumn leaves",
+    "a front door with an autumn wreath",
+    "a backyard on Thanksgiving afternoon, a football game under way",
+    "an autumn park path on Thanksgiving afternoon",
     "backyard bonfire after thanksgiving evening",
-    "neighbourhood thanksgiving morning quiet",
-    "parade crowd thanksgiving morning city",
-    "small town parade thanksgiving morning",
-    "airport arrival thanksgiving reunion",
-    "family living room thanksgiving afternoon football"
+    "a quiet neighbourhood street on Thanksgiving morning",
+    "a city parade crowd on Thanksgiving morning",
+    "a small-town Thanksgiving parade",
+    "an airport arrivals hall, a Thanksgiving reunion",
+    "a family living room with the football on, Thanksgiving afternoon"
   ],
   "poses": [
     "both cooking, flour on their noses",
@@ -244,26 +244,26 @@
     "family vs. chosen family": "the table you were born to and the one you chose"
   },
   "locTypes": {
-    "kitchen cooking thanksgiving morning steam": "indoor",
-    "kitchen table morning coffee thanksgiving preparation": "indoor",
-    "supermarket thanksgiving eve last minute": "both",
-    "autumn farm stand harvest thanksgiving morning": "outdoor",
+    "a steamy kitchen on Thanksgiving morning": "indoor",
+    "a kitchen table with morning coffee, Thanksgiving preparations under way": "indoor",
+    "a supermarket on Thanksgiving eve, a last-minute shop": "both",
+    "an autumn farm stand heaped with harvest": "outdoor",
     "kitchen sink washing up thanksgiving evening": "indoor",
-    "thanksgiving table full harvest decorations afternoon": "both",
-    "dining room set table thanksgiving anticipation": "indoor",
-    "dining table empty setting thanksgiving anticipation": "both",
-    "dining room candles thanksgiving evening": "indoor",
+    "a Thanksgiving table laden with harvest decorations": "both",
+    "a dining room with the Thanksgiving table set": "indoor",
+    "a dining table with the places set, waiting for guests": "both",
+    "a dining room with candles on Thanksgiving evening": "indoor",
     "living room after dinner thanksgiving evening": "indoor",
-    "front porch autumn leaves afternoon golden": "outdoor",
-    "front door wreath autumn thanksgiving": "outdoor",
-    "backyard afternoon thanksgiving football": "both",
-    "autumn park walk thanksgiving afternoon": "outdoor",
+    "a front porch with golden autumn leaves": "outdoor",
+    "a front door with an autumn wreath": "outdoor",
+    "a backyard on Thanksgiving afternoon, a football game under way": "both",
+    "an autumn park path on Thanksgiving afternoon": "outdoor",
     "backyard bonfire after thanksgiving evening": "both",
-    "neighbourhood thanksgiving morning quiet": "both",
-    "parade crowd thanksgiving morning city": "outdoor",
-    "small town parade thanksgiving morning": "outdoor",
-    "airport arrival thanksgiving reunion": "both",
-    "family living room thanksgiving afternoon football": "indoor"
+    "a quiet neighbourhood street on Thanksgiving morning": "both",
+    "a city parade crowd on Thanksgiving morning": "outdoor",
+    "a small-town Thanksgiving parade": "outdoor",
+    "an airport arrivals hall, a Thanksgiving reunion": "both",
+    "a family living room with the football on, Thanksgiving afternoon": "indoor"
   },
   "connectors": [
     "in",

@@ -196,6 +196,7 @@ FULLTEST = r"""
    for(var i=0;i<600;i++){unlock();(i%2?spinUnlocked:randomizeAll)();n++; if(S.pose&&!_isGeneric(S.pose)&&!poseFits(S.pose,k)) unfit++; var p=buildPromptString(); if(FORB[k].test(p)){bad++; if(!res['s_'+k]){var q=p.search(FORB[k]); res['s_'+k]=p.slice(Math.max(0,q-70),q+50);}}}
    res['subj_'+k]={n:n,unfit:unfit,bad:bad};});
  S.subject='couple';
+ var errs=0; for(var di=0;di<300;di++){var dw=pick(WORLDS); S.world=dw.id; S.tension=pick(dw.tensions); S.loc=pick(dw.locs); S.subject=['couple','solo','group'][di%3]==='couple'?'couple':__IDS[['couple','solo','group'][di%3]]; try{populateDial('pose');populateDial('look');populatePoseForSubject();}catch(e){errs++;}} res.dialErrs=errs; S.subject='couple';
  console.log('@@F@@'+JSON.stringify(res));process.exit(0);
 })();
 """
@@ -212,6 +213,7 @@ try:
         _s = fr.get("subj_" + _kind) or {"n": 0, "unfit": 1, "bad": 1}
         check(_s["unfit"] == 0 and _s["bad"] == 0, f"full generator {_kind}: {_s['n']} randomize/spin draws, every pose fits and every prompt reads correctly")
         if _s["unfit"] or _s["bad"]: print("      ", _s, "|", fr.get("s_" + _kind))
+    check(fr.get("dialErrs", 1) == 0, "the pose and wardrobe dropdowns rebuild without errors for any chosen location, in all three subjects")
 except Exception as ex:
     warn("could not run the full page's randomizers in the stub DOM: " + str(ex)[:200])
 
@@ -272,6 +274,41 @@ _p = run_js(STUBS + data + "\n" + inline_of(index, "function generate()") + _WP,
 check(_p["all"] == len(W) and _p["none"] == 0, f"an empty search shows all {len(W)} worlds and a nonsense search shows none")
 check("dancefloor" in _p["dance"] and "heist" in _p["vault"], "search finds worlds by name and by subtitle (dance -> The Dance Floor, vault -> The Heist)")
 check(_p["ok"] is True, "building the chips, searching and opening or closing the sheet runs without errors")
+
+print("\n11. Content quality")
+_LEAK = re.compile(r"\bboth\b|\bcouples?\b|\btogether\b|\btwo (?:figures|people)\b|\bjust two\b", re.I)
+_leaks = [(i, l) for i, w in W.items() for l in w["locs"] if _LEAK.search(l)]
+check(not _leaks, f"no location mentions the people in the picture ({_leaks[:3]})")
+_FUNC = set("a an the of with at in on under above after before from by and to for over into beside behind near between through along across around inside outside beneath below against toward towards out up down off past within without beyond amid among".split())
+_TAIL = set("night evening morning afternoon dawn dusk midnight empty dramatic quiet formal simple careful intimate ordinary alone dim daytime early late closed locked lit".split())
+def _clipped(l):
+    ws = re.findall(r"[a-z']+", l.lower())
+    return len(ws) >= 4 and not (set(ws) & _FUNC) and ws[-1] in _TAIL
+_nclip = sum(1 for w in W.values() for l in w["locs"] if _clipped(l))
+check(_nclip <= 100, f"clipped location names are not growing ({_nclip} now, ceiling 100)")
+_gl = re.compile(r"battlefield|\bslum\b|bullet holes|witch trial|hospital", re.I)
+_bad = [(i, l) for i, w in W.items() if i != "mystery" for l in w["locs"] if _gl.search(l)]
+check(not _bad, f"no battlefield, slum or hospital locations outside Mystery ({_bad[:3]})")
+_mild = re.compile(r"\b(apart|gone|broken|faded|empty room)\b", re.I)
+_mt = [(i, t) for i, w in W.items() for t in w["tensions"] if _mild.search(t)]
+check(not _mt, f"no tension label reads sad ({_mt[:3]})")
+_GEN = re.compile(r"^(?:both\s+)?(?:standing|sitting|looking|smiling|posing|walking|laughing|facing|leaning|talking|waiting)\b", re.I)
+_nb = sum(1 for w in W.values() for p in w["poses"] if len(p.split()) <= 5 or (_GEN.match(p) and "," not in p and len(p.split()) <= 8))
+check(_nb <= 108, f"bland-looking poses are not growing ({_nb} now, ceiling 108)")
+_U = r"""
+;(function(){var r={};
+ var w=WORLDS.filter(function(x){return x.id==='heist';})[0]; var loc=w.locs[0];
+ var fit=locFitItems(w,loc,'poses'); r.fit=fit.length; r.subset=fit.every(function(p){return w.poses.indexOf(p)>-1;});
+ r.none=locFitItems(w,'not a real place','poses').length;
+ r.share=adaptPose('both sharing a flask on a rock, backs to the weather','solo');
+ r.clink=adaptPose('both clinking glasses, eyes locked','solo');
+ r.oneother=adaptPose('one standing tall other leaning close in a tall vertical composition','solo');
+ r.still=adaptPose('both sharing a joke with each other','solo');
+ console.log('@@U@@'+JSON.stringify(r));process.exit(0);})();
+"""
+_u = run_js(STUBS + data + "\n" + inline_of(index, "function generate()") + _U, "@@U@@")
+check(_u["fit"] > 0 and _u["subset"] and _u["none"] == 0, "a location finds the poses of its own scene (and nothing for an unknown place)")
+check(_u["share"] and _u["share"].startswith("enjoying a flask") and _u["clink"] and "raising a glass" in _u["clink"] and _u["oneother"] == "standing tall" and _u["still"] is None, "Solo converts 'sharing a flask', 'clinking glasses' and 'one X other Y', and still rejects true two-person poses")
 
 print("\n10. Help text")
 _tips = re.findall(r'<div class="tip-label"[^>]*>(\d+) —', full)

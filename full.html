@@ -1734,16 +1734,23 @@ function populatePoseForSubject(){
   const sel=document.getElementById('s-pose'); if(!sel) return;
   const w=getWorld();
   sel.innerHTML='<option value="">— pose —</option><option value="__ai__">✦ AI decides</option>';
-  const add=function(list,label){
-    const items=list.filter(function(p){return poseFits(p,kind);});
-    if(!items.length) return;
-    const g=document.createElement('optgroup'); g.label=label;
-    items.forEach(function(p){var o=document.createElement('option'); o.value=p; o.textContent=adaptPose(p,kind); g.appendChild(o);});
-    sel.appendChild(g);
-  };
-  const aff=w&&S.tension&&w.affinities&&w.affinities[S.tension]?(w.affinities[S.tension].poses||[]):[];
-  if(aff.length) add(aff,'Matched to this tension');
-  if(w) add(w.poses.filter(function(p){return aff.indexOf(p)<0;}),'More from this world');
+  const fits=function(list){return list.filter(function(p){return poseFits(p,kind);});};
+  const A=(w&&S.tension&&w.affinities&&w.affinities[S.tension])||null;
+  const aff=fits(A?(A.poses||[]):[]);
+  const fit=fits(locFitItems(w,S.loc,'poses')).filter(function(p){return aff.indexOf(p)<0;});
+  const mismatch=!!(S.loc&&S.loc!=='__ai__'&&A&&(A.locs||[]).length&&A.locs.indexOf(S.loc)<0);
+  const groups=[];
+  if(mismatch&&fit.length) groups.push(['Fits this location',fit]);
+  if(aff.length) groups.push(['Matched to this tension',aff]);
+  if(!mismatch&&fit.length) groups.push(['Fits this location',fit]);
+  const used={}; groups.forEach(function(g){g[1].forEach(function(p){used[p]=1;});});
+  if(w) groups.push(['More from this world',fits(w.poses).filter(function(p){return !used[p];})]);
+  groups.forEach(function(g){
+    if(!g[1].length) return;
+    const og=document.createElement('optgroup'); og.label=g[0];
+    g[1].forEach(function(p){var o=document.createElement('option'); o.value=p; o.textContent=adaptPose(p,kind); og.appendChild(o);});
+    sel.appendChild(og);
+  });
   const gen=kind==='solo'?SOLO_POSES:GROUP_POSES;
   const g2=document.createElement('optgroup'); g2.label=kind==='solo'?'Solo poses':'Group poses';
   gen.forEach(function(p){var o=document.createElement('option'); o.value=p; o.textContent=p; g2.appendChild(o);});
@@ -2037,6 +2044,8 @@ if(typeof randomizeAll==='function'){var __t_ra=randomizeAll; randomizeAll=funct
 
 if(typeof openHelp==='function'){var __t_oh=openHelp; openHelp=function(){track('help_open',{page:'full',which:'tips'});return __t_oh.apply(this,arguments);};}
 if(typeof openHowTo==='function'){var __t_oht=openHowTo; openHowTo=function(){track('help_open',{page:'full',which:'howto'});return __t_oht.apply(this,arguments);};}
+
+if(typeof onDialChange==='function'){var __t_odc=onDialChange; onDialChange=function(k){var r=__t_odc.apply(this,arguments); if(k==='loc'){ try{ populatePoseForSubject(); populateDial('look'); }catch(e){} } return r;};}
 </script>
 <!-- Buy Me a Coffee Widget -->
 <script data-name="BMC-Widget" data-cfasync="false"

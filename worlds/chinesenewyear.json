@@ -18,9 +18,9 @@
   "affinities": {
     "old vs. new": {
       "locs": [
-        "lion dance street performance chinese new year morning",
-        "chinatown parade dragon lion dance day",
-        "community hall chinese new year celebration"
+        "a lion dance in the street on New Year morning",
+        "a Chinatown parade with dragon and lion dances",
+        "a community hall decked out for New Year"
       ],
       "poses": [
         "both ducking as the lion sweeps past",
@@ -35,9 +35,9 @@
     },
     "luck vs. mischief": {
       "locs": [
-        "chinese new year lanterns street night red gold",
-        "lantern festival street night chinese new year",
-        "night market chinese new year lanterns evening"
+        "a street hung with red and gold lanterns at night",
+        "a lantern festival street at night",
+        "a night market under New Year lanterns"
       ],
       "poses": [
         "both holding up glowing lanterns, faces lit red",
@@ -52,9 +52,9 @@
     },
     "together vs. scattered": {
       "locs": [
-        "family reunion dinner table chinese new year eve",
-        "family home decorations red gold new year",
-        "dumpling making family table new year eve"
+        "a family reunion dinner table on New Year's Eve",
+        "a family home decorated in red and gold",
+        "a family table making dumplings on New Year's Eve"
       ],
       "poses": [
         "both seated at a crowded table, passing dishes",
@@ -69,9 +69,9 @@
     },
     "tradition vs. change": {
       "locs": [
-        "temple prayers new year morning incense",
-        "temple fair new year blessing morning",
-        "market new year goods red decorations morning"
+        "a temple courtyard curling with incense on New Year morning",
+        "a temple fair on New Year morning",
+        "a market stacked with red New Year decorations"
       ],
       "poses": [
         "both bowing, smoke curling around them",
@@ -86,8 +86,8 @@
     },
     "past vs. future": {
       "locs": [
-        "fireworks chinatown street midnight new year",
-        "harbour fireworks chinese new year midnight"
+        "a Chinatown street under midnight fireworks",
+        "a harbour lit by New Year fireworks at midnight"
       ],
       "poses": [
         "both gazing up at bursting colour, faces glowing",
@@ -102,9 +102,9 @@
     },
     "the family table vs. the world outside": {
       "locs": [
-        "restaurant family new year dinner formal",
-        "family home new year eve countdown midnight",
-        "red envelope giving family chinese new year"
+        "a restaurant laid out for a family New Year dinner",
+        "a family home counting down to the New Year",
+        "a family home where red envelopes are given"
       ],
       "poses": [
         "both seated at a crowded table, passing dishes",
@@ -119,9 +119,9 @@
     },
     "red vs. the ordinary": {
       "locs": [
-        "chinese new year fair stalls lights evening",
-        "chinatown exterior red lanterns night",
-        "chinese new year lanterns street night red gold"
+        "a New Year fair of lit stalls in the evening",
+        "a Chinatown street under red lanterns at night",
+        "a street hung with red and gold lanterns at night"
       ],
       "poses": [
         "both holding up glowing lanterns, faces lit red",
@@ -136,8 +136,8 @@
     },
     "celebration vs. longing": {
       "locs": [
-        "harbour fireworks chinese new year midnight",
-        "fireworks chinatown street midnight new year"
+        "a harbour lit by New Year fireworks at midnight",
+        "a Chinatown street under midnight fireworks"
       ],
       "poses": [
         "both gazing up at bursting colour, faces glowing",
@@ -152,9 +152,9 @@
     },
     "the year ending vs. the year beginning": {
       "locs": [
-        "flower market new year morning purchases",
-        "temple prayers new year morning incense",
-        "temple fair new year blessing morning"
+        "a flower market buying blossoms for the New Year",
+        "a temple courtyard curling with incense on New Year morning",
+        "a temple fair on New Year morning"
       ],
       "poses": [
         "both bowing, smoke curling around them",
@@ -169,9 +169,9 @@
     },
     "home vs. diaspora": {
       "locs": [
-        "family reunion dinner table chinese new year eve",
-        "family home decorations red gold new year",
-        "dumpling making family table new year eve"
+        "a family reunion dinner table on New Year's Eve",
+        "a family home decorated in red and gold",
+        "a family table making dumplings on New Year's Eve"
       ],
       "poses": [
         "both seated at a crowded table, passing dishes",
@@ -186,26 +186,26 @@
     }
   },
   "locs": [
-    "chinese new year lanterns street night red gold",
-    "lantern festival street night chinese new year",
-    "night market chinese new year lanterns evening",
-    "chinese new year fair stalls lights evening",
-    "chinatown exterior red lanterns night",
-    "lion dance street performance chinese new year morning",
-    "chinatown parade dragon lion dance day",
-    "community hall chinese new year celebration",
-    "family reunion dinner table chinese new year eve",
-    "family home decorations red gold new year",
-    "dumpling making family table new year eve",
-    "restaurant family new year dinner formal",
-    "family home new year eve countdown midnight",
-    "red envelope giving family chinese new year",
-    "temple prayers new year morning incense",
-    "temple fair new year blessing morning",
-    "market new year goods red decorations morning",
-    "flower market new year morning purchases",
-    "fireworks chinatown street midnight new year",
-    "harbour fireworks chinese new year midnight"
+    "a street hung with red and gold lanterns at night",
+    "a lantern festival street at night",
+    "a night market under New Year lanterns",
+    "a New Year fair of lit stalls in the evening",
+    "a Chinatown street under red lanterns at night",
+    "a lion dance in the street on New Year morning",
+    "a Chinatown parade with dragon and lion dances",
+    "a community hall decked out for New Year",
+    "a family reunion dinner table on New Year's Eve",
+    "a family home decorated in red and gold",
+    "a family table making dumplings on New Year's Eve",
+    "a restaurant laid out for a family New Year dinner",
+    "a family home counting down to the New Year",
+    "a family home where red envelopes are given",
+    "a temple courtyard curling with incense on New Year morning",
+    "a temple fair on New Year morning",
+    "a market stacked with red New Year decorations",
+    "a flower market buying blossoms for the New Year",
+    "a Chinatown street under midnight fireworks",
+    "a harbour lit by New Year fireworks at midnight"
   ],
   "poses": [
     "both holding up glowing lanterns, faces lit red",
@@ -251,26 +251,26 @@
     "home vs. diaspora": "chinese new year in the country you left and the country you’re in"
   },
   "locTypes": {
-    "chinese new year lanterns street night red gold": "outdoor",
-    "lantern festival street night chinese new year": "outdoor",
-    "night market chinese new year lanterns evening": "outdoor",
-    "chinese new year fair stalls lights evening": "both",
-    "chinatown exterior red lanterns night": "outdoor",
-    "lion dance street performance chinese new year morning": "outdoor",
-    "chinatown parade dragon lion dance day": "outdoor",
-    "community hall chinese new year celebration": "indoor",
-    "family reunion dinner table chinese new year eve": "both",
-    "family home decorations red gold new year": "indoor",
-    "dumpling making family table new year eve": "both",
-    "restaurant family new year dinner formal": "indoor",
-    "family home new year eve countdown midnight": "indoor",
-    "red envelope giving family chinese new year": "both",
-    "temple prayers new year morning incense": "both",
-    "temple fair new year blessing morning": "outdoor",
-    "market new year goods red decorations morning": "both",
-    "flower market new year morning purchases": "outdoor",
-    "fireworks chinatown street midnight new year": "outdoor",
-    "harbour fireworks chinese new year midnight": "outdoor"
+    "a street hung with red and gold lanterns at night": "outdoor",
+    "a lantern festival street at night": "outdoor",
+    "a night market under New Year lanterns": "outdoor",
+    "a New Year fair of lit stalls in the evening": "both",
+    "a Chinatown street under red lanterns at night": "outdoor",
+    "a lion dance in the street on New Year morning": "outdoor",
+    "a Chinatown parade with dragon and lion dances": "outdoor",
+    "a community hall decked out for New Year": "indoor",
+    "a family reunion dinner table on New Year's Eve": "both",
+    "a family home decorated in red and gold": "indoor",
+    "a family table making dumplings on New Year's Eve": "both",
+    "a restaurant laid out for a family New Year dinner": "indoor",
+    "a family home counting down to the New Year": "indoor",
+    "a family home where red envelopes are given": "both",
+    "a temple courtyard curling with incense on New Year morning": "both",
+    "a temple fair on New Year morning": "outdoor",
+    "a market stacked with red New Year decorations": "both",
+    "a flower market buying blossoms for the New Year": "outdoor",
+    "a Chinatown street under midnight fireworks": "outdoor",
+    "a harbour lit by New Year fireworks at midnight": "outdoor"
   },
   "connectors": [
     "in",

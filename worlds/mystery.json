@@ -26,54 +26,54 @@
     "ending vs. cliffhanger"
   ],
   "locs": [
-    "abandoned asylum corridor tiles",
-    "derelict carnival midway",
+    "a tiled corridor of an abandoned asylum",
+    "a derelict carnival midway",
     "lighthouse keeper's cottage at night",
-    "ruined manor house exterior",
-    "fog-covered graveyard path",
-    "drowned village reservoir edge",
-    "church crypt entrance stone",
-    "sanatorium courtyard overgrown",
-    "haunted B&B corridor creaking",
-    "institution corridor peeling",
-    "abandoned school classroom",
-    "empty hospital corridor night",
-    "fog-bound forest path no end",
-    "empty motel parking lot night",
+    "the exterior of a ruined manor house",
+    "a fog-covered graveyard path",
+    "the edge of a reservoir above a drowned village",
+    "a stone church crypt entrance",
+    "an overgrown sanatorium courtyard",
+    "a creaking corridor in a haunted B&B",
+    "a corridor of peeling paint in an old institution",
+    "an abandoned school classroom",
+    "an empty hospital corridor at night",
+    "a fog-bound forest path that seems to have no end",
+    "an empty motel parking lot at night",
     "underground tunnel bricked-up end",
-    "estate maze centre alone",
-    "walled garden overgrown locked",
-    "numbers station forest clearing",
-    "black site exterior ordinary",
-    "Victorian factory floor dark",
-    "basement flooded ankle deep",
+    "the centre of an estate maze",
+    "a locked, overgrown walled garden",
+    "a forest clearing with a numbers station",
+    "the ordinary-looking exterior of a hidden compound",
+    "a dark Victorian factory floor",
+    "a basement flooded ankle-deep",
     "candlelit cellar steps",
-    "secret passage bookcase entrance",
-    "locked library night window",
-    "old clock tower interior",
-    "photography darkroom red light",
-    "radio station night empty",
-    "print room old newspaper rotary",
+    "a secret passage behind a bookcase",
+    "a locked library at night, a window ajar",
+    "the inside of an old clock tower",
+    "a photography darkroom bathed in red light",
+    "an empty radio station at night",
+    "an old newspaper print room with a clattering rotary press",
     "museum after hours case lit",
-    "archive basement box rows",
+    "an archive basement of endless boxes",
     "attic trapdoor looking down",
     "country house library fire out",
     "speakeasy behind bookcase",
-    "police evidence room dim",
-    "detective agency door frosted glass",
-    "private eye office desk",
-    "smoke-filled bar information",
-    "dockside warehouse meeting",
-    "industrial estate unit door",
-    "locked room diagram scene",
+    "a dim police evidence room",
+    "a detective agency door with frosted glass",
+    "a private eye's office desk",
+    "a smoke-filled bar where information changes hands",
+    "a dockside warehouse meeting",
+    "an industrial estate unit door",
+    "a locked room with a chalk diagram on the floor",
     "crime scene before police arrive",
-    "film noir street lamp rain",
-    "1940s diner counter night",
-    "jazz club back room door",
-    "whodunit manor hall chandelier",
-    "old hotel corridor 3am",
-    "village pub empty late",
-    "empty theatre balcony creaking",
+    "a film noir street lamp in the rain",
+    "a 1940s diner counter at night",
+    "the back-room door of a jazz club",
+    "a whodunit manor hall under a chandelier",
+    "an old hotel corridor at 3am",
+    "an empty village pub late at night",
+    "a creaking balcony in an empty theatre",
     "grand staircase under a portrait whose eyes seem to follow",
     "ballroom of covered furniture and one lit chandelier"
   ],
@@ -127,8 +127,8 @@
   "affinities": {
     "stalker vs. sleuth": {
       "locs": [
-        "fog-bound forest path no end",
-        "empty motel parking lot night",
+        "a fog-bound forest path that seems to have no end",
+        "an empty motel parking lot at night",
         "underground tunnel bricked-up end"
       ],
       "poses": [
@@ -145,8 +145,8 @@
     "known vs. hidden": {
       "locs": [
         "candlelit cellar steps",
-        "secret passage bookcase entrance",
-        "locked library night window"
+        "a secret passage behind a bookcase",
+        "a locked library at night, a window ajar"
       ],
       "poses": [
         "both pushing a hidden panel open, lantern raised",
@@ -161,8 +161,8 @@
     },
     "calm vs. chills": {
       "locs": [
-        "abandoned asylum corridor tiles",
-        "derelict carnival midway",
+        "a tiled corridor of an abandoned asylum",
+        "a derelict carnival midway",
         "lighthouse keeper's cottage at night"
       ],
       "poses": [
@@ -178,9 +178,9 @@
     },
     "safe vs. exposed": {
       "locs": [
-        "estate maze centre alone",
-        "walled garden overgrown locked",
-        "numbers station forest clearing"
+        "the centre of an estate maze",
+        "a locked, overgrown walled garden",
+        "a forest clearing with a numbers station"
       ],
       "poses": [
         "both stopping at a locked gate, an old key raised",
@@ -195,9 +195,9 @@
     },
     "alone vs. watched": {
       "locs": [
-        "ruined manor house exterior",
-        "fog-covered graveyard path",
-        "drowned village reservoir edge"
+        "the exterior of a ruined manor house",
+        "a fog-covered graveyard path",
+        "the edge of a reservoir above a drowned village"
       ],
       "poses": [
         "both frozen mid-step, listening hard, eyes scanning the dark",
@@ -212,9 +212,9 @@
     },
     "escape vs. cornered": {
       "locs": [
-        "black site exterior ordinary",
-        "Victorian factory floor dark",
-        "basement flooded ankle deep"
+        "the ordinary-looking exterior of a hidden compound",
+        "a dark Victorian factory floor",
+        "a basement flooded ankle-deep"
       ],
       "poses": [
         "both running hand in hand through the trees, torch beam bouncing",
@@ -229,9 +229,9 @@
     },
     "truth vs. illusion": {
       "locs": [
-        "old clock tower interior",
-        "photography darkroom red light",
-        "radio station night empty"
+        "the inside of an old clock tower",
+        "a photography darkroom bathed in red light",
+        "an empty radio station at night"
       ],
       "poses": [
         "one picking a lock, the other watching the corridor",
@@ -246,9 +246,9 @@
     },
     "silence vs. shriek": {
       "locs": [
-        "church crypt entrance stone",
-        "sanatorium courtyard overgrown",
-        "haunted B&B corridor creaking"
+        "a stone church crypt entrance",
+        "an overgrown sanatorium courtyard",
+        "a creaking corridor in a haunted B&B"
       ],
       "poses": [
         "both pressed against the wall as a shadow slides past, breath held",
@@ -263,9 +263,9 @@
     },
     "light vs. shadow": {
       "locs": [
-        "police evidence room dim",
-        "detective agency door frosted glass",
-        "private eye office desk"
+        "a dim police evidence room",
+        "a detective agency door with frosted glass",
+        "a private eye's office desk"
       ],
       "poses": [
         "both leaning over a desk lit by a single lamp, studying a photograph",
@@ -280,9 +280,9 @@
     },
     "real vs. imagined": {
       "locs": [
-        "institution corridor peeling",
-        "abandoned school classroom",
-        "empty hospital corridor night"
+        "a corridor of peeling paint in an old institution",
+        "an abandoned school classroom",
+        "an empty hospital corridor at night"
       ],
       "poses": [
         "both stopping short as something moves in the shadows, chins up",
@@ -297,9 +297,9 @@
     },
     "found vs. lost": {
       "locs": [
-        "whodunit manor hall chandelier",
-        "old hotel corridor 3am",
-        "village pub empty late"
+        "a whodunit manor hall under a chandelier",
+        "an old hotel corridor at 3am",
+        "an empty village pub late at night"
       ],
       "poses": [
         "both descending the staircase, a hand on the banister, eyes sharp",
@@ -314,7 +314,7 @@
     },
     "still vs. fleeing": {
       "locs": [
-        "empty theatre balcony creaking",
+        "a creaking balcony in an empty theatre",
         "grand staircase under a portrait whose eyes seem to follow",
         "ballroom of covered furniture and one lit chandelier"
       ],
@@ -331,9 +331,9 @@
     },
     "door vs. threshold": {
       "locs": [
-        "print room old newspaper rotary",
+        "an old newspaper print room with a clattering rotary press",
         "museum after hours case lit",
-        "archive basement box rows"
+        "an archive basement of endless boxes"
       ],
       "poses": [
         "both leaning over an old map in torchlight, heads together",
@@ -348,9 +348,9 @@
     },
     "clue vs. cul-de-sac": {
       "locs": [
-        "smoke-filled bar information",
-        "dockside warehouse meeting",
-        "industrial estate unit door"
+        "a smoke-filled bar where information changes hands",
+        "a dockside warehouse meeting",
+        "an industrial estate unit door"
       ],
       "poses": [
         "one pointing at the evidence, the other photographing it",
@@ -365,9 +365,9 @@
     },
     "breath vs. held breath": {
       "locs": [
-        "whodunit manor hall chandelier",
-        "old hotel corridor 3am",
-        "village pub empty late"
+        "a whodunit manor hall under a chandelier",
+        "an old hotel corridor at 3am",
+        "an empty village pub late at night"
       ],
       "poses": [
         "both listening at a door, a finger to their lips",
@@ -382,8 +382,8 @@
     },
     "footstep vs. silence": {
       "locs": [
-        "abandoned asylum corridor tiles",
-        "derelict carnival midway",
+        "a tiled corridor of an abandoned asylum",
+        "a derelict carnival midway",
         "lighthouse keeper's cottage at night"
       ],
       "poses": [
@@ -399,9 +399,9 @@
     },
     "face vs. mask": {
       "locs": [
-        "locked room diagram scene",
+        "a locked room with a chalk diagram on the floor",
         "crime scene before police arrive",
-        "film noir street lamp rain"
+        "a film noir street lamp in the rain"
       ],
       "poses": [
         "both stepping out of the rain into a doorway, collars up, cool and watchful",
@@ -433,7 +433,7 @@
     },
     "reflection vs. self": {
       "locs": [
-        "empty theatre balcony creaking",
+        "a creaking balcony in an empty theatre",
         "grand staircase under a portrait whose eyes seem to follow",
         "ballroom of covered furniture and one lit chandelier"
       ],
@@ -450,9 +450,9 @@
     },
     "ending vs. cliffhanger": {
       "locs": [
-        "1940s diner counter night",
-        "jazz club back room door",
-        "police evidence room dim"
+        "a 1940s diner counter at night",
+        "the back-room door of a jazz club",
+        "a dim police evidence room"
       ],
       "poses": [
         "both reading a note by the glow of a match",
@@ -481,54 +481,54 @@
     "memory vs. forgetting": "memory and the river that takes it"
   },
   "locTypes": {
-    "abandoned asylum corridor tiles": "indoor",
-    "derelict carnival midway": "both",
+    "a tiled corridor of an abandoned asylum": "indoor",
+    "a derelict carnival midway": "both",
     "lighthouse keeper's cottage at night": "both",
-    "ruined manor house exterior": "outdoor",
-    "fog-covered graveyard path": "outdoor",
-    "drowned village reservoir edge": "outdoor",
-    "church crypt entrance stone": "indoor",
-    "sanatorium courtyard overgrown": "outdoor",
-    "haunted B&B corridor creaking": "indoor",
-    "institution corridor peeling": "indoor",
-    "abandoned school classroom": "indoor",
-    "empty hospital corridor night": "indoor",
-    "fog-bound forest path no end": "outdoor",
-    "empty motel parking lot night": "both",
+    "the exterior of a ruined manor house": "outdoor",
+    "a fog-covered graveyard path": "outdoor",
+    "the edge of a reservoir above a drowned village": "outdoor",
+    "a stone church crypt entrance": "indoor",
+    "an overgrown sanatorium courtyard": "outdoor",
+    "a creaking corridor in a haunted B&B": "indoor",
+    "a corridor of peeling paint in an old institution": "indoor",
+    "an abandoned school classroom": "indoor",
+    "an empty hospital corridor at night": "indoor",
+    "a fog-bound forest path that seems to have no end": "outdoor",
+    "an empty motel parking lot at night": "both",
     "underground tunnel bricked-up end": "both",
-    "estate maze centre alone": "both",
-    "walled garden overgrown locked": "outdoor",
-    "numbers station forest clearing": "outdoor",
-    "black site exterior ordinary": "outdoor",
-    "Victorian factory floor dark": "both",
-    "basement flooded ankle deep": "indoor",
+    "the centre of an estate maze": "both",
+    "a locked, overgrown walled garden": "outdoor",
+    "a forest clearing with a numbers station": "outdoor",
+    "the ordinary-looking exterior of a hidden compound": "outdoor",
+    "a dark Victorian factory floor": "both",
+    "a basement flooded ankle-deep": "indoor",
     "candlelit cellar steps": "indoor",
-    "secret passage bookcase entrance": "both",
-    "locked library night window": "indoor",
-    "old clock tower interior": "indoor",
-    "photography darkroom red light": "both",
-    "radio station night empty": "both",
-    "print room old newspaper rotary": "both",
+    "a secret passage behind a bookcase": "both",
+    "a locked library at night, a window ajar": "indoor",
+    "the inside of an old clock tower": "indoor",
+    "a photography darkroom bathed in red light": "both",
+    "an empty radio station at night": "both",
+    "an old newspaper print room with a clattering rotary press": "both",
     "museum after hours case lit": "both",
-    "archive basement box rows": "indoor",
+    "an archive basement of endless boxes": "indoor",
     "attic trapdoor looking down": "indoor",
     "country house library fire out": "indoor",
     "speakeasy behind bookcase": "outdoor",
-    "police evidence room dim": "indoor",
-    "detective agency door frosted glass": "both",
-    "private eye office desk": "indoor",
-    "smoke-filled bar information": "both",
-    "dockside warehouse meeting": "outdoor",
-    "industrial estate unit door": "both",
-    "locked room diagram scene": "indoor",
+    "a dim police evidence room": "indoor",
+    "a detective agency door with frosted glass": "both",
+    "a private eye's office desk": "indoor",
+    "a smoke-filled bar where information changes hands": "both",
+    "a dockside warehouse meeting": "outdoor",
+    "an industrial estate unit door": "both",
+    "a locked room with a chalk diagram on the floor": "indoor",
     "crime scene before police arrive": "both",
-    "film noir street lamp rain": "outdoor",
-    "1940s diner counter night": "both",
-    "jazz club back room door": "both",
-    "whodunit manor hall chandelier": "both",
-    "old hotel corridor 3am": "indoor",
-    "village pub empty late": "outdoor",
-    "empty theatre balcony creaking": "indoor",
+    "a film noir street lamp in the rain": "outdoor",
+    "a 1940s diner counter at night": "both",
+    "the back-room door of a jazz club": "both",
+    "a whodunit manor hall under a chandelier": "both",
+    "an old hotel corridor at 3am": "indoor",
+    "an empty village pub late at night": "outdoor",
+    "a creaking balcony in an empty theatre": "indoor",
     "grand staircase under a portrait whose eyes seem to follow": "both",
     "ballroom of covered furniture and one lit chandelier": "indoor"
   },

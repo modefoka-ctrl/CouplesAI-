@@ -52,7 +52,7 @@
     },
     "past vs. present": {
       "locs": [
-        "Havana crumbling colonial street 1950s Chevrolet midday",
+        "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday",
         "Cuba tobacco farm interior morning light",
         "Havana rooftop sunset Malecón below"
       ],
@@ -137,7 +137,7 @@
     },
     "the island vs. the world outside": {
       "locs": [
-        "Havana crumbling colonial street 1950s Chevrolet midday",
+        "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday",
         "Cuba tobacco farm interior morning light",
         "Havana rooftop sunset Malecón below"
       ],
@@ -186,7 +186,7 @@
     }
   },
   "locs": [
-    "Havana crumbling colonial street 1950s Chevrolet midday",
+    "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday",
     "Cuba tobacco farm interior morning light",
     "Havana rooftop sunset Malecón below",
     "Kingston dancehall night neon Jamaica",
@@ -250,7 +250,7 @@
   "promptSuffix": "Colour grade: Havana ochre and decay, Kingston neon night, Trinidad carnival saturated, impossible Caribbean blue.",
   "translations": {},
   "locTypes": {
-    "Havana crumbling colonial street 1950s Chevrolet midday": "outdoor",
+    "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday": "outdoor",
     "Cuba tobacco farm interior morning light": "indoor",
     "Havana rooftop sunset Malecón below": "outdoor",
     "Kingston dancehall night neon Jamaica": "indoor",

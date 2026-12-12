@@ -7,7 +7,7 @@
     "the code vs. the cost",
     "honour vs. survival",
     "the mission vs. the person",
-    "alone vs. together",
+    "solo vs. squad",
     "the last stand vs. the first step",
     "justice vs. vengeance",
     "the hero vs. what made them",
@@ -67,7 +67,7 @@
         "long dark coat with the collar turned up each"
       ]
     },
-    "alone vs. together": {
+    "solo vs. squad": {
       "locs": [
         "a wooden training hall of dummies and paper screens",
         "a neon-lit rooftop at night",
@@ -88,7 +88,7 @@
       "locs": [
         "a chapel full of white doves and flying splinters",
         "a warehouse of splintering crates and spent shells",
-        "a hospital corridor, shots echoing"
+        "a stairwell under flashing alarm lights, boots pounding"
       ],
       "poses": [
         "both firing a pistol in each hand, coats flaring",
@@ -202,7 +202,7 @@
     "a crowded market street mid-brawl",
     "a chapel full of white doves and flying splinters",
     "a warehouse of splintering crates and spent shells",
-    "a hospital corridor, shots echoing",
+    "a stairwell under flashing alarm lights, boots pounding",
     "a storm-tossed ship deck of swinging ropes",
     "a harbour tavern mid-brawl",
     "a sea cave of treasure and torchlight",
@@ -293,9 +293,7 @@
     "The setting dominates the frame, the figures secondary to the place: ",
     "Costume and gear take centre stage, the figures framed to show them: "
   ],
-  "translations": {
-    "alone vs. together": "alone pressing against together"
-  },
+  "translations": {},
   "locTypes": {
     "a dusty western main street at high noon": "outdoor",
     "a saloon with swinging doors and a piano gone quiet": "indoor",
@@ -311,7 +309,7 @@
     "a crowded market street mid-brawl": "outdoor",
     "a chapel full of white doves and flying splinters": "indoor",
     "a warehouse of splintering crates and spent shells": "indoor",
-    "a hospital corridor, shots echoing": "indoor",
+    "a stairwell under flashing alarm lights, boots pounding": "indoor",
     "a storm-tossed ship deck of swinging ropes": "outdoor",
     "a harbour tavern mid-brawl": "indoor",
     "a sea cave of treasure and torchlight": "outdoor",

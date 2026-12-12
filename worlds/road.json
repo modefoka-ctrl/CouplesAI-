@@ -37,7 +37,7 @@
     "freeway on-ramp shoulder",
     "road tunnel exit light end",
     "bridge expansion joint middle",
-    "toll booth abandoned",
+    "a toll booth at golden hour",
     "drive-in movie screen empty",
     "car wash tunnel entrance",
     "highway flyover construction",
@@ -63,13 +63,13 @@
     "weigh station closed",
     "roundabout centre at dawn",
     "main road empty market town",
-    "B-road countryside both verges",
+    "a B-road through countryside, verges on either side",
     "dirt road becoming tarmac",
     "gravel road end tarmac starts",
     "Irish bog road endless narrow",
     "Scottish single-track passing place",
     "rural crossroads at dawn",
-    "flooded road section",
+    "a road section shining under shallow flood water",
     "Australian outback highway road train track",
     "Patagonian ruta 40 gravel",
     "Bolivian salar crossing white",
@@ -80,12 +80,12 @@
     "empty airstrip tarmac heat",
     "dragstrip start line",
     "race track pit lane",
-    "abandoned race circuit",
+    "a vintage race circuit, grass creeping through the tarmac",
     "race circuit backstraight",
     "tarmac airfield perimeter",
     "Route 66 desert diner exterior",
     "Route 66 motel sign rusted",
-    "Route 66 filling station abandoned",
+    "a retro Route 66 filling station",
     "truck stop empty 3am",
     "empty highway rest stop",
     "highway billboard empty",
@@ -217,7 +217,7 @@
       "locs": [
         "roundabout centre at dawn",
         "main road empty market town",
-        "B-road countryside both verges"
+        "a B-road through countryside, verges on either side"
       ],
       "poses": [
         "one sitting on the kerb, the other standing over them, both quiet",
@@ -285,7 +285,7 @@
       "locs": [
         "Route 66 desert diner exterior",
         "Route 66 motel sign rusted",
-        "Route 66 filling station abandoned"
+        "a retro Route 66 filling station"
       ],
       "poses": [
         "both leaning on the car at the pumps, sunburnt and sharing a milkshake",
@@ -319,7 +319,7 @@
       "locs": [
         "road tunnel exit light end",
         "bridge expansion joint middle",
-        "toll booth abandoned"
+        "a toll booth at golden hour"
       ],
       "poses": [
         "both lying on the warm tarmac, looking at the stars",
@@ -351,7 +351,7 @@
     },
     "throttle vs. brake": {
       "locs": [
-        "abandoned race circuit",
+        "a vintage race circuit, grass creeping through the tarmac",
         "race circuit backstraight",
         "tarmac airfield perimeter"
       ],
@@ -455,7 +455,7 @@
       "locs": [
         "Scottish single-track passing place",
         "rural crossroads at dawn",
-        "flooded road section"
+        "a road section shining under shallow flood water"
       ],
       "poses": [
         "both waiting at the barrier, one hopping from foot to foot",
@@ -500,7 +500,7 @@
     "freeway on-ramp shoulder": "outdoor",
     "road tunnel exit light end": "outdoor",
     "bridge expansion joint middle": "outdoor",
-    "toll booth abandoned": "outdoor",
+    "a toll booth at golden hour": "outdoor",
     "drive-in movie screen empty": "outdoor",
     "car wash tunnel entrance": "outdoor",
     "highway flyover construction": "outdoor",
@@ -526,13 +526,13 @@
     "weigh station closed": "outdoor",
     "roundabout centre at dawn": "outdoor",
     "main road empty market town": "outdoor",
-    "B-road countryside both verges": "outdoor",
+    "a B-road through countryside, verges on either side": "outdoor",
     "dirt road becoming tarmac": "outdoor",
     "gravel road end tarmac starts": "outdoor",
     "Irish bog road endless narrow": "outdoor",
     "Scottish single-track passing place": "outdoor",
     "rural crossroads at dawn": "outdoor",
-    "flooded road section": "outdoor",
+    "a road section shining under shallow flood water": "outdoor",
     "Australian outback highway road train track": "outdoor",
     "Patagonian ruta 40 gravel": "outdoor",
     "Bolivian salar crossing white": "outdoor",
@@ -543,12 +543,12 @@
     "empty airstrip tarmac heat": "outdoor",
     "dragstrip start line": "outdoor",
     "race track pit lane": "outdoor",
-    "abandoned race circuit": "outdoor",
+    "a vintage race circuit, grass creeping through the tarmac": "outdoor",
     "race circuit backstraight": "outdoor",
     "tarmac airfield perimeter": "outdoor",
     "Route 66 desert diner exterior": "outdoor",
     "Route 66 motel sign rusted": "outdoor",
-    "Route 66 filling station abandoned": "outdoor",
+    "a retro Route 66 filling station": "outdoor",
     "truck stop empty 3am": "outdoor",
     "empty highway rest stop": "outdoor",
     "highway billboard empty": "outdoor",

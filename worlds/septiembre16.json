@@ -18,9 +18,9 @@
   "affinities": {
     "pride vs. history": {
       "locs": [
-        "zocalo mexico city grito de independencia night",
-        "plaza principal pueblo night fireworks grito",
-        "cathedral facade green white red lights night"
+        "the Zócalo in Mexico City on Independence night",
+        "a town plaza under fireworks on Independence night",
+        "a cathedral facade lit green, white and red"
       ],
       "poses": [
         "both with arms raised, faces lit by fireworks",
@@ -35,9 +35,9 @@
     },
     "past vs. present": {
       "locs": [
-        "hacienda colonial courtyard evening",
-        "small pueblo plaza morning independence",
-        "colonial archway green white red bunting"
+        "a colonial hacienda courtyard in the evening",
+        "a small village plaza on Independence morning",
+        "a colonial archway hung with green, white and red bunting"
       ],
       "poses": [
         "both walking the cobbled lane with flags in hand",
@@ -52,9 +52,9 @@
     },
     "freedom vs. memory": {
       "locs": [
-        "colonial town square fireworks night",
-        "cathedral bells ringing independence night",
-        "plaza de armas provincial town evening"
+        "a colonial town square under fireworks",
+        "a cathedral ringing its bells on Independence night",
+        "a provincial plaza de armas in the evening"
       ],
       "poses": [
         "both with arms raised, faces lit by fireworks",
@@ -69,9 +69,9 @@
     },
     "celebration vs. weight": {
       "locs": [
-        "town square mariachi performance evening",
-        "folk dance performance plaza evening",
-        "traditional dress parade main street day"
+        "a town square with a mariachi band in the evening",
+        "a plaza with a folk dance performance",
+        "a parade in traditional dress along the main street"
       ],
       "poses": [
         "both mid-twirl, skirts flaring",
@@ -86,9 +86,9 @@
     },
     "together vs. divided": {
       "locs": [
-        "zocalo mexico city grito de independencia night",
-        "plaza principal pueblo night fireworks grito",
-        "cathedral facade green white red lights night"
+        "the Zócalo in Mexico City on Independence night",
+        "a town plaza under fireworks on Independence night",
+        "a cathedral facade lit green, white and red"
       ],
       "poses": [
         "both with arms raised, faces lit by fireworks",
@@ -103,9 +103,9 @@
     },
     "identity vs. belonging": {
       "locs": [
-        "traditional market dia de independencia stalls",
+        "a market of stalls on Independence Day",
         "traditional feast table day of independence",
-        "market stalls mexican crafts independence"
+        "market stalls full of Mexican crafts"
       ],
       "poses": [
         "both sharing a plate of food, laughing",
@@ -120,9 +120,9 @@
     },
     "the grito vs. the silence after": {
       "locs": [
-        "mountain village independence celebration afternoon",
-        "hacienda colonial courtyard evening",
-        "small pueblo plaza morning independence"
+        "a mountain village celebrating Independence in the afternoon",
+        "a colonial hacienda courtyard in the evening",
+        "a small village plaza on Independence morning"
       ],
       "poses": [
         "both walking the cobbled lane with flags in hand",
@@ -137,11 +137,11 @@
     },
     "tradition vs. change": {
       "locs": [
-        "charro escaramuza horse arena afternoon",
-        "charreada arena afternoon traditional"
+        "a charro arena where escaramuza riders gallop",
+        "a traditional charreada arena in the afternoon"
       ],
       "poses": [
-        "both standing proud with reins in hand",
+        "both holding the reins of a prancing horse, chins high, grinning",
         "both at the ring's edge, hats tilted",
         "both mid-step in a bow to the crowd"
       ],
@@ -153,8 +153,8 @@
     },
     "roots vs. future": {
       "locs": [
-        "traditional kitchen independence feast morning",
-        "traditional market dia de independencia stalls",
+        "a traditional kitchen preparing the Independence feast",
+        "a market of stalls on Independence Day",
         "traditional feast table day of independence"
       ],
       "poses": [
@@ -170,9 +170,9 @@
     },
     "national vs. personal": {
       "locs": [
-        "mexican flag green white red waving plaza",
-        "town square mariachi performance evening",
-        "folk dance performance plaza evening"
+        "a plaza full of waving Mexican flags",
+        "a town square with a mariachi band in the evening",
+        "a plaza with a folk dance performance"
       ],
       "poses": [
         "both mid-twirl, skirts flaring",
@@ -187,32 +187,32 @@
     }
   },
   "locs": [
-    "zocalo mexico city grito de independencia night",
-    "plaza principal pueblo night fireworks grito",
-    "cathedral facade green white red lights night",
-    "colonial town square fireworks night",
-    "cathedral bells ringing independence night",
-    "plaza de armas provincial town evening",
-    "charro escaramuza horse arena afternoon",
-    "charreada arena afternoon traditional",
-    "traditional market dia de independencia stalls",
+    "the Zócalo in Mexico City on Independence night",
+    "a town plaza under fireworks on Independence night",
+    "a cathedral facade lit green, white and red",
+    "a colonial town square under fireworks",
+    "a cathedral ringing its bells on Independence night",
+    "a provincial plaza de armas in the evening",
+    "a charro arena where escaramuza riders gallop",
+    "a traditional charreada arena in the afternoon",
+    "a market of stalls on Independence Day",
     "traditional feast table day of independence",
-    "market stalls mexican crafts independence",
-    "traditional kitchen independence feast morning",
-    "town square mariachi performance evening",
-    "folk dance performance plaza evening",
-    "traditional dress parade main street day",
-    "mexican flag green white red waving plaza",
-    "hacienda colonial courtyard evening",
-    "small pueblo plaza morning independence",
-    "colonial archway green white red bunting",
-    "mountain village independence celebration afternoon"
+    "market stalls full of Mexican crafts",
+    "a traditional kitchen preparing the Independence feast",
+    "a town square with a mariachi band in the evening",
+    "a plaza with a folk dance performance",
+    "a parade in traditional dress along the main street",
+    "a plaza full of waving Mexican flags",
+    "a colonial hacienda courtyard in the evening",
+    "a small village plaza on Independence morning",
+    "a colonial archway hung with green, white and red bunting",
+    "a mountain village celebrating Independence in the afternoon"
   ],
   "poses": [
     "both with arms raised, faces lit by fireworks",
     "both shouting with the crowd, flags waving",
     "both gazing up, red green and white sparks above",
-    "both standing proud with reins in hand",
+    "both holding the reins of a prancing horse, chins high, grinning",
     "both at the ring's edge, hats tilted",
     "both mid-step in a bow to the crowd",
     "both sharing a plate of food, laughing",
@@ -251,26 +251,26 @@
     "national vs. personal": "the history of a country and the history of a family"
   },
   "locTypes": {
-    "zocalo mexico city grito de independencia night": "both",
-    "plaza principal pueblo night fireworks grito": "outdoor",
-    "cathedral facade green white red lights night": "both",
-    "colonial town square fireworks night": "outdoor",
-    "cathedral bells ringing independence night": "both",
-    "plaza de armas provincial town evening": "outdoor",
-    "charro escaramuza horse arena afternoon": "both",
-    "charreada arena afternoon traditional": "both",
-    "traditional market dia de independencia stalls": "both",
+    "the Zócalo in Mexico City on Independence night": "both",
+    "a town plaza under fireworks on Independence night": "outdoor",
+    "a cathedral facade lit green, white and red": "both",
+    "a colonial town square under fireworks": "outdoor",
+    "a cathedral ringing its bells on Independence night": "both",
+    "a provincial plaza de armas in the evening": "outdoor",
+    "a charro arena where escaramuza riders gallop": "both",
+    "a traditional charreada arena in the afternoon": "both",
+    "a market of stalls on Independence Day": "both",
     "traditional feast table day of independence": "both",
-    "market stalls mexican crafts independence": "outdoor",
-    "traditional kitchen independence feast morning": "indoor",
-    "town square mariachi performance evening": "outdoor",
-    "folk dance performance plaza evening": "outdoor",
-    "traditional dress parade main street day": "outdoor",
-    "mexican flag green white red waving plaza": "outdoor",
-    "hacienda colonial courtyard evening": "both",
-    "small pueblo plaza morning independence": "outdoor",
-    "colonial archway green white red bunting": "both",
-    "mountain village independence celebration afternoon": "both"
+    "market stalls full of Mexican crafts": "outdoor",
+    "a traditional kitchen preparing the Independence feast": "indoor",
+    "a town square with a mariachi band in the evening": "outdoor",
+    "a plaza with a folk dance performance": "outdoor",
+    "a parade in traditional dress along the main street": "outdoor",
+    "a plaza full of waving Mexican flags": "outdoor",
+    "a colonial hacienda courtyard in the evening": "both",
+    "a small village plaza on Independence morning": "outdoor",
+    "a colonial archway hung with green, white and red bunting": "both",
+    "a mountain village celebrating Independence in the afternoon": "both"
   },
   "connectors": [
     "in",

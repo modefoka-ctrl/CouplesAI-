@@ -15,7 +15,7 @@
     "stillness vs. tension",
     "classical vs. raw",
     "surface vs. depth",
-    "together vs. alone in the same frame",
+    "together vs. spotlit",
     "eye contact vs. avoidance",
     "dressed vs. undressed",
     "public self vs. private self",
@@ -46,7 +46,7 @@
     "power vs. vulnerability": {
       "locs": [
         "studio wall mirror full length floor to ceiling",
-        "a mirrored room reflecting both of them endlessly",
+        "a mirrored room reflecting them endlessly",
         "a Hollywood glamour set with a velvet sofa and champagne"
       ],
       "poses": [
@@ -213,7 +213,7 @@
         "wool coat over bare shoulders each"
       ]
     },
-    "together vs. alone in the same frame": {
+    "together vs. spotlit": {
       "locs": [
         "director's chair canvas studio grey backdrop",
         "mid-century posing chair studio neutral backdrop",
@@ -318,7 +318,7 @@
     "beauty vs. truth": {
       "locs": [
         "studio wall mirror full length floor to ceiling",
-        "a mirrored room reflecting both of them endlessly",
+        "a mirrored room reflecting them endlessly",
         "a Hollywood glamour set with a velvet sofa and champagne"
       ],
       "poses": [
@@ -398,7 +398,7 @@
     "mid-century posing chair studio neutral backdrop",
     "chaise longue upholstered studio white backdrop",
     "chaise longue upholstered studio dark backdrop",
-    "floor level white studio both seated",
+    "a white studio at floor level",
     "minimal white cube set studio",
     "minimal black plinth set studio",
     "clear perspex block prop studio white backdrop",
@@ -426,7 +426,7 @@
     "a bubble machine filling a pastel set",
     "a hanging foil curtain shimmering",
     "studio wall mirror full length floor to ceiling",
-    "a mirrored room reflecting both of them endlessly",
+    "a mirrored room reflecting them endlessly",
     "a Hollywood glamour set with a velvet sofa and champagne",
     "a boudoir set with lace curtains and a vanity mirror",
     "a black-and-white checkerboard floor with a single chair",
@@ -512,7 +512,6 @@
     "stillness vs. tension": "the body at rest but the mind at full stretch",
     "classical vs. raw": "the old language of beauty meeting something that refuses to be beautiful on command",
     "surface vs. depth": "the surface and the depth underneath",
-    "together vs. alone in the same frame": "proximity without connection, or connection across impossible distance",
     "eye contact vs. avoidance": "the most intimate thing two people can do, and its refusal",
     "dressed vs. undressed": "what clothes perform and what they protect",
     "public self vs. private self": "the version you put on and the one that slips through",
@@ -550,7 +549,7 @@
     "mid-century posing chair studio neutral backdrop": "indoor",
     "chaise longue upholstered studio white backdrop": "indoor",
     "chaise longue upholstered studio dark backdrop": "indoor",
-    "floor level white studio both seated": "indoor",
+    "a white studio at floor level": "indoor",
     "minimal white cube set studio": "indoor",
     "minimal black plinth set studio": "indoor",
     "clear perspex block prop studio white backdrop": "indoor",
@@ -578,7 +577,7 @@
     "a bubble machine filling a pastel set": "indoor",
     "a hanging foil curtain shimmering": "indoor",
     "studio wall mirror full length floor to ceiling": "indoor",
-    "a mirrored room reflecting both of them endlessly": "indoor",
+    "a mirrored room reflecting them endlessly": "indoor",
     "a Hollywood glamour set with a velvet sofa and champagne": "indoor",
     "a boudoir set with lace curtains and a vanity mirror": "indoor",
     "a black-and-white checkerboard floor with a single chair": "indoor",

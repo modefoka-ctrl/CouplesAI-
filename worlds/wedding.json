@@ -18,9 +18,9 @@
   "affinities": {
     "the elopement vs. the ceremony": {
       "locs": [
-        "city hall steps elopement simple morning",
+        "city hall steps on a simple elopement morning",
         "courthouse simple just the two civil",
-        "registry office morning queue practical"
+        "a registry office queue on a practical morning"
       ],
       "poses": [
         "both laughing on the steps, confetti in their hair",
@@ -35,8 +35,8 @@
     },
     "the wrong person vs. the right moment": {
       "locs": [
-        "Las Vegas wedding chapel neon night kitsch",
-        "outdoor festival wedding summer"
+        "a kitsch neon Las Vegas wedding chapel at night",
+        "an outdoor summer festival wedding"
       ],
       "poses": [
         "both striking a ridiculous pose, arms wide",
@@ -51,9 +51,9 @@
     },
     "the vow vs. the dance floor": {
       "locs": [
-        "church aisle traditional formal procession",
+        "a church aisle for a formal procession",
         "chapel of ease rural small ceremony",
-        "stately home grand formal traditional"
+        "a grand stately home, formal and traditional"
       ],
       "poses": [
         "both standing hand in hand, looking ahead",
@@ -68,8 +68,8 @@
     },
     "together vs. everyone watching": {
       "locs": [
-        "marquee reception evening dancing",
-        "reception empty after guests gone one couple",
+        "a marquee reception with evening dancing",
+        "a reception hall emptied after the guests have gone",
         "hotel suite morning after soft light"
       ],
       "poses": [
@@ -86,8 +86,8 @@
     "the dress vs. the marriage": {
       "locs": [
         "cliffside elopement two and officiant sunset",
-        "beach barefoot ceremony sunset",
-        "Scottish highland estate ceremony dramatic"
+        "a barefoot beach ceremony at sunset",
+        "a ceremony on a dramatic Scottish highland estate"
       ],
       "poses": [
         "both facing each other, hands joined, wind in their clothes",
@@ -102,8 +102,8 @@
     },
     "love vs. confetti": {
       "locs": [
-        "Indian wedding mandap ceremony elaborate",
-        "Mexican civil wedding vibrant tradition"
+        "an elaborate wedding ceremony beneath a mandap",
+        "a vibrant Mexican civil wedding"
       ],
       "poses": [
         "both seated side by side, heads bowed in ritual",
@@ -118,9 +118,9 @@
     },
     "the moment before vs. the moment after": {
       "locs": [
-        "greenhouse botanical wedding ceremony",
-        "marquee reception evening dancing",
-        "reception empty after guests gone one couple"
+        "a botanical greenhouse wedding ceremony",
+        "a marquee reception with evening dancing",
+        "a reception hall emptied after the guests have gone"
       ],
       "poses": [
         "both dancing slowly, foreheads together, eyes closed",
@@ -135,8 +135,8 @@
     },
     "the arranged vs. the chosen": {
       "locs": [
-        "Mexican civil wedding vibrant tradition",
-        "Indian wedding mandap ceremony elaborate"
+        "a vibrant Mexican civil wedding",
+        "an elaborate wedding ceremony beneath a mandap"
       ],
       "poses": [
         "both seated side by side, heads bowed in ritual",
@@ -151,9 +151,9 @@
     },
     "the second wedding vs. the first": {
       "locs": [
-        "destination wedding Italy villa afternoon",
+        "an Italian villa wedding in the afternoon",
         "cliffside elopement two and officiant sunset",
-        "beach barefoot ceremony sunset"
+        "a barefoot beach ceremony at sunset"
       ],
       "poses": [
         "both facing each other, hands joined, wind in their clothes",
@@ -168,8 +168,8 @@
     },
     "the almost vs. the finally": {
       "locs": [
-        "Jewish wedding chuppah traditional formal",
-        "church aisle traditional formal procession",
+        "a traditional wedding beneath a chuppah",
+        "a church aisle for a formal procession",
         "chapel of ease rural small ceremony"
       ],
       "poses": [
@@ -185,26 +185,26 @@
     }
   },
   "locs": [
-    "city hall steps elopement simple morning",
+    "city hall steps on a simple elopement morning",
     "courthouse simple just the two civil",
-    "registry office morning queue practical",
-    "Paris bridge elopement spontaneous rain",
-    "Las Vegas wedding chapel neon night kitsch",
-    "outdoor festival wedding summer",
+    "a registry office queue on a practical morning",
+    "a Paris bridge in the rain, a spontaneous elopement",
+    "a kitsch neon Las Vegas wedding chapel at night",
+    "an outdoor summer festival wedding",
     "cliffside elopement two and officiant sunset",
-    "beach barefoot ceremony sunset",
-    "Scottish highland estate ceremony dramatic",
-    "destination wedding Italy villa afternoon",
-    "church aisle traditional formal procession",
+    "a barefoot beach ceremony at sunset",
+    "a ceremony on a dramatic Scottish highland estate",
+    "an Italian villa wedding in the afternoon",
+    "a church aisle for a formal procession",
     "chapel of ease rural small ceremony",
-    "stately home grand formal traditional",
-    "Jewish wedding chuppah traditional formal",
-    "Indian wedding mandap ceremony elaborate",
-    "Mexican civil wedding vibrant tradition",
-    "marquee reception evening dancing",
-    "reception empty after guests gone one couple",
+    "a grand stately home, formal and traditional",
+    "a traditional wedding beneath a chuppah",
+    "an elaborate wedding ceremony beneath a mandap",
+    "a vibrant Mexican civil wedding",
+    "a marquee reception with evening dancing",
+    "a reception hall emptied after the guests have gone",
     "hotel suite morning after soft light",
-    "greenhouse botanical wedding ceremony"
+    "a botanical greenhouse wedding ceremony"
   ],
   "poses": [
     "both laughing on the steps, confetti in their hair",
@@ -249,26 +249,26 @@
   "promptSuffix": "Colour grade: city hall morning light, Las Vegas neon night, cliffside golden hour, church formal candlelight.",
   "translations": {},
   "locTypes": {
-    "city hall steps elopement simple morning": "indoor",
+    "city hall steps on a simple elopement morning": "indoor",
     "courthouse simple just the two civil": "indoor",
-    "registry office morning queue practical": "indoor",
-    "Paris bridge elopement spontaneous rain": "outdoor",
-    "Las Vegas wedding chapel neon night kitsch": "indoor",
-    "outdoor festival wedding summer": "outdoor",
+    "a registry office queue on a practical morning": "indoor",
+    "a Paris bridge in the rain, a spontaneous elopement": "outdoor",
+    "a kitsch neon Las Vegas wedding chapel at night": "indoor",
+    "an outdoor summer festival wedding": "outdoor",
     "cliffside elopement two and officiant sunset": "outdoor",
-    "beach barefoot ceremony sunset": "outdoor",
-    "Scottish highland estate ceremony dramatic": "both",
-    "destination wedding Italy villa afternoon": "both",
-    "church aisle traditional formal procession": "indoor",
+    "a barefoot beach ceremony at sunset": "outdoor",
+    "a ceremony on a dramatic Scottish highland estate": "both",
+    "an Italian villa wedding in the afternoon": "both",
+    "a church aisle for a formal procession": "indoor",
     "chapel of ease rural small ceremony": "indoor",
-    "stately home grand formal traditional": "both",
-    "Jewish wedding chuppah traditional formal": "both",
-    "Indian wedding mandap ceremony elaborate": "both",
-    "Mexican civil wedding vibrant tradition": "both",
-    "marquee reception evening dancing": "both",
-    "reception empty after guests gone one couple": "both",
+    "a grand stately home, formal and traditional": "both",
+    "a traditional wedding beneath a chuppah": "both",
+    "an elaborate wedding ceremony beneath a mandap": "both",
+    "a vibrant Mexican civil wedding": "both",
+    "a marquee reception with evening dancing": "both",
+    "a reception hall emptied after the guests have gone": "both",
     "hotel suite morning after soft light": "indoor",
-    "greenhouse botanical wedding ceremony": "indoor"
+    "a botanical greenhouse wedding ceremony": "indoor"
   },
   "connectors": [
     "in",

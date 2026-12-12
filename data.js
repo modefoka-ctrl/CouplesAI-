@@ -423,54 +423,54 @@ const WORLDS = [
       "ending vs. cliffhanger"
     ],
     "locs": [
-      "abandoned asylum corridor tiles",
-      "derelict carnival midway",
+      "a tiled corridor of an abandoned asylum",
+      "a derelict carnival midway",
       "lighthouse keeper's cottage at night",
-      "ruined manor house exterior",
-      "fog-covered graveyard path",
-      "drowned village reservoir edge",
-      "church crypt entrance stone",
-      "sanatorium courtyard overgrown",
-      "haunted B&B corridor creaking",
-      "institution corridor peeling",
-      "abandoned school classroom",
-      "empty hospital corridor night",
-      "fog-bound forest path no end",
-      "empty motel parking lot night",
+      "the exterior of a ruined manor house",
+      "a fog-covered graveyard path",
+      "the edge of a reservoir above a drowned village",
+      "a stone church crypt entrance",
+      "an overgrown sanatorium courtyard",
+      "a creaking corridor in a haunted B&B",
+      "a corridor of peeling paint in an old institution",
+      "an abandoned school classroom",
+      "an empty hospital corridor at night",
+      "a fog-bound forest path that seems to have no end",
+      "an empty motel parking lot at night",
       "underground tunnel bricked-up end",
-      "estate maze centre alone",
-      "walled garden overgrown locked",
-      "numbers station forest clearing",
-      "black site exterior ordinary",
-      "Victorian factory floor dark",
-      "basement flooded ankle deep",
+      "the centre of an estate maze",
+      "a locked, overgrown walled garden",
+      "a forest clearing with a numbers station",
+      "the ordinary-looking exterior of a hidden compound",
+      "a dark Victorian factory floor",
+      "a basement flooded ankle-deep",
       "candlelit cellar steps",
-      "secret passage bookcase entrance",
-      "locked library night window",
-      "old clock tower interior",
-      "photography darkroom red light",
-      "radio station night empty",
-      "print room old newspaper rotary",
+      "a secret passage behind a bookcase",
+      "a locked library at night, a window ajar",
+      "the inside of an old clock tower",
+      "a photography darkroom bathed in red light",
+      "an empty radio station at night",
+      "an old newspaper print room with a clattering rotary press",
       "museum after hours case lit",
-      "archive basement box rows",
+      "an archive basement of endless boxes",
       "attic trapdoor looking down",
       "country house library fire out",
       "speakeasy behind bookcase",
-      "police evidence room dim",
-      "detective agency door frosted glass",
-      "private eye office desk",
-      "smoke-filled bar information",
-      "dockside warehouse meeting",
-      "industrial estate unit door",
-      "locked room diagram scene",
+      "a dim police evidence room",
+      "a detective agency door with frosted glass",
+      "a private eye's office desk",
+      "a smoke-filled bar where information changes hands",
+      "a dockside warehouse meeting",
+      "an industrial estate unit door",
+      "a locked room with a chalk diagram on the floor",
       "crime scene before police arrive",
-      "film noir street lamp rain",
-      "1940s diner counter night",
-      "jazz club back room door",
-      "whodunit manor hall chandelier",
-      "old hotel corridor 3am",
-      "village pub empty late",
-      "empty theatre balcony creaking",
+      "a film noir street lamp in the rain",
+      "a 1940s diner counter at night",
+      "the back-room door of a jazz club",
+      "a whodunit manor hall under a chandelier",
+      "an old hotel corridor at 3am",
+      "an empty village pub late at night",
+      "a creaking balcony in an empty theatre",
       "grand staircase under a portrait whose eyes seem to follow",
       "ballroom of covered furniture and one lit chandelier"
     ],
@@ -524,8 +524,8 @@ const WORLDS = [
     "affinities": {
       "stalker vs. sleuth": {
         "locs": [
-          "fog-bound forest path no end",
-          "empty motel parking lot night",
+          "a fog-bound forest path that seems to have no end",
+          "an empty motel parking lot at night",
           "underground tunnel bricked-up end"
         ],
         "poses": [
@@ -542,8 +542,8 @@ const WORLDS = [
       "known vs. hidden": {
         "locs": [
           "candlelit cellar steps",
-          "secret passage bookcase entrance",
-          "locked library night window"
+          "a secret passage behind a bookcase",
+          "a locked library at night, a window ajar"
         ],
         "poses": [
           "both pushing a hidden panel open, lantern raised",
@@ -558,8 +558,8 @@ const WORLDS = [
       },
       "calm vs. chills": {
         "locs": [
-          "abandoned asylum corridor tiles",
-          "derelict carnival midway",
+          "a tiled corridor of an abandoned asylum",
+          "a derelict carnival midway",
           "lighthouse keeper's cottage at night"
         ],
         "poses": [
@@ -575,9 +575,9 @@ const WORLDS = [
       },
       "safe vs. exposed": {
         "locs": [
-          "estate maze centre alone",
-          "walled garden overgrown locked",
-          "numbers station forest clearing"
+          "the centre of an estate maze",
+          "a locked, overgrown walled garden",
+          "a forest clearing with a numbers station"
         ],
         "poses": [
           "both stopping at a locked gate, an old key raised",
@@ -592,9 +592,9 @@ const WORLDS = [
       },
       "alone vs. watched": {
         "locs": [
-          "ruined manor house exterior",
-          "fog-covered graveyard path",
-          "drowned village reservoir edge"
+          "the exterior of a ruined manor house",
+          "a fog-covered graveyard path",
+          "the edge of a reservoir above a drowned village"
         ],
         "poses": [
           "both frozen mid-step, listening hard, eyes scanning the dark",
@@ -609,9 +609,9 @@ const WORLDS = [
       },
       "escape vs. cornered": {
         "locs": [
-          "black site exterior ordinary",
-          "Victorian factory floor dark",
-          "basement flooded ankle deep"
+          "the ordinary-looking exterior of a hidden compound",
+          "a dark Victorian factory floor",
+          "a basement flooded ankle-deep"
         ],
         "poses": [
           "both running hand in hand through the trees, torch beam bouncing",
@@ -626,9 +626,9 @@ const WORLDS = [
       },
       "truth vs. illusion": {
         "locs": [
-          "old clock tower interior",
-          "photography darkroom red light",
-          "radio station night empty"
+          "the inside of an old clock tower",
+          "a photography darkroom bathed in red light",
+          "an empty radio station at night"
         ],
         "poses": [
           "one picking a lock, the other watching the corridor",
@@ -643,9 +643,9 @@ const WORLDS = [
       },
       "silence vs. shriek": {
         "locs": [
-          "church crypt entrance stone",
-          "sanatorium courtyard overgrown",
-          "haunted B&B corridor creaking"
+          "a stone church crypt entrance",
+          "an overgrown sanatorium courtyard",
+          "a creaking corridor in a haunted B&B"
         ],
         "poses": [
           "both pressed against the wall as a shadow slides past, breath held",
@@ -660,9 +660,9 @@ const WORLDS = [
       },
       "light vs. shadow": {
         "locs": [
-          "police evidence room dim",
-          "detective agency door frosted glass",
-          "private eye office desk"
+          "a dim police evidence room",
+          "a detective agency door with frosted glass",
+          "a private eye's office desk"
         ],
         "poses": [
           "both leaning over a desk lit by a single lamp, studying a photograph",
@@ -677,9 +677,9 @@ const WORLDS = [
       },
       "real vs. imagined": {
         "locs": [
-          "institution corridor peeling",
-          "abandoned school classroom",
-          "empty hospital corridor night"
+          "a corridor of peeling paint in an old institution",
+          "an abandoned school classroom",
+          "an empty hospital corridor at night"
         ],
         "poses": [
           "both stopping short as something moves in the shadows, chins up",
@@ -694,9 +694,9 @@ const WORLDS = [
       },
       "found vs. lost": {
         "locs": [
-          "whodunit manor hall chandelier",
-          "old hotel corridor 3am",
-          "village pub empty late"
+          "a whodunit manor hall under a chandelier",
+          "an old hotel corridor at 3am",
+          "an empty village pub late at night"
         ],
         "poses": [
           "both descending the staircase, a hand on the banister, eyes sharp",
@@ -711,7 +711,7 @@ const WORLDS = [
       },
       "still vs. fleeing": {
         "locs": [
-          "empty theatre balcony creaking",
+          "a creaking balcony in an empty theatre",
           "grand staircase under a portrait whose eyes seem to follow",
           "ballroom of covered furniture and one lit chandelier"
         ],
@@ -728,9 +728,9 @@ const WORLDS = [
       },
       "door vs. threshold": {
         "locs": [
-          "print room old newspaper rotary",
+          "an old newspaper print room with a clattering rotary press",
           "museum after hours case lit",
-          "archive basement box rows"
+          "an archive basement of endless boxes"
         ],
         "poses": [
           "both leaning over an old map in torchlight, heads together",
@@ -745,9 +745,9 @@ const WORLDS = [
       },
       "clue vs. cul-de-sac": {
         "locs": [
-          "smoke-filled bar information",
-          "dockside warehouse meeting",
-          "industrial estate unit door"
+          "a smoke-filled bar where information changes hands",
+          "a dockside warehouse meeting",
+          "an industrial estate unit door"
         ],
         "poses": [
           "one pointing at the evidence, the other photographing it",
@@ -762,9 +762,9 @@ const WORLDS = [
       },
       "breath vs. held breath": {
         "locs": [
-          "whodunit manor hall chandelier",
-          "old hotel corridor 3am",
-          "village pub empty late"
+          "a whodunit manor hall under a chandelier",
+          "an old hotel corridor at 3am",
+          "an empty village pub late at night"
         ],
         "poses": [
           "both listening at a door, a finger to their lips",
@@ -779,8 +779,8 @@ const WORLDS = [
       },
       "footstep vs. silence": {
         "locs": [
-          "abandoned asylum corridor tiles",
-          "derelict carnival midway",
+          "a tiled corridor of an abandoned asylum",
+          "a derelict carnival midway",
           "lighthouse keeper's cottage at night"
         ],
         "poses": [
@@ -796,9 +796,9 @@ const WORLDS = [
       },
       "face vs. mask": {
         "locs": [
-          "locked room diagram scene",
+          "a locked room with a chalk diagram on the floor",
           "crime scene before police arrive",
-          "film noir street lamp rain"
+          "a film noir street lamp in the rain"
         ],
         "poses": [
           "both stepping out of the rain into a doorway, collars up, cool and watchful",
@@ -830,7 +830,7 @@ const WORLDS = [
       },
       "reflection vs. self": {
         "locs": [
-          "empty theatre balcony creaking",
+          "a creaking balcony in an empty theatre",
           "grand staircase under a portrait whose eyes seem to follow",
           "ballroom of covered furniture and one lit chandelier"
         ],
@@ -847,9 +847,9 @@ const WORLDS = [
       },
       "ending vs. cliffhanger": {
         "locs": [
-          "1940s diner counter night",
-          "jazz club back room door",
-          "police evidence room dim"
+          "a 1940s diner counter at night",
+          "the back-room door of a jazz club",
+          "a dim police evidence room"
         ],
         "poses": [
           "both reading a note by the glow of a match",
@@ -894,9 +894,9 @@ const WORLDS = [
     "affinities": {
       "the elopement vs. the ceremony": {
         "locs": [
-          "city hall steps elopement simple morning",
+          "city hall steps on a simple elopement morning",
           "courthouse simple just the two civil",
-          "registry office morning queue practical"
+          "a registry office queue on a practical morning"
         ],
         "poses": [
           "both laughing on the steps, confetti in their hair",
@@ -911,8 +911,8 @@ const WORLDS = [
       },
       "the wrong person vs. the right moment": {
         "locs": [
-          "Las Vegas wedding chapel neon night kitsch",
-          "outdoor festival wedding summer"
+          "a kitsch neon Las Vegas wedding chapel at night",
+          "an outdoor summer festival wedding"
         ],
         "poses": [
           "both striking a ridiculous pose, arms wide",
@@ -927,9 +927,9 @@ const WORLDS = [
       },
       "the vow vs. the dance floor": {
         "locs": [
-          "church aisle traditional formal procession",
+          "a church aisle for a formal procession",
           "chapel of ease rural small ceremony",
-          "stately home grand formal traditional"
+          "a grand stately home, formal and traditional"
         ],
         "poses": [
           "both standing hand in hand, looking ahead",
@@ -944,8 +944,8 @@ const WORLDS = [
       },
       "together vs. everyone watching": {
         "locs": [
-          "marquee reception evening dancing",
-          "reception empty after guests gone one couple",
+          "a marquee reception with evening dancing",
+          "a reception hall emptied after the guests have gone",
           "hotel suite morning after soft light"
         ],
         "poses": [
@@ -962,8 +962,8 @@ const WORLDS = [
       "the dress vs. the marriage": {
         "locs": [
           "cliffside elopement two and officiant sunset",
-          "beach barefoot ceremony sunset",
-          "Scottish highland estate ceremony dramatic"
+          "a barefoot beach ceremony at sunset",
+          "a ceremony on a dramatic Scottish highland estate"
         ],
         "poses": [
           "both facing each other, hands joined, wind in their clothes",
@@ -978,8 +978,8 @@ const WORLDS = [
       },
       "love vs. confetti": {
         "locs": [
-          "Indian wedding mandap ceremony elaborate",
-          "Mexican civil wedding vibrant tradition"
+          "an elaborate wedding ceremony beneath a mandap",
+          "a vibrant Mexican civil wedding"
         ],
         "poses": [
           "both seated side by side, heads bowed in ritual",
@@ -994,9 +994,9 @@ const WORLDS = [
       },
       "the moment before vs. the moment after": {
         "locs": [
-          "greenhouse botanical wedding ceremony",
-          "marquee reception evening dancing",
-          "reception empty after guests gone one couple"
+          "a botanical greenhouse wedding ceremony",
+          "a marquee reception with evening dancing",
+          "a reception hall emptied after the guests have gone"
         ],
         "poses": [
           "both dancing slowly, foreheads together, eyes closed",
@@ -1011,8 +1011,8 @@ const WORLDS = [
       },
       "the arranged vs. the chosen": {
         "locs": [
-          "Mexican civil wedding vibrant tradition",
-          "Indian wedding mandap ceremony elaborate"
+          "a vibrant Mexican civil wedding",
+          "an elaborate wedding ceremony beneath a mandap"
         ],
         "poses": [
           "both seated side by side, heads bowed in ritual",
@@ -1027,9 +1027,9 @@ const WORLDS = [
       },
       "the second wedding vs. the first": {
         "locs": [
-          "destination wedding Italy villa afternoon",
+          "an Italian villa wedding in the afternoon",
           "cliffside elopement two and officiant sunset",
-          "beach barefoot ceremony sunset"
+          "a barefoot beach ceremony at sunset"
         ],
         "poses": [
           "both facing each other, hands joined, wind in their clothes",
@@ -1044,8 +1044,8 @@ const WORLDS = [
       },
       "the almost vs. the finally": {
         "locs": [
-          "Jewish wedding chuppah traditional formal",
-          "church aisle traditional formal procession",
+          "a traditional wedding beneath a chuppah",
+          "a church aisle for a formal procession",
           "chapel of ease rural small ceremony"
         ],
         "poses": [
@@ -1061,26 +1061,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "city hall steps elopement simple morning",
+      "city hall steps on a simple elopement morning",
       "courthouse simple just the two civil",
-      "registry office morning queue practical",
-      "Paris bridge elopement spontaneous rain",
-      "Las Vegas wedding chapel neon night kitsch",
-      "outdoor festival wedding summer",
+      "a registry office queue on a practical morning",
+      "a Paris bridge in the rain, a spontaneous elopement",
+      "a kitsch neon Las Vegas wedding chapel at night",
+      "an outdoor summer festival wedding",
       "cliffside elopement two and officiant sunset",
-      "beach barefoot ceremony sunset",
-      "Scottish highland estate ceremony dramatic",
-      "destination wedding Italy villa afternoon",
-      "church aisle traditional formal procession",
+      "a barefoot beach ceremony at sunset",
+      "a ceremony on a dramatic Scottish highland estate",
+      "an Italian villa wedding in the afternoon",
+      "a church aisle for a formal procession",
       "chapel of ease rural small ceremony",
-      "stately home grand formal traditional",
-      "Jewish wedding chuppah traditional formal",
-      "Indian wedding mandap ceremony elaborate",
-      "Mexican civil wedding vibrant tradition",
-      "marquee reception evening dancing",
-      "reception empty after guests gone one couple",
+      "a grand stately home, formal and traditional",
+      "a traditional wedding beneath a chuppah",
+      "an elaborate wedding ceremony beneath a mandap",
+      "a vibrant Mexican civil wedding",
+      "a marquee reception with evening dancing",
+      "a reception hall emptied after the guests have gone",
       "hotel suite morning after soft light",
-      "greenhouse botanical wedding ceremony"
+      "a botanical greenhouse wedding ceremony"
     ],
     "poses": [
       "both laughing on the steps, confetti in their hair",
@@ -1169,7 +1169,7 @@ const WORLDS = [
       "Chamonix aiguille needle",
       "ridge at altitude blue sky above",
       "summit cairn wind-blown",
-      "ridgeline silhouette both sides visible",
+      "a ridgeline silhouette with valleys visible on either side",
       "Scottish highland ridge",
       "Philippine volcano caldera rim",
       "East African rift escarpment",
@@ -1269,7 +1269,7 @@ const WORLDS = [
         "locs": [
           "ridge at altitude blue sky above",
           "summit cairn wind-blown",
-          "ridgeline silhouette both sides visible"
+          "a ridgeline silhouette with valleys visible on either side"
         ],
         "poses": [
           "both striding into the wind, arms out for balance",
@@ -2085,7 +2085,7 @@ const WORLDS = [
       "familiar vs. unknown",
       "fed vs. hungry",
       "warm vs. cold night",
-      "watched vs. alone"
+      "watched vs. wandering"
     ],
     "locs": [
       "dense forest clearing shafts of light",
@@ -2502,7 +2502,7 @@ const WORLDS = [
           "wool coat and scarf each"
         ]
       },
-      "watched vs. alone": {
+      "watched vs. wandering": {
         "locs": [
           "Breton coastal heathland",
           "Turkish mountain lake turquoise",
@@ -3011,7 +3011,7 @@ const WORLDS = [
     "affinities": {
       "vastness vs. intimacy": {
         "locs": [
-          "Sahara dune sea sunset two figures tiny horizon",
+          "a Sahara dune sea at sunset, tiny figures on the horizon",
           "Moroccan desert Merzouga dune sea sunset gold",
           "Rub al Khali Empty Quarter dune sea endless"
         ],
@@ -3181,7 +3181,7 @@ const WORLDS = [
       }
     },
     "locs": [
-      "Sahara dune sea sunset two figures tiny horizon",
+      "a Sahara dune sea at sunset, tiny figures on the horizon",
       "Moroccan desert Merzouga dune sea sunset gold",
       "Rub al Khali Empty Quarter dune sea endless",
       "Rub al Khali dune crest wind sand stream",
@@ -3258,7 +3258,7 @@ const WORLDS = [
       "the umbrella vs. the giving up",
       "before vs. after",
       "the drizzle vs. the downpour",
-      "together in it vs. alone",
+      "together in it vs. sheltered",
       "refreshed vs. ruined",
       "the grey vs. the colour after",
       "rain as blessing vs. curse",
@@ -3308,7 +3308,7 @@ const WORLDS = [
         ],
         "poses": [
           "both stepping through puddles, reflections at their feet",
-          "both looking up as the clouds break",
+          "both looking up as the clouds break, rain still on their faces, grinning",
           "both leaning on a lamp post, wet and smiling"
         ],
         "looks": [
@@ -3334,11 +3334,11 @@ const WORLDS = [
           "raincoat and rubber boots each"
         ]
       },
-      "together in it vs. alone": {
+      "together in it vs. sheltered": {
         "locs": [
-          "Mumbai monsoon first rain flooding street joy dancing",
+          "a Mumbai street in the first monsoon rain, people dancing",
           "Kerala monsoon paddy field rain dramatic",
-          "Bangkok monsoon flood street motorbike spray"
+          "a Bangkok monsoon street, motorbikes throwing up spray"
         ],
         "poses": [
           "both arms open to the sky, drenched and laughing",
@@ -3376,7 +3376,7 @@ const WORLDS = [
         ],
         "poses": [
           "both stepping through puddles, reflections at their feet",
-          "both looking up as the clouds break",
+          "both looking up as the clouds break, rain still on their faces, grinning",
           "both leaning on a lamp post, wet and smiling"
         ],
         "looks": [
@@ -3438,9 +3438,9 @@ const WORLDS = [
       }
     },
     "locs": [
-      "Mumbai monsoon first rain flooding street joy dancing",
+      "a Mumbai street in the first monsoon rain, people dancing",
       "Kerala monsoon paddy field rain dramatic",
-      "Bangkok monsoon flood street motorbike spray",
+      "a Bangkok monsoon street, motorbikes throwing up spray",
       "Hanoi monsoon street rain dramatic tropical",
       "Kolkata monsoon street rain reflection puddle",
       "after monsoon street reflection India dramatic",
@@ -3486,7 +3486,7 @@ const WORLDS = [
       "both standing with hoods up, watching the mist rise",
       "both facing the weather, hair whipping",
       "both stepping through puddles, reflections at their feet",
-      "both looking up as the clouds break",
+      "both looking up as the clouds break, rain still on their faces, grinning",
       "both leaning on a lamp post, wet and smiling"
     ],
     "looks": [
@@ -3523,7 +3523,7 @@ const WORLDS = [
       "motion vs. ice",
       "alive vs. still",
       "soft vs. brittle",
-      "together vs. alone in cold",
+      "huddled vs. striding",
       "fire vs. white",
       "held vs. numb",
       "burning inside vs. frozen out",
@@ -3531,7 +3531,7 @@ const WORLDS = [
       "thaw vs. freeze",
       "heartbeat vs. blizzard",
       "moving vs. hypothermic",
-      "found vs. lost in white",
+      "found vs. whiteout",
       "light vs. whiteout",
       "ice vs. skin",
       "body heat vs. cold air",
@@ -3747,7 +3747,7 @@ const WORLDS = [
           "red wool coats and bobble hats each"
         ]
       },
-      "together vs. alone in cold": {
+      "huddled vs. striding": {
         "locs": [
           "Siberian taiga frozen river",
           "Antarctic research station exterior",
@@ -3883,7 +3883,7 @@ const WORLDS = [
           "wool coats and fur hats each"
         ]
       },
-      "found vs. lost in white": {
+      "found vs. whiteout": {
         "locs": [
           "tundra flat under white sky",
           "Svalbard glacier calving edge",
@@ -4006,7 +4006,7 @@ const WORLDS = [
       "alive vs. still",
       "searching vs. found",
       "open vs. closed",
-      "alone vs. watched",
+      "alone vs. noticed",
       "noise vs. quiet hour",
       "moving vs. paralyzed",
       "chasing vs. wandering",
@@ -4019,7 +4019,7 @@ const WORLDS = [
       "street lamp cone of light empty",
       "predawn empty boulevard",
       "rain-soaked empty street lamp reflection",
-      "city bridge walking both sides empty",
+      "a city bridge, the walkways empty on either side",
       "underground car park empty level",
       "phone box interior lit",
       "underpass graffiti night colour",
@@ -4035,7 +4035,7 @@ const WORLDS = [
       "arcade empty closing time",
       "bowling alley last game",
       "hotel lobby late night",
-      "hospital exterior 4am",
+      "a late-night pharmacy glowing at 4am",
       "harbour lights reflection water night",
       "ferry terminal last boat gone",
       "train station concourse empty night",
@@ -4090,7 +4090,7 @@ const WORLDS = [
       "both reflected in the shop window, laughing",
       "both shouting over the noise, heads together",
       "both walking the strip, arms swinging, in sync",
-      "both posing in front of a glowing marquee",
+      "both striking a playful pose beneath a glowing marquee, lights fizzing overhead",
       "both leaning out of a taxi, laughing",
       "both dancing in the middle of the road",
       "both strolling the cobbles, collars up, close together",
@@ -4142,7 +4142,7 @@ const WORLDS = [
       "awake vs. asleep": {
         "locs": [
           "hotel lobby late night",
-          "hospital exterior 4am",
+          "a late-night pharmacy glowing at 4am",
           "harbour lights reflection water night"
         ],
         "poses": [
@@ -4158,7 +4158,7 @@ const WORLDS = [
       },
       "seen vs. unseen": {
         "locs": [
-          "city bridge walking both sides empty",
+          "a city bridge, the walkways empty on either side",
           "underground car park empty level",
           "phone box interior lit"
         ],
@@ -4283,7 +4283,7 @@ const WORLDS = [
         ],
         "poses": [
           "both walking the strip, arms swinging, in sync",
-          "both posing in front of a glowing marquee",
+          "both striking a playful pose beneath a glowing marquee, lights fizzing overhead",
           "both leaning out of a taxi, laughing"
         ],
         "looks": [
@@ -4326,7 +4326,7 @@ const WORLDS = [
           "tailored jackets and smart boots each"
         ]
       },
-      "alone vs. watched": {
+      "alone vs. noticed": {
         "locs": [
           "Hong Kong Mong Kok night dense",
           "Taipei night market open",
@@ -4363,7 +4363,7 @@ const WORLDS = [
       "moving vs. paralyzed": {
         "locs": [
           "hotel lobby late night",
-          "hospital exterior 4am",
+          "a late-night pharmacy glowing at 4am",
           "harbour lights reflection water night"
         ],
         "poses": [
@@ -4384,7 +4384,7 @@ const WORLDS = [
           "Nashville Broadway night"
         ],
         "poses": [
-          "both posing in front of a glowing marquee",
+          "both striking a playful pose beneath a glowing marquee, lights fizzing overhead",
           "both leaning out of a taxi, laughing",
           "both dancing in the middle of the road"
         ],
@@ -4398,7 +4398,7 @@ const WORLDS = [
         "locs": [
           "predawn empty boulevard",
           "rain-soaked empty street lamp reflection",
-          "city bridge walking both sides empty"
+          "a city bridge, the walkways empty on either side"
         ],
         "poses": [
           "both lying on the empty tarmac, staring up",
@@ -4503,7 +4503,7 @@ const WORLDS = [
       "Angkor Wat sunrise reflection pool",
       "Machu Picchu sun gate first light",
       "Mesa Verde cliff dwelling Colorado",
-      "Chaco Canyon ruins New Mexico",
+      "the ancient stone walls of Chaco Canyon in New Mexico",
       "Cahokia mounds Illinois",
       "Serpent Mound Ohio aerial view possible",
       "Cahokia Monks Mound base",
@@ -4515,25 +4515,25 @@ const WORLDS = [
       "Norman castle motte and bailey",
       "Medieval cathedral chapter house",
       "Tudor manor hall interior timber",
-      "crumbling castle courtyard Scotland",
-      "abandoned monastery cloister Portugal",
+      "a weathered Scottish castle courtyard",
+      "a peaceful monastery cloister in Portugal",
       "colonial port warehouse Jamaica",
       "Bunker Hill monument Boston",
       "Independence Hall Philadelphia",
       "Colonial Williamsburg street",
       "Jamestown reconstruction Virginia",
       "Plymouth Rock Massachusetts coast",
-      "Salem witch trial memorial",
-      "battlefield memorial dawn silence",
-      "Civil War battlefield marker dawn",
-      "Napoleonic battlefield monument France",
-      "Waterloo battlefield Belgium",
-      "Gettysburg battlefield Pennsylvania",
-      "Antietam battlefield Maryland dawn",
-      "Little Bighorn battlefield Montana",
+      "a colonial Salem street of historic houses",
+      "a stone monument glowing at dawn",
+      "a historic marker on a misty hillside at dawn",
+      "a monument on a French hillside at golden hour",
+      "a Belgian hill monument above fields of wheat",
+      "rolling Pennsylvania farmland at golden hour",
+      "a misty Maryland field at dawn",
+      "a sweeping Montana grassland under a big sky",
       "Tombstone Arizona OK Corral",
       "Alamo San Antonio Texas exterior",
-      "Berlin Wall remaining section",
+      "a mural-covered stretch of the Berlin Wall",
       "Checkpoint Charlie museum exterior",
       "Dresden Frauenkirche rebuilt exterior"
     ],
@@ -4604,7 +4604,7 @@ const WORLDS = [
     "affinities": {
       "past vs. present": {
         "locs": [
-          "Berlin Wall remaining section",
+          "a mural-covered stretch of the Berlin Wall",
           "Checkpoint Charlie museum exterior",
           "Dresden Frauenkirche rebuilt exterior"
         ],
@@ -4621,9 +4621,9 @@ const WORLDS = [
       },
       "remembered vs. forgotten": {
         "locs": [
-          "battlefield memorial dawn silence",
-          "Civil War battlefield marker dawn",
-          "Napoleonic battlefield monument France"
+          "a stone monument glowing at dawn",
+          "a historic marker on a misty hillside at dawn",
+          "a monument on a French hillside at golden hour"
         ],
         "poses": [
           "both standing proud, hats raised in salute",
@@ -4657,7 +4657,7 @@ const WORLDS = [
         "locs": [
           "Machu Picchu sun gate first light",
           "Mesa Verde cliff dwelling Colorado",
-          "Chaco Canyon ruins New Mexico"
+          "the ancient stone walls of Chaco Canyon in New Mexico"
         ],
         "poses": [
           "both standing at the edge of the old stone, looking out",
@@ -4738,9 +4738,9 @@ const WORLDS = [
       },
       "silence vs. testimony": {
         "locs": [
-          "Waterloo battlefield Belgium",
-          "Gettysburg battlefield Pennsylvania",
-          "Antietam battlefield Maryland dawn"
+          "a Belgian hill monument above fields of wheat",
+          "rolling Pennsylvania farmland at golden hour",
+          "a misty Maryland field at dawn"
         ],
         "poses": [
           "one laying a flower on the monument, the other smiling",
@@ -4856,7 +4856,7 @@ const WORLDS = [
       },
       "revolution vs. order": {
         "locs": [
-          "Salem witch trial memorial",
+          "a colonial Salem street of historic houses",
           "colonial port warehouse Jamaica",
           "Bunker Hill monument Boston"
         ],
@@ -4873,8 +4873,8 @@ const WORLDS = [
       },
       "crown vs. crowd": {
         "locs": [
-          "crumbling castle courtyard Scotland",
-          "abandoned monastery cloister Portugal",
+          "a weathered Scottish castle courtyard",
+          "a peaceful monastery cloister in Portugal",
           "Norman castle motte and bailey"
         ],
         "poses": [
@@ -4890,9 +4890,9 @@ const WORLDS = [
       },
       "battlefield vs. peace": {
         "locs": [
-          "Little Bighorn battlefield Montana",
-          "battlefield memorial dawn silence",
-          "Civil War battlefield marker dawn"
+          "a sweeping Montana grassland under a big sky",
+          "a stone monument glowing at dawn",
+          "a historic marker on a misty hillside at dawn"
         ],
         "poses": [
           "both gazing across the golden fields at dawn",
@@ -4962,7 +4962,7 @@ const WORLDS = [
       "shelter vs. exposure",
       "power vs. fragility",
       "the eye vs. the edge",
-      "held vs. broken",
+      "held vs. whipped",
       "the sky vs. the earth",
       "inevitable vs. preventable",
       "the storm within vs. the storm without"
@@ -4989,7 +4989,7 @@ const WORLDS = [
         "locs": [
           "storm aftermath debris calm eerie light",
           "storm drain rushing water urban aftermath",
-          "storm abandoned car park flooding dramatic"
+          "a car park glittering with storm water"
         ],
         "poses": [
           "both stepping through the puddles, grinning",
@@ -5070,7 +5070,7 @@ const WORLDS = [
           "tweed coat and wool hat each"
         ]
       },
-      "held vs. broken": {
+      "held vs. whipped": {
         "locs": [
           "storm rainbow aftermath dramatic light field",
           "storm aftermath debris calm eerie light",
@@ -5165,7 +5165,7 @@ const WORLDS = [
       "storm shelter doorway waiting dramatic light",
       "storm aftermath debris calm eerie light",
       "storm drain rushing water urban aftermath",
-      "storm abandoned car park flooding dramatic",
+      "a car park glittering with storm water",
       "storm rainbow aftermath dramatic light field",
       "storm light dramatic shafts through cloud dramatic countryside",
       "Turner painting storm sea ship dramatic",
@@ -5517,7 +5517,7 @@ const WORLDS = [
       "freeway on-ramp shoulder",
       "road tunnel exit light end",
       "bridge expansion joint middle",
-      "toll booth abandoned",
+      "a toll booth at golden hour",
       "drive-in movie screen empty",
       "car wash tunnel entrance",
       "highway flyover construction",
@@ -5543,13 +5543,13 @@ const WORLDS = [
       "weigh station closed",
       "roundabout centre at dawn",
       "main road empty market town",
-      "B-road countryside both verges",
+      "a B-road through countryside, verges on either side",
       "dirt road becoming tarmac",
       "gravel road end tarmac starts",
       "Irish bog road endless narrow",
       "Scottish single-track passing place",
       "rural crossroads at dawn",
-      "flooded road section",
+      "a road section shining under shallow flood water",
       "Australian outback highway road train track",
       "Patagonian ruta 40 gravel",
       "Bolivian salar crossing white",
@@ -5560,12 +5560,12 @@ const WORLDS = [
       "empty airstrip tarmac heat",
       "dragstrip start line",
       "race track pit lane",
-      "abandoned race circuit",
+      "a vintage race circuit, grass creeping through the tarmac",
       "race circuit backstraight",
       "tarmac airfield perimeter",
       "Route 66 desert diner exterior",
       "Route 66 motel sign rusted",
-      "Route 66 filling station abandoned",
+      "a retro Route 66 filling station",
       "truck stop empty 3am",
       "empty highway rest stop",
       "highway billboard empty",
@@ -5697,7 +5697,7 @@ const WORLDS = [
         "locs": [
           "roundabout centre at dawn",
           "main road empty market town",
-          "B-road countryside both verges"
+          "a B-road through countryside, verges on either side"
         ],
         "poses": [
           "one sitting on the kerb, the other standing over them, both quiet",
@@ -5765,7 +5765,7 @@ const WORLDS = [
         "locs": [
           "Route 66 desert diner exterior",
           "Route 66 motel sign rusted",
-          "Route 66 filling station abandoned"
+          "a retro Route 66 filling station"
         ],
         "poses": [
           "both leaning on the car at the pumps, sunburnt and sharing a milkshake",
@@ -5799,7 +5799,7 @@ const WORLDS = [
         "locs": [
           "road tunnel exit light end",
           "bridge expansion joint middle",
-          "toll booth abandoned"
+          "a toll booth at golden hour"
         ],
         "poses": [
           "both lying on the warm tarmac, looking at the stars",
@@ -5831,7 +5831,7 @@ const WORLDS = [
       },
       "throttle vs. brake": {
         "locs": [
-          "abandoned race circuit",
+          "a vintage race circuit, grass creeping through the tarmac",
           "race circuit backstraight",
           "tarmac airfield perimeter"
         ],
@@ -5935,7 +5935,7 @@ const WORLDS = [
         "locs": [
           "Scottish single-track passing place",
           "rural crossroads at dawn",
-          "flooded road section"
+          "a road section shining under shallow flood water"
         ],
         "poses": [
           "both waiting at the barrier, one hopping from foot to foot",
@@ -5983,7 +5983,7 @@ const WORLDS = [
       "French vs. English",
       "the land vs. the city",
       "winter vs. the idea of summer",
-      "silence vs. the sound of distance"
+      "silence vs. the sound of snow"
     ],
     "affinities": {
       "vastness vs. intimacy": {
@@ -6113,7 +6113,7 @@ const WORLDS = [
         ],
         "poses": [
           "both under the enormous sky, arms around each other",
-          "both walking a long path toward the horizon",
+          "both striding a long path toward the horizon, breath steaming, hands swinging",
           "both sitting at the water's edge, feet bare"
         ],
         "looks": [
@@ -6129,7 +6129,7 @@ const WORLDS = [
           "Arctic tundra vast flat horizon midnight sun"
         ],
         "poses": [
-          "both walking a long path toward the horizon",
+          "both striding a long path toward the horizon, breath steaming, hands swinging",
           "both sitting at the water's edge, feet bare",
           "both under the enormous sky, arms around each other"
         ],
@@ -6139,7 +6139,7 @@ const WORLDS = [
           "plaid shirt and jeans each"
         ]
       },
-      "silence vs. the sound of distance": {
+      "silence vs. the sound of snow": {
         "locs": [
           "Banff frozen lake mountain reflection winter",
           "Whistler ski run empty dawn fresh snow",
@@ -6190,7 +6190,7 @@ const WORLDS = [
       "both leaning into the damp wind, coats flapping",
       "both sitting close on a wet rock, grinning at the view",
       "both under the enormous sky, arms around each other",
-      "both walking a long path toward the horizon",
+      "both striding a long path toward the horizon, breath steaming, hands swinging",
       "both sitting at the water's edge, feet bare",
       "both on the ice, sharing a thermos, laughing",
       "both carrying skis over their shoulders at sunrise",
@@ -6269,7 +6269,7 @@ const WORLDS = [
       },
       "past vs. present": {
         "locs": [
-          "Havana crumbling colonial street 1950s Chevrolet midday",
+          "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday",
           "Cuba tobacco farm interior morning light",
           "Havana rooftop sunset Malecón below"
         ],
@@ -6354,7 +6354,7 @@ const WORLDS = [
       },
       "the island vs. the world outside": {
         "locs": [
-          "Havana crumbling colonial street 1950s Chevrolet midday",
+          "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday",
           "Cuba tobacco farm interior morning light",
           "Havana rooftop sunset Malecón below"
         ],
@@ -6403,7 +6403,7 @@ const WORLDS = [
       }
     },
     "locs": [
-      "Havana crumbling colonial street 1950s Chevrolet midday",
+      "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday",
       "Cuba tobacco farm interior morning light",
       "Havana rooftop sunset Malecón below",
       "Kingston dancehall night neon Jamaica",
@@ -6561,7 +6561,7 @@ const WORLDS = [
       "both carrying candles through the dark, faces glowing",
       "both placing marigolds on the altar, smiling",
       "both gazing across the glittering water, hand in hand",
-      "both smiling softly among the flowers",
+      "both beaming among the flowers, arms full of blooms",
       "both leaning out of the train window, hair streaming",
       "both standing at the rim, arms around each other",
       "both sitting on the car's bonnet, sharing a taco",
@@ -6921,7 +6921,7 @@ const WORLDS = [
         "poses": [
           "both placing marigolds on the altar, smiling",
           "both gazing across the glittering water, hand in hand",
-          "both smiling softly among the flowers"
+          "both beaming among the flowers, arms full of blooms"
         ],
         "looks": [
           "calavera face paint and white outfits each",
@@ -7001,7 +7001,7 @@ const WORLDS = [
       "Black Friday mall opening queue",
       "American diner any state any time",
       "Fourth of July fireworks open",
-      "Thanksgiving parade New York both",
+      "the Thanksgiving parade in New York",
       "county fair midway at dusk",
       "high school football stadium Friday night",
       "small-town Main Street parade"
@@ -7260,7 +7260,7 @@ const WORLDS = [
       "tailgate vs. gallery opening": {
         "locs": [
           "Fourth of July fireworks open",
-          "Thanksgiving parade New York both",
+          "the Thanksgiving parade in New York",
           "county fair midway at dusk"
         ],
         "poses": [
@@ -7467,9 +7467,9 @@ const WORLDS = [
       },
       "the city vs. the person on it": {
         "locs": [
-          "Havana rooftop washing lines crumbling colonial city below",
+          "a Havana rooftop with washing lines and the colourful old city below",
           "Havana rooftop 1950s Chevrolet visible below dawn",
-          "Havana rooftop Malecón sea beyond crumbling beautiful"
+          "a Havana rooftop with the Malecón and the sea beyond"
         ],
         "poses": [
           "both leaning on the parapet beside a line of washing, laughing",
@@ -7484,7 +7484,7 @@ const WORLDS = [
       },
       "seen from above vs. unseen": {
         "locs": [
-          "Detroit abandoned factory rooftop city below dramatic",
+          "an industrial rooftop above the city at dawn",
           "rooftop garden city dawn first light plants",
           "rooftop pool city below luxury night reflection"
         ],
@@ -7501,14 +7501,14 @@ const WORLDS = [
       },
       "the roof vs. the world beneath": {
         "locs": [
-          "Istanbul rooftop mosque minaret city both sides",
+          "an Istanbul rooftop among mosque minarets",
           "São Paulo rooftop favela meets glass tower",
-          "Beirut rooftop bullet holes city rebuild"
+          "a Beirut rooftop above the Mediterranean at sunset"
         ],
         "poses": [
           "both framed against the sprawling skyline, quiet",
           "both listening to the city's evening noise rise from below",
-          "both leaning together above the crowded streets"
+          "both leaning out over the edge, hair blowing, the city roaring far below"
         ],
         "looks": [
           "loose cotton shirt and scarf each",
@@ -7537,7 +7537,7 @@ const WORLDS = [
         "locs": [
           "rooftop helipad empty city spread dramatic",
           "rooftop solar panels practical city beyond",
-          "Detroit abandoned factory rooftop city below dramatic"
+          "an industrial rooftop above the city at dawn"
         ],
         "poses": [
           "both wrapped in blankets at the edge, watching the night",
@@ -7569,9 +7569,9 @@ const WORLDS = [
       },
       "small vs. vast city spread": {
         "locs": [
-          "Havana rooftop washing lines crumbling colonial city below",
+          "a Havana rooftop with washing lines and the colourful old city below",
           "Havana rooftop 1950s Chevrolet visible below dawn",
-          "Havana rooftop Malecón sea beyond crumbling beautiful"
+          "a Havana rooftop with the Malecón and the sea beyond"
         ],
         "poses": [
           "both leaning on the parapet beside a line of washing, laughing",
@@ -7586,9 +7586,9 @@ const WORLDS = [
       }
     },
     "locs": [
-      "Havana rooftop washing lines crumbling colonial city below",
+      "a Havana rooftop with washing lines and the colourful old city below",
       "Havana rooftop 1950s Chevrolet visible below dawn",
-      "Havana rooftop Malecón sea beyond crumbling beautiful",
+      "a Havana rooftop with the Malecón and the sea beyond",
       "Tokyo neon rooftop water tank city spread night dense",
       "Hong Kong cage home rooftop dense city beyond dramatic",
       "Seoul rooftop Han River beyond night neon",
@@ -7606,12 +7606,12 @@ const WORLDS = [
       "Rome rooftop terracotta dome city eternal",
       "Naples rooftop Vesuvius beyond city below",
       "Athens rooftop Acropolis visible dramatic dusk",
-      "Istanbul rooftop mosque minaret city both sides",
+      "an Istanbul rooftop among mosque minarets",
       "São Paulo rooftop favela meets glass tower",
-      "Beirut rooftop bullet holes city rebuild",
+      "a Beirut rooftop above the Mediterranean at sunset",
       "Cairo rooftop minaret city ancient sprawl",
-      "Mumbai rooftop slum city beyond contrast",
-      "Detroit abandoned factory rooftop city below dramatic",
+      "a Mumbai rooftop with the city sprawling to the sea at dusk",
+      "an industrial rooftop above the city at dawn",
       "rooftop garden city dawn first light plants",
       "rooftop pool city below luxury night reflection",
       "rooftop helipad empty city spread dramatic",
@@ -7635,7 +7635,7 @@ const WORLDS = [
       "both laughing as a church bell rings",
       "both framed against the sprawling skyline, quiet",
       "both listening to the city's evening noise rise from below",
-      "both leaning together above the crowded streets",
+      "both leaning out over the edge, hair blowing, the city roaring far below",
       "both wrapped in blankets at the edge, watching the night",
       "both walking the edge with arms out for balance",
       "both lying back, looking at the sky"
@@ -8616,13 +8616,13 @@ const WORLDS = [
       "analog vs. digital",
       "lyrics vs. wordless",
       "stage vs. bedroom",
-      "tuned vs. broken",
+      "tuned vs. wild",
       "beat vs. breath",
       "record vs. live",
       "echo vs. origin",
       "high vs. low",
       "major vs. minor",
-      "crowd vs. empty room",
+      "crowd vs. soundcheck",
       "instrument vs. voice",
       "ending vs. encore"
     ],
@@ -8634,7 +8634,7 @@ const WORLDS = [
       "acoustic session stairwell",
       "music school practice room",
       "recording studio control room",
-      "mixing desk session both",
+      "a mixing desk mid-session",
       "Abbey Road Studios crosswalk London",
       "Sun Studio Memphis empty",
       "Electric Lady Studio New York",
@@ -8883,7 +8883,7 @@ const WORLDS = [
       "analog vs. digital": {
         "locs": [
           "recording studio control room",
-          "mixing desk session both",
+          "a mixing desk mid-session",
           "Abbey Road Studios crosswalk London"
         ],
         "poses": [
@@ -8931,7 +8931,7 @@ const WORLDS = [
           "vintage cardigans and corduroys each"
         ]
       },
-      "tuned vs. broken": {
+      "tuned vs. wild": {
         "locs": [
           "King Tut's Glasgow stage",
           "live venue empty soundcheck",
@@ -9033,7 +9033,7 @@ const WORLDS = [
           "vintage leather and denim each"
         ]
       },
-      "crowd vs. empty room": {
+      "crowd vs. soundcheck": {
         "locs": [
           "La Cigale Paris empty",
           "Olympia Paris empty",
@@ -9351,7 +9351,7 @@ const WORLDS = [
       "spectacle vs. ordinary",
       "the big top vs. the world outside",
       "peak vs. descent",
-      "together vs. alone in the ring",
+      "duo vs. spotlight",
       "the crowd vs. the performer"
     ],
     "affinities": {
@@ -9491,7 +9491,7 @@ const WORLDS = [
           "robe over a rhinestone costume each"
         ]
       },
-      "together vs. alone in the ring": {
+      "duo vs. spotlight": {
         "locs": [
           "circus train car siding dawn performers",
           "circus parade street 1920s elephants",
@@ -9593,7 +9593,7 @@ const WORLDS = [
       "the code vs. the cost",
       "honour vs. survival",
       "the mission vs. the person",
-      "alone vs. together",
+      "solo vs. squad",
       "the last stand vs. the first step",
       "justice vs. vengeance",
       "the hero vs. what made them",
@@ -9653,7 +9653,7 @@ const WORLDS = [
           "long dark coat with the collar turned up each"
         ]
       },
-      "alone vs. together": {
+      "solo vs. squad": {
         "locs": [
           "a wooden training hall of dummies and paper screens",
           "a neon-lit rooftop at night",
@@ -9674,7 +9674,7 @@ const WORLDS = [
         "locs": [
           "a chapel full of white doves and flying splinters",
           "a warehouse of splintering crates and spent shells",
-          "a hospital corridor, shots echoing"
+          "a stairwell under flashing alarm lights, boots pounding"
         ],
         "poses": [
           "both firing a pistol in each hand, coats flaring",
@@ -9788,7 +9788,7 @@ const WORLDS = [
       "a crowded market street mid-brawl",
       "a chapel full of white doves and flying splinters",
       "a warehouse of splintering crates and spent shells",
-      "a hospital corridor, shots echoing",
+      "a stairwell under flashing alarm lights, boots pounding",
       "a storm-tossed ship deck of swinging ropes",
       "a harbour tavern mid-brawl",
       "a sea cave of treasure and torchlight",
@@ -9892,7 +9892,7 @@ const WORLDS = [
       "childhood vs. adulthood",
       "winning vs. losing",
       "bright vs. dark",
-      "together vs. alone in a crowd",
+      "us vs. the crowd",
       "magical vs. mechanical",
       "freedom vs. routine",
       "laughter vs. thrills",
@@ -9927,9 +9927,9 @@ const WORLDS = [
       },
       "real vs. performance": {
         "locs": [
-          "ghost train entrance carnival night",
+          "a ghost train entrance at the carnival at night",
           "hall of mirrors funfair interior",
-          "fortune teller caravan carnival exterior"
+          "a fortune teller's caravan at the carnival"
         ],
         "poses": [
           "both reflected a hundred times, startled",
@@ -9944,9 +9944,9 @@ const WORLDS = [
       },
       "beautiful vs. ugly": {
         "locs": [
-          "ghost train car interior dark",
+          "inside a ghost train car in the dark",
           "hall of mirrors reflection infinite",
-          "carnival fire eater performance area"
+          "a carnival performance area with a fire eater"
         ],
         "poses": [
           "one hiding behind the other, laughing and scared",
@@ -9961,9 +9961,9 @@ const WORLDS = [
       },
       "childhood vs. adulthood": {
         "locs": [
-          "candyfloss stall dusk light pink",
+          "a candyfloss stall glowing pink at dusk",
           "hook-a-duck stall fairground lights",
-          "coconut shy stall string lights"
+          "a coconut shy under string lights"
         ],
         "poses": [
           "both sharing a stick of candy, sticky-fingered and laughing",
@@ -9978,9 +9978,9 @@ const WORLDS = [
       },
       "winning vs. losing": {
         "locs": [
-          "carnival food van candleapple dusk",
-          "toffee apple stall amber light",
-          "test your strength tower carnival"
+          "a carnival food van selling toffee apples at dusk",
+          "a toffee apple stall in amber light",
+          "a test-your-strength tower"
         ],
         "poses": [
           "one handing the other a giant prize, grinning",
@@ -9995,9 +9995,9 @@ const WORLDS = [
       },
       "bright vs. dark": {
         "locs": [
-          "carnival midway night both sides lit",
-          "carnival entrance arch neon night",
-          "carnival crowd midway night"
+          "a carnival midway at night, lit along every side",
+          "a neon carnival entrance arch at night",
+          "a carnival crowd on the midway at night"
         ],
         "poses": [
           "both in the crowd, looking at each other, the world blurring",
@@ -10010,10 +10010,10 @@ const WORLDS = [
           "hooded top and jeans, night chill each"
         ]
       },
-      "together vs. alone in a crowd": {
+      "us vs. the crowd": {
         "locs": [
-          "carnival ticket booth night queue",
-          "carnival arc lights full night",
+          "a carnival ticket booth with a queue at night",
+          "carnival arc lights blazing at full night",
           "carnival fireworks above ferris wheel"
         ],
         "poses": [
@@ -10029,8 +10029,8 @@ const WORLDS = [
       },
       "magical vs. mechanical": {
         "locs": [
-          "ferris wheel top night city glow",
-          "waltzers spinning neon blur night",
+          "the top of a Ferris wheel above a glowing city at night",
+          "waltzers spinning in a neon blur at night",
           "big wheel base looking up night"
         ],
         "poses": [
@@ -10047,8 +10047,8 @@ const WORLDS = [
       "freedom vs. routine": {
         "locs": [
           "carnival back lot behind rides",
-          "carnival generator truck back area",
-          "trailer park carnival workers housing"
+          "the back area of a carnival with a generator truck",
+          "the carnival workers' trailer park"
         ],
         "poses": [
           "both sitting on the steps, glowing, sharing a flask",
@@ -10063,8 +10063,8 @@ const WORLDS = [
       },
       "laughter vs. thrills": {
         "locs": [
-          "carnival field last night season",
-          "funfair entrance gates daytime",
+          "a carnival field on the last night of the season",
+          "funfair entrance gates in the daytime",
           "carnival midway dawn packing up"
         ],
         "poses": [
@@ -10080,8 +10080,8 @@ const WORLDS = [
       },
       "season vs. end of season": {
         "locs": [
-          "carnival field first light morning",
-          "fairground organ carousel music",
+          "a carnival field at first light",
+          "a fairground organ playing beside the carousel",
           "funfair at closing time lights going out"
         ],
         "poses": [
@@ -10097,8 +10097,8 @@ const WORLDS = [
       },
       "spectacle vs. ordinary": {
         "locs": [
-          "carnival back lot empty evening",
-          "funfair field afternoon setup",
+          "an empty carnival back lot in the evening",
+          "a funfair field in the afternoon, rides being set up",
           "carnival back lot behind rides"
         ],
         "poses": [
@@ -10114,9 +10114,9 @@ const WORLDS = [
       },
       "sugar vs. spice": {
         "locs": [
-          "shooting gallery neon prizes",
-          "prize soft toy stall overloaded",
-          "cotton candy machine spinning pink"
+          "a neon shooting gallery full of prizes",
+          "a prize stall piled high with soft toys",
+          "a cotton candy machine spinning pink"
         ],
         "poses": [
           "both competing fiercely, tongues out in concentration",
@@ -10131,9 +10131,9 @@ const WORLDS = [
       },
       "anticipation vs. adrenaline": {
         "locs": [
-          "carousel horses night lights spinning",
-          "big wheel gondola night suspended",
-          "bumper cars overhead sparks night"
+          "carousel horses spinning under night lights",
+          "a big wheel gondola hanging high in the night",
+          "bumper cars with sparks flying overhead at night"
         ],
         "poses": [
           "both clinging to the rail, laughing, hair streaming",
@@ -10150,7 +10150,7 @@ const WORLDS = [
         "locs": [
           "carnival field dawn before opening",
           "carousel empty morning after",
-          "carnival field last night season"
+          "a carnival field on the last night of the season"
         ],
         "poses": [
           "both standing at the gates, the day not yet begun",
@@ -10165,9 +10165,9 @@ const WORLDS = [
       },
       "seen vs. overlooked in the crowd": {
         "locs": [
-          "ferris wheel reflection puddle rain",
-          "carnival midway night both sides lit",
-          "carnival entrance arch neon night"
+          "a Ferris wheel reflected in a rain puddle",
+          "a carnival midway at night, lit along every side",
+          "a neon carnival entrance arch at night"
         ],
         "poses": [
           "both waiting in the queue, hands entwined",
@@ -10182,9 +10182,9 @@ const WORLDS = [
       },
       "love vs. midway magic": {
         "locs": [
-          "dodgems arena carnival neon",
-          "helter skelter base night",
-          "waltzer operator platform night"
+          "a neon dodgems arena",
+          "the base of a helter skelter at night",
+          "a waltzer operator's platform at night"
         ],
         "poses": [
           "both leaning together in the moving seat, neon smearing past",
@@ -10199,9 +10199,9 @@ const WORLDS = [
       },
       "gaudy vs. sublime": {
         "locs": [
-          "carnival crowd midway night",
-          "carnival ticket booth night queue",
-          "carnival arc lights full night"
+          "a carnival crowd on the midway at night",
+          "a carnival ticket booth with a queue at night",
+          "carnival arc lights blazing at full night"
         ],
         "poses": [
           "both walking arm in arm, lights streaking past",
@@ -10216,9 +10216,9 @@ const WORLDS = [
       },
       "passing vs. permanent": {
         "locs": [
-          "carnival generator truck back area",
-          "trailer park carnival workers housing",
-          "carnival back lot empty evening"
+          "the back area of a carnival with a generator truck",
+          "the carnival workers' trailer park",
+          "an empty carnival back lot in the evening"
         ],
         "poses": [
           "both leaning on a truck, grinning at the lights",
@@ -10233,9 +10233,9 @@ const WORLDS = [
       },
       "innocent vs. knowing": {
         "locs": [
-          "candy stripe tent interior carnival",
-          "carnival stage performance area",
-          "ghost train entrance carnival night"
+          "inside a candy-striped carnival tent",
+          "a carnival stage",
+          "a ghost train entrance at the carnival at night"
         ],
         "poses": [
           "one having a palm read, the other sceptical",
@@ -10250,56 +10250,56 @@ const WORLDS = [
       }
     },
     "locs": [
-      "ferris wheel top night city glow",
-      "waltzers spinning neon blur night",
+      "the top of a Ferris wheel above a glowing city at night",
+      "waltzers spinning in a neon blur at night",
       "big wheel base looking up night",
-      "carousel horses night lights spinning",
-      "big wheel gondola night suspended",
-      "bumper cars overhead sparks night",
-      "dodgems arena carnival neon",
-      "helter skelter base night",
-      "waltzer operator platform night",
-      "dodgem car stationary waiting",
+      "carousel horses spinning under night lights",
+      "a big wheel gondola hanging high in the night",
+      "bumper cars with sparks flying overhead at night",
+      "a neon dodgems arena",
+      "the base of a helter skelter at night",
+      "a waltzer operator's platform at night",
+      "a dodgem car parked and waiting",
       "waltzer stationary between rides",
-      "candyfloss stall dusk light pink",
+      "a candyfloss stall glowing pink at dusk",
       "hook-a-duck stall fairground lights",
-      "coconut shy stall string lights",
-      "carnival food van candleapple dusk",
-      "toffee apple stall amber light",
-      "test your strength tower carnival",
-      "shooting gallery neon prizes",
-      "prize soft toy stall overloaded",
-      "cotton candy machine spinning pink",
+      "a coconut shy under string lights",
+      "a carnival food van selling toffee apples at dusk",
+      "a toffee apple stall in amber light",
+      "a test-your-strength tower",
+      "a neon shooting gallery full of prizes",
+      "a prize stall piled high with soft toys",
+      "a cotton candy machine spinning pink",
       "hook-a-duck water reflection lights",
-      "prize wheel spin carnival neon",
-      "ghost train entrance carnival night",
+      "a neon prize wheel mid-spin",
+      "a ghost train entrance at the carnival at night",
       "hall of mirrors funfair interior",
-      "fortune teller caravan carnival exterior",
-      "ghost train car interior dark",
+      "a fortune teller's caravan at the carnival",
+      "inside a ghost train car in the dark",
       "hall of mirrors reflection infinite",
-      "carnival fire eater performance area",
-      "candy stripe tent interior carnival",
-      "carnival stage performance area",
-      "carnival midway night both sides lit",
-      "carnival entrance arch neon night",
-      "carnival crowd midway night",
-      "carnival ticket booth night queue",
-      "carnival arc lights full night",
+      "a carnival performance area with a fire eater",
+      "inside a candy-striped carnival tent",
+      "a carnival stage",
+      "a carnival midway at night, lit along every side",
+      "a neon carnival entrance arch at night",
+      "a carnival crowd on the midway at night",
+      "a carnival ticket booth with a queue at night",
+      "carnival arc lights blazing at full night",
       "carnival fireworks above ferris wheel",
-      "ferris wheel reflection puddle rain",
+      "a Ferris wheel reflected in a rain puddle",
       "carnival back lot behind rides",
-      "carnival generator truck back area",
-      "trailer park carnival workers housing",
-      "carnival back lot empty evening",
-      "funfair field afternoon setup",
+      "the back area of a carnival with a generator truck",
+      "the carnival workers' trailer park",
+      "an empty carnival back lot in the evening",
+      "a funfair field in the afternoon, rides being set up",
       "funfair at closing time lights going out",
       "carnival field dawn before opening",
       "carousel empty morning after",
-      "carnival field last night season",
-      "funfair entrance gates daytime",
+      "a carnival field on the last night of the season",
+      "funfair entrance gates in the daytime",
       "carnival midway dawn packing up",
-      "carnival field first light morning",
-      "fairground organ carousel music"
+      "a carnival field at first light",
+      "a fairground organ playing beside the carousel"
     ],
     "poses": [
       "both with arms in the air, mouths open in a scream of joy",
@@ -12372,7 +12372,7 @@ const WORLDS = [
           "a small bedroom of tilted flat colour walls"
         ],
         "poses": [
-          "both standing close in the swirling field",
+          "both standing close as the swirling field spins around them, wide-eyed",
           "both at a café table under yellow light",
           "both seated on the narrow bed"
         ],
@@ -12441,7 +12441,7 @@ const WORLDS = [
         ],
         "poses": [
           "both with long necks and tilted heads side by side",
-          "one reclining one watching",
+          "one reclining on cushions, the other perched beside, watching",
           "both facing each other close, oval faces"
         ],
         "looks": [
@@ -12646,7 +12646,7 @@ const WORLDS = [
         "poses": [
           "both watching the strange horizon, small and still",
           "both draped over a melting shape",
-          "both walking together toward the vast shadow"
+          "both striding toward the vast shadow, hand in hand, undaunted"
         ],
         "looks": [
           "tailored suit and long gown each, surreal calm",
@@ -12816,7 +12816,7 @@ const WORLDS = [
         "poses": [
           "both gazing at each other, hair loose, smiling",
           "both lying among the floating flowers, laughing",
-          "both reading in the glade"
+          "both reading in the glade, lost in the pages, dappled light on their faces"
         ],
         "looks": [
           "flowing velvet gown with long hair each",
@@ -12985,7 +12985,7 @@ const WORLDS = [
       "both in dynamic mid-movement poses wrapped in cloth",
       "both riding hard in the hunt",
       "both embracing amid swirling drapery",
-      "both standing close in the swirling field",
+      "both standing close as the swirling field spins around them, wide-eyed",
       "both at a café table under yellow light",
       "both seated on the narrow bed",
       "both locked in a tender embrace wrapped in robes",
@@ -12998,7 +12998,7 @@ const WORLDS = [
       "both dancing hand in hand mid-movement",
       "both reduced to bold simple silhouettes",
       "both with long necks and tilted heads side by side",
-      "one reclining one watching",
+      "one reclining on cushions, the other perched beside, watching",
       "both facing each other close, oval faces",
       "both seated frontal and still amid tropical colour",
       "both sharing a mat on the floor",
@@ -13035,7 +13035,7 @@ const WORLDS = [
       "both facing us with twined roots between them",
       "both watching the strange horizon, small and still",
       "both draped over a melting shape",
-      "both walking together toward the vast shadow",
+      "both striding toward the vast shadow, hand in hand, undaunted",
       "both standing blankly in bowler hats, faces hidden",
       "both with a floating apple in front of their faces",
       "both calm as day turns to night in the same frame",
@@ -13065,7 +13065,7 @@ const WORLDS = [
       "both enthroned side by side",
       "both gazing at each other, hair loose, smiling",
       "both lying among the floating flowers, laughing",
-      "both reading in the glade",
+      "both reading in the glade, lost in the pages, dappled light on their faces",
       "both caught in a gently comic moment, wide-eyed",
       "both sharing a milkshake with two straws",
       "both on the porch swing waving",
@@ -13686,7 +13686,7 @@ const WORLDS = [
       "stillness vs. tension",
       "classical vs. raw",
       "surface vs. depth",
-      "together vs. alone in the same frame",
+      "together vs. spotlit",
       "eye contact vs. avoidance",
       "dressed vs. undressed",
       "public self vs. private self",
@@ -13717,7 +13717,7 @@ const WORLDS = [
       "power vs. vulnerability": {
         "locs": [
           "studio wall mirror full length floor to ceiling",
-          "a mirrored room reflecting both of them endlessly",
+          "a mirrored room reflecting them endlessly",
           "a Hollywood glamour set with a velvet sofa and champagne"
         ],
         "poses": [
@@ -13884,7 +13884,7 @@ const WORLDS = [
           "wool coat over bare shoulders each"
         ]
       },
-      "together vs. alone in the same frame": {
+      "together vs. spotlit": {
         "locs": [
           "director's chair canvas studio grey backdrop",
           "mid-century posing chair studio neutral backdrop",
@@ -13989,7 +13989,7 @@ const WORLDS = [
       "beauty vs. truth": {
         "locs": [
           "studio wall mirror full length floor to ceiling",
-          "a mirrored room reflecting both of them endlessly",
+          "a mirrored room reflecting them endlessly",
           "a Hollywood glamour set with a velvet sofa and champagne"
         ],
         "poses": [
@@ -14069,7 +14069,7 @@ const WORLDS = [
       "mid-century posing chair studio neutral backdrop",
       "chaise longue upholstered studio white backdrop",
       "chaise longue upholstered studio dark backdrop",
-      "floor level white studio both seated",
+      "a white studio at floor level",
       "minimal white cube set studio",
       "minimal black plinth set studio",
       "clear perspex block prop studio white backdrop",
@@ -14097,7 +14097,7 @@ const WORLDS = [
       "a bubble machine filling a pastel set",
       "a hanging foil curtain shimmering",
       "studio wall mirror full length floor to ceiling",
-      "a mirrored room reflecting both of them endlessly",
+      "a mirrored room reflecting them endlessly",
       "a Hollywood glamour set with a velvet sofa and champagne",
       "a boudoir set with lace curtains and a vanity mirror",
       "a black-and-white checkerboard floor with a single chair",
@@ -14182,7 +14182,7 @@ const WORLDS = [
     "tensions": [
       "formal vs. candid",
       "posed vs. caught",
-      "preserved vs. faded",
+      "preserved vs. restored",
       "public face vs. private moment",
       "stiff vs. tender",
       "the sitter vs. the subject",
@@ -14236,7 +14236,7 @@ const WORLDS = [
           "polo neck and tailored trousers each"
         ]
       },
-      "preserved vs. faded": {
+      "preserved vs. restored": {
         "locs": [
           "daguerreotype studio 1850s painted backdrop column",
           "early photography studio plate camera 1850s",
@@ -14313,7 +14313,7 @@ const WORLDS = [
         "poses": [
           "both striking a confident pose, shoulders squared",
           "both laughing mid-party, flash-lit and red-eyed",
-          "both posed stiffly, looking proud"
+          "both posed upright and proud, chins lifted, utterly still"
         ],
         "looks": [
           "power-shoulder dress and double-breasted suit each",
@@ -14431,7 +14431,7 @@ const WORLDS = [
         ],
         "poses": [
           "both laughing mid-party, flash-lit and red-eyed",
-          "both posed stiffly, looking proud",
+          "both posed upright and proud, chins lifted, utterly still",
           "both striking a confident pose, shoulders squared"
         ],
         "looks": [
@@ -14623,7 +14623,7 @@ const WORLDS = [
       "both squinting into the sun, arms around each other",
       "both striking a confident pose, shoulders squared",
       "both laughing mid-party, flash-lit and red-eyed",
-      "both posed stiffly, looking proud",
+      "both posed upright and proud, chins lifted, utterly still",
       "both pulling faces at the camera, flash-lit",
       "both slouched together, casual and cheeky",
       "both squeezed into the frame, laughing",
@@ -15278,7 +15278,7 @@ const WORLDS = [
           "a steppe railway with a rocket rolling out at dawn"
         ],
         "poses": [
-          "both facing the camera proudly in full suits",
+          "both standing proudly in full suits, helmets under their arms",
           "both saluting beside the rocket",
           "both walking the steppe toward the launch pad"
         ],
@@ -15377,7 +15377,7 @@ const WORLDS = [
       "both in diving suits mid-descent, bubbles rising",
       "both buckled in, cheeks pulled back by the spin",
       "both grinning in the simulator seats, thumbs up",
-      "both facing the camera proudly in full suits",
+      "both standing proudly in full suits, helmets under their arms",
       "both saluting beside the rocket",
       "both walking the steppe toward the launch pad",
       "both emerging from the hatch, squinting into the sun",
@@ -15462,42 +15462,42 @@ const WORLDS = [
       "staircase descending into ocean depth",
       "bed floating in dark space",
       "moon on ground everyone else ignores",
-      "sun underground ceiling window",
-      "horizon too close walking impossible",
+      "a window in an underground ceiling with the sun shining through",
+      "a horizon so close you can walk up to it",
       "sky below feet walking on clouds solid",
-      "two moons different sizes both checking",
+      "a sky with two moons of different sizes",
       "corridor of infinite identical doors",
       "library with books falling upward slowly",
       "kitchen with ocean instead of floor",
       "office with desert instead of carpet",
       "train arriving through bedroom wall",
       "telephone booth inside out ringing",
-      "spiral staircase going both up and down same",
+      "a spiral staircase that goes up and down at once",
       "window looking at same room from inside",
       "door knob too large to turn reasonable",
       "forest growing on ceiling roots up",
-      "giant flower field house-sized blooms",
+      "a field of house-sized flowers",
       "door in middle of open field nowhere",
-      "wedding beneath water both dry somehow",
+      "a wedding beneath the water, everyone somehow dry",
       "eye looking back from pond surface",
-      "tree growing sideways defying gravity",
-      "rain falling upward both normal about it",
+      "a tree growing sideways, defying gravity",
+      "rain falling upward",
       "snow falling in one spot only precision",
-      "clock face enormous walkable surface",
+      "an enormous clock face you can walk on",
       "mirror room reflecting into infinity",
-      "painting stepped into both inside art",
-      "shadows going wrong direction both",
-      "clocks all different times melting",
-      "crowd all moving same direction both still",
-      "two of the same place same time both",
+      "a painting you can step into",
+      "shadows that fall in the wrong direction",
+      "melting clocks all showing different times",
+      "a crowd all moving in one direction",
+      "two of the same place at the same time",
       "echo of selves visible slight delay",
-      "objects frozen mid-fall both normal",
-      "chess board landscape full size",
+      "objects frozen mid-fall",
+      "a full-size chessboard landscape",
       "city inverted above head walking",
       "mouth of cave that is a face enormous",
       "hands visible not the body they belong",
-      "animals acting human ignored by both",
-      "architecture bending around both normally"
+      "animals behaving like people",
+      "architecture bending around you"
     ],
     "poses": [
       "both floating, arms at their sides, completely calm",
@@ -15576,8 +15576,8 @@ const WORLDS = [
       "gravity vs. float": {
         "locs": [
           "moon on ground everyone else ignores",
-          "sun underground ceiling window",
-          "horizon too close walking impossible"
+          "a window in an underground ceiling with the sun shining through",
+          "a horizon so close you can walk up to it"
         ],
         "poses": [
           "one sitting cross-legged on nothing, the other reading beside them",
@@ -15609,7 +15609,7 @@ const WORLDS = [
       },
       "scaled vs. vast": {
         "locs": [
-          "chess board landscape full size",
+          "a full-size chessboard landscape",
           "city inverted above head walking",
           "mouth of cave that is a face enormous"
         ],
@@ -15626,9 +15626,9 @@ const WORLDS = [
       },
       "whole vs. fragmented": {
         "locs": [
-          "clock face enormous walkable surface",
+          "an enormous clock face you can walk on",
           "mirror room reflecting into infinity",
-          "painting stepped into both inside art"
+          "a painting you can step into"
         ],
         "poses": [
           "one waving at themselves from across the room",
@@ -15643,9 +15643,9 @@ const WORLDS = [
       },
       "visible vs. transparent": {
         "locs": [
-          "shadows going wrong direction both",
-          "clocks all different times melting",
-          "crowd all moving same direction both still"
+          "shadows that fall in the wrong direction",
+          "melting clocks all showing different times",
+          "a crowd all moving in one direction"
         ],
         "poses": [
           "both facing their own reflection, touching it",
@@ -15660,9 +15660,9 @@ const WORLDS = [
       },
       "time vs. still": {
         "locs": [
-          "two of the same place same time both",
+          "two of the same place at the same time",
           "echo of selves visible slight delay",
-          "objects frozen mid-fall both normal"
+          "objects frozen mid-fall"
         ],
         "poses": [
           "one is the other's reflection, glitching slightly",
@@ -15678,7 +15678,7 @@ const WORLDS = [
       "organic vs. geometric": {
         "locs": [
           "forest growing on ceiling roots up",
-          "giant flower field house-sized blooms",
+          "a field of house-sized flowers",
           "door in middle of open field nowhere"
         ],
         "poses": [
@@ -15694,9 +15694,9 @@ const WORLDS = [
       },
       "self vs. mirror": {
         "locs": [
-          "clock face enormous walkable surface",
+          "an enormous clock face you can walk on",
           "mirror room reflecting into infinity",
-          "painting stepped into both inside art"
+          "a painting you can step into"
         ],
         "poses": [
           "both standing in two places, both versions visible",
@@ -15712,7 +15712,7 @@ const WORLDS = [
       "light vs. sourceless": {
         "locs": [
           "sky below feet walking on clouds solid",
-          "two moons different sizes both checking",
+          "a sky with two moons of different sizes",
           "room floating in open sky above clouds"
         ],
         "poses": [
@@ -15745,7 +15745,7 @@ const WORLDS = [
       },
       "familiar vs. wrong": {
         "locs": [
-          "spiral staircase going both up and down same",
+          "a spiral staircase that goes up and down at once",
           "window looking at same room from inside",
           "door knob too large to turn reasonable"
         ],
@@ -15763,8 +15763,8 @@ const WORLDS = [
       "solid vs. dissolving": {
         "locs": [
           "hands visible not the body they belong",
-          "animals acting human ignored by both",
-          "architecture bending around both normally"
+          "animals behaving like people",
+          "architecture bending around you"
         ],
         "poses": [
           "one turning into a flock of birds, the other watching with interest",
@@ -15779,9 +15779,9 @@ const WORLDS = [
       },
       "one vs. many selves": {
         "locs": [
-          "shadows going wrong direction both",
-          "clocks all different times melting",
-          "crowd all moving same direction both still"
+          "shadows that fall in the wrong direction",
+          "melting clocks all showing different times",
+          "a crowd all moving in one direction"
         ],
         "poses": [
           "one waving at themselves from across the room",
@@ -15796,9 +15796,9 @@ const WORLDS = [
       },
       "memory vs. place": {
         "locs": [
-          "wedding beneath water both dry somehow",
+          "a wedding beneath the water, everyone somehow dry",
           "eye looking back from pond surface",
-          "tree growing sideways defying gravity"
+          "a tree growing sideways, defying gravity"
         ],
         "poses": [
           "one holding the sun like a balloon, the other holding the moon",
@@ -15813,7 +15813,7 @@ const WORLDS = [
       },
       "above vs. below reversed": {
         "locs": [
-          "rain falling upward both normal about it",
+          "rain falling upward",
           "snow falling in one spot only precision",
           "forest growing on ceiling roots up"
         ],
@@ -15847,9 +15847,9 @@ const WORLDS = [
       },
       "human vs. element": {
         "locs": [
-          "giant flower field house-sized blooms",
+          "a field of house-sized flowers",
           "door in middle of open field nowhere",
-          "wedding beneath water both dry somehow"
+          "a wedding beneath the water, everyone somehow dry"
         ],
         "poses": [
           "both eating something made of air, savouring it",
@@ -15864,7 +15864,7 @@ const WORLDS = [
       },
       "silence vs. impossible sound": {
         "locs": [
-          "chess board landscape full size",
+          "a full-size chessboard landscape",
           "city inverted above head walking",
           "mouth of cave that is a face enormous"
         ],
@@ -15909,7 +15909,7 @@ const WORLDS = [
       "old school vs. new wave",
       "pure vs. sold out",
       "insider vs. outsider",
-      "alone vs. together in it",
+      "crowd vs. crew",
       "signal vs. noise",
       "underground vs. above ground",
       "passion vs. cool",
@@ -16041,7 +16041,7 @@ const WORLDS = [
       "night vs. day identity": {
         "locs": [
           "goth club fog machine dance floor candelabras",
-          "cemetery goth picnic among ruins at dusk",
+          "a goth picnic among old stone ruins at dusk",
           "dark fashion shop corset rack velvet curtains"
         ],
         "poses": [
@@ -16062,9 +16062,9 @@ const WORLDS = [
           "scooter rally campsite Union Jack sunset"
         ],
         "poses": [
-          "both sitting on a parked Vespa shades on",
+          "both sitting on a parked scooter, grinning, relaxed and cool",
           "both skanking mid-step ska crowd behind",
-          "both posing on scooters covered in patches"
+          "both posing on scooters covered in patches, chins up, cool as ice"
         ],
         "looks": [
           "green parka covered in patches and target badges each mod",
@@ -16106,7 +16106,7 @@ const WORLDS = [
           "team jersey and knee pads each derby"
         ]
       },
-      "alone vs. together in it": {
+      "crowd vs. crew": {
         "locs": [
           "concrete skate bowl DIY under a bridge covered in graffiti",
           "street skate spot handrail and stairs at dusk",
@@ -16115,7 +16115,7 @@ const WORLDS = [
         "poses": [
           "one mid-air kickflip other watching from the ledge",
           "both dropping into the bowl side by side",
-          "both sitting on boards resting scraped knees laughing"
+          "both sitting on their skateboards, laughing, scraped knees and all"
         ],
         "looks": [
           "baggy cargo shorts and skate shoes each",
@@ -16232,7 +16232,7 @@ const WORLDS = [
           "vintage car show pomade and flames paintwork"
         ],
         "poses": [
-          "both mid-jive lift dress flaring",
+          "both mid-jive, spinning out, laughing",
           "both leaning on a vintage car quiff comb in hand",
           "both slow dancing barefoot between sets"
         ],
@@ -16283,7 +16283,7 @@ const WORLDS = [
       "boulevard cruising lowriders slow at sunset",
       "hydraulics hop contest crowd cheering",
       "goth club fog machine dance floor candelabras",
-      "cemetery goth picnic among ruins at dusk",
+      "a goth picnic among old stone ruins at dusk",
       "dark fashion shop corset rack velvet curtains",
       "seafront promenade scooters lined up mod rally",
       "ska club checkerboard floor skanking crowd",
@@ -16347,9 +16347,9 @@ const WORLDS = [
       "both dancing slow in fog arms raised in silhouette",
       "both lounging on a gravestone with a picnic basket",
       "one lacing other's corset in the shop mirror",
-      "both sitting on a parked Vespa shades on",
+      "both sitting on a parked scooter, grinning, relaxed and cool",
       "both skanking mid-step ska crowd behind",
-      "both posing on scooters covered in patches",
+      "both posing on scooters covered in patches, chins up, cool as ice",
       "one getting tattooed gripping other's hand grinning",
       "both comparing fresh tattoos arms side by side",
       "both browsing the flash walls choosing a matching design",
@@ -16358,7 +16358,7 @@ const WORLDS = [
       "both lacing skates on the bench pre-bout fist bump",
       "one mid-air kickflip other watching from the ledge",
       "both dropping into the bowl side by side",
-      "both sitting on boards resting scraped knees laughing",
+      "both sitting on their skateboards, laughing, scraped knees and all",
       "both feeling the bass against a speaker stack grinning",
       "both on the rooftop adjusting an aerial wire laughing",
       "one shouting over the music other cupping an ear",
@@ -16377,7 +16377,7 @@ const WORLDS = [
       "both mid-spin in a cloud of talc",
       "one sliding across the floor other clapping in time",
       "both leaning on the wall after the dance holding sports bags",
-      "both mid-jive lift dress flaring",
+      "both mid-jive, spinning out, laughing",
       "both leaning on a vintage car quiff comb in hand",
       "both slow dancing barefoot between sets",
       "both mid-vogue dip one catching the other dramatic",
@@ -16775,7 +16775,7 @@ const WORLDS = [
       "thrill vs. romance": {
         "locs": [
           "motel room at night single lamp",
-          "roadside motel neon sign night",
+          "a roadside motel under a neon sign at night",
           "bowling alley at night empty"
         ],
         "poses": [
@@ -16791,8 +16791,8 @@ const WORLDS = [
       },
       "mad vs. brilliant": {
         "locs": [
-          "fog-covered graveyard at night practical light",
-          "dark forest practical torch light",
+          "a fog-covered graveyard lit by torches",
+          "a dark forest lit by torches",
           "swamp at night fog mist"
         ],
         "poses": [
@@ -16808,9 +16808,9 @@ const WORLDS = [
       },
       "human vs. other": {
         "locs": [
-          "abandoned space station corridor flickering",
-          "alien landscape matte painting sky",
-          "B-movie spaceship control room retro"
+          "a flickering corridor of an abandoned space station",
+          "an alien landscape under a painted sky",
+          "a retro B-movie spaceship control room"
         ],
         "poses": [
           "both pointing ray guns at something off-frame, chins high",
@@ -16825,9 +16825,9 @@ const WORLDS = [
       },
       "dash vs. dare": {
         "locs": [
-          "abandoned factory night emergency exit green",
-          "power plant cooling towers night",
-          "quarry at night floodlit"
+          "a factory at night lit by a green emergency exit sign",
+          "power plant cooling towers at night",
+          "a floodlit quarry at night"
         ],
         "poses": [
           "both sprinting down the corridor, doors slamming behind",
@@ -16842,9 +16842,9 @@ const WORLDS = [
       },
       "rational vs. ridiculous": {
         "locs": [
-          "1950s laboratory neon green glow",
-          "mad scientist laboratory bubbling tubes",
-          "underground bunker red emergency lighting"
+          "a 1950s laboratory glowing neon green",
+          "a mad scientist's laboratory of bubbling tubes",
+          "an underground bunker lit by red emergency lights"
         ],
         "poses": [
           "one with arms thrown wide, cackling over the switch, the other pretending to faint",
@@ -16859,9 +16859,9 @@ const WORLDS = [
       },
       "known vs. unknown": {
         "locs": [
-          "retro rocket ship launch pad",
-          "alien mothership interior command deck retro blinking",
-          "crashed UFO crater smoking"
+          "a retro rocket on its launch pad",
+          "the blinking command deck of a retro alien mothership",
+          "a smoking crater around a crashed UFO"
         ],
         "poses": [
           "both examining a glowing object, baffled",
@@ -16877,8 +16877,8 @@ const WORLDS = [
       "safety vs. thrill": {
         "locs": [
           "suburban house at night exterior one light on",
-          "1950s American street night creature approaching",
-          "small town main street deserted night"
+          "a 1950s American street at night, something approaching",
+          "a deserted small-town main street at night"
         ],
         "poses": [
           "both peering out through the curtains, flashlight in hand",
@@ -16893,9 +16893,9 @@ const WORLDS = [
       },
       "sidekick vs. star": {
         "locs": [
-          "warehouse district night one lamp",
+          "a warehouse district at night under one lamp",
           "rooftop at night city glow below",
-          "hospital corridor night emergency red"
+          "a laboratory corridor under flashing red alarms"
         ],
         "poses": [
           "one carrying the other, rescued from danger",
@@ -16910,9 +16910,9 @@ const WORLDS = [
       },
       "ordinary vs. monstrous": {
         "locs": [
-          "trailer park night one porch light",
-          "gas station night rural isolated",
-          "1960s diner night fluorescent"
+          "a trailer park at night with a single porch light",
+          "an isolated rural gas station at night",
+          "a 1960s diner glowing under fluorescent light"
         ],
         "poses": [
           "both running toward the camera, something looming behind",
@@ -16928,7 +16928,7 @@ const WORLDS = [
       "love vs. adventure": {
         "locs": [
           "bowling alley night creature in shadows 1950s",
-          "high school gymnasium prom night monster gate-crashes",
+          "a high-school gym on prom night, a monster gate-crashing",
           "school corridor at night lockers"
         ],
         "poses": [
@@ -16944,9 +16944,9 @@ const WORLDS = [
       },
       "science vs. nature": {
         "locs": [
-          "crumbling mansion exterior night",
-          "vintage observatory dome night",
-          "clock tower night storm"
+          "a crumbling mansion at night",
+          "a vintage observatory dome at night",
+          "a clock tower in a night storm"
         ],
         "poses": [
           "both leaning over a bubbling flask, eyes gleaming with discovery",
@@ -16963,7 +16963,7 @@ const WORLDS = [
         "locs": [
           "beach at night bonfirelight",
           "pier at night fog horn",
-          "lighthouse beam night fog"
+          "a lighthouse beam cutting through night fog"
         ],
         "poses": [
           "both standing at the edge, staring at something rising from the water",
@@ -16978,9 +16978,9 @@ const WORLDS = [
       },
       "chase vs. catch": {
         "locs": [
-          "cave entrance dark night fog",
+          "a foggy cave entrance at night",
           "corn field at night path through",
-          "giant spider web forest clearing silk glittering"
+          "a forest clearing strung with a giant glittering spider web"
         ],
         "poses": [
           "one pulling the other out of the muck",
@@ -16995,9 +16995,9 @@ const WORLDS = [
       },
       "awake vs. dreaming": {
         "locs": [
-          "carnival haunted house entrance",
-          "carnival ferris wheel night neon",
-          "funfair ghost train entrance night"
+          "a carnival haunted house entrance",
+          "a neon Ferris wheel at a night carnival",
+          "a funfair ghost train entrance at night"
         ],
         "poses": [
           "both in theatrical costume, striking a dramatic tableau",
@@ -17012,9 +17012,9 @@ const WORLDS = [
       },
       "duo vs. monster": {
         "locs": [
-          "old mill exterior night",
+          "an old mill at night",
           "church at night single candle interior",
-          "submarine interior cramped red light"
+          "a cramped submarine interior in red light"
         ],
         "poses": [
           "one reading from an ancient book, the other lighting a candle",
@@ -17029,9 +17029,9 @@ const WORLDS = [
       },
       "gasp vs. grin": {
         "locs": [
-          "theatre balcony single spotlight",
-          "carnival haunted house entrance",
-          "carnival ferris wheel night neon"
+          "a theatre balcony under a single spotlight",
+          "a carnival haunted house entrance",
+          "a neon Ferris wheel at a night carnival"
         ],
         "poses": [
           "one swooning, the other catching them, Victorian-style",
@@ -17046,9 +17046,9 @@ const WORLDS = [
       },
       "real vs. rubber suit": {
         "locs": [
-          "funfair ghost train entrance night",
-          "theatre balcony single spotlight",
-          "carnival haunted house entrance"
+          "a funfair ghost train entrance at night",
+          "a theatre balcony under a single spotlight",
+          "a carnival haunted house entrance"
         ],
         "poses": [
           "both doing a monster mash, capes flying",
@@ -17063,9 +17063,9 @@ const WORLDS = [
       },
       "trust vs. plot twist": {
         "locs": [
-          "basement stairs single overhead bulb",
-          "1950s suburban basement den night",
-          "1950s laboratory neon green glow"
+          "basement stairs lit by a single bulb",
+          "a 1950s suburban basement den at night",
+          "a 1950s laboratory glowing neon green"
         ],
         "poses": [
           "one raising a glowing flask triumphantly, the other gasping in mock-alarm",
@@ -17080,8 +17080,8 @@ const WORLDS = [
       },
       "retro vs. futuristic": {
         "locs": [
-          "fog-covered graveyard at night practical light",
-          "dark forest practical torch light",
+          "a fog-covered graveyard lit by torches",
+          "a dark forest lit by torches",
           "swamp at night fog mist"
         ],
         "poses": [
@@ -17097,9 +17097,9 @@ const WORLDS = [
       },
       "escape vs. showdown": {
         "locs": [
-          "rural highway night headlights",
-          "abandoned factory night emergency exit green",
-          "power plant cooling towers night"
+          "a rural highway at night, headlights approaching",
+          "a factory at night lit by a green emergency exit sign",
+          "power plant cooling towers at night"
         ],
         "poses": [
           "both climbing a ladder, glancing back with comic alarm",
@@ -17114,60 +17114,60 @@ const WORLDS = [
       }
     },
     "locs": [
-      "1950s laboratory neon green glow",
-      "mad scientist laboratory bubbling tubes",
-      "underground bunker red emergency lighting",
-      "crumbling mansion exterior night",
-      "vintage observatory dome night",
-      "clock tower night storm",
-      "basement stairs single overhead bulb",
-      "1950s suburban basement den night",
-      "abandoned space station corridor flickering",
-      "alien landscape matte painting sky",
-      "B-movie spaceship control room retro",
-      "retro rocket ship launch pad",
-      "alien mothership interior command deck retro blinking",
-      "crashed UFO crater smoking",
-      "nuclear test site restricted zone",
+      "a 1950s laboratory glowing neon green",
+      "a mad scientist's laboratory of bubbling tubes",
+      "an underground bunker lit by red emergency lights",
+      "a crumbling mansion at night",
+      "a vintage observatory dome at night",
+      "a clock tower in a night storm",
+      "basement stairs lit by a single bulb",
+      "a 1950s suburban basement den at night",
+      "a flickering corridor of an abandoned space station",
+      "an alien landscape under a painted sky",
+      "a retro B-movie spaceship control room",
+      "a retro rocket on its launch pad",
+      "the blinking command deck of a retro alien mothership",
+      "a smoking crater around a crashed UFO",
+      "a restricted desert test site with warning signs",
       "research station arctic storm outside",
-      "radio tower blink red night",
+      "a radio tower blinking red at night",
       "suburban house at night exterior one light on",
-      "1950s American street night creature approaching",
-      "small town main street deserted night",
-      "trailer park night one porch light",
-      "gas station night rural isolated",
-      "1960s diner night fluorescent",
+      "a 1950s American street at night, something approaching",
+      "a deserted small-town main street at night",
+      "a trailer park at night with a single porch light",
+      "an isolated rural gas station at night",
+      "a 1960s diner glowing under fluorescent light",
       "motel room at night single lamp",
-      "roadside motel neon sign night",
+      "a roadside motel under a neon sign at night",
       "bowling alley at night empty",
       "bowling alley night creature in shadows 1950s",
-      "high school gymnasium prom night monster gate-crashes",
+      "a high-school gym on prom night, a monster gate-crashing",
       "school corridor at night lockers",
       "drive-in movie screen at night",
       "drive-in car park night",
-      "fog-covered graveyard at night practical light",
-      "dark forest practical torch light",
+      "a fog-covered graveyard lit by torches",
+      "a dark forest lit by torches",
       "swamp at night fog mist",
-      "cave entrance dark night fog",
+      "a foggy cave entrance at night",
       "corn field at night path through",
-      "giant spider web forest clearing silk glittering",
-      "carnival haunted house entrance",
-      "carnival ferris wheel night neon",
-      "funfair ghost train entrance night",
-      "theatre balcony single spotlight",
-      "abandoned factory night emergency exit green",
-      "power plant cooling towers night",
-      "quarry at night floodlit",
-      "warehouse district night one lamp",
+      "a forest clearing strung with a giant glittering spider web",
+      "a carnival haunted house entrance",
+      "a neon Ferris wheel at a night carnival",
+      "a funfair ghost train entrance at night",
+      "a theatre balcony under a single spotlight",
+      "a factory at night lit by a green emergency exit sign",
+      "power plant cooling towers at night",
+      "a floodlit quarry at night",
+      "a warehouse district at night under one lamp",
       "rooftop at night city glow below",
-      "hospital corridor night emergency red",
-      "rural highway night headlights",
+      "a laboratory corridor under flashing red alarms",
+      "a rural highway at night, headlights approaching",
       "beach at night bonfirelight",
       "pier at night fog horn",
-      "lighthouse beam night fog",
-      "old mill exterior night",
+      "a lighthouse beam cutting through night fog",
+      "an old mill at night",
       "church at night single candle interior",
-      "submarine interior cramped red light"
+      "a cramped submarine interior in red light"
     ],
     "poses": [
       "one with arms thrown wide, cackling over the switch, the other pretending to faint",
@@ -18204,9 +18204,9 @@ const WORLDS = [
     "affinities": {
       "love vs. butterflies": {
         "locs": [
-          "paris bridge padlock city view evening",
-          "bridge city lights reflection evening",
-          "harbour evening lights reflection"
+          "a Paris bridge hung with love padlocks, the city glowing beyond",
+          "a bridge with city lights reflected in the water below",
+          "a harbour in the evening, lights reflected in the water"
         ],
         "poses": [
           "both walking close, shoulders touching, the city glittering",
@@ -18221,8 +18221,8 @@ const WORLDS = [
       },
       "given vs. received": {
         "locs": [
-          "valentine card envelope table morning",
-          "kitchen table breakfast heart pancakes morning",
+          "a table with a valentine card and envelope in the morning light",
+          "a kitchen table with heart-shaped pancakes at breakfast",
           "bedroom morning light flowers on bedside"
         ],
         "poses": [
@@ -18255,9 +18255,9 @@ const WORLDS = [
       },
       "romantic vs. real": {
         "locs": [
-          "home dining table candles simple intimate",
-          "home sofa evening candles wine",
-          "kitchen cooking together evening home"
+          "a simple home dining table lit by candles",
+          "a home sofa in the evening with candles and wine",
+          "a home kitchen in the evening, dinner in progress"
         ],
         "poses": [
           "both on the sofa, facing each other, knees touching",
@@ -18272,9 +18272,9 @@ const WORLDS = [
       },
       "expectation vs. presence": {
         "locs": [
-          "small restaurant neighbourhood intimate evening",
+          "a small neighbourhood restaurant on an intimate evening",
           "table for two empty setting waiting",
-          "restaurant exterior evening arriving dressed"
+          "a restaurant doorway in the evening, guests arriving dressed up"
         ],
         "poses": [
           "one reading the menu, the other not looking away",
@@ -18289,9 +18289,9 @@ const WORLDS = [
       },
       "desire vs. delight": {
         "locs": [
-          "apartment balcony city evening lights",
-          "cinema queue cold evening together",
-          "paris bridge padlock city view evening"
+          "an apartment balcony above the city lights",
+          "a cinema queue on a cold evening",
+          "a Paris bridge hung with love padlocks, the city glowing beyond"
         ],
         "poses": [
           "both stopping at the rail, one resting a head on the other",
@@ -18306,9 +18306,9 @@ const WORLDS = [
       },
       "together vs. twirling": {
         "locs": [
-          "park bench winter afternoon couples",
+          "a park bench on a crisp winter afternoon",
           "park winter afternoon hand in hand",
-          "café window seat rainy afternoon"
+          "a café window seat on a rainy afternoon"
         ],
         "poses": [
           "both walking hand in hand, breath misting",
@@ -18323,9 +18323,9 @@ const WORLDS = [
       },
       "first vs. last": {
         "locs": [
-          "bridge city lights reflection evening",
-          "harbour evening lights reflection",
-          "apartment balcony city evening lights"
+          "a bridge with city lights reflected in the water below",
+          "a harbour in the evening, lights reflected in the water",
+          "an apartment balcony above the city lights"
         ],
         "poses": [
           "both laughing, one pulling the other into a kiss",
@@ -18340,9 +18340,9 @@ const WORLDS = [
       },
       "sweet vs. spicy": {
         "locs": [
-          "letter box valentine card morning discovered",
-          "valentine card writing desk lamp evening",
-          "red roses delivered doorstep evening"
+          "a letterbox with a valentine card poking out, found in the morning",
+          "a writing desk under a lamp, a valentine card half written",
+          "a doorstep with a bouquet of red roses delivered in the evening"
         ],
         "poses": [
           "one reading a card, the other watching with a huge grin",
@@ -18357,9 +18357,9 @@ const WORLDS = [
       },
       "hope vs. giddiness": {
         "locs": [
-          "park bench winter afternoon couples",
+          "a park bench on a crisp winter afternoon",
           "park winter afternoon hand in hand",
-          "café window seat rainy afternoon"
+          "a café window seat on a rainy afternoon"
         ],
         "poses": [
           "both huddled over a shared drink, laughing",
@@ -18374,8 +18374,8 @@ const WORLDS = [
       },
       "public vs. private love": {
         "locs": [
-          "rooftop restaurant city view evening",
-          "wine bar intimate corner evening",
+          "a rooftop restaurant with a city view in the evening",
+          "an intimate corner of a wine bar in the evening",
           "candlelit restaurant table for two red roses"
         ],
         "poses": [
@@ -18391,9 +18391,9 @@ const WORLDS = [
       },
       "gesture vs. feeling": {
         "locs": [
-          "doorstep moment evening arrival flowers",
-          "florist shop red roses morning selection",
-          "flower market morning red roses selection"
+          "a doorstep in the evening, flowers in hand",
+          "a florist's shop in the morning, buckets of red roses",
+          "a flower market in the morning, heaps of red roses"
         ],
         "poses": [
           "both laughing at a failed romantic gesture",
@@ -18408,9 +18408,9 @@ const WORLDS = [
       },
       "passion vs. comfort": {
         "locs": [
-          "dining room home candles occasion",
-          "hotel room rose petals champagne evening",
-          "home dining table candles simple intimate"
+          "a dining room set for a special occasion with candles",
+          "a hotel room strewn with rose petals and champagne",
+          "a simple home dining table lit by candles"
         ],
         "poses": [
           "both cooking together, one tasting from the other's spoon",
@@ -18425,9 +18425,9 @@ const WORLDS = [
       },
       "new vs. familiar love": {
         "locs": [
-          "home sofa evening candles wine",
-          "kitchen cooking together evening home",
-          "dining room home candles occasion"
+          "a home sofa in the evening with candles and wine",
+          "a home kitchen in the evening, dinner in progress",
+          "a dining room set for a special occasion with candles"
         ],
         "poses": [
           "both dancing slowly, no music",
@@ -18442,8 +18442,8 @@ const WORLDS = [
       },
       "the card vs. the truth": {
         "locs": [
-          "valentine card envelope table morning",
-          "kitchen table breakfast heart pancakes morning",
+          "a table with a valentine card and envelope in the morning light",
+          "a kitchen table with heart-shaped pancakes at breakfast",
           "bedroom morning light flowers on bedside"
         ],
         "poses": [
@@ -18462,33 +18462,33 @@ const WORLDS = [
       "candlelit restaurant table for two red roses",
       "restaurant window table rain outside candlelight",
       "restaurant bar waiting evening dressed up",
-      "small restaurant neighbourhood intimate evening",
+      "a small neighbourhood restaurant on an intimate evening",
       "table for two empty setting waiting",
-      "restaurant exterior evening arriving dressed",
-      "rooftop restaurant city view evening",
-      "wine bar intimate corner evening",
-      "paris bridge padlock city view evening",
-      "bridge city lights reflection evening",
-      "harbour evening lights reflection",
-      "apartment balcony city evening lights",
-      "cinema queue cold evening together",
-      "home dining table candles simple intimate",
-      "home sofa evening candles wine",
-      "kitchen cooking together evening home",
-      "dining room home candles occasion",
-      "hotel room rose petals champagne evening",
-      "valentine card envelope table morning",
-      "kitchen table breakfast heart pancakes morning",
+      "a restaurant doorway in the evening, guests arriving dressed up",
+      "a rooftop restaurant with a city view in the evening",
+      "an intimate corner of a wine bar in the evening",
+      "a Paris bridge hung with love padlocks, the city glowing beyond",
+      "a bridge with city lights reflected in the water below",
+      "a harbour in the evening, lights reflected in the water",
+      "an apartment balcony above the city lights",
+      "a cinema queue on a cold evening",
+      "a simple home dining table lit by candles",
+      "a home sofa in the evening with candles and wine",
+      "a home kitchen in the evening, dinner in progress",
+      "a dining room set for a special occasion with candles",
+      "a hotel room strewn with rose petals and champagne",
+      "a table with a valentine card and envelope in the morning light",
+      "a kitchen table with heart-shaped pancakes at breakfast",
       "bedroom morning light flowers on bedside",
-      "letter box valentine card morning discovered",
-      "valentine card writing desk lamp evening",
-      "red roses delivered doorstep evening",
-      "doorstep moment evening arrival flowers",
-      "florist shop red roses morning selection",
-      "flower market morning red roses selection",
-      "park bench winter afternoon couples",
+      "a letterbox with a valentine card poking out, found in the morning",
+      "a writing desk under a lamp, a valentine card half written",
+      "a doorstep with a bouquet of red roses delivered in the evening",
+      "a doorstep in the evening, flowers in hand",
+      "a florist's shop in the morning, buckets of red roses",
+      "a flower market in the morning, heaps of red roses",
+      "a park bench on a crisp winter afternoon",
       "park winter afternoon hand in hand",
-      "café window seat rainy afternoon"
+      "a café window seat on a rainy afternoon"
     ],
     "poses": [
       "both leaning across the table toward each other, eyes locked",
@@ -18546,9 +18546,9 @@ const WORLDS = [
     "affinities": {
       "given vs. received": {
         "locs": [
-          "breakfast tray bedroom morning flowers",
-          "kitchen table Sunday morning flowers bouquet",
-          "front door flowers delivered morning"
+          "a bedroom with a breakfast tray and flowers in the morning",
+          "a kitchen table with a bouquet on a Sunday morning",
+          "a front door with flowers delivered in the morning"
         ],
         "poses": [
           "one carrying a tray, the other still in bed, beaming",
@@ -18563,8 +18563,8 @@ const WORLDS = [
       },
       "past vs. present": {
         "locs": [
-          "dining table sunday lunch spring",
-          "restaurant sunday lunch spring afternoon",
+          "a dining table set for a Sunday spring lunch",
+          "a restaurant on a spring Sunday afternoon",
           "café sunday morning flowers on table"
         ],
         "poses": [
@@ -18580,9 +18580,9 @@ const WORLDS = [
       },
       "child vs. adult": {
         "locs": [
-          "spring garden flowers morning sunlight",
-          "garden path spring flowers either side",
-          "garden gate spring morning arrival"
+          "a spring garden in bloom in the morning sunlight",
+          "a garden path lined with spring flowers",
+          "a garden gate on a spring morning"
         ],
         "poses": [
           "both walking arm in arm, blossoms in their hands",
@@ -18597,9 +18597,9 @@ const WORLDS = [
       },
       "remembered vs. present": {
         "locs": [
-          "living room spring afternoon light flowers",
-          "florist shop spring flowers selection morning",
-          "dining table sunday lunch spring"
+          "a living room in the spring afternoon light with flowers",
+          "a florist's shop in the morning, buckets of spring flowers",
+          "a dining table set for a Sunday spring lunch"
         ],
         "poses": [
           "both sharing a dessert, laughing",
@@ -18614,8 +18614,8 @@ const WORLDS = [
       },
       "gratitude vs. giggles": {
         "locs": [
-          "kitchen flowers vase morning light",
-          "bedroom morning light flowers bedside",
+          "a kitchen with flowers in a vase in the morning light",
+          "a bedroom in the morning light with flowers at the bedside",
           "sunday morning light through window flowers"
         ],
         "poses": [
@@ -18631,9 +18631,9 @@ const WORLDS = [
       },
       "love vs. time": {
         "locs": [
-          "garden table lunch spring afternoon",
-          "home garden spring evening golden hour",
-          "conservatory morning light spring flowers"
+          "a garden table laid for a spring lunch",
+          "a home garden at golden hour in spring",
+          "a conservatory full of morning light and spring flowers"
         ],
         "poses": [
           "both at a laid table, passing plates",
@@ -18648,9 +18648,9 @@ const WORLDS = [
       },
       "then vs. now": {
         "locs": [
-          "restaurant sunday lunch spring afternoon",
+          "a restaurant on a spring Sunday afternoon",
           "café sunday morning flowers on table",
-          "living room spring afternoon light flowers"
+          "a living room in the spring afternoon light with flowers"
         ],
         "poses": [
           "both sharing a dessert, laughing",
@@ -18665,9 +18665,9 @@ const WORLDS = [
       },
       "the mother vs. the woman": {
         "locs": [
-          "porch steps spring morning flowers",
-          "park spring afternoon flowers blooming",
-          "garden bench spring afternoon flowers"
+          "porch steps with spring flowers on a morning",
+          "a park in spring, flowers blooming in the afternoon",
+          "a garden bench among spring flowers"
         ],
         "poses": [
           "both walking arm in arm, blossoms in their hands",
@@ -18682,9 +18682,9 @@ const WORLDS = [
       },
       "devotion vs. fun": {
         "locs": [
-          "breakfast tray bedroom morning flowers",
-          "kitchen table Sunday morning flowers bouquet",
-          "front door flowers delivered morning"
+          "a bedroom with a breakfast tray and flowers in the morning",
+          "a kitchen table with a bouquet on a Sunday morning",
+          "a front door with flowers delivered in the morning"
         ],
         "poses": [
           "one carrying a tray, the other still in bed, beaming",
@@ -18699,9 +18699,9 @@ const WORLDS = [
       },
       "held vs. twirled": {
         "locs": [
-          "garden table lunch spring afternoon",
-          "home garden spring evening golden hour",
-          "conservatory morning light spring flowers"
+          "a garden table laid for a spring lunch",
+          "a home garden at golden hour in spring",
+          "a conservatory full of morning light and spring flowers"
         ],
         "poses": [
           "both at a laid table, passing plates",
@@ -18716,26 +18716,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "spring garden flowers morning sunlight",
-      "garden path spring flowers either side",
-      "garden gate spring morning arrival",
-      "porch steps spring morning flowers",
-      "park spring afternoon flowers blooming",
-      "garden bench spring afternoon flowers",
-      "garden table lunch spring afternoon",
-      "home garden spring evening golden hour",
-      "conservatory morning light spring flowers",
-      "breakfast tray bedroom morning flowers",
-      "kitchen table Sunday morning flowers bouquet",
-      "front door flowers delivered morning",
-      "kitchen flowers vase morning light",
-      "bedroom morning light flowers bedside",
+      "a spring garden in bloom in the morning sunlight",
+      "a garden path lined with spring flowers",
+      "a garden gate on a spring morning",
+      "porch steps with spring flowers on a morning",
+      "a park in spring, flowers blooming in the afternoon",
+      "a garden bench among spring flowers",
+      "a garden table laid for a spring lunch",
+      "a home garden at golden hour in spring",
+      "a conservatory full of morning light and spring flowers",
+      "a bedroom with a breakfast tray and flowers in the morning",
+      "a kitchen table with a bouquet on a Sunday morning",
+      "a front door with flowers delivered in the morning",
+      "a kitchen with flowers in a vase in the morning light",
+      "a bedroom in the morning light with flowers at the bedside",
       "sunday morning light through window flowers",
-      "dining table sunday lunch spring",
-      "restaurant sunday lunch spring afternoon",
+      "a dining table set for a Sunday spring lunch",
+      "a restaurant on a spring Sunday afternoon",
       "café sunday morning flowers on table",
-      "living room spring afternoon light flowers",
-      "florist shop spring flowers selection morning"
+      "a living room in the spring afternoon light with flowers",
+      "a florist's shop in the morning, buckets of spring flowers"
     ],
     "poses": [
       "both walking arm in arm, blossoms in their hands",
@@ -18788,8 +18788,8 @@ const WORLDS = [
       "freedom vs. belonging": {
         "locs": [
           "fireworks over city harbour night",
-          "rooftop fireworks city view night",
-          "public park fireworks crowd night"
+          "a rooftop with fireworks over the city at night",
+          "a park crowd under fireworks at night"
         ],
         "poses": [
           "both gazing up, faces lit red white and blue",
@@ -18804,9 +18804,9 @@ const WORLDS = [
       },
       "celebration vs. weight of history": {
         "locs": [
-          "small town parade main street day",
-          "small town main street flags bunting day",
-          "small town bandstand afternoon"
+          "a small-town parade down Main Street",
+          "a small-town Main Street hung with flags and bunting",
+          "a small-town bandstand in the afternoon"
         ],
         "poses": [
           "both waving to the crowd, flags in hand",
@@ -18821,9 +18821,9 @@ const WORLDS = [
       },
       "together vs. divided": {
         "locs": [
-          "small town church steps afternoon",
-          "memorial park flags afternoon",
-          "small town parade main street day"
+          "small-town church steps in the afternoon",
+          "a park full of flags in the afternoon",
+          "a small-town parade down Main Street"
         ],
         "poses": [
           "both clapping along to the band, grinning",
@@ -18838,9 +18838,9 @@ const WORLDS = [
       },
       "pride vs. complexity": {
         "locs": [
-          "small town main street flags bunting day",
-          "small town bandstand afternoon",
-          "small town church steps afternoon"
+          "a small-town Main Street hung with flags and bunting",
+          "a small-town bandstand in the afternoon",
+          "small-town church steps in the afternoon"
         ],
         "poses": [
           "both standing proud, hands over hearts",
@@ -18857,7 +18857,7 @@ const WORLDS = [
         "locs": [
           "beach bonfire fourth of july night",
           "fairground fourth of july afternoon",
-          "carnival midway fourth afternoon"
+          "a carnival midway on the Fourth in the afternoon"
         ],
         "poses": [
           "both holding sparklers, writing in the dark",
@@ -18872,9 +18872,9 @@ const WORLDS = [
       },
       "spectacle vs. meaning": {
         "locs": [
-          "lake fireworks reflection night",
-          "dock lake fireworks night",
-          "bridge fireworks city view night"
+          "a lake with fireworks reflected at night",
+          "a lake dock under fireworks at night",
+          "a bridge with fireworks over the city"
         ],
         "poses": [
           "both on a blanket, one's head on the other's shoulder, sparks above",
@@ -18889,7 +18889,7 @@ const WORLDS = [
       },
       "red vs. blue": {
         "locs": [
-          "sunset beach american flags evening",
+          "a beach at sunset with flags flying",
           "beach bonfire fourth of july night",
           "fairground fourth of july afternoon"
         ],
@@ -18906,9 +18906,9 @@ const WORLDS = [
       },
       "loud vs. quiet": {
         "locs": [
-          "backyard barbecue american flag bunting afternoon",
-          "suburban front porch american flag evening",
-          "suburban backyard pool afternoon"
+          "a backyard barbecue hung with flag bunting",
+          "a suburban porch with a flag in the evening",
+          "a suburban backyard pool in the afternoon"
         ],
         "poses": [
           "both laughing over the grill, tongs and paper plates",
@@ -18923,9 +18923,9 @@ const WORLDS = [
       },
       "patriot vs. citizen": {
         "locs": [
-          "memorial park flags afternoon",
-          "small town parade main street day",
-          "small town main street flags bunting day"
+          "a park full of flags in the afternoon",
+          "a small-town parade down Main Street",
+          "a small-town Main Street hung with flags and bunting"
         ],
         "poses": [
           "both waving to the crowd, flags in hand",
@@ -18942,7 +18942,7 @@ const WORLDS = [
         "locs": [
           "pier end fireworks over water night",
           "fireworks over city harbour night",
-          "rooftop fireworks city view night"
+          "a rooftop with fireworks over the city at night"
         ],
         "poses": [
           "both cheering as the sky bursts",
@@ -18958,25 +18958,25 @@ const WORLDS = [
     },
     "locs": [
       "fireworks over city harbour night",
-      "rooftop fireworks city view night",
-      "public park fireworks crowd night",
-      "lake fireworks reflection night",
-      "dock lake fireworks night",
-      "bridge fireworks city view night",
+      "a rooftop with fireworks over the city at night",
+      "a park crowd under fireworks at night",
+      "a lake with fireworks reflected at night",
+      "a lake dock under fireworks at night",
+      "a bridge with fireworks over the city",
       "pier end fireworks over water night",
-      "small town parade main street day",
-      "small town main street flags bunting day",
-      "small town bandstand afternoon",
-      "small town church steps afternoon",
-      "memorial park flags afternoon",
-      "backyard barbecue american flag bunting afternoon",
-      "suburban front porch american flag evening",
-      "suburban backyard pool afternoon",
-      "baseball field small town afternoon",
+      "a small-town parade down Main Street",
+      "a small-town Main Street hung with flags and bunting",
+      "a small-town bandstand in the afternoon",
+      "small-town church steps in the afternoon",
+      "a park full of flags in the afternoon",
+      "a backyard barbecue hung with flag bunting",
+      "a suburban porch with a flag in the evening",
+      "a suburban backyard pool in the afternoon",
+      "a small-town baseball field in the afternoon",
       "beach bonfire fourth of july night",
       "fairground fourth of july afternoon",
-      "carnival midway fourth afternoon",
-      "sunset beach american flags evening"
+      "a carnival midway on the Fourth in the afternoon",
+      "a beach at sunset with flags flying"
     ],
     "poses": [
       "both gazing up, faces lit red white and blue",
@@ -19028,9 +19028,9 @@ const WORLDS = [
     "affinities": {
       "pride vs. history": {
         "locs": [
-          "zocalo mexico city grito de independencia night",
-          "plaza principal pueblo night fireworks grito",
-          "cathedral facade green white red lights night"
+          "the Zócalo in Mexico City on Independence night",
+          "a town plaza under fireworks on Independence night",
+          "a cathedral facade lit green, white and red"
         ],
         "poses": [
           "both with arms raised, faces lit by fireworks",
@@ -19045,9 +19045,9 @@ const WORLDS = [
       },
       "past vs. present": {
         "locs": [
-          "hacienda colonial courtyard evening",
-          "small pueblo plaza morning independence",
-          "colonial archway green white red bunting"
+          "a colonial hacienda courtyard in the evening",
+          "a small village plaza on Independence morning",
+          "a colonial archway hung with green, white and red bunting"
         ],
         "poses": [
           "both walking the cobbled lane with flags in hand",
@@ -19062,9 +19062,9 @@ const WORLDS = [
       },
       "freedom vs. memory": {
         "locs": [
-          "colonial town square fireworks night",
-          "cathedral bells ringing independence night",
-          "plaza de armas provincial town evening"
+          "a colonial town square under fireworks",
+          "a cathedral ringing its bells on Independence night",
+          "a provincial plaza de armas in the evening"
         ],
         "poses": [
           "both with arms raised, faces lit by fireworks",
@@ -19079,9 +19079,9 @@ const WORLDS = [
       },
       "celebration vs. weight": {
         "locs": [
-          "town square mariachi performance evening",
-          "folk dance performance plaza evening",
-          "traditional dress parade main street day"
+          "a town square with a mariachi band in the evening",
+          "a plaza with a folk dance performance",
+          "a parade in traditional dress along the main street"
         ],
         "poses": [
           "both mid-twirl, skirts flaring",
@@ -19096,9 +19096,9 @@ const WORLDS = [
       },
       "together vs. divided": {
         "locs": [
-          "zocalo mexico city grito de independencia night",
-          "plaza principal pueblo night fireworks grito",
-          "cathedral facade green white red lights night"
+          "the Zócalo in Mexico City on Independence night",
+          "a town plaza under fireworks on Independence night",
+          "a cathedral facade lit green, white and red"
         ],
         "poses": [
           "both with arms raised, faces lit by fireworks",
@@ -19113,9 +19113,9 @@ const WORLDS = [
       },
       "identity vs. belonging": {
         "locs": [
-          "traditional market dia de independencia stalls",
+          "a market of stalls on Independence Day",
           "traditional feast table day of independence",
-          "market stalls mexican crafts independence"
+          "market stalls full of Mexican crafts"
         ],
         "poses": [
           "both sharing a plate of food, laughing",
@@ -19130,9 +19130,9 @@ const WORLDS = [
       },
       "the grito vs. the silence after": {
         "locs": [
-          "mountain village independence celebration afternoon",
-          "hacienda colonial courtyard evening",
-          "small pueblo plaza morning independence"
+          "a mountain village celebrating Independence in the afternoon",
+          "a colonial hacienda courtyard in the evening",
+          "a small village plaza on Independence morning"
         ],
         "poses": [
           "both walking the cobbled lane with flags in hand",
@@ -19147,11 +19147,11 @@ const WORLDS = [
       },
       "tradition vs. change": {
         "locs": [
-          "charro escaramuza horse arena afternoon",
-          "charreada arena afternoon traditional"
+          "a charro arena where escaramuza riders gallop",
+          "a traditional charreada arena in the afternoon"
         ],
         "poses": [
-          "both standing proud with reins in hand",
+          "both holding the reins of a prancing horse, chins high, grinning",
           "both at the ring's edge, hats tilted",
           "both mid-step in a bow to the crowd"
         ],
@@ -19163,8 +19163,8 @@ const WORLDS = [
       },
       "roots vs. future": {
         "locs": [
-          "traditional kitchen independence feast morning",
-          "traditional market dia de independencia stalls",
+          "a traditional kitchen preparing the Independence feast",
+          "a market of stalls on Independence Day",
           "traditional feast table day of independence"
         ],
         "poses": [
@@ -19180,9 +19180,9 @@ const WORLDS = [
       },
       "national vs. personal": {
         "locs": [
-          "mexican flag green white red waving plaza",
-          "town square mariachi performance evening",
-          "folk dance performance plaza evening"
+          "a plaza full of waving Mexican flags",
+          "a town square with a mariachi band in the evening",
+          "a plaza with a folk dance performance"
         ],
         "poses": [
           "both mid-twirl, skirts flaring",
@@ -19197,32 +19197,32 @@ const WORLDS = [
       }
     },
     "locs": [
-      "zocalo mexico city grito de independencia night",
-      "plaza principal pueblo night fireworks grito",
-      "cathedral facade green white red lights night",
-      "colonial town square fireworks night",
-      "cathedral bells ringing independence night",
-      "plaza de armas provincial town evening",
-      "charro escaramuza horse arena afternoon",
-      "charreada arena afternoon traditional",
-      "traditional market dia de independencia stalls",
+      "the Zócalo in Mexico City on Independence night",
+      "a town plaza under fireworks on Independence night",
+      "a cathedral facade lit green, white and red",
+      "a colonial town square under fireworks",
+      "a cathedral ringing its bells on Independence night",
+      "a provincial plaza de armas in the evening",
+      "a charro arena where escaramuza riders gallop",
+      "a traditional charreada arena in the afternoon",
+      "a market of stalls on Independence Day",
       "traditional feast table day of independence",
-      "market stalls mexican crafts independence",
-      "traditional kitchen independence feast morning",
-      "town square mariachi performance evening",
-      "folk dance performance plaza evening",
-      "traditional dress parade main street day",
-      "mexican flag green white red waving plaza",
-      "hacienda colonial courtyard evening",
-      "small pueblo plaza morning independence",
-      "colonial archway green white red bunting",
-      "mountain village independence celebration afternoon"
+      "market stalls full of Mexican crafts",
+      "a traditional kitchen preparing the Independence feast",
+      "a town square with a mariachi band in the evening",
+      "a plaza with a folk dance performance",
+      "a parade in traditional dress along the main street",
+      "a plaza full of waving Mexican flags",
+      "a colonial hacienda courtyard in the evening",
+      "a small village plaza on Independence morning",
+      "a colonial archway hung with green, white and red bunting",
+      "a mountain village celebrating Independence in the afternoon"
     ],
     "poses": [
       "both with arms raised, faces lit by fireworks",
       "both shouting with the crowd, flags waving",
       "both gazing up, red green and white sparks above",
-      "both standing proud with reins in hand",
+      "both holding the reins of a prancing horse, chins high, grinning",
       "both at the ring's edge, hats tilted",
       "both mid-step in a bow to the crowd",
       "both sharing a plate of food, laughing",
@@ -19262,7 +19262,7 @@ const WORLDS = [
     "tensions": [
       "gratitude vs. seconds",
       "abundance vs. appetite",
-      "together vs. apart",
+      "gathered vs. scattered",
       "tradition vs. change",
       "past vs. present",
       "the table vs. the game",
@@ -19274,9 +19274,9 @@ const WORLDS = [
     "affinities": {
       "gratitude vs. seconds": {
         "locs": [
-          "thanksgiving table full harvest decorations afternoon",
-          "dining room set table thanksgiving anticipation",
-          "dining table empty setting thanksgiving anticipation"
+          "a Thanksgiving table laden with harvest decorations",
+          "a dining room with the Thanksgiving table set",
+          "a dining table with the places set, waiting for guests"
         ],
         "poses": [
           "both at the head of the table, hands clasped before the meal",
@@ -19291,9 +19291,9 @@ const WORLDS = [
       },
       "abundance vs. appetite": {
         "locs": [
-          "dining room candles thanksgiving evening",
+          "a dining room with candles on Thanksgiving evening",
           "living room after dinner thanksgiving evening",
-          "thanksgiving table full harvest decorations afternoon"
+          "a Thanksgiving table laden with harvest decorations"
         ],
         "poses": [
           "both raising a glass over the laden feast",
@@ -19306,11 +19306,11 @@ const WORLDS = [
           "autumn knitwear and smart trousers each"
         ]
       },
-      "together vs. apart": {
+      "gathered vs. scattered": {
         "locs": [
-          "parade crowd thanksgiving morning city",
-          "small town parade thanksgiving morning",
-          "airport arrival thanksgiving reunion"
+          "a city parade crowd on Thanksgiving morning",
+          "a small-town Thanksgiving parade",
+          "an airport arrivals hall, a Thanksgiving reunion"
         ],
         "poses": [
           "both hugging tightly, bags dropped at their feet",
@@ -19325,9 +19325,9 @@ const WORLDS = [
       },
       "tradition vs. change": {
         "locs": [
-          "kitchen cooking thanksgiving morning steam",
-          "kitchen table morning coffee thanksgiving preparation",
-          "supermarket thanksgiving eve last minute"
+          "a steamy kitchen on Thanksgiving morning",
+          "a kitchen table with morning coffee, Thanksgiving preparations under way",
+          "a supermarket on Thanksgiving eve, a last-minute shop"
         ],
         "poses": [
           "both cooking, flour on their noses",
@@ -19342,9 +19342,9 @@ const WORLDS = [
       },
       "past vs. present": {
         "locs": [
-          "front porch autumn leaves afternoon golden",
-          "front door wreath autumn thanksgiving",
-          "backyard afternoon thanksgiving football"
+          "a front porch with golden autumn leaves",
+          "a front door with an autumn wreath",
+          "a backyard on Thanksgiving afternoon, a football game under way"
         ],
         "poses": [
           "both walking arm in arm through falling leaves",
@@ -19359,9 +19359,9 @@ const WORLDS = [
       },
       "the table vs. the game": {
         "locs": [
-          "dining room set table thanksgiving anticipation",
-          "dining table empty setting thanksgiving anticipation",
-          "dining room candles thanksgiving evening"
+          "a dining room with the Thanksgiving table set",
+          "a dining table with the places set, waiting for guests",
+          "a dining room with candles on Thanksgiving evening"
         ],
         "poses": [
           "both laughing, passing dishes around",
@@ -19376,9 +19376,9 @@ const WORLDS = [
       },
       "warmth vs. obligation": {
         "locs": [
-          "autumn farm stand harvest thanksgiving morning",
+          "an autumn farm stand heaped with harvest",
           "kitchen sink washing up thanksgiving evening",
-          "kitchen cooking thanksgiving morning steam"
+          "a steamy kitchen on Thanksgiving morning"
         ],
         "poses": [
           "both washing up side by side, laughing",
@@ -19394,8 +19394,8 @@ const WORLDS = [
       "feast vs. fun": {
         "locs": [
           "living room after dinner thanksgiving evening",
-          "thanksgiving table full harvest decorations afternoon",
-          "dining room set table thanksgiving anticipation"
+          "a Thanksgiving table laden with harvest decorations",
+          "a dining room with the Thanksgiving table set"
         ],
         "poses": [
           "both at the head of the table, hands clasped before the meal",
@@ -19410,9 +19410,9 @@ const WORLDS = [
       },
       "family vs. chosen family": {
         "locs": [
-          "family living room thanksgiving afternoon football",
-          "parade crowd thanksgiving morning city",
-          "small town parade thanksgiving morning"
+          "a family living room with the football on, Thanksgiving afternoon",
+          "a city parade crowd on Thanksgiving morning",
+          "a small-town Thanksgiving parade"
         ],
         "poses": [
           "both cheering the passing floats",
@@ -19427,9 +19427,9 @@ const WORLDS = [
       },
       "home vs. holiday": {
         "locs": [
-          "autumn park walk thanksgiving afternoon",
+          "an autumn park path on Thanksgiving afternoon",
           "backyard bonfire after thanksgiving evening",
-          "neighbourhood thanksgiving morning quiet"
+          "a quiet neighbourhood street on Thanksgiving morning"
         ],
         "poses": [
           "both tossing a ball, laughing",
@@ -19444,26 +19444,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "kitchen cooking thanksgiving morning steam",
-      "kitchen table morning coffee thanksgiving preparation",
-      "supermarket thanksgiving eve last minute",
-      "autumn farm stand harvest thanksgiving morning",
+      "a steamy kitchen on Thanksgiving morning",
+      "a kitchen table with morning coffee, Thanksgiving preparations under way",
+      "a supermarket on Thanksgiving eve, a last-minute shop",
+      "an autumn farm stand heaped with harvest",
       "kitchen sink washing up thanksgiving evening",
-      "thanksgiving table full harvest decorations afternoon",
-      "dining room set table thanksgiving anticipation",
-      "dining table empty setting thanksgiving anticipation",
-      "dining room candles thanksgiving evening",
+      "a Thanksgiving table laden with harvest decorations",
+      "a dining room with the Thanksgiving table set",
+      "a dining table with the places set, waiting for guests",
+      "a dining room with candles on Thanksgiving evening",
       "living room after dinner thanksgiving evening",
-      "front porch autumn leaves afternoon golden",
-      "front door wreath autumn thanksgiving",
-      "backyard afternoon thanksgiving football",
-      "autumn park walk thanksgiving afternoon",
+      "a front porch with golden autumn leaves",
+      "a front door with an autumn wreath",
+      "a backyard on Thanksgiving afternoon, a football game under way",
+      "an autumn park path on Thanksgiving afternoon",
       "backyard bonfire after thanksgiving evening",
-      "neighbourhood thanksgiving morning quiet",
-      "parade crowd thanksgiving morning city",
-      "small town parade thanksgiving morning",
-      "airport arrival thanksgiving reunion",
-      "family living room thanksgiving afternoon football"
+      "a quiet neighbourhood street on Thanksgiving morning",
+      "a city parade crowd on Thanksgiving morning",
+      "a small-town Thanksgiving parade",
+      "an airport arrivals hall, a Thanksgiving reunion",
+      "a family living room with the football on, Thanksgiving afternoon"
     ],
     "poses": [
       "both cooking, flour on their noses",
@@ -19515,9 +19515,9 @@ const WORLDS = [
     "affinities": {
       "costume vs. self": {
         "locs": [
-          "halloween porch carved pumpkins orange night",
-          "suburban trick or treat street night",
-          "carved pumpkin line porch steps evening"
+          "a porch lined with glowing carved pumpkins at night",
+          "a suburban street full of trick-or-treaters at night",
+          "porch steps lined with carved pumpkins in the evening"
         ],
         "poses": [
           "both on the porch in matching costumes, candy bags held out",
@@ -19532,9 +19532,9 @@ const WORLDS = [
       },
       "spooky vs. silly": {
         "locs": [
-          "haunted house decorated exterior night",
-          "cemetery halloween decorated night moon",
-          "graveyard fog machine night halloween"
+          "a decorated haunted house at night",
+          "a Halloween-decorated cemetery under the moon",
+          "a graveyard wreathed in fog-machine mist"
         ],
         "poses": [
           "both creeping through the fog, one clutching the other's sleeve",
@@ -19549,9 +19549,9 @@ const WORLDS = [
       },
       "real vs. imagined": {
         "locs": [
-          "haunted hayride field night dark",
-          "corn maze halloween night torches",
-          "halloween fog street night orange glow"
+          "a hayride field at night, lanterns swinging",
+          "a corn maze lit by torches at night",
+          "a foggy street glowing orange on Halloween night"
         ],
         "poses": [
           "both lit from below by a flickering torch, faces eerie",
@@ -19566,9 +19566,9 @@ const WORLDS = [
       },
       "child vs. adult": {
         "locs": [
-          "front door decorated cobwebs night",
-          "halloween street blocked cars candy night",
-          "jack o lantern lit porch dark night"
+          "a front door draped in cobwebs at night",
+          "a street closed to cars for trick-or-treating",
+          "a porch lit only by jack-o'-lanterns"
         ],
         "poses": [
           "both answering the door, mid-scare, laughing",
@@ -19583,9 +19583,9 @@ const WORLDS = [
       },
       "darkness vs. light": {
         "locs": [
-          "halloween bonfire field night dark",
-          "haunted house decorated exterior night",
-          "cemetery halloween decorated night moon"
+          "a field bonfire on Halloween night",
+          "a decorated haunted house at night",
+          "a Halloween-decorated cemetery under the moon"
         ],
         "poses": [
           "both striking a spooky pose, giggling",
@@ -19600,9 +19600,9 @@ const WORLDS = [
       },
       "trick vs. treat": {
         "locs": [
-          "halloween porch carved pumpkins orange night",
-          "suburban trick or treat street night",
-          "carved pumpkin line porch steps evening"
+          "a porch lined with glowing carved pumpkins at night",
+          "a suburban street full of trick-or-treaters at night",
+          "porch steps lined with carved pumpkins in the evening"
         ],
         "poses": [
           "both posed beside the carved pumpkins, candle glow on their faces",
@@ -19617,9 +19617,9 @@ const WORLDS = [
       },
       "seen vs. hidden": {
         "locs": [
-          "halloween costume party interior crowded",
-          "halloween parade street costumes night",
-          "apple bobbing tub indoor halloween party"
+          "a crowded Halloween costume party",
+          "a night parade of Halloween costumes",
+          "an apple-bobbing tub at a Halloween party"
         ],
         "poses": [
           "both mid-dance, costumes swirling, the crowd behind them",
@@ -19634,9 +19634,9 @@ const WORLDS = [
       },
       "the mask vs. the face": {
         "locs": [
-          "halloween disco venue costumes night",
-          "school halloween parade daytime",
-          "halloween market stalls night orange"
+          "a Halloween disco full of costumes",
+          "a daytime school Halloween parade",
+          "an orange-lit Halloween market at night"
         ],
         "poses": [
           "both bobbing for apples, faces dripping, laughing",
@@ -19651,9 +19651,9 @@ const WORLDS = [
       },
       "ghoul vs. glam": {
         "locs": [
-          "graveyard fog machine night halloween",
-          "haunted hayride field night dark",
-          "corn maze halloween night torches"
+          "a graveyard wreathed in fog-machine mist",
+          "a hayride field at night, lanterns swinging",
+          "a corn maze lit by torches at night"
         ],
         "poses": [
           "both creeping through the fog, one clutching the other's sleeve",
@@ -19668,9 +19668,9 @@ const WORLDS = [
       },
       "sacred vs. spectacle": {
         "locs": [
-          "halloween carnival funfair night orange",
-          "halloween costume party interior crowded",
-          "halloween parade street costumes night"
+          "a Halloween funfair glowing orange at night",
+          "a crowded Halloween costume party",
+          "a night parade of Halloween costumes"
         ],
         "poses": [
           "both striking a spooky pose, ready for the contest",
@@ -19685,26 +19685,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "halloween porch carved pumpkins orange night",
-      "suburban trick or treat street night",
-      "carved pumpkin line porch steps evening",
-      "front door decorated cobwebs night",
-      "halloween street blocked cars candy night",
-      "jack o lantern lit porch dark night",
-      "haunted house decorated exterior night",
-      "cemetery halloween decorated night moon",
-      "graveyard fog machine night halloween",
-      "haunted hayride field night dark",
-      "corn maze halloween night torches",
-      "halloween fog street night orange glow",
-      "halloween bonfire field night dark",
-      "halloween costume party interior crowded",
-      "halloween parade street costumes night",
-      "apple bobbing tub indoor halloween party",
-      "halloween disco venue costumes night",
-      "school halloween parade daytime",
-      "halloween market stalls night orange",
-      "halloween carnival funfair night orange"
+      "a porch lined with glowing carved pumpkins at night",
+      "a suburban street full of trick-or-treaters at night",
+      "porch steps lined with carved pumpkins in the evening",
+      "a front door draped in cobwebs at night",
+      "a street closed to cars for trick-or-treating",
+      "a porch lit only by jack-o'-lanterns",
+      "a decorated haunted house at night",
+      "a Halloween-decorated cemetery under the moon",
+      "a graveyard wreathed in fog-machine mist",
+      "a hayride field at night, lanterns swinging",
+      "a corn maze lit by torches at night",
+      "a foggy street glowing orange on Halloween night",
+      "a field bonfire on Halloween night",
+      "a crowded Halloween costume party",
+      "a night parade of Halloween costumes",
+      "an apple-bobbing tub at a Halloween party",
+      "a Halloween disco full of costumes",
+      "a daytime school Halloween parade",
+      "an orange-lit Halloween market at night",
+      "a Halloween funfair glowing orange at night"
     ],
     "poses": [
       "both on the porch in matching costumes, candy bags held out",
@@ -19739,7 +19739,7 @@ const WORLDS = [
       "colour vs. candlelight",
       "memory vs. forgetting",
       "joy vs. remembrance",
-      "here vs. gone",
+      "present vs. remembered",
       "the living vs. the remembered",
       "past vs. present",
       "love vs. loss",
@@ -19750,9 +19750,9 @@ const WORLDS = [
     "affinities": {
       "colour vs. candlelight": {
         "locs": [
-          "parade dia de los muertos street costume night",
-          "calavera parade float street night elaborate",
-          "procession street candles elaborate costumes night"
+          "a Day of the Dead street parade in costume at night",
+          "an elaborate calavera parade float in the street at night",
+          "a candlelit street procession in elaborate costumes"
         ],
         "poses": [
           "both dancing in the procession, skirts swirling",
@@ -19767,9 +19767,9 @@ const WORLDS = [
       },
       "memory vs. forgetting": {
         "locs": [
-          "day of the dead altar ofrenda marigolds candles photographs",
-          "ofrenda home altar photographs candles marigolds",
-          "altar community display photographs flowers"
+          "a Day of the Dead altar with marigolds, candles and photographs",
+          "a home altar with photographs, candles and marigolds",
+          "a community altar of photographs and flowers"
         ],
         "poses": [
           "both placing a photograph on the altar, hands touching",
@@ -19784,9 +19784,9 @@ const WORLDS = [
       },
       "joy vs. remembrance": {
         "locs": [
-          "traditional dia de los muertos performance plaza",
-          "traditional dance dia de los muertos plaza",
-          "parade dia de los muertos street costume night"
+          "a Day of the Dead performance in the plaza",
+          "a traditional dance in the plaza",
+          "a Day of the Dead street parade in costume at night"
         ],
         "poses": [
           "both raised on a float, arms open to the crowd",
@@ -19799,11 +19799,11 @@ const WORLDS = [
           "elaborate skeleton costume each"
         ]
       },
-      "here vs. gone": {
+      "present vs. remembered": {
         "locs": [
-          "home ofrenda setting photographs loved ones",
-          "town plaza altar community display",
-          "colonial church decorated marigolds night"
+          "a home ofrenda set with photographs of loved ones",
+          "a town plaza with a community altar",
+          "a colonial church decorated with marigolds at night"
         ],
         "poses": [
           "both standing before the altar, eyes closed, remembering",
@@ -19818,9 +19818,9 @@ const WORLDS = [
       },
       "the living vs. the remembered": {
         "locs": [
-          "cemetery marigold path candles night procession",
-          "cemetery grave decorated marigolds candles night",
-          "cemetery night candles thousands marigolds"
+          "a marigold path lit by candles in a night procession",
+          "a decorated grave glowing with marigolds and candles",
+          "a cemetery glowing with thousands of candles and marigolds"
         ],
         "poses": [
           "both lighting candles among the marigolds, faces glowing",
@@ -19835,9 +19835,9 @@ const WORLDS = [
       },
       "past vs. present": {
         "locs": [
-          "marigold market stalls cempasuchil october",
-          "traditional market dia de los muertos crafts",
-          "sugar skull making workshop table"
+          "a market of stalls heaped with marigolds",
+          "a market of Day of the Dead crafts",
+          "a workshop table of sugar skulls being decorated"
         ],
         "poses": [
           "both painting a sugar skull, heads together",
@@ -19852,9 +19852,9 @@ const WORLDS = [
       },
       "love vs. loss": {
         "locs": [
-          "day of the dead altar ofrenda marigolds candles photographs",
-          "ofrenda home altar photographs candles marigolds",
-          "altar community display photographs flowers"
+          "a Day of the Dead altar with marigolds, candles and photographs",
+          "a home altar with photographs, candles and marigolds",
+          "a community altar of photographs and flowers"
         ],
         "poses": [
           "one lighting a candle, the other arranging flowers",
@@ -19869,9 +19869,9 @@ const WORLDS = [
       },
       "colour vs. darkness": {
         "locs": [
-          "calavera parade float street night elaborate",
-          "procession street candles elaborate costumes night",
-          "traditional dia de los muertos performance plaza"
+          "an elaborate calavera parade float in the street at night",
+          "a candlelit street procession in elaborate costumes",
+          "a Day of the Dead performance in the plaza"
         ],
         "poses": [
           "both marching with candles, faces painted",
@@ -19886,9 +19886,9 @@ const WORLDS = [
       },
       "sacred vs. festive": {
         "locs": [
-          "paper marigold decorating workshop",
-          "marigold market stalls cempasuchil october",
-          "traditional market dia de los muertos crafts"
+          "a workshop making paper marigolds",
+          "a market of stalls heaped with marigolds",
+          "a market of Day of the Dead crafts"
         ],
         "poses": [
           "both choosing flowers at the stall, delighted",
@@ -19903,9 +19903,9 @@ const WORLDS = [
       },
       "held vs. let go": {
         "locs": [
-          "cemetery family gathering candles night",
-          "marigold petal path cemetery candles",
-          "cemetery marigold path candles night procession"
+          "a family gathering by candlelight",
+          "a path of marigold petals lined with candles",
+          "a marigold path lit by candles in a night procession"
         ],
         "poses": [
           "both walking the petal-strewn path, holding candles",
@@ -19920,26 +19920,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "day of the dead altar ofrenda marigolds candles photographs",
-      "ofrenda home altar photographs candles marigolds",
-      "altar community display photographs flowers",
-      "home ofrenda setting photographs loved ones",
-      "town plaza altar community display",
-      "colonial church decorated marigolds night",
-      "cemetery marigold path candles night procession",
-      "cemetery grave decorated marigolds candles night",
-      "cemetery night candles thousands marigolds",
-      "cemetery family gathering candles night",
-      "marigold petal path cemetery candles",
-      "parade dia de los muertos street costume night",
-      "calavera parade float street night elaborate",
-      "procession street candles elaborate costumes night",
-      "traditional dia de los muertos performance plaza",
-      "traditional dance dia de los muertos plaza",
-      "marigold market stalls cempasuchil october",
-      "traditional market dia de los muertos crafts",
-      "sugar skull making workshop table",
-      "paper marigold decorating workshop"
+      "a Day of the Dead altar with marigolds, candles and photographs",
+      "a home altar with photographs, candles and marigolds",
+      "a community altar of photographs and flowers",
+      "a home ofrenda set with photographs of loved ones",
+      "a town plaza with a community altar",
+      "a colonial church decorated with marigolds at night",
+      "a marigold path lit by candles in a night procession",
+      "a decorated grave glowing with marigolds and candles",
+      "a cemetery glowing with thousands of candles and marigolds",
+      "a family gathering by candlelight",
+      "a path of marigold petals lined with candles",
+      "a Day of the Dead street parade in costume at night",
+      "an elaborate calavera parade float in the street at night",
+      "a candlelit street procession in elaborate costumes",
+      "a Day of the Dead performance in the plaza",
+      "a traditional dance in the plaza",
+      "a market of stalls heaped with marigolds",
+      "a market of Day of the Dead crafts",
+      "a workshop table of sugar skulls being decorated",
+      "a workshop making paper marigolds"
     ],
     "poses": [
       "both placing a photograph on the altar, hands touching",
@@ -19991,9 +19991,9 @@ const WORLDS = [
     "affinities": {
       "joy vs. cosiness": {
         "locs": [
-          "snow exterior house christmas lights evening",
-          "snow street christmas lights evening town",
-          "christmas window shop lights snow exterior"
+          "a snowy house outlined in Christmas lights",
+          "a snowy town street strung with Christmas lights",
+          "a shop window glowing with Christmas lights in the snow"
         ],
         "poses": [
           "both bundled up, catching snowflakes",
@@ -20008,9 +20008,9 @@ const WORLDS = [
       },
       "warmth vs. cold": {
         "locs": [
-          "snowy landscape christmas day quiet",
-          "christmas tree farm choosing morning snow",
-          "snow exterior house christmas lights evening"
+          "a quiet snowy landscape on Christmas Day",
+          "a Christmas tree farm in the snow, choosing a tree",
+          "a snowy house outlined in Christmas lights"
         ],
         "poses": [
           "both bundled up, catching snowflakes",
@@ -20025,8 +20025,8 @@ const WORLDS = [
       },
       "together vs. tangled in lights": {
         "locs": [
-          "train station christmas arrival reunion",
-          "airport arrivals christmas reunion"
+          "a train station at Christmas, a joyful reunion",
+          "an airport arrivals hall at Christmas, a reunion"
         ],
         "poses": [
           "both hugging tightly, bags dropped at their feet",
@@ -20041,14 +20041,14 @@ const WORLDS = [
       },
       "magic vs. commercial": {
         "locs": [
-          "christmas market stall mulled wine lights winter",
-          "carol singing exterior night lanterns",
-          "christmas fair outdoor stalls lights winter"
+          "a Christmas market stall with mulled wine and twinkling lights",
+          "a night of carol singing by lantern light",
+          "an outdoor Christmas fair of lit stalls"
         ],
         "poses": [
           "both clutching steaming mugs, cheeks red",
           "both singing from a shared sheet, mouths open",
-          "both holding candles, faces glowing"
+          "both holding candles, faces glowing, eyes wide with wonder"
         ],
         "looks": [
           "long winter coat and woollen scarf each",
@@ -20058,9 +20058,9 @@ const WORLDS = [
       },
       "childhood vs. adulthood": {
         "locs": [
-          "christmas tree lights interior night warm",
-          "fireplace stockings interior christmas eve night",
-          "christmas morning unwrapping living room"
+          "a warm room lit by Christmas tree lights at night",
+          "a fireplace hung with stockings on Christmas Eve",
+          "a living room on Christmas morning, wrapping paper everywhere"
         ],
         "poses": [
           "both kneeling, tearing at wrapping paper",
@@ -20075,9 +20075,9 @@ const WORLDS = [
       },
       "giving vs. receiving": {
         "locs": [
-          "bedroom christmas morning first light",
-          "christmas tree lights interior night warm",
-          "fireplace stockings interior christmas eve night"
+          "a bedroom at first light on Christmas morning",
+          "a warm room lit by Christmas tree lights at night",
+          "a fireplace hung with stockings on Christmas Eve"
         ],
         "poses": [
           "both kneeling, tearing at wrapping paper",
@@ -20092,14 +20092,14 @@ const WORLDS = [
       },
       "sacred vs. secular": {
         "locs": [
-          "church midnight mass candles christmas eve",
-          "chapel candles christmas eve service",
-          "pub christmas eve fire interior warm"
+          "a candlelit church on Christmas Eve",
+          "a candlelit chapel on Christmas Eve",
+          "a warm pub with a fire on Christmas Eve"
         ],
         "poses": [
           "both clutching steaming mugs, cheeks red",
           "both singing from a shared sheet, mouths open",
-          "both holding candles, faces glowing"
+          "both holding candles, faces glowing, eyes wide with wonder"
         ],
         "looks": [
           "long winter coat and woollen scarf each",
@@ -20109,14 +20109,14 @@ const WORLDS = [
       },
       "wish list vs. surprise": {
         "locs": [
-          "kitchen christmas cooking morning steam",
-          "christmas table set dinner candles formal",
-          "christmas dinner table full family afternoon"
+          "a steamy kitchen on Christmas morning",
+          "a formal Christmas table set with candles",
+          "a Christmas dinner table full of family"
         ],
         "poses": [
           "both stirring and tasting, flour on their noses",
           "both raising glasses over a laden table",
-          "both pulling a cracker, grinning"
+          "both pulling a cracker, shrieking as it bangs"
         ],
         "looks": [
           "festive apron over smart clothes each",
@@ -20126,8 +20126,8 @@ const WORLDS = [
       },
       "home vs. elsewhere": {
         "locs": [
-          "airport arrivals christmas reunion",
-          "train station christmas arrival reunion"
+          "an airport arrivals hall at Christmas, a reunion",
+          "a train station at Christmas, a joyful reunion"
         ],
         "poses": [
           "both hugging tightly, bags dropped at their feet",
@@ -20142,9 +20142,9 @@ const WORLDS = [
       },
       "past vs. present": {
         "locs": [
-          "christmas morning unwrapping living room",
-          "bedroom christmas morning first light",
-          "christmas tree lights interior night warm"
+          "a living room on Christmas morning, wrapping paper everywhere",
+          "a bedroom at first light on Christmas morning",
+          "a warm room lit by Christmas tree lights at night"
         ],
         "poses": [
           "both kneeling, tearing at wrapping paper",
@@ -20159,26 +20159,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "christmas tree lights interior night warm",
-      "fireplace stockings interior christmas eve night",
-      "christmas morning unwrapping living room",
-      "bedroom christmas morning first light",
-      "snow exterior house christmas lights evening",
-      "snow street christmas lights evening town",
-      "christmas window shop lights snow exterior",
-      "snowy landscape christmas day quiet",
-      "christmas tree farm choosing morning snow",
-      "christmas market stall mulled wine lights winter",
-      "carol singing exterior night lanterns",
-      "christmas fair outdoor stalls lights winter",
-      "church midnight mass candles christmas eve",
-      "chapel candles christmas eve service",
-      "pub christmas eve fire interior warm",
-      "kitchen christmas cooking morning steam",
-      "christmas table set dinner candles formal",
-      "christmas dinner table full family afternoon",
-      "train station christmas arrival reunion",
-      "airport arrivals christmas reunion"
+      "a warm room lit by Christmas tree lights at night",
+      "a fireplace hung with stockings on Christmas Eve",
+      "a living room on Christmas morning, wrapping paper everywhere",
+      "a bedroom at first light on Christmas morning",
+      "a snowy house outlined in Christmas lights",
+      "a snowy town street strung with Christmas lights",
+      "a shop window glowing with Christmas lights in the snow",
+      "a quiet snowy landscape on Christmas Day",
+      "a Christmas tree farm in the snow, choosing a tree",
+      "a Christmas market stall with mulled wine and twinkling lights",
+      "a night of carol singing by lantern light",
+      "an outdoor Christmas fair of lit stalls",
+      "a candlelit church on Christmas Eve",
+      "a candlelit chapel on Christmas Eve",
+      "a warm pub with a fire on Christmas Eve",
+      "a steamy kitchen on Christmas morning",
+      "a formal Christmas table set with candles",
+      "a Christmas dinner table full of family",
+      "a train station at Christmas, a joyful reunion",
+      "an airport arrivals hall at Christmas, a reunion"
     ],
     "poses": [
       "both kneeling, tearing at wrapping paper",
@@ -20189,10 +20189,10 @@ const WORLDS = [
       "both pulling a small fir tree on a sledge",
       "both clutching steaming mugs, cheeks red",
       "both singing from a shared sheet, mouths open",
-      "both holding candles, faces glowing",
+      "both holding candles, faces glowing, eyes wide with wonder",
       "both stirring and tasting, flour on their noses",
       "both raising glasses over a laden table",
-      "both pulling a cracker, grinning",
+      "both pulling a cracker, shrieking as it bangs",
       "both hugging tightly, bags dropped at their feet",
       "one running into the other's arms",
       "both laughing and hugging at the door"
@@ -20226,7 +20226,7 @@ const WORLDS = [
       "celebration vs. cuddles",
       "midnight vs. morning",
       "what was vs. what will be",
-      "together vs. the year alone",
+      "together vs. the countdown",
       "hope vs. mischief",
       "the countdown vs. the silence after",
       "old vs. new",
@@ -20236,9 +20236,9 @@ const WORLDS = [
     "affinities": {
       "past vs. future": {
         "locs": [
-          "rooftop fireworks city view midnight countdown",
-          "rooftop small group midnight city glow",
-          "penthouse view fireworks midnight toast"
+          "a rooftop with a city view as the midnight countdown begins",
+          "a rooftop gathering under the city glow at midnight",
+          "a penthouse with fireworks beyond the glass at the midnight toast"
         ],
         "poses": [
           "both counting down, arms around each other, sparks above",
@@ -20253,9 +20253,9 @@ const WORLDS = [
       },
       "celebration vs. cuddles": {
         "locs": [
-          "beach bonfire new year midnight",
-          "quiet home midnight just two champagne",
-          "riverside fireworks midnight cold"
+          "a beach bonfire at midnight on New Year's Eve",
+          "a quiet home at midnight with champagne",
+          "a cold riverside with fireworks at midnight"
         ],
         "poses": [
           "both sitting close, one resting on the other's shoulder",
@@ -20270,9 +20270,9 @@ const WORLDS = [
       },
       "midnight vs. morning": {
         "locs": [
-          "dawn new year morning aftermath quiet",
-          "beach bonfire new year midnight",
-          "quiet home midnight just two champagne"
+          "a quiet New Year's morning at dawn, confetti still on the ground",
+          "a beach bonfire at midnight on New Year's Eve",
+          "a quiet home at midnight with champagne"
         ],
         "poses": [
           "both sitting close, one resting on the other's shoulder",
@@ -20287,9 +20287,9 @@ const WORLDS = [
       },
       "what was vs. what will be": {
         "locs": [
-          "bridge city fireworks river reflection midnight",
-          "harbour fireworks water reflection midnight",
-          "rooftop fireworks city view midnight countdown"
+          "a bridge with fireworks reflected in the river at midnight",
+          "a harbour with fireworks reflected in the water at midnight",
+          "a rooftop with a city view as the midnight countdown begins"
         ],
         "poses": [
           "both counting down, arms around each other, sparks above",
@@ -20302,11 +20302,11 @@ const WORLDS = [
           "midnight blue formal wear each"
         ]
       },
-      "together vs. the year alone": {
+      "together vs. the countdown": {
         "locs": [
-          "riverside fireworks midnight cold",
-          "dawn new year morning aftermath quiet",
-          "beach bonfire new year midnight"
+          "a cold riverside with fireworks at midnight",
+          "a quiet New Year's morning at dawn, confetti still on the ground",
+          "a beach bonfire at midnight on New Year's Eve"
         ],
         "poses": [
           "both sitting close, one resting on the other's shoulder",
@@ -20321,9 +20321,9 @@ const WORLDS = [
       },
       "hope vs. mischief": {
         "locs": [
-          "times square style crowd countdown night",
-          "city street midnight fireworks crowd",
-          "countdown clock public square midnight"
+          "a packed city square counting down to midnight",
+          "a city street crowded with fireworks at midnight",
+          "a public square beneath a giant countdown clock"
         ],
         "poses": [
           "both lifted by the roar, arms high",
@@ -20338,9 +20338,9 @@ const WORLDS = [
       },
       "the countdown vs. the silence after": {
         "locs": [
-          "city park fireworks crowd midnight",
-          "times square style crowd countdown night",
-          "city street midnight fireworks crowd"
+          "a city park crowded for midnight fireworks",
+          "a packed city square counting down to midnight",
+          "a city street crowded with fireworks at midnight"
         ],
         "poses": [
           "both lifted by the roar, arms high",
@@ -20355,9 +20355,9 @@ const WORLDS = [
       },
       "old vs. new": {
         "locs": [
-          "ballroom countdown midnight champagne",
-          "house party countdown midnight interior",
-          "pub midnight new year crowd interior"
+          "a ballroom counting down to midnight with champagne",
+          "a house party counting down to midnight",
+          "a pub crowd at the stroke of midnight"
         ],
         "poses": [
           "both dancing close, glasses in hand",
@@ -20372,9 +20372,9 @@ const WORLDS = [
       },
       "held vs. released": {
         "locs": [
-          "countdown clock public square midnight",
-          "city park fireworks crowd midnight",
-          "times square style crowd countdown night"
+          "a public square beneath a giant countdown clock",
+          "a city park crowded for midnight fireworks",
+          "a packed city square counting down to midnight"
         ],
         "poses": [
           "both lifted by the roar, arms high",
@@ -20389,9 +20389,9 @@ const WORLDS = [
       },
       "the last vs. the first": {
         "locs": [
-          "hotel bar new year midnight formal",
-          "theatre new year midnight performance",
-          "casino countdown midnight glamour"
+          "a formal hotel bar at midnight on New Year's Eve",
+          "a theatre performance reaching midnight on New Year's Eve",
+          "a glamorous casino counting down to midnight"
         ],
         "poses": [
           "both dancing close, glasses in hand",
@@ -20406,26 +20406,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "rooftop fireworks city view midnight countdown",
-      "rooftop small group midnight city glow",
-      "penthouse view fireworks midnight toast",
-      "bridge city fireworks river reflection midnight",
-      "harbour fireworks water reflection midnight",
-      "ballroom countdown midnight champagne",
-      "house party countdown midnight interior",
-      "pub midnight new year crowd interior",
-      "hotel bar new year midnight formal",
-      "theatre new year midnight performance",
-      "casino countdown midnight glamour",
-      "restaurant midnight countdown champagne toast",
-      "times square style crowd countdown night",
-      "city street midnight fireworks crowd",
-      "countdown clock public square midnight",
-      "city park fireworks crowd midnight",
-      "beach bonfire new year midnight",
-      "quiet home midnight just two champagne",
-      "riverside fireworks midnight cold",
-      "dawn new year morning aftermath quiet"
+      "a rooftop with a city view as the midnight countdown begins",
+      "a rooftop gathering under the city glow at midnight",
+      "a penthouse with fireworks beyond the glass at the midnight toast",
+      "a bridge with fireworks reflected in the river at midnight",
+      "a harbour with fireworks reflected in the water at midnight",
+      "a ballroom counting down to midnight with champagne",
+      "a house party counting down to midnight",
+      "a pub crowd at the stroke of midnight",
+      "a formal hotel bar at midnight on New Year's Eve",
+      "a theatre performance reaching midnight on New Year's Eve",
+      "a glamorous casino counting down to midnight",
+      "a restaurant toasting midnight with champagne",
+      "a packed city square counting down to midnight",
+      "a city street crowded with fireworks at midnight",
+      "a public square beneath a giant countdown clock",
+      "a city park crowded for midnight fireworks",
+      "a beach bonfire at midnight on New Year's Eve",
+      "a quiet home at midnight with champagne",
+      "a cold riverside with fireworks at midnight",
+      "a quiet New Year's morning at dawn, confetti still on the ground"
     ],
     "poses": [
       "both counting down, arms around each other, sparks above",
@@ -20465,7 +20465,7 @@ const WORLDS = [
     "tensions": [
       "light vs. darkness",
       "good vs. evil",
-      "together vs. apart",
+      "gathered vs. glowing",
       "old vs. new",
       "sacred vs. festive",
       "gift vs. gratitude",
@@ -20477,8 +20477,8 @@ const WORLDS = [
     "affinities": {
       "light vs. darkness": {
         "locs": [
-          "rooftop fireworks diwali night city",
-          "diwali fireworks park night crowd",
+          "a rooftop with Diwali fireworks over the city",
+          "a park crowded for Diwali fireworks",
           "rooftop diyas city spread below diwali"
         ],
         "poses": [
@@ -20494,9 +20494,9 @@ const WORLDS = [
       },
       "good vs. evil": {
         "locs": [
-          "diwali lantern release night sky",
-          "street diwali lights procession night",
-          "temple diwali celebration lights evening"
+          "a night sky filling with lanterns for Diwali",
+          "a street procession under Diwali lights",
+          "a temple glowing with Diwali lights"
         ],
         "poses": [
           "both releasing a lantern into the dark",
@@ -20509,11 +20509,11 @@ const WORLDS = [
           "silk saree and bandhgala suit each"
         ]
       },
-      "together vs. apart": {
+      "gathered vs. glowing": {
         "locs": [
-          "home diwali lights decorations lanterns evening",
-          "home puja room diwali candles evening",
-          "home drawing room diwali decorations evening"
+          "a home glowing with Diwali lights and lanterns in the evening",
+          "a home prayer room lit with candles",
+          "a drawing room decorated for Diwali"
         ],
         "poses": [
           "both at the altar, hands pressed together in prayer",
@@ -20528,9 +20528,9 @@ const WORLDS = [
       },
       "old vs. new": {
         "locs": [
-          "diwali diyas lit doorstep rangoli night",
-          "rangoli design doorstep diwali morning",
-          "street rangoli competition diwali morning"
+          "a doorstep of lit diyas and rangoli at night",
+          "a doorstep with a freshly made rangoli in the morning",
+          "a street rangoli competition in the morning"
         ],
         "poses": [
           "both crouched, carefully placing coloured powder",
@@ -20545,9 +20545,9 @@ const WORLDS = [
       },
       "sacred vs. festive": {
         "locs": [
-          "traditional diwali puja table offerings",
-          "family home diwali gathering evening warm",
-          "community diwali celebration hall lights"
+          "a Diwali table of offerings",
+          "a warm family home gathered for Diwali",
+          "a community hall strung with Diwali lights"
         ],
         "poses": [
           "both sharing sweets, laughing around a full table",
@@ -20563,8 +20563,8 @@ const WORLDS = [
       "gift vs. gratitude": {
         "locs": [
           "market diwali sweets and lights shopping",
-          "sweet shop diwali selection morning",
-          "diwali lights market shopping evening"
+          "a sweet shop piled with Diwali treats",
+          "a Diwali lights market in the evening"
         ],
         "poses": [
           "both choosing sweets, tasting and grinning",
@@ -20580,8 +20580,8 @@ const WORLDS = [
       "the diya vs. the dark": {
         "locs": [
           "balcony diyas lit city lights below diwali",
-          "diwali diyas lit doorstep rangoli night",
-          "rangoli design doorstep diwali morning"
+          "a doorstep of lit diyas and rangoli at night",
+          "a doorstep with a freshly made rangoli in the morning"
         ],
         "poses": [
           "both lighting a row of small lamps, faces glowing",
@@ -20596,8 +20596,8 @@ const WORLDS = [
       },
       "past vs. future": {
         "locs": [
-          "rooftop fireworks diwali night city",
-          "diwali fireworks park night crowd",
+          "a rooftop with Diwali fireworks over the city",
+          "a park crowded for Diwali fireworks",
           "rooftop diyas city spread below diwali"
         ],
         "poses": [
@@ -20613,9 +20613,9 @@ const WORLDS = [
       },
       "family vs. change": {
         "locs": [
-          "home diwali lights decorations lanterns evening",
-          "home puja room diwali candles evening",
-          "home drawing room diwali decorations evening"
+          "a home glowing with Diwali lights and lanterns in the evening",
+          "a home prayer room lit with candles",
+          "a drawing room decorated for Diwali"
         ],
         "poses": [
           "both exchanging gifts, eyes bright",
@@ -20630,9 +20630,9 @@ const WORLDS = [
       },
       "tradition vs. modernity": {
         "locs": [
-          "diwali mela fairground lights evening",
+          "a Diwali fair glittering with lights in the evening",
           "market diwali sweets and lights shopping",
-          "sweet shop diwali selection morning"
+          "a sweet shop piled with Diwali treats"
         ],
         "poses": [
           "both haggling cheerfully, arms full of lanterns",
@@ -20647,26 +20647,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "home diwali lights decorations lanterns evening",
-      "home puja room diwali candles evening",
-      "home drawing room diwali decorations evening",
-      "traditional diwali puja table offerings",
-      "family home diwali gathering evening warm",
-      "community diwali celebration hall lights",
-      "diwali diyas lit doorstep rangoli night",
-      "rangoli design doorstep diwali morning",
-      "street rangoli competition diwali morning",
+      "a home glowing with Diwali lights and lanterns in the evening",
+      "a home prayer room lit with candles",
+      "a drawing room decorated for Diwali",
+      "a Diwali table of offerings",
+      "a warm family home gathered for Diwali",
+      "a community hall strung with Diwali lights",
+      "a doorstep of lit diyas and rangoli at night",
+      "a doorstep with a freshly made rangoli in the morning",
+      "a street rangoli competition in the morning",
       "balcony diyas lit city lights below diwali",
       "market diwali sweets and lights shopping",
-      "sweet shop diwali selection morning",
-      "diwali lights market shopping evening",
-      "diwali mela fairground lights evening",
-      "rooftop fireworks diwali night city",
-      "diwali fireworks park night crowd",
+      "a sweet shop piled with Diwali treats",
+      "a Diwali lights market in the evening",
+      "a Diwali fair glittering with lights in the evening",
+      "a rooftop with Diwali fireworks over the city",
+      "a park crowded for Diwali fireworks",
       "rooftop diyas city spread below diwali",
-      "diwali lantern release night sky",
-      "street diwali lights procession night",
-      "temple diwali celebration lights evening"
+      "a night sky filling with lanterns for Diwali",
+      "a street procession under Diwali lights",
+      "a temple glowing with Diwali lights"
     ],
     "poses": [
       "both at the altar, hands pressed together in prayer",
@@ -20718,9 +20718,9 @@ const WORLDS = [
     "affinities": {
       "old vs. new": {
         "locs": [
-          "lion dance street performance chinese new year morning",
-          "chinatown parade dragon lion dance day",
-          "community hall chinese new year celebration"
+          "a lion dance in the street on New Year morning",
+          "a Chinatown parade with dragon and lion dances",
+          "a community hall decked out for New Year"
         ],
         "poses": [
           "both ducking as the lion sweeps past",
@@ -20735,9 +20735,9 @@ const WORLDS = [
       },
       "luck vs. mischief": {
         "locs": [
-          "chinese new year lanterns street night red gold",
-          "lantern festival street night chinese new year",
-          "night market chinese new year lanterns evening"
+          "a street hung with red and gold lanterns at night",
+          "a lantern festival street at night",
+          "a night market under New Year lanterns"
         ],
         "poses": [
           "both holding up glowing lanterns, faces lit red",
@@ -20752,9 +20752,9 @@ const WORLDS = [
       },
       "together vs. scattered": {
         "locs": [
-          "family reunion dinner table chinese new year eve",
-          "family home decorations red gold new year",
-          "dumpling making family table new year eve"
+          "a family reunion dinner table on New Year's Eve",
+          "a family home decorated in red and gold",
+          "a family table making dumplings on New Year's Eve"
         ],
         "poses": [
           "both seated at a crowded table, passing dishes",
@@ -20769,9 +20769,9 @@ const WORLDS = [
       },
       "tradition vs. change": {
         "locs": [
-          "temple prayers new year morning incense",
-          "temple fair new year blessing morning",
-          "market new year goods red decorations morning"
+          "a temple courtyard curling with incense on New Year morning",
+          "a temple fair on New Year morning",
+          "a market stacked with red New Year decorations"
         ],
         "poses": [
           "both bowing, smoke curling around them",
@@ -20786,8 +20786,8 @@ const WORLDS = [
       },
       "past vs. future": {
         "locs": [
-          "fireworks chinatown street midnight new year",
-          "harbour fireworks chinese new year midnight"
+          "a Chinatown street under midnight fireworks",
+          "a harbour lit by New Year fireworks at midnight"
         ],
         "poses": [
           "both gazing up at bursting colour, faces glowing",
@@ -20802,9 +20802,9 @@ const WORLDS = [
       },
       "the family table vs. the world outside": {
         "locs": [
-          "restaurant family new year dinner formal",
-          "family home new year eve countdown midnight",
-          "red envelope giving family chinese new year"
+          "a restaurant laid out for a family New Year dinner",
+          "a family home counting down to the New Year",
+          "a family home where red envelopes are given"
         ],
         "poses": [
           "both seated at a crowded table, passing dishes",
@@ -20819,9 +20819,9 @@ const WORLDS = [
       },
       "red vs. the ordinary": {
         "locs": [
-          "chinese new year fair stalls lights evening",
-          "chinatown exterior red lanterns night",
-          "chinese new year lanterns street night red gold"
+          "a New Year fair of lit stalls in the evening",
+          "a Chinatown street under red lanterns at night",
+          "a street hung with red and gold lanterns at night"
         ],
         "poses": [
           "both holding up glowing lanterns, faces lit red",
@@ -20836,8 +20836,8 @@ const WORLDS = [
       },
       "celebration vs. longing": {
         "locs": [
-          "harbour fireworks chinese new year midnight",
-          "fireworks chinatown street midnight new year"
+          "a harbour lit by New Year fireworks at midnight",
+          "a Chinatown street under midnight fireworks"
         ],
         "poses": [
           "both gazing up at bursting colour, faces glowing",
@@ -20852,9 +20852,9 @@ const WORLDS = [
       },
       "the year ending vs. the year beginning": {
         "locs": [
-          "flower market new year morning purchases",
-          "temple prayers new year morning incense",
-          "temple fair new year blessing morning"
+          "a flower market buying blossoms for the New Year",
+          "a temple courtyard curling with incense on New Year morning",
+          "a temple fair on New Year morning"
         ],
         "poses": [
           "both bowing, smoke curling around them",
@@ -20869,9 +20869,9 @@ const WORLDS = [
       },
       "home vs. diaspora": {
         "locs": [
-          "family reunion dinner table chinese new year eve",
-          "family home decorations red gold new year",
-          "dumpling making family table new year eve"
+          "a family reunion dinner table on New Year's Eve",
+          "a family home decorated in red and gold",
+          "a family table making dumplings on New Year's Eve"
         ],
         "poses": [
           "both seated at a crowded table, passing dishes",
@@ -20886,26 +20886,26 @@ const WORLDS = [
       }
     },
     "locs": [
-      "chinese new year lanterns street night red gold",
-      "lantern festival street night chinese new year",
-      "night market chinese new year lanterns evening",
-      "chinese new year fair stalls lights evening",
-      "chinatown exterior red lanterns night",
-      "lion dance street performance chinese new year morning",
-      "chinatown parade dragon lion dance day",
-      "community hall chinese new year celebration",
-      "family reunion dinner table chinese new year eve",
-      "family home decorations red gold new year",
-      "dumpling making family table new year eve",
-      "restaurant family new year dinner formal",
-      "family home new year eve countdown midnight",
-      "red envelope giving family chinese new year",
-      "temple prayers new year morning incense",
-      "temple fair new year blessing morning",
-      "market new year goods red decorations morning",
-      "flower market new year morning purchases",
-      "fireworks chinatown street midnight new year",
-      "harbour fireworks chinese new year midnight"
+      "a street hung with red and gold lanterns at night",
+      "a lantern festival street at night",
+      "a night market under New Year lanterns",
+      "a New Year fair of lit stalls in the evening",
+      "a Chinatown street under red lanterns at night",
+      "a lion dance in the street on New Year morning",
+      "a Chinatown parade with dragon and lion dances",
+      "a community hall decked out for New Year",
+      "a family reunion dinner table on New Year's Eve",
+      "a family home decorated in red and gold",
+      "a family table making dumplings on New Year's Eve",
+      "a restaurant laid out for a family New Year dinner",
+      "a family home counting down to the New Year",
+      "a family home where red envelopes are given",
+      "a temple courtyard curling with incense on New Year morning",
+      "a temple fair on New Year morning",
+      "a market stacked with red New Year decorations",
+      "a flower market buying blossoms for the New Year",
+      "a Chinatown street under midnight fireworks",
+      "a harbour lit by New Year fireworks at midnight"
     ],
     "poses": [
       "both holding up glowing lanterns, faces lit red",
@@ -21645,6 +21645,12 @@ function populateDials(){
   populateDial('loc'); populatePoseForSubject(); populateDial('look');
 }
 
+function locFitItems(w,loc,pool){
+  if(!w||!loc||loc==='__ai__'||!w.affinities) return [];
+  const out=[];
+  Object.keys(w.affinities).forEach(t=>{ const a=w.affinities[t]; if(a&&a.locs&&a.locs.includes(loc)) (a[pool]||[]).forEach(v=>{ if(!out.includes(v)) out.push(v); }); });
+  return out;
+}
 function populateDial(key){
   const sel = document.getElementById('s-'+key);
   const w = getWorld();
@@ -21653,12 +21659,23 @@ function populateDial(key){
   sel.disabled = !w;
   if(!w) return;
   const aff = S.tension && w.affinities && w.affinities[S.tension] ? (w.affinities[S.tension][pool]||[]) : [];
-  if(aff.length){
-    const sg=document.createElement('optgroup'); sg.label='▸ Best for this tension';
-    aff.forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;sg.appendChild(o); });
-    sel.appendChild(sg);
+  const fit0 = key==='loc' ? [] : locFitItems(w,S.loc,pool);
+  const fit = fit0.filter(v=>!aff.includes(v));
+  const affLocs = (S.tension && w.affinities && w.affinities[S.tension] && w.affinities[S.tension].locs) || [];
+  const mismatch = !!(S.loc && S.loc!=='__ai__' && affLocs.length && !affLocs.includes(S.loc));
+  const groups = [];
+  if(mismatch && fit.length) groups.push(['▸ Fits this location', fit]);
+  if(aff.length) groups.push(['▸ Best for this tension', aff]);
+  if(!mismatch && fit.length) groups.push(['▸ Fits this location', fit]);
+  if(groups.length){
+    const used = new Set(); groups.forEach(g=>g[1].forEach(v=>used.add(v)));
+    groups.forEach(g=>{
+      const og=document.createElement('optgroup'); og.label=g[0];
+      g[1].forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;og.appendChild(o); });
+      sel.appendChild(og);
+    });
     const ag=document.createElement('optgroup'); ag.label='▸ All options';
-    w[pool].filter(v=>!aff.includes(v)).forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;ag.appendChild(o); });
+    w[pool].filter(v=>!used.has(v)).forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;ag.appendChild(o); });
     sel.appendChild(ag);
   } else {
     w[pool].forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o); });
@@ -21746,7 +21763,7 @@ const LIGHTING_OPTIONS = [
 
 const LIGHTING_OUTDOOR = ["golden hour backlight", "harsh overhead midday sun", "flat overcast diffused light", "blue hour last light before dark", "sunrise side rim light", "moonlight cold and directional", "fog-diffused ambient no source", "desert bleached high noon", "storm light bruised pre-rain", "dappled forest canopy light", "open shade soft directional", "rain-diffused ambient wet reflections", "backlight silhouette blown out behind", "deep shadow minimal available light"];
 const LIGHTING_INDOOR = ["tungsten window light warm interior", "candlelight close intimate warm", "fire glow flickering warm orange", "neon spill city night colour", "sodium street light orange night", "fluorescent flat institutional", "deep shadow minimal available light", "backlight silhouette blown out behind", "single window soft side light", "bare bulb overhead warm", "practical lamp warm pool", "strip light cool overhead"];
-const LOC_TYPES = {"rain-soaked street night neon reflections": "outdoor", "alleyway rain single lamp": "both", "Paris street rain autumn night": "outdoor", "phone box rain night neon": "both", "bridge night fog below": "outdoor", "fire escape night city below": "both", "rooftop pool city lights reflection midnight": "outdoor", "car park top level night city view": "outdoor", "rooftop water tower night city": "outdoor", "rooftop city edge at midnight": "outdoor", "champagne bar on a rooftop terrace": "indoor", "empty restaurant after closing one candle": "indoor", "library closed after hours one lamp": "both", "museum closed after hours one guard lamp": "indoor", "theatre wings backstage curtain": "indoor", "grand ballroom, chandelier still lit": "indoor", "empty cinema, last showing": "indoor", "swimming pool at night, lit from below": "both", "hotel corridor single light night": "indoor", "hotel room, morning light, rumpled sheets": "indoor", "hotel balcony at sunrise with croissants": "both", "lighthouse edge storm approaching": "both", "cliff edge storm sea below": "outdoor", "summer thunderstorm porch lit": "both", "midnight garden with moonlit statues": "outdoor", "night train compartment moving": "both", "jazz club late night last song": "indoor", "night market closing stalls": "outdoor", "train platform at golden hour": "both", "boardwalk fairy lights at night": "both", "Vespa ride on a cobbled square at dusk": "outdoor", "moonlit fountain in a Rome piazza": "both", "balcony over a Venetian canal": "both", "tango floor in a candlelit cellar club": "indoor", "abandoned asylum corridor tiles": "indoor", "derelict carnival midway": "both", "lighthouse keeper's cottage at night": "both", "ruined manor house exterior": "outdoor", "fog-covered graveyard path": "outdoor", "drowned village reservoir edge": "outdoor", "church crypt entrance stone": "indoor", "sanatorium courtyard overgrown": "outdoor", "haunted B&B corridor creaking": "indoor", "institution corridor peeling": "indoor", "abandoned school classroom": "indoor", "empty hospital corridor night": "indoor", "fog-bound forest path no end": "outdoor", "empty motel parking lot night": "both", "underground tunnel bricked-up end": "both", "estate maze centre alone": "both", "walled garden overgrown locked": "outdoor", "numbers station forest clearing": "outdoor", "black site exterior ordinary": "outdoor", "Victorian factory floor dark": "both", "basement flooded ankle deep": "indoor", "candlelit cellar steps": "indoor", "secret passage bookcase entrance": "both", "locked library night window": "indoor", "old clock tower interior": "indoor", "photography darkroom red light": "both", "radio station night empty": "both", "print room old newspaper rotary": "both", "museum after hours case lit": "both", "archive basement box rows": "indoor", "attic trapdoor looking down": "indoor", "country house library fire out": "indoor", "speakeasy behind bookcase": "outdoor", "police evidence room dim": "indoor", "detective agency door frosted glass": "both", "private eye office desk": "indoor", "smoke-filled bar information": "both", "dockside warehouse meeting": "outdoor", "industrial estate unit door": "both", "locked room diagram scene": "indoor", "crime scene before police arrive": "both", "film noir street lamp rain": "outdoor", "1940s diner counter night": "both", "jazz club back room door": "both", "whodunit manor hall chandelier": "both", "old hotel corridor 3am": "indoor", "village pub empty late": "outdoor", "empty theatre balcony creaking": "indoor", "grand staircase under a portrait whose eyes seem to follow": "both", "ballroom of covered furniture and one lit chandelier": "indoor", "city hall steps elopement simple morning": "indoor", "courthouse simple just the two civil": "indoor", "registry office morning queue practical": "indoor", "Paris bridge elopement spontaneous rain": "outdoor", "Las Vegas wedding chapel neon night kitsch": "indoor", "outdoor festival wedding summer": "outdoor", "cliffside elopement two and officiant sunset": "outdoor", "beach barefoot ceremony sunset": "outdoor", "Scottish highland estate ceremony dramatic": "both", "destination wedding Italy villa afternoon": "both", "church aisle traditional formal procession": "indoor", "chapel of ease rural small ceremony": "indoor", "stately home grand formal traditional": "both", "Jewish wedding chuppah traditional formal": "both", "Indian wedding mandap ceremony elaborate": "both", "Mexican civil wedding vibrant tradition": "both", "marquee reception evening dancing": "both", "reception empty after guests gone one couple": "both", "hotel suite morning after soft light": "indoor", "greenhouse botanical wedding ceremony": "indoor", "snowfield at dusk pink light": "outdoor", "glacier crevasse edge": "outdoor", "frozen waterfall ice wall": "outdoor", "narrow couloir ice": "outdoor", "snow cornice edge careful": "outdoor", "Alaska glacier terminus": "outdoor", "Mt Cook glacier New Zealand": "outdoor", "rock face midway pitch": "outdoor", "scree slope descent": "outdoor", "rocky summit cross": "outdoor", "talus slope scramble": "outdoor", "Dolomite rock tower base": "outdoor", "Patagonia spire mist": "outdoor", "Sierra Nevada granite dome": "outdoor", "Chamonix aiguille needle": "outdoor", "ridge at altitude blue sky above": "outdoor", "summit cairn wind-blown": "outdoor", "ridgeline silhouette both sides visible": "outdoor", "Scottish highland ridge": "outdoor", "Philippine volcano caldera rim": "outdoor", "East African rift escarpment": "outdoor", "Urals ancient low ridge": "outdoor", "Appalachian bald summit": "outdoor", "Faroe plateau edge cliff": "outdoor", "alpine meadow wildflowers": "outdoor", "tree line edge looking up": "outdoor", "alpine lake reflection": "outdoor", "Swiss alpine meadow cowbell": "outdoor", "Rocky Mountain aspen grove autumn": "outdoor", "Norwegian fjord above": "outdoor", "Pyrenees pass stone refuge": "outdoor", "Japanese Alps cedar forest": "outdoor", "Taiwan high mountain fog": "outdoor", "Carpathian forest ridge": "outdoor", "Rockies moraine lake": "outdoor", "high camp tent door morning": "outdoor", "mountain hut exterior dawn": "outdoor", "cable car tower base": "outdoor", "lookout tower wooden stairs": "outdoor", "Himalayan base camp prayer flags": "outdoor", "Ben Nevis CIC hut below": "outdoor", "boulder field at sunrise": "outdoor", "New Zealand Southern Alps": "outdoor", "Andes condor sky above": "outdoor", "Atlas Mountains red earth": "outdoor", "Ethiopian Simien ridge": "outdoor", "Caucasus range ancient stone": "outdoor", "Iceland lava field above cloud": "outdoor", "ocean at horizon golden hour": "outdoor", "cliff above ocean": "outdoor", "surf break line": "both", "open sea swell no land": "outdoor", "ocean trench research vessel deck": "outdoor", "beach at low tide sandbars": "outdoor", "Irish sea cliffs base": "outdoor", "Faroe Islands sea stack": "outdoor", "Iceland black sand waves": "both", "coral reef shallows clear": "both", "mangrove channel slow water": "both", "limestone pool Halong Bay": "both", "lagoon atoll Pacific": "both", "submerged ruins shallow water": "outdoor", "Amazon tributary dawn": "both", "Lake Titicaca reed island": "outdoor", "Maldives lagoon clear": "both", "empty pool at dawn": "both", "harbor pier edge": "outdoor", "reservoir concrete dam edge": "both", "infinity pool edge ocean drop": "outdoor", "lido pool 1930s architecture": "both", "dam spillway roar": "both", "canal Venice dawn": "outdoor", "Venice canal gondola point": "outdoor", "Thames at low tide mud": "both", "Hudson River pier dusk": "outdoor", "lake at first light still water": "outdoor", "estuary at golden hour": "outdoor", "mountain lake snow-edged": "outdoor", "delta mouth wide sky": "both", "fjord still water reflection": "both", "alpine lake turquoise": "outdoor", "sea loch Scotland mist": "outdoor", "frozen lake crack line": "outdoor", "Lake Baikal winter ice": "outdoor", "Dead Sea float horizon": "outdoor", "sea cave entrance low tide": "both", "rocky tidal pool exposed": "both", "kelp forest shallows": "outdoor", "waterfall base mist rising": "outdoor", "hot spring sulfur mist": "both", "geyser field Iceland": "outdoor", "cenote entrance Mexico": "both", "rain-swollen river bank": "outdoor", "tide pool Oregon coast": "outdoor", "Sardinia grotto entrance": "both", "river bend at dusk": "outdoor", "Nile at dusk feluccas": "both", "Ganges ghat at dawn": "both", "dense forest clearing shafts of light": "outdoor", "ancient woodland root tangle": "outdoor", "old growth redwood base": "outdoor", "New Forest ancient oak hollow": "outdoor", "Norwegian birch forest autumn": "outdoor", "Swedish elk forest dawn": "outdoor", "Galician mountain forest green": "outdoor", "Bhutanese forest monastery visible above": "outdoor", "New Zealand beech forest": "outdoor", "Kiwi rainforest fern gully": "outdoor", "tidal flat at low tide exposed": "outdoor", "estuarine mudflat wide sky": "outdoor", "sand dune blowout hollow": "outdoor", "flint shingle beach storm": "outdoor", "reed bed at dawn mist": "outdoor", "Exmoor coastline cliff path": "outdoor", "Pembrokeshire sea stack distant": "outdoor", "Finnish lake island landing": "outdoor", "Baltic sea coast pine": "outdoor", "Breton coastal heathland": "outdoor", "Turkish mountain lake turquoise": "outdoor", "bog moorland at dusk": "outdoor", "heath in flower purple wide": "outdoor", "limestone pavement bare": "outdoor", "peat highland loch reflected": "outdoor", "Welsh upland reservoir edge": "outdoor", "Peak District gritstone edge": "outdoor", "Lake District fell top": "outdoor", "Dartmoor tor wind": "outdoor", "Cairngorm plateau tundra": "outdoor", "Estonian bog wooden walkway": "outdoor", "cliff face at golden hour lichen-covered": "outdoor", "river gorge base spray rising": "outdoor", "chalk downland escarpment edge": "outdoor", "Scottish glen river crossing": "outdoor", "Skye Cuillin black rock": "outdoor", "Corsican gorge river": "outdoor", "Croatian karst spring": "outdoor", "Slovenian Triglav plateau": "outdoor", "open grassland in wind": "outdoor", "Hebrides machair wildflowers": "outdoor", "Sardinian maquis scrub": "outdoor", "Georgian Caucasus meadow": "outdoor", "Mongolian steppe endless": "outdoor", "Kyrgyz alpine pasture yurt distant": "outdoor", "Tibetan plateau wind-scoured": "outdoor", "Indian hill station mist": "outdoor", "Sri Lanka highland tea": "outdoor", "Australian blue mountain heath": "outdoor", "Tasmanian alpine meadow": "outdoor", "Amazon river camp at dawn": "outdoor", "Sumatra jungle river crossing": "outdoor", "Ecuador Amazon tributary camp": "outdoor", "Pantanal waterway jungle edge Brazil": "outdoor", "Orinoco delta mangrove channel": "outdoor", "Mekong river bank jungle Cambodia": "outdoor", "Irrawaddy river jungle bank Myanmar": "outdoor", "Salween river jungle edge": "outdoor", "Sabah jungle river crossing": "outdoor", "Sarawak longhouse river arrival": "outdoor", "Trinidad Caroni swamp dawn": "outdoor", "Costa Rica cloud forest mist": "outdoor", "Papua New Guinea highland trail": "outdoor", "Peru cloud forest epiphyte trees": "outdoor", "Rwanda gorilla trekking forest": "outdoor", "Uganda Bwindi forest trail": "outdoor", "Kinabalu rainforest lower slope": "outdoor", "Mindanao highland forest trail": "outdoor", "Puerto Rico El Yunque cloud forest": "outdoor", "Jamaica Blue Mountain forest": "outdoor", "Trinidad Northern Range forest": "outdoor", "Cambodia temple overgrown vines": "outdoor", "Thailand hill tribe forest edge": "outdoor", "Vietnam karst limestone jungle": "outdoor", "Belize cenote jungle clearing": "outdoor", "Guatemala Tikal temple above canopy": "outdoor", "Mexico Yucatan jungle ruin": "outdoor", "Luzon rice terrace edge forest": "outdoor", "Borneo rainforest canopy walkway": "outdoor", "Daintree rainforest Queensland": "outdoor", "Congo basin clearing giant trees": "outdoor", "Sri Lanka jungle leopard territory": "outdoor", "India Corbett forest trail edge": "outdoor", "Kenya jungle border savannah": "outdoor", "Madagascar rainforest lemur clearing": "outdoor", "Comoros forest ancient tree": "outdoor", "Sulawesi jungle crater lake": "outdoor", "Flores jungle volcanic forest": "outdoor", "Hawaii fern gully waterfall": "outdoor", "Maui bamboo forest path": "outdoor", "Grenada Grand Etang crater forest": "outdoor", "Dominica rainforest river gorge": "outdoor", "Martinique Pelée lower forest": "outdoor", "Guadeloupe volcanic forest": "outdoor", "Reunion Cirque de Cilaos": "outdoor", "Philippines Palawan jungle cove": "outdoor", "Kauai Na Pali coast jungle": "outdoor", "St Lucia banana plantation edge": "outdoor", "Seychelles Vallée de Mai palm": "outdoor", "Mauritius Black River Gorges": "outdoor", "Sahara dune sea sunset two figures tiny horizon": "outdoor", "Moroccan desert Merzouga dune sea sunset gold": "outdoor", "Rub al Khali Empty Quarter dune sea endless": "outdoor", "Rub al Khali dune crest wind sand stream": "outdoor", "Sossusvlei Namibia dune red iron oxide dawn": "outdoor", "Namib vlei dead trees orange dune dawn iconic": "outdoor", "Wadi Rum red rock Jordan dawn long shadow": "outdoor", "Jordanian desert ancient Nabataean rock city Petra dusk": "outdoor", "Arizona Monument Valley sandstone butte long shadow": "outdoor", "Death Valley Zabriskie Point badlands dawn": "outdoor", "Painted Desert Arizona colour band formation": "outdoor", "Negev desert Ramon crater vast geological": "outdoor", "Judean desert cave dwelling ancient": "outdoor", "Death Valley salt flat noon bleached vast white": "outdoor", "White Sands New Mexico gypsum dune noon": "outdoor", "Atacama salt flat mirror sky reflection": "outdoor", "Lencois Maranhenses Brazil white dune lagoon": "outdoor", "Black Rock Desert Nevada vast flat nothing": "outdoor", "Danakil Depression Ethiopia hottest place earth": "both", "Atacama Chile night sky clearest stars world": "outdoor", "Sahara oasis palm trees mirage heat shimmer": "outdoor", "Wadi Rum desert camp fire night stars": "outdoor", "Arabian desert camel caravan horizon line dawn": "outdoor", "Gobi Mongolia vast flat sand storm approaching": "both", "Sonoran desert saguaro cactus sunset Arizona": "outdoor", "Great Sand Dunes Colorado snow mountain beyond": "outdoor", "Simpson Desert Australia red dune noon": "outdoor", "Taklamakan China Silk Road ancient route": "both", "Namib fog coastal desert ghost ship distant": "outdoor", "Chilean Atacama lava field volcanic moon": "outdoor", "Mumbai monsoon first rain flooding street joy dancing": "outdoor", "Kerala monsoon paddy field rain dramatic": "both", "Bangkok monsoon flood street motorbike spray": "outdoor", "Hanoi monsoon street rain dramatic tropical": "outdoor", "Kolkata monsoon street rain reflection puddle": "outdoor", "after monsoon street reflection India dramatic": "outdoor", "Blade Runner noir rain alley neon wet reflection night": "both", "Los Angeles rain 1940s noir street": "outdoor", "Chandler rain San Francisco fog hill night": "both", "film noir wet pavement street lamp reflection": "outdoor", "Tokyo alley rain neon reflection night narrow": "both", "London grey drizzle Waterloo Bridge umbrella commute": "both", "Edinburgh drizzle grey castle behind mist": "both", "Dublin drizzle grey Georgian street umbrella": "outdoor", "Glasgow drizzle grey tenement street": "outdoor", "Portland Oregon grey drizzle everyday": "both", "tropical downpour beach shelter dramatic": "outdoor", "Scottish highland sudden downpour open moor": "outdoor", "New York summer downpour steam street": "outdoor", "Paris summer downpour cafe awning shelter": "both", "Rome sudden downpour fountain piazza": "both", "Icelandic rain dramatic rainbow cliff": "outdoor", "Vancouver rain forest dramatic mist": "outdoor", "Japanese rain bamboo forest atmospheric": "indoor", "Norwegian fjord rain mist dramatic": "outdoor", "New Zealand rain rainforest dramatic lush": "outdoor", "after rain Paris cobblestone reflection puddle golden": "both", "after rain Tokyo neon reflection puddle night": "outdoor", "after rain London Victorian street reflection lamp": "outdoor", "rainbow after storm field dramatic": "both", "frozen lake at first light crack pattern": "outdoor", "Russia Baikal clear ice walking": "outdoor", "Finland ice lake sauna shore": "outdoor", "Norway frozen fjord reflection": "outdoor", "Sweden frozen archipelago island": "outdoor", "Faroe Islands frozen waterfall": "outdoor", "Scotland winter glen frozen burn": "outdoor", "Maine coast harbor frozen": "outdoor", "Patagonia winter wind ice lake": "outdoor", "tundra flat under white sky": "outdoor", "Svalbard glacier calving edge": "outdoor", "Iceland black sand and snow": "outdoor", "Greenland ice sheet horizon": "outdoor", "Alaska Brooks Range winter": "outdoor", "Canada Yukon wilderness freeze": "outdoor", "Siberian taiga frozen river": "outdoor", "Antarctic research station exterior": "outdoor", "Sub-Antarctic island storm snow": "outdoor", "Lapland reindeer forest snow": "outdoor", "Vermont maple forest snow": "outdoor", "Japan Hokkaido snow forest": "outdoor", "Japan Aomori snow trees": "outdoor", "South Korea Jiri mountain snow": "outdoor", "Slovenia Triglav winter snow": "outdoor", "Czech Krkonose winter forest": "outdoor", "snowfield before storm dark sky": "outdoor", "ski resort predawn gondola loading": "outdoor", "Colorado high alpine winter meadow": "outdoor", "Utah Bryce Canyon snow hoodoos": "outdoor", "Spain Pyrenees winter pass": "outdoor", "Austria Dachstein glacier winter": "outdoor", "Switzerland Jungfrau winter": "outdoor", "Italy Dolomites winter ice": "outdoor", "Poland Tatra winter ridge": "outdoor", "Romania Fagaras winter ridge": "outdoor", "Montana big sky winter open": "outdoor", "Wyoming Yellowstone winter steam": "outdoor", "New Zealand South Island winter": "outdoor", "Kazakhstan steppe winter deep": "outdoor", "Kyrgyz winter yurt snow": "outdoor", "Tibet winter plateau wind": "outdoor", "Lesotho highland snow blanket": "outdoor", "Drakensberg winter frost dawn": "outdoor", "Morocco Atlas snow": "outdoor", "Bhutan winter mountain dzong": "outdoor", "Pakistan K2 base camp winter": "outdoor", "Nepal Thorong La winter crossing": "outdoor", "Bulgaria Rila winter monastery": "outdoor", "ice hall empty arena": "outdoor", "Canada Quebec winter ice hotel": "outdoor", "China Harbin ice sculpture": "outdoor", "street lamp cone of light empty": "outdoor", "predawn empty boulevard": "outdoor", "rain-soaked empty street lamp reflection": "outdoor", "city bridge walking both sides empty": "outdoor", "underground car park empty level": "outdoor", "phone box interior lit": "indoor", "underpass graffiti night colour": "outdoor", "park night fountain lit": "outdoor", "24h diner at 3am": "outdoor", "night club exterior queue gone": "outdoor", "casino exit early hours": "outdoor", "kebab shop 2am queue": "outdoor", "stadium exterior night event over": "outdoor", "theatre stage door night": "both", "concert venue exit after": "outdoor", "bar exterior last call street": "outdoor", "arcade empty closing time": "outdoor", "bowling alley last game": "outdoor", "hotel lobby late night": "indoor", "hospital exterior 4am": "outdoor", "harbour lights reflection water night": "outdoor", "ferry terminal last boat gone": "outdoor", "train station concourse empty night": "outdoor", "airport arrivals 5am": "outdoor", "fuel station forecourt night": "outdoor", "empty beach night city beyond": "outdoor", "night bus last stop end line": "outdoor", "rooftop at midnight city below": "outdoor", "neon sign alley close": "outdoor", "botanical garden night event": "outdoor", "Tokyo Shinjuku Kabukicho neon": "outdoor", "Osaka Dotonbori night reflection": "outdoor", "Seoul Hongdae night street": "outdoor", "Hong Kong Mong Kok night dense": "outdoor", "Taipei night market open": "outdoor", "Bangkok Patpong night market": "outdoor", "Ho Chi Minh night street food": "outdoor", "Singapore Clarke Quay night": "outdoor", "Kuala Lumpur Petaling night": "outdoor", "New York Times Square 4am": "outdoor", "Las Vegas strip 3am": "outdoor", "Chicago Riverwalk night": "outdoor", "Miami South Beach night": "outdoor", "New Orleans Bourbon St late": "outdoor", "Nashville Broadway night": "outdoor", "London West End 2am": "outdoor", "Paris Pigalle night": "outdoor", "Berlin Kurfürstendamm night": "outdoor", "Brussels Grande Place night": "outdoor", "Prague Wenceslas night": "outdoor", "Amsterdam canal at night, bridges lit": "outdoor", "ancient amphitheater stepped seats Athens": "outdoor", "Roman forum at sunrise empty": "both", "Colosseum interior arch looking up": "indoor", "Parthenon pillars Athens dusk": "both", "Hadrian's Wall northern edge": "both", "Vindolanda excavation trench": "both", "Egyptian pyramid at dawn no tourists": "both", "Angkor Wat sunrise reflection pool": "both", "Machu Picchu sun gate first light": "both", "Mesa Verde cliff dwelling Colorado": "outdoor", "Chaco Canyon ruins New Mexico": "outdoor", "Cahokia mounds Illinois": "both", "Serpent Mound Ohio aerial view possible": "both", "Cahokia Monks Mound base": "both", "Stonehenge solstice dawn mist": "both", "Avebury stone circle walking": "both", "Newgrange Ireland winter solstice": "both", "Viking longship museum interior": "indoor", "Jorvik Viking Centre York exterior": "outdoor", "Norman castle motte and bailey": "both", "Medieval cathedral chapter house": "both", "Tudor manor hall interior timber": "indoor", "crumbling castle courtyard Scotland": "outdoor", "abandoned monastery cloister Portugal": "both", "colonial port warehouse Jamaica": "indoor", "Bunker Hill monument Boston": "indoor", "Independence Hall Philadelphia": "both", "Colonial Williamsburg street": "outdoor", "Jamestown reconstruction Virginia": "both", "Plymouth Rock Massachusetts coast": "outdoor", "Salem witch trial memorial": "both", "battlefield memorial dawn silence": "outdoor", "Civil War battlefield marker dawn": "outdoor", "Napoleonic battlefield monument France": "outdoor", "Waterloo battlefield Belgium": "outdoor", "Gettysburg battlefield Pennsylvania": "outdoor", "Antietam battlefield Maryland dawn": "outdoor", "Little Bighorn battlefield Montana": "outdoor", "Tombstone Arizona OK Corral": "both", "Alamo San Antonio Texas exterior": "outdoor", "Berlin Wall remaining section": "both", "Checkpoint Charlie museum exterior": "outdoor", "Dresden Frauenkirche rebuilt exterior": "outdoor", "pre-storm sky bruised purple green light eerie flat calm": "both", "tornado alley Great Plains storm wall approaching vast": "outdoor", "monsoon India storm wall approaching dust first": "both", "Great Plains supercell storm rotating vast sky": "outdoor", "Australian outback storm red dust approaching wall": "both", "dust storm haboob Arizona wall approaching": "both", "North Sea storm wave lighthouse spray dramatic": "both", "tropical storm eye wall approach Caribbean coast": "outdoor", "Norwegian coast storm fjord dramatic wave": "outdoor", "storm at sea container ship wave dramatic": "both", "Mediterranean storm dramatic cliff wave spray": "outdoor", "Great Lakes storm grey vast water horizon": "both", "hurricane eye approach coast dramatic satellite": "outdoor", "Cornish coast storm wave dramatic heritage": "outdoor", "typhoon approach Hong Kong dramatic sky": "outdoor", "Scottish moor storm approaching dramatic light shafts": "outdoor", "Patagonia storm mountain dramatic wind bent tree": "outdoor", "Alpine storm lightning peak dramatic": "both", "Yorkshire moor storm approaching Brontë register": "outdoor", "winter storm blizzard white out reduced visibility": "both", "lightning strike plain night dramatic single bolt": "outdoor", "storm electricity pylon lightning dramatic": "both", "storm shelter doorway waiting dramatic light": "both", "storm aftermath debris calm eerie light": "both", "storm drain rushing water urban aftermath": "both", "storm abandoned car park flooding dramatic": "both", "storm rainbow aftermath dramatic light field": "both", "storm light dramatic shafts through cloud dramatic countryside": "both", "Turner painting storm sea ship dramatic": "both", "storm tide surge coastal town dramatic": "outdoor", "Los Angeles rain 1940s noir street lamp wet reflection": "outdoor", "Chicago noir El train overhead rain night shadow": "both", "San Francisco Chandler fog hill cable car night": "both", "New York fire escape rain night noir": "both", "Tokyo Shinjuku neon night alley narrow dense kanji": "both", "Hong Kong Mong Kok neon night dense vertical signs": "outdoor", "Seoul Gangnam neon night K-beauty signage": "both", "Osaka Dotonbori neon canal reflection night": "both", "Bangkok Chinatown neon night dense traffic": "both", "Las Vegas strip neon day garish": "both", "New York City steam vent night dramatic": "both", "London Soho alley night neon sign": "both", "New York Chinatown night dense narrow": "both", "East Berlin Plattenbau brutalist block 1970s grey": "both", "Moscow Khrushchyovka block estate winter": "both", "London Barbican brutalist concrete walkways": "both", "Marseille Unité d'Habitation Le Corbusier": "both", "Belgrade brutalist monument vast dramatic": "both", "Minsk Soviet boulevard vast ceremonial": "both", "Paris Haussmann boulevard golden stone dawn": "outdoor", "Edinburgh Old Town stone alley gaslight": "both", "Prague Old Town square golden cobblestone dawn": "both", "Budapest Parliament Danube reflection night": "both", "Vienna Ringstrasse imperial architecture dusk": "both", "Barcelona Gothic Quarter narrow golden": "both", "Paris catacombs skull lined narrow torch": "both", "Shanghai Pudong glass tower forest night": "outdoor", "Dubai glass tower desert edge dawn": "outdoor", "Singapore Marina Bay night reflection water": "both", "New York Hudson Yards contemporary glass": "both", "London Canary Wharf glass canyon night": "outdoor", "Singapore Jewel Changi waterfall interior": "outdoor", "desert highway at dusk heat shimmer": "outdoor", "state highway no buildings horizon": "outdoor", "desert road mirage ahead": "outdoor", "Mexico highway free road": "outdoor", "desert crossroads": "outdoor", "two-lane blacktop at sunset": "outdoor", "wet asphalt overpass night reflection": "outdoor", "motorway at night light trails": "outdoor", "freeway on-ramp shoulder": "outdoor", "road tunnel exit light end": "outdoor", "bridge expansion joint middle": "outdoor", "toll booth abandoned": "outdoor", "drive-in movie screen empty": "outdoor", "car wash tunnel entrance": "outdoor", "highway flyover construction": "outdoor", "motorway service park dark": "outdoor", "elevated highway bend": "outdoor", "industrial port road": "outdoor", "mountain switchback edge vertiginous": "outdoor", "coastal highway cliff edge": "outdoor", "mountain pass summit road": "outdoor", "valley road river beside": "outdoor", "forest road canopy over": "outdoor", "Norwegian fjord road tunnel": "outdoor", "Icelandic ring road empty": "outdoor", "New Zealand coastal highway": "outdoor", "South African coastal road": "outdoor", "Chilean carretera austral": "outdoor", "Colombian Pan-American mountain": "outdoor", "Peru Cusco mountain road": "outdoor", "Silk Road Kyrgyzstan pass": "outdoor", "mesa rim road": "outdoor", "interstate service road empty": "outdoor", "level crossing arms down alone": "outdoor", "weigh station closed": "outdoor", "roundabout centre at dawn": "outdoor", "main road empty market town": "outdoor", "B-road countryside both verges": "outdoor", "dirt road becoming tarmac": "outdoor", "gravel road end tarmac starts": "outdoor", "Irish bog road endless narrow": "outdoor", "Scottish single-track passing place": "outdoor", "rural crossroads at dawn": "outdoor", "flooded road section": "outdoor", "Australian outback highway road train track": "outdoor", "Patagonian ruta 40 gravel": "outdoor", "Bolivian salar crossing white": "outdoor", "Brazilian BR-116 jungle edge": "outdoor", "Trans-Siberian highway winter": "outdoor", "salt flat highway": "outdoor", "long straight flat road": "outdoor", "empty airstrip tarmac heat": "outdoor", "dragstrip start line": "outdoor", "race track pit lane": "outdoor", "abandoned race circuit": "outdoor", "race circuit backstraight": "outdoor", "tarmac airfield perimeter": "outdoor", "Route 66 desert diner exterior": "outdoor", "Route 66 motel sign rusted": "outdoor", "Route 66 filling station abandoned": "outdoor", "truck stop empty 3am": "outdoor", "empty highway rest stop": "outdoor", "highway billboard empty": "outdoor", "North American highway billboard": "outdoor", "northern lights aurora borealis vast dark sky lake": "outdoor", "ice road frozen lake truck headlights vast night": "outdoor", "Churchill Manitoba polar bear tundra twilight": "indoor", "Yukon wilderness log cabin smoke rising winter": "both", "Iqaluit Arctic settlement winter dark noon": "both", "Quebec City Old Town winter snow lanterns cobblestone": "both", "Niagara Falls frozen winter mist": "both", "Toronto winter street snow CN Tower behind": "outdoor", "Montreal alley winter snow graffiti": "both", "Vancouver harbour night mountains snow behind": "outdoor", "Pacific coast British Columbia old growth forest fog": "outdoor", "Cape Breton coastal cliff Atlantic fog": "outdoor", "Newfoundland outport fishing village fog": "outdoor", "Prairie flat horizon grain elevator sky vast": "outdoor", "Arctic tundra vast flat horizon midnight sun": "outdoor", "Lake Louise turquoise impossible colour summer": "outdoor", "Algonquin Park autumn reflection lake": "outdoor", "Banff frozen lake mountain reflection winter": "outdoor", "Whistler ski run empty dawn fresh snow": "both", "Canadian Rockies glacier valley vast": "outdoor", "Havana crumbling colonial street 1950s Chevrolet midday": "outdoor", "Cuba tobacco farm interior morning light": "indoor", "Havana rooftop sunset Malecón below": "outdoor", "Kingston dancehall night neon Jamaica": "indoor", "Jamaica Blue Mountains coffee farm morning mist": "outdoor", "Jamaica country road sugarcane afternoon": "outdoor", "Barbados rum shop interior afternoon": "indoor", "Trinidad carnival mas costume street night": "outdoor", "Trinidad Savannah carnival stage night": "both", "San Juan Old City colonial walls sunset Puerto Rico": "both", "Antigua English Harbour colonial dockyard": "outdoor", "Curaçao Willemstad colonial coloured buildings": "both", "Martinique rum distillery afternoon French colonial": "both", "Grenada nutmeg plantation afternoon": "indoor", "St Lucia Piton volcanic peak mist morning": "both", "Tobago rainforest waterfall morning": "outdoor", "Cayman Islands turtle farm": "both", "Barbados chattel house painted bright afternoon": "both", "Dominican Republic baseball field afternoon dust": "indoor", "Haiti Port-au-Prince street market colour": "outdoor", "Chichen Itza pyramid sunrise empty": "outdoor", "Oaxaca Monte Albán ruins": "outdoor", "Teotihuacan pyramids dawn": "outdoor", "Palenque jungle ruins Chiapas": "outdoor", "Uxmal Yucatan ruins": "outdoor", "Tulum ruins cliff sea below": "outdoor", "Coba pyramid climb top jungle": "outdoor", "Cholula pyramid church top": "outdoor", "Mexico City Zócalo plaza evening": "outdoor", "Merida colonial plaza Sunday": "outdoor", "San Cristóbal de las Casas highland": "outdoor", "Guanajuato callejón del Beso lane": "outdoor", "San Miguel de Allende jardin": "outdoor", "Izamal yellow town Yucatan": "outdoor", "Campeche colonial colour walls": "outdoor", "Xalapa anthro museum Veracruz": "outdoor", "Tlaxcala smallest state capital": "outdoor", "Morelia cathedral evening Michoacán": "outdoor", "Puebla Azulejo tile building": "outdoor", "Taxco silver town hilltop": "outdoor", "Oaxacan market stall morning colour": "outdoor", "Lucha libre arena ring between bouts": "outdoor", "Frida Kahlo blue house Coyoacán": "outdoor", "Xochimilco trajinera canal flower boat": "outdoor", "Guadalajara Tlaquepaque craft market": "outdoor", "Guanajuato Festival Cervantino stage": "outdoor", "Puerto Escondido surf beach Oaxaca": "outdoor", "Huatulco bay beach Oaxaca": "outdoor", "Sayulita beach Nayarit village": "outdoor", "Puerto Vallarta old town Jalisco": "outdoor", "Veracruz malecon evening": "outdoor", "Acapulco cliff diver platform": "outdoor", "Mazatlán old town Sinaloa": "outdoor", "Los Cabos arch sea rock": "outdoor", "Tulum cenote swim jungle": "outdoor", "Bacalar lake colours Quintana Roo": "outdoor", "Valladolid cenote swim Yucatan": "outdoor", "Pátzcuaro Day of Dead lake": "outdoor", "Janitzio island midnight ceremony": "outdoor", "Baja peninsula road trip": "outdoor", "Copper Canyon train Chihuahua": "outdoor", "Creel Tarahumara area Chihuahua": "outdoor", "New York Times Square 5am empty": "outdoor", "Brooklyn rooftop summer Manhattan behind": "outdoor", "San Francisco Lombard Street": "outdoor", "Chicago Bean Millennium Park reflection": "outdoor", "Seattle Pike Place Market dawn": "outdoor", "Portland Oregon Powell's Books exterior": "outdoor", "Hollywood Sign hillside view": "outdoor", "Super Bowl adjacent city street": "outdoor", "Nashville Broadway honky-tonk stage exterior": "outdoor", "New Orleans French Quarter Bourbon exterior": "outdoor", "Austin 6th Street music row": "outdoor", "New Orleans Garden District mansion": "outdoor", "Savannah mossy square Georgia": "outdoor", "Charleston Rainbow Row South Carolina": "outdoor", "Bourbon Street parade day": "outdoor", "Mardi Gras New Orleans crowd": "outdoor", "LA Venice Beach boardwalk morning": "outdoor", "Miami South Beach art deco morning": "outdoor", "Annapolis harbour Maryland": "outdoor", "Cape Cod beach Massachusetts summer": "outdoor", "Maine Portland lobster pier": "outdoor", "Hawaii Na Pali coast Kauai": "outdoor", "Pacific Coast Highway Big Sur": "outdoor", "Malibu beach LA adjacent": "outdoor", "Santa Monica pier evening": "outdoor", "Alaska Denali clear day base": "outdoor", "Grand Canyon south rim early": "outdoor", "Bryce Canyon hoodoos Utah dawn": "outdoor", "Zion Narrows Utah hiking": "outdoor", "Arches Utah Delicate Arch sunrise": "outdoor", "Monument Valley Arizona Navajo": "outdoor", "Death Valley salt pan California": "outdoor", "Yosemite Valley El Capitan view": "outdoor", "Sequoia forest drive-through tree": "outdoor", "Route 66 Cadillac Ranch Texas art": "outdoor", "Vermont fall foliage road General Store": "outdoor", "New Hampshire White Mountains": "outdoor", "NBA Finals watch party bar": "outdoor", "Black Friday mall opening queue": "outdoor", "American diner any state any time": "outdoor", "Fourth of July fireworks open": "outdoor", "Thanksgiving parade New York both": "outdoor", "county fair midway at dusk": "outdoor", "high school football stadium Friday night": "outdoor", "small-town Main Street parade": "outdoor", "Havana rooftop washing lines crumbling colonial city below": "outdoor", "Havana rooftop 1950s Chevrolet visible below dawn": "outdoor", "Havana rooftop Malecón sea beyond crumbling beautiful": "outdoor", "Tokyo neon rooftop water tank city spread night dense": "outdoor", "Hong Kong cage home rooftop dense city beyond dramatic": "outdoor", "Seoul rooftop Han River beyond night neon": "outdoor", "Osaka rooftop dense city night neon sign": "outdoor", "New York water tower rooftop Manhattan skyline dawn": "outdoor", "Brooklyn rooftop Manhattan bridge view sunset": "outdoor", "New York rooftop 1970s vintage city behind": "outdoor", "New York rooftop party night skyline": "outdoor", "Chicago water tower rooftop industrial city": "outdoor", "Paris Haussmann rooftop chimney zinc dawn golden": "outdoor", "Paris rooftop Eiffel visible golden light": "outdoor", "Paris rooftop 6th arrondissement zinc slate dawn": "outdoor", "Lisbon Alfama rooftop tile fado city below": "outdoor", "Porto rooftop azulejo tile city below river": "outdoor", "Rome rooftop terracotta dome city eternal": "outdoor", "Naples rooftop Vesuvius beyond city below": "outdoor", "Athens rooftop Acropolis visible dramatic dusk": "outdoor", "Istanbul rooftop mosque minaret city both sides": "outdoor", "São Paulo rooftop favela meets glass tower": "outdoor", "Beirut rooftop bullet holes city rebuild": "outdoor", "Cairo rooftop minaret city ancient sprawl": "outdoor", "Mumbai rooftop slum city beyond contrast": "outdoor", "Detroit abandoned factory rooftop city below dramatic": "outdoor", "rooftop garden city dawn first light plants": "outdoor", "rooftop pool city below luxury night reflection": "outdoor", "rooftop helipad empty city spread dramatic": "outdoor", "rooftop solar panels practical city beyond": "outdoor", "a limestone cliff above a deep blue cove, jump rocks far below": "outdoor", "a sea cave with a glowing turquoise mouth": "outdoor", "a catamaran speeding across white-capped water": "both", "a sea kayak line threading arched grottoes": "outdoor", "a clifftop path above crashing waves": "outdoor", "a rope swing off a rocky ledge into the sea": "outdoor", "a Vespa weaving through the narrow lanes of Rome at speed": "both", "a corniche road above the sea, taking a hairpin bend": "outdoor", "a vintage Fiat bouncing down a cobbled Amalfi lane": "both", "a harbour front where a speedboat race is starting": "outdoor", "a tunnel of lights on the coast road at dusk": "outdoor", "a ferry ramp as the engines roar": "both", "a street ablaze with fireworks and drums at a fire festival": "outdoor", "a feria night of swirling polka dots and swinging lanterns": "both", "a Venetian carnival canal of masks and gondolas": "both", "a village procession of lights and brass bands": "outdoor", "a packed square of flags and cheering crowds at a horse-race festival": "outdoor", "a Greek island festival night of plates, drums and fireworks": "outdoor", "a cliffside club at sunrise with the dance floor open to the sea": "indoor", "a beach bar with fire dancers and drums": "indoor", "a rooftop party above the old town with a DJ and lanterns": "outdoor", "a harbour boat party under strings of lights": "outdoor", "a cave bar carved into the rock, glowing neon": "indoor", "a midnight beach with glowing waves and torches": "outdoor", "a grand prix street with roaring cars and a packed harbour": "outdoor", "a casino terrace over the glittering sea": "outdoor", "a superyacht deck at a lively sunset party": "both", "a villa pool at midnight lit from below": "both", "a vintage seaplane skimming the bay": "outdoor", "an opera house on the waterfront with fireworks": "outdoor", "a heaving fish market with silver catch flying at dawn": "outdoor", "a vineyard harvest with grapes stomped in barrels": "indoor", "a long-table feast with raised glasses and flying napkins": "both", "a tomato-splattered square at a food-fight festival": "outdoor", "an olive mill with golden streams and laughter": "both", "a windy hilltop with kites and a flapping sail": "both", "the Shibuya crossing in a downpour of neon and umbrellas": "both", "a tiny-bar alley of glowing doors, crowds spilling out": "indoor", "an electronics street of flashing screens and giant robots": "outdoor", "a Shinjuku street of towering signs and steam from the grates": "outdoor", "a robot cabaret of lasers and shimmering costumes": "indoor", "a rooftop with the whole electric skyline blazing": "outdoor", "a bullet train rocketing past Mount Fuji": "both", "a midnight express platform lit like a movie set": "both", "a mountain pass road with a car cornering above the clouds": "outdoor", "a ferry crossing in a roaring spray at dawn": "both", "a capsule hotel corridor of glowing pods": "indoor", "a lakeside cycle path with a bridge and bikes": "outdoor", "a night parade of enormous glowing lantern floats": "outdoor", "a summer fireworks night with the sky exploding over a river": "outdoor", "a drum festival with enormous drums pounding in a village square": "outdoor", "a snow festival of towering ice sculptures glowing blue": "both", "a festival street of floats and lanterns": "outdoor", "a lantern-lit gate path during a night festival": "outdoor", "an immersive digital art room of falling light blossoms": "indoor", "a mirrored infinity room of floating lanterns": "indoor", "a giant robot statue towering over a port at dusk": "both", "a pachinko hall of rushing silver balls and neon": "indoor", "a themed café of cats and cartoon cakes": "both", "a rainy neon alley reflected in puddles": "outdoor", "a snowy hot-spring valley with steaming snow monkeys": "outdoor", "a volcanic crater rim at sunrise with Mount Fuji beyond": "both", "a rope bridge across a deep gorge in a blaze of autumn colour": "outdoor", "a coastal cliff with a lone lighthouse and crashing waves": "outdoor", "a thundering waterfall in a mossy ravine": "outdoor", "a blizzard-swept ski slope with a lone chairlift": "both", "a canal glittering with giant food signs": "both", "a fish market at dawn with tuna on ice and shouting vendors": "outdoor", "a ramen alley of steaming bowls and queues": "outdoor", "a rooftop skewer grill with smoke and lanterns": "outdoor", "a vending-machine street at midnight blazing in colour": "outdoor", "a dessert street of towering cream crepes": "outdoor", "garage band practice space": "indoor", "piano shop showroom evening": "both", "rooftop speaker setup": "outdoor", "busker pitch underground empty": "both", "acoustic session stairwell": "indoor", "music school practice room": "both", "recording studio control room": "indoor", "mixing desk session both": "both", "Abbey Road Studios crosswalk London": "indoor", "Sun Studio Memphis empty": "indoor", "Electric Lady Studio New York": "indoor", "Muscle Shoals Alabama studio": "indoor", "Criteria Studios Miami": "indoor", "Capitol Studios Los Angeles": "indoor", "Olympic Studios Barnes London": "indoor", "Hansa Tonstudio Berlin": "indoor", "Polar Studios Stockholm": "indoor", "RAK Studios London": "indoor", "Rockfield Studios Wales": "indoor", "Rockfield Quadrangle Wales": "outdoor", "Konk Studios London": "indoor", "Maida Vale Studios BBC London": "indoor", "Air Studios Lyndhurst Hall London": "indoor", "British Grove London": "both", "Metropolis London": "indoor", "Master Rock London": "both", "empty concert hall seats": "outdoor", "Madison Square Garden empty": "outdoor", "O2 Arena London empty": "both", "Radio City Music Hall empty": "both", "Royal Albert Hall stage level": "both", "Wembley Arena empty": "both", "La Cigale Paris empty": "both", "Olympia Paris empty": "both", "Zenith Paris empty": "both", "Berghain Berlin empty": "both", "Fabric London empty": "both", "Printworks London empty": "both", "Tobacco Dock London empty": "outdoor", "The Warehouse Leeds empty": "indoor", "Sub Club Glasgow empty": "both", "SWG3 Glasgow warehouse": "indoor", "live venue empty soundcheck": "both", "tour bus bunk corridor": "indoor", "backstage catering area quiet": "both", "green room pre-gig": "both", "jazz club stage between sets": "both", "Barrowland Glasgow stage": "both", "King Tut's Glasgow stage": "both", "vinyl record store aisle": "both", "vinyl pressing plant, records stacked to the ceiling": "indoor", "wall of tour posters in a back alley": "outdoor", "Latitude Festival stage dawn": "both", "festival camping field at golden hour": "outdoor", "outdoor festival crowd at sunset": "outdoor", "1970s Roland Garros clay court red dust late afternoon": "outdoor", "Wimbledon grass court morning dew empty pre-match": "outdoor", "1960s Flushing Meadows hard court crowd behind": "outdoor", "indoor tennis court 1980s green carpet empty": "indoor", "Rolland Garros press box 1980s clay below": "both", "Harlem street basketball court chain-link night 1990s": "outdoor", "1990s school gymnasium basketball finals night": "indoor", "outdoor basketball court Los Angeles sunset 1990s": "outdoor", "1980s boxing gym ring ropes overhead single light": "indoor", "Brooklyn boxing gym 1950s leather bag dust": "indoor", "Soviet sports hall gymnasium late 1970s fluorescent": "indoor", "squash court white walls echo 1970s": "outdoor", "wrestling mat gymnasium 1970s fluorescent": "indoor", "snooker hall green baize single overhead lamp": "indoor", "fencing hall épée 1970s European championship": "indoor", "Olympic velodrome track banking 1980s": "outdoor", "ice hockey rink empty practice dawn": "both", "horse racing paddock morning dew 1960s": "outdoor", "street football pitch Brazil favela evening": "outdoor", "stadium corridor tunnel pre-match concrete": "indoor", "Soviet state circus ring red spotlight 1960s": "indoor", "Soviet circus animal trainer ring 1960s": "indoor", "Moscow State Circus dressing room backstage 1970s": "indoor", "Moscow circus school practice hall": "indoor", "Depression-era big top sawdust 1930s": "both", "Depression water for elephants register 1930s": "both", "Barnum Bailey travelling circus poster backdrop 1920s": "both", "circus train car siding dawn performers": "both", "circus parade street 1920s elephants": "outdoor", "circus wagon painted carved travelling": "both", "Cirque du Soleil contemporary rig dramatic": "both", "aerial silks rig warehouse rehearsal contemporary": "indoor", "wire act high above no net ring below": "indoor", "flying trapeze platform height big top": "both", "clown alley backstage dressing tables": "both", "circus ring empty between shows sawdust": "indoor", "circus ring single spotlight performer dust": "indoor", "big top exterior night lights": "outdoor", "1950s Italian circus Fellini register outdoor": "outdoor", "big top rippling in the wind at dusk": "both", "a dusty western main street at high noon": "outdoor", "a saloon with swinging doors and a piano gone quiet": "indoor", "a canyon of red rocks at dawn, an ambush": "both", "a misty field at dawn, long grass and drifting fog": "outdoor", "a bamboo forest in falling rain": "outdoor", "a feudal village churned to mud as a storm breaks": "outdoor", "a rain-slick alley under a flickering streetlamp": "outdoor", "a detective's office striped with blind shadows": "indoor", "a rooftop in the rain above a neon city": "outdoor", "a wooden training hall of dummies and paper screens": "indoor", "a neon-lit rooftop at night": "outdoor", "a crowded market street mid-brawl": "outdoor", "a chapel full of white doves and flying splinters": "indoor", "a warehouse of splintering crates and spent shells": "indoor", "a hospital corridor, shots echoing": "indoor", "a storm-tossed ship deck of swinging ropes": "outdoor", "a harbour tavern mid-brawl": "indoor", "a sea cave of treasure and torchlight": "outdoor", "a city skyline at night cut by a searchlight beam": "outdoor", "a rooftop ledge above a rain of neon": "outdoor", "a crumbling bridge mid-collapse": "outdoor", "a dust-choked highway of wrecked cars": "outdoor", "a scrap-built fortress under a blood-orange sky": "outdoor", "a salt flat crossed by armoured vehicles": "outdoor", "a night city street of screeching tyres": "outdoor", "a graffiti-covered parking structure under flickering lights": "outdoor", "a fire escape above a steaming alley": "outdoor", "a misty mountain peak above a sea of cloud": "outdoor", "a bamboo canopy high above the forest floor": "outdoor", "a courtyard of falling cherry blossom": "outdoor", "ferris wheel top night city glow": "outdoor", "waltzers spinning neon blur night": "outdoor", "big wheel base looking up night": "both", "carousel horses night lights spinning": "outdoor", "big wheel gondola night suspended": "both", "bumper cars overhead sparks night": "both", "dodgems arena carnival neon": "both", "helter skelter base night": "both", "waltzer operator platform night": "both", "dodgem car stationary waiting": "both", "waltzer stationary between rides": "both", "candyfloss stall dusk light pink": "outdoor", "hook-a-duck stall fairground lights": "outdoor", "coconut shy stall string lights": "outdoor", "carnival food van candleapple dusk": "both", "toffee apple stall amber light": "outdoor", "test your strength tower carnival": "both", "shooting gallery neon prizes": "both", "prize soft toy stall overloaded": "both", "cotton candy machine spinning pink": "both", "hook-a-duck water reflection lights": "both", "prize wheel spin carnival neon": "both", "ghost train entrance carnival night": "outdoor", "hall of mirrors funfair interior": "both", "fortune teller caravan carnival exterior": "outdoor", "ghost train car interior dark": "indoor", "hall of mirrors reflection infinite": "both", "carnival fire eater performance area": "both", "candy stripe tent interior carnival": "indoor", "carnival stage performance area": "both", "carnival midway night both sides lit": "outdoor", "carnival entrance arch neon night": "both", "carnival crowd midway night": "both", "carnival ticket booth night queue": "both", "carnival arc lights full night": "both", "carnival fireworks above ferris wheel": "outdoor", "ferris wheel reflection puddle rain": "outdoor", "carnival back lot behind rides": "both", "carnival generator truck back area": "both", "trailer park carnival workers housing": "outdoor", "carnival back lot empty evening": "both", "funfair field afternoon setup": "both", "funfair at closing time lights going out": "both", "carnival field dawn before opening": "outdoor", "carousel empty morning after": "outdoor", "carnival field last night season": "outdoor", "funfair entrance gates daytime": "both", "carnival midway dawn packing up": "outdoor", "carnival field first light morning": "outdoor", "fairground organ carousel music": "outdoor", "a bank vault with criss-crossing laser beams": "indoor", "a museum gallery with a velvet-roped diamond": "indoor", "a jewellery store at midnight, one display glowing": "indoor", "an air duct above a glittering casino floor": "both", "a control room of blinking security monitors": "indoor", "a private bank's marble lobby after hours": "indoor", "a safe-deposit corridor with a door ajar": "indoor", "a casino floor in full roar": "both", "a high-roller room with green baize and chandeliers": "indoor", "a roulette table ringed with onlookers": "both", "a champagne bar in a grand hotel lobby": "indoor", "a penthouse suite with a city view and a hidden safe": "indoor", "a yacht deck at a billionaire's party": "both", "an opera box with a view of the target": "both", "a vintage convertible speeding along a coast road": "outdoor", "a garage of gleaming sports cars": "both", "a helicopter pad on a skyscraper roof at dusk": "outdoor", "a neon-lit tunnel with tail lights streaking": "both", "a train carriage at night with a stolen case": "both", "a speedboat cutting across a harbour at night": "outdoor", "a dockside warehouse with a waiting van": "outdoor", "a smoky back room with blueprints pinned to the wall": "indoor", "a rooftop above the city with a model of the plan": "outdoor", "a jazz bar corner booth with a conspiratorial candle": "indoor", "a workshop of gadgets and gloves": "indoor", "a diner booth at 3am with coffee and a map": "indoor", "a boxing gym office with a chalkboard plan": "indoor", "a tailor's shop with a hidden door": "indoor", "a masquerade ballroom with swirling gowns": "indoor", "a backstage dressing room full of wigs and costumes": "indoor", "a fashion show catwalk used as cover": "both", "an embassy reception under chandeliers": "both", "a gala dinner beneath a dome of lights": "both", "a film premiere on the red carpet": "both", "a ski chalet with a roaring fire": "both", "a rooftop under the stars with a suitcase of loot": "outdoor", "a beach at dawn with a jeep and champagne": "outdoor", "a private jet cabin with feet up": "both", "a balcony in Monaco overlooking the sea": "outdoor", "a fountain at night with confetti falling": "both", "an alpine pass with a convertible": "both", "a Venice canal with a water taxi at sunrise": "both", "a courtyard with a live horn band and strings of bulbs": "outdoor", "a candlelit dance hall with polished wooden floors": "indoor", "a rooftop night under string lights with a salsa band": "outdoor", "a street corner with a speaker and a gathering crowd": "outdoor", "a colourful plaza with drummers": "outdoor", "a dance hall with red velvet curtains and a mirror ball": "indoor", "a 1940s hall with a big band on stage": "indoor", "a grand ballroom with a chandelier and a sprung floor": "indoor", "a rooftop jazz terrace with lanterns": "outdoor", "an art-deco club with a checkerboard floor": "indoor", "a town hall dance with bunting": "indoor", "a vintage cruise-ship ballroom with porthole windows": "indoor", "an airport terminal turned flash mob, luggage everywhere": "both", "a library aisle with books flying": "indoor", "a rain-soaked street where everyone is dancing under umbrellas": "outdoor", "a laundromat with spinning machines and soap bubbles": "both", "a supermarket aisle at midnight with a boombox": "outdoor", "an empty swimming pool with echoing music": "both", "a concrete plaza with a speaker and a circle of dancers": "outdoor", "a graffiti-covered underpass with a cardboard floor": "both", "a rooftop dance battle at sunset": "outdoor", "a warehouse studio with a mirror wall": "indoor", "a basketball court turned dance floor at dusk": "both", "a metro station with a busker and echo": "both", "a disco with a mirror ball and a glittering floor": "both", "a neon-lit club with a smoke machine and lasers": "indoor", "a beach party at sunset with a DJ on the sand": "outdoor", "a silent disco under the stars with glowing headphones": "both", "a roller rink with disco lights and polished boards": "both", "a festival tent swaying with confetti and bass": "indoor", "a ballet studio with a barre and tall windows": "indoor", "a sun-filled rehearsal room with a wooden floor": "indoor", "a theatre stage with a spotlight and a velvet curtain": "indoor", "a dance school corridor of mirrors and posters": "indoor", "an open-air amphitheatre at golden hour": "indoor", "a quiet empty stage lit by a single bulb": "indoor", "a neon karaoke room with a glowing screen and tambourines": "indoor", "a living room game night with board games and snacks everywhere": "indoor", "a bowling alley with glowing lanes and a messy scoreboard": "outdoor", "an arcade with air hockey and claw machines": "both", "a pub quiz table with a chalkboard and pints": "both", "a pizza-night kitchen with flour everywhere": "indoor", "a battered camper van at a lookout with the doors flung open": "both", "a convertible on an open road with the radio blaring": "outdoor", "a petrol station snack run at midnight": "both", "a desert roadside with a picnic table and a cooler": "outdoor", "a ferry deck with wind in the hair and bags of crisps": "both", "a mountain pass viewpoint with a thermos and a map": "outdoor", "a go-kart track with tyre walls and a chequered flag": "both", "a trampoline park mid-air with foam pits": "outdoor", "a water park slide launching into a splash": "outdoor", "a zipline platform above a green canyon": "both", "a roller coaster front row at the top of the drop": "outdoor", "a laser-tag arena of fog and neon": "both", "a house party with fairy lights and a crowded kitchen": "indoor", "a rooftop birthday with balloons and a cake": "outdoor", "a long dinner table with candles, wine and too many dishes": "both", "a dinner-party hallway with coats piled everywhere": "indoor", "a picnic in the park with a speaker and bunting": "outdoor", "a cosy pub corner with a fire and a basket of chips": "both", "a rooftop with a skyline view and takeaway boxes": "outdoor", "a street food market with steam and string lights": "outdoor", "a thrift store with racks of silly hats": "indoor", "a photo booth with a curtain and four frames": "indoor", "a fairground carousel at dusk": "both", "a graffiti alley with a boombox and chalk": "outdoor", "a festival crowd at sunset with confetti cannons and hands in the air": "both", "a concert barrier with lights and a roaring stage": "indoor", "a street party with a brass band and flying streamers": "outdoor", "a stadium stand with flags, face paint and chanting": "both", "a rooftop pool party with neon floats and a DJ": "outdoor", "a bonfire night on the beach with fire spinners": "outdoor", "private yacht sundeck at dawn, deflated balloons and empty flutes": "both", "yacht saloon after the party, canapés and confetti underfoot": "both", "yacht back deck with a jacuzzi and floating champagne bottles": "both", "a tender speeding to shore at sunrise, glitter still on their skin": "both", "yacht galley at 4am, raiding the lobster tails": "outdoor", "yacht bow at golden hour, towels and sunglasses strewn about": "both", "a swim platform with feet dangling in the sea and a bottle of champagne": "outdoor", "a huge hotel bed with a lobster dinner on a silver tray": "both", "a penthouse bed covered in room service and champagne": "indoor", "a suite's marble bathtub with a bottle on the edge": "indoor", "a hotel balcony laid for a breakfast of caviar on toast": "both", "a four-poster bed with rumpled silk sheets and a tray of oysters": "both", "a hotel corridor with a trolley of abandoned champagne bottles": "indoor", "a private jet bedroom with croissants and sunglasses": "indoor", "a penthouse living room after the party, a toppled ice bucket": "indoor", "a mansion staircase with a trail of shoes and a tuxedo jacket": "outdoor", "a sunken lounge of cushions and half-eaten desserts": "indoor", "a billiard room at dawn, the table covered in glasses": "indoor", "a library with a chandelier and a pizza box on the antique desk": "indoor", "a ballroom emptied of guests, serving trays still full": "indoor", "a kitchen island strewn with caviar tins and a box of cereal": "indoor", "an infinity pool with a floating champagne bar": "indoor", "a villa terrace with a half-eaten brunch spread": "both", "a hot tub strung with fairy lights and a bottle in a bucket": "both", "a cabana with sunhats, tennis whites and an upturned bottle": "both", "a Riviera lawn with croquet mallets and a toppled champagne tower": "both", "a tennis bench with champagne instead of water": "both", "a private jet cabin with a caviar spread": "both", "a convertible parked on a clifftop road, champagne in the cup holders": "outdoor", "a helicopter pad at sunrise": "both", "a first-class lounge with a silver trolley of snacks": "indoor", "the open boot of a vintage car laid out as a picnic": "both", "a speedboat's seats strewn with designer bags": "outdoor", "a casino lounge at 5am, chips scattered and a loosened bow tie": "indoor", "a rooftop bar at closing time, glasses abandoned": "indoor", "a boutique after hours, trying on everything with champagne": "both", "an opera box with feet on the rail and chocolates": "both", "a gallery after-party on the floor": "indoor", "a nightclub booth at dawn, sparklers burnt out": "indoor", "a dark candlelit interior with a deep brown ground": "both", "a grand biblical scene with figures emerging from darkness": "both", "a bare winter landscape under a cold grey Dutch sky": "both", "a stone-floored room lit by a single candle": "both", "a sunlit yard with deep diagonal shadows": "both", "a tavern table in dramatic low light": "both", "a grand Spanish court room receding into shadow": "both", "a working kitchen with one bright window": "both", "airy Spanish countryside under a pale sky": "both", "a night sky over a little village of tilted rooftops": "outdoor", "a garden of enormous bouquets and a glowing moon": "outdoor", "a violinist's rooftop above the clouds": "outdoor", "a tiled-floor Dutch room lit by a left-hand window": "both", "a quiet corner with a map on the wall and a table": "both", "a window over a canal with the room in soft shadow": "both", "a mythological landscape under a stormy golden sky": "both", "a hunt with galloping horses": "both", "an allegorical interior hung with rich drapery": "both", "a wheat field under a swirling sky at noon": "both", "a night café lit by yellow gaslight": "both", "a small bedroom of tilted flat colour walls": "both", "a gold ornamental background of swirling patterns": "both", "a flat golden tree of life with scrolling branches": "both", "a patterned Viennese interior of gold and mosaic": "both", "an ochre and grey interior of fractured planes": "both", "a sparse blue-toned room with a guitar and a window": "both", "a warm terracotta circus ring in soft light": "both", "an interior of clashing patterned fabrics and wallpaper": "both", "an open blue sky with dancing figures": "both", "abstract cut-paper shapes in bright flat colour": "both", "a warm ochre wall of a Paris studio": "both", "a plain warm ground behind a reclining figure": "both", "a bare room with one chair in warm earth tones": "both", "a lush tropical clearing in flat bold colour": "both", "a hut interior with a woven mat floor": "both", "a Brittany village green in flat colour": "both", "a cabaret stage with a red glow and a dancing crowd": "both", "a cluttered intimate backstage dressing room": "both", "a lamplit café table at night": "both", "a late-night diner with a glaring fluorescent glow": "both", "a sunlit bedroom with a bare window": "both", "a white clapboard house under harsh sunlight": "both", "a mirrored infinity room of glowing lights": "indoor", "a field of giant polka-dotted pumpkins": "outdoor", "a white room blooming with red and white dots": "indoor", "a grid of four repeated panels in clashing colours": "both", "a silver foil walled factory room": "both", "a flat newsprint background in stark black and white": "both", "a comic panel with a speech bubble and dotted background": "both", "a war comic explosion in red and yellow": "both", "a giant brushstroke painted as a comic": "both", "a peeling brick wall with a stencilled rat": "both", "a seaside wall with a red balloon": "both", "a museum wall hung with a stencilled scene": "both", "an ornate floral border with a gold halo": "both", "a circular four-seasons panel with ornamental border": "both", "a theatre poster frame with space for lettering": "both", "a broadsheet page with a bold inked border": "both", "a Paris street scene in lithograph shading": "both", "an over-the-top Georgian parlour": "both", "a water lily pond with a Japanese bridge": "both", "a sunlit poppy field in soft haze": "both", "a harbour at dawn in pastel mist": "both", "a garden of giant tropical leaves and flowers": "both", "a blue house courtyard with parrots": "both", "a bed surrounded by symbols and roots": "both", "an empty desert plain under a golden sky with melted clocks": "both", "a dream landscape of floating objects and crutches": "both", "a long-shadowed beach of impossible rocks": "both", "a blue sky of white clouds above a quiet street": "both", "an ordinary room where a green apple floats": "both", "a seaside with a bird-shaped sky": "both", "a towering wave about to crash with Mount Fuji beyond": "both", "a cherry blossom bridge in flat colour": "both", "a snowy village under a pale sky": "both", "a scrawled graffiti ground with handwritten words": "both", "a crowded canvas of crowns and symbols": "both", "an orange and blue background with crossed-out text": "both", "a bright flat colour background with radiating lines": "both", "a dance floor of dancing outlines": "both", "a subway-wall style chalk drawing": "both", "an Art Deco skyline of silver skyscrapers": "both", "a sleek open-top car in gleaming chrome": "both", "a night terrace of geometric shadows": "both", "a hazy blue mountain landscape behind a balcony": "both", "a rocky grotto in soft light": "both", "a plain dark ground with delicate shadows": "both", "a sunlit garden party under dappled leaves": "outdoor", "a Parisian cafe terrace in the golden hour": "indoor", "a riverside dance floor strung with lanterns": "outdoor", "a green hill under towering clouds and a breeze": "both", "a small seaside town with a train running on the water": "both", "a forest clearing of glowing spirits": "both", "a gold mosaic apse under a starry dome": "both", "a jewelled arch with peacocks and vines": "both", "a church wall of blue and gold tiles": "both", "a river of floating flowers in dense detail": "both", "a tapestried medieval chamber": "both", "a woodland glade of ivy and wildflowers": "both", "a warm 1950s kitchen with a family table": "both", "a small-town soda fountain counter": "both", "a front porch on a sunny afternoon": "both", "a clear-sky harbour with a steamship": "both", "a desert of flat yellow sand and a tiny plane": "both", "a busy cobbled European street in neat colour": "both", "Paris fashion week backstage Palais Royal": "both", "empty runway post-show dust settling": "outdoor", "Milan Brera showroom white space": "both", "studio white cyc wall full-length": "indoor", "New York garment district loft": "both", "Lagos Lagos Fashion Week backstage": "both", "Copenhagen show space industrial": "both", "Berlin show space former power plant": "both", "Shanghai former factory show space": "indoor", "Brooklyn Navy Yard show space": "outdoor", "BFI Southbank show London": "both", "Barbican Centre show London": "both", "Roundhouse show London": "both", "Birmingham Custard Factory show": "indoor", "Manchester Victoria Warehouse show": "indoor", "Glasgow SWG3 show": "both", "Lisbon LX Factory show": "indoor", "Barcelona Palo Alto show": "both", "London Somerset House courtyard show": "outdoor", "Palais de Tokyo Paris show": "both", "Grand Palais Paris interior nave": "indoor", "Louvre Cour Carrée show Paris": "both", "Guggenheim rotunda show New York": "both", "Whitney Biennial adjacent show": "both", "MoMA garden show New York": "outdoor", "Tate Modern Bankside show London": "both", "V&A Cromwell Road steps London": "outdoor", "Natural History Museum London show": "both", "Edinburgh Dovecot Studios show": "indoor", "Dublin National Museum show": "both", "Seoul DDP show exterior": "outdoor", "Tokyo Rainbow Bridge show exterior": "outdoor", "Champs-Elysées midnight show": "both", "Eiffel Tower platform show Paris": "both", "Versailles garden show Paris": "outdoor", "Uffizi Piazzale Michelangelo show Florence": "both", "Colosseum exterior show Rome": "outdoor", "Hudson Yards public show New York": "outdoor", "Met Stairs show New York": "both", "BAFTA 195 Piccadilly show London": "both", "Selfridges rooftop show London": "outdoor", "Fashion East venue London": "both", "Goldsmiths show London": "both", "Central Saint Martins BA show": "both", "RCA show London": "both", "LCF MA show London": "both", "seamless white paper backdrop studio infinity curve": "indoor", "seamless black paper backdrop studio infinity curve": "indoor", "seamless mid-grey paper backdrop studio": "indoor", "seamless cream paper backdrop studio": "indoor", "seamless pale blush paper backdrop studio": "indoor", "seamless forest green paper backdrop studio": "indoor", "seamless dusty blue paper backdrop studio": "indoor", "seamless burgundy paper backdrop studio": "indoor", "bare off-white plaster studio wall textured": "indoor", "raw concrete studio wall exposed aggregate": "indoor", "painted brick interior studio wall white": "indoor", "dark painted studio wall charcoal matte": "indoor", "hand-painted grey muslin backdrop studio": "indoor", "hand-painted white-to-dark graduated muslin studio": "indoor", "cream linen textured backdrop studio": "indoor", "dark velvet fabric backdrop studio deep black": "indoor", "raw canvas unpainted backdrop studio neutral": "indoor", "draped silk fabric backdrop studio ivory": "indoor", "torn edge paper backdrop studio textured white": "indoor", "layered fabric draped backdrop studio improvised dark": "indoor", "white painted studio floor with white backdrop seamless": "indoor", "black painted studio floor with black backdrop seamless": "indoor", "light wood studio floor with white backdrop": "indoor", "dark wood studio floor with dark backdrop": "indoor", "white studio floor posing platform raised": "indoor", "plain wooden stool studio white backdrop": "indoor", "director's chair canvas studio grey backdrop": "indoor", "mid-century posing chair studio neutral backdrop": "indoor", "chaise longue upholstered studio white backdrop": "indoor", "chaise longue upholstered studio dark backdrop": "indoor", "floor level white studio both seated": "indoor", "minimal white cube set studio": "indoor", "minimal black plinth set studio": "indoor", "clear perspex block prop studio white backdrop": "indoor", "seamless silver reflective backdrop studio": "indoor", "seamless gold reflective backdrop studio warm": "indoor", "frosted perspex panel backlit studio white glow": "indoor", "coloured gel background studio deep blue": "indoor", "coloured gel background studio deep red": "indoor", "split gel backdrop in hot pink and electric blue": "indoor", "saturated yellow backdrop with a hard graphic shadow": "indoor", "rainbow gel wash across a white cyc": "indoor", "green and magenta gel crossfire on a dark set": "indoor", "a 1970s living room set with shag carpet and a lava lamp": "indoor", "a retro diner booth built on the studio floor": "indoor", "a striped circus-tent set with a single spotlight": "indoor", "a hall of draped red velvet curtains": "indoor", "a pastel inflatable set of giant soft shapes": "indoor", "a wall of stacked vintage televisions flickering": "indoor", "a faux-marble staircase set with a gold balustrade": "indoor", "a black set with a confetti cannon mid-burst": "indoor", "a white cyc with a wind machine and flowing fabric": "indoor", "a haze-filled black set cut by a single beam of light": "indoor", "a set drenched in a curtain of falling droplets": "indoor", "a coloured powder cloud against a clean backdrop": "indoor", "a bubble machine filling a pastel set": "indoor", "a hanging foil curtain shimmering": "indoor", "studio wall mirror full length floor to ceiling": "indoor", "a mirrored room reflecting both of them endlessly": "indoor", "a Hollywood glamour set with a velvet sofa and champagne": "indoor", "a boudoir set with lace curtains and a vanity mirror": "indoor", "a black-and-white checkerboard floor with a single chair": "indoor", "a wall of glowing neon tubes in solid colour": "indoor", "daguerreotype studio 1850s painted backdrop column": "indoor", "early photography studio plate camera 1850s": "indoor", "Victorian parlour formal sitting 1860s": "both", "Victorian conservatory glass light 1860s": "both", "cyanotype portrait early experimental": "both", "Victorian photographer studio painted garden backdrop": "indoor", "Victorian cabinet card studio velvet chair": "indoor", "Victorian studio painted landscape backdrop": "indoor", "Edwardian seaside portrait studio pier": "indoor", "Edwardian country house drawing room formal": "indoor", "Edwardian portrait studio electric light early": "indoor", "sepia toned portrait formal studio": "indoor", "1920s glamour portrait studio dramatic light": "indoor", "1930s Hollywood studio portrait backdrop": "indoor", "1920s art deco portrait studio": "indoor", "1930s press photograph studio flash": "indoor", "1930s documentary press photograph street": "outdoor", "1940s studio portrait wartime formal": "indoor", "1940s press photo studio flash powder": "indoor", "1940s railway platform homecoming platform station": "both", "1940s family portrait studio Sunday best": "indoor", "large format studio portrait 1940s sharp": "indoor", "black and white film portrait studio grain": "indoor", "1950s colour portrait studio Kodachrome": "indoor", "1950s suburban garden snapshot summer": "outdoor", "1950s school portrait individual backdrop": "indoor", "1950s department store portrait studio": "indoor", "1950s news agency portrait flash": "both", "medium format portrait studio sharp": "indoor", "1960s portrait studio soft focus colour": "indoor", "1960s snapshot garden party Kodak": "outdoor", "1960s photobooth strip four frames": "both", "1960s news photograph street candid": "outdoor", "1960s photojournalism candid street": "outdoor", "colour slide transparency 1960s portrait": "both", "1970s Polaroid instant kitchen casual": "indoor", "1970s family portrait velvet studio backdrop": "indoor", "1970s snapshot holiday beach Kodak": "outdoor", "1970s school photograph class outdoor": "indoor", "1970s documentary portrait natural light": "both", "instant Polaroid border white portrait": "both", "1980s portrait studio laser background": "indoor", "1980s snapshot disposable camera party": "both", "1980s passport photograph strip booth": "both", "1980s wedding portrait formal studio": "indoor", "35mm film grain portrait casual snapshot": "both", "1990s disposable camera snapshot casual": "both", "1990s portrait studio soft focus": "indoor", "1990s photobooth mall strip": "both", "1990s school portrait blue gradient backdrop": "indoor", "early 2000s digital camera party low resolution": "both", "2000s photo print kiosk portrait": "both", "2000s candid phone photograph first generation": "both", "2010s instagram square portrait early": "outdoor", "roller disco rink under a mirror ball": "both", "1970s disco floor lit from below": "both", "roller rink snack bar with checkerboard tiles": "indoor", "skate shop wall of neon wheels and posters": "indoor", "retro bowling alley with glowing scoreboards": "outdoor", "1970s conversation pit lounge with shag carpet": "indoor", "velvet rope entrance of a glittering nightclub": "indoor", "neon arcade lined with glowing cabinets": "both", "80s shopping mall fountain with potted palms": "indoor", "mall food court under skylights": "outdoor", "record and cassette shop with walls of tapes": "indoor", "video rental store aisle of VHS covers": "indoor", "photo booth at the mall entrance": "indoor", "mini-golf course with neon obstacles": "both", "drive-in movie lot with a giant screen": "both", "1950s diner booth with a jukebox": "indoor", "convertible parked under a neon motel sign": "outdoor", "sock hop gym with streamers": "indoor", "malt shop counter with striped awnings": "indoor", "tailfin car on an empty desert road": "outdoor", "vintage gas pump forecourt at sunset": "both", "90s sitcom-style living room with a plaid couch": "indoor", "teen bedroom plastered with posters": "indoor", "slumber party in a fairy-lit bedroom": "indoor", "stairwell covered in rave flyers": "both", "internet cafe with chunky monitors": "indoor", "Y2K mall escalator under glitter lights": "both", "skate park with 90s graffiti": "outdoor", "swinging-sixties London street with a phone box": "outdoor", "mod scooter rally on a seafront": "outdoor", "go-go club with a checkerboard floor": "indoor", "psychedelic poster-covered flat": "both", "record shop listening booth": "indoor", "Carnaby-style boutique with mini-skirts": "both", "hippie van parked in a flower field": "outdoor", "atomic-age living room with a starburst clock": "indoor", "retro-futurist diner with chrome and neon": "both", "world's fair pavilion with a silver rocket": "both", "showroom of glowing television sets": "indoor", "suburban lawn party with a transistor radio": "both", "vintage airport lounge with tulip chairs": "indoor", "a 1969 mission control room of glowing consoles and cigarette smoke": "indoor", "a flight control floor at the moment of success": "both", "a control room doorway lit by the big screen's glow": "indoor", "a grey cratered lunar plain under a black sky": "outdoor", "a lander's leg and long shadows on grey dust": "both", "a ridge of grey dust with a small planted flag": "outdoor", "a cramped space station module crowded with cables": "indoor", "a module wall of laptops and floating tools": "indoor", "a sleeping nook of bags clipped to the wall": "indoor", "a pre-launch suit-up room with white suits on racks": "indoor", "a gantry walkway to a towering rocket at dawn": "outdoor", "a crew van beside the launch pad in pale light": "outdoor", "a station cupola window with Earth glowing blue below": "both", "a dome of windows over the curve of the planet": "both", "a porthole at sunrise over a vast ocean": "outdoor", "a 1960s canteen of formica tables and trays": "indoor", "a suburban backyard barbecue near the space centre": "outdoor", "a motel pool near the launch site at dusk": "both", "a huge training pool holding a submerged station mock-up": "indoor", "a centrifuge room with a giant spinning arm": "indoor", "a simulator cabin of switches and dials": "indoor", "a windswept Soviet launch site on the steppe": "outdoor", "a cosmonaut dressing room of heavy orange suits": "indoor", "a steppe railway with a rocket rolling out at dawn": "outdoor", "an orange capsule bobbing in a calm ocean": "outdoor", "a navy recovery ship deck at sunrise": "outdoor", "a helicopter pad above a blue sea": "outdoor", "a sleek white capsule interior with a huge window": "indoor", "a launch viewing lounge of glass and screens": "indoor", "a desert spaceport hangar at dawn": "indoor", "room floating in open sky above clouds": "both", "staircase descending into ocean depth": "both", "bed floating in dark space": "both", "moon on ground everyone else ignores": "both", "sun underground ceiling window": "both", "horizon too close walking impossible": "both", "sky below feet walking on clouds solid": "both", "two moons different sizes both checking": "both", "corridor of infinite identical doors": "both", "library with books falling upward slowly": "both", "kitchen with ocean instead of floor": "both", "office with desert instead of carpet": "both", "train arriving through bedroom wall": "both", "telephone booth inside out ringing": "both", "spiral staircase going both up and down same": "both", "window looking at same room from inside": "both", "door knob too large to turn reasonable": "both", "forest growing on ceiling roots up": "both", "giant flower field house-sized blooms": "both", "door in middle of open field nowhere": "both", "wedding beneath water both dry somehow": "both", "eye looking back from pond surface": "both", "tree growing sideways defying gravity": "both", "rain falling upward both normal about it": "both", "snow falling in one spot only precision": "both", "clock face enormous walkable surface": "both", "mirror room reflecting into infinity": "both", "painting stepped into both inside art": "both", "shadows going wrong direction both": "both", "clocks all different times melting": "both", "crowd all moving same direction both still": "both", "two of the same place same time both": "both", "echo of selves visible slight delay": "both", "objects frozen mid-fall both normal": "both", "chess board landscape full size": "both", "city inverted above head walking": "both", "mouth of cave that is a face enormous": "both", "hands visible not the body they belong": "both", "animals acting human ignored by both": "both", "architecture bending around both normally": "both", "punk DIY basement show crowd pressed against a tiny stage": "indoor", "punk gig mosh pit crowd surfers hands in the air": "indoor", "squat house gig graffiti walls mattress on the floor": "indoor", "free party warehouse rave strobe lasers packed dance floor": "indoor", "field rave at sunrise speaker stack dancers in silhouette": "outdoor", "railway arch rave smoke machine green lasers": "both", "huge mural wall mid-paint scaffolding and spray cans below": "outdoor", "alley wheatpaste posters peeling in layers at night": "outdoor", "graffiti hall of fame wall colourful legal wall": "outdoor", "grrrl punk gig tiny venue crowd singing along sweaty": "indoor", "zine fair folding tables tote bags colourful": "indoor", "photocopier shop at 2am copying flyers": "indoor", "record fair hall crates stacked wall to wall": "indoor", "basement record shop crates floor to ceiling gig posters": "indoor", "flea market vinyl stall morning crates in the sun": "outdoor", "street cipher circle crowd ring boombox night": "outdoor", "cardboard breakdance floor park jam crowd ring": "outdoor", "90s block party fire hydrant sprinkler summer": "outdoor", "lowrider car meet car park night chrome and candy paint": "outdoor", "boulevard cruising lowriders slow at sunset": "outdoor", "hydraulics hop contest crowd cheering": "outdoor", "goth club fog machine dance floor candelabras": "indoor", "cemetery goth picnic among ruins at dusk": "outdoor", "dark fashion shop corset rack velvet curtains": "indoor", "seafront promenade scooters lined up mod rally": "outdoor", "ska club checkerboard floor skanking crowd": "indoor", "scooter rally campsite Union Jack sunset": "outdoor", "tattoo convention hall booths buzzing machines": "indoor", "tattoo studio flash walls neon sign buzzing": "indoor", "tattoo chair mid-session artist leaning in": "indoor", "roller derby bout track jammers pack blur crowd": "indoor", "roller rink disco ball neon retro": "indoor", "roller derby locker room helmets pads and tape": "indoor", "concrete skate bowl DIY under a bridge covered in graffiti": "outdoor", "street skate spot handrail and stairs at dusk": "outdoor", "skate park pool coping floodlit night": "outdoor", "towering speaker stack sound system carnival street bass": "outdoor", "pirate radio rooftop aerial city night": "outdoor", "dub dance basement sound system dripping ceiling": "indoor", "rooftop leap gap between buildings city sunrise": "outdoor", "concrete steps urban parkour spot at night": "outdoor", "construction site scaffold climb at dusk": "outdoor", "backyard wrestling ring in a car park makeshift ropes crowd": "outdoor", "lucha libre arena masks ring crowd roaring": "indoor", "basement wrestling ring plastic chairs fairy lights": "indoor", "tiled underpass busker crowd echoing walls": "both", "busy pedestrian street busking crowd hat on the ground": "outdoor", "open air market street band improvised dance": "outdoor", "after-hours queer bar glitter disco ball packed floor": "indoor", "drag show stage glitter curtain audience roaring": "indoor", "bar back door smoking area rainbow neon sign": "outdoor", "northern soul all-nighter ballroom talc on the floor": "indoor", "1970s northern soul hall spin and drop dancers": "indoor", "soul club basement wooden dance floor sweat": "indoor", "rockabilly dance hall jive floor bunting": "indoor", "greaser car meet neon diner forecourt": "outdoor", "vintage car show pomade and flames paintwork": "outdoor", "ballroom competition runway judges panel glitter spotlight": "indoor", "queer ballroom house category walk packed audience": "indoor", "backstage ballroom dressing room mirrors sequins": "indoor", "a vast cave glowing electric blue": "both", "a luminous sea bay glowing at night": "outdoor", "a crystal cave of giant glittering geodes": "both", "a Victorian camp under strange towering trees": "outdoor", "a canvas tent lit by lantern beside a vast skeleton": "indoor", "a map table at the edge of the known world": "both", "a sunken city of coral-covered columns": "both", "a deep sea vent field of glowing creatures": "outdoor", "a flooded cave of impossible blue darkness": "both", "a jungle clearing with a giant footprint filling with water": "outdoor", "a canopy hung with an enormous woven nest": "outdoor", "a riverbank scattered with giant eggshell": "outdoor", "a jungle temple strangled by roots and vines": "outdoor", "a cloud-forest city of terraces in mist": "outdoor", "a library cave of ancient books and dripping water": "indoor", "a chain of floating rock islands above the clouds": "outdoor", "a sky island with waterfalls pouring into nothing": "outdoor", "a rope bridge between drifting rocks": "outdoor", "a waterfall pouring upward into the sky": "outdoor", "a huge door carved into a cliff of ancient stone": "outdoor", "a vertical forest hanging from a cliff": "outdoor", "a volcano crater glowing with rivers of lava": "outdoor", "a glacier cave of blue ice and cracking sounds": "outdoor", "a thermal pool of steaming turquoise water": "both", "a polar ice shelf under swirling green light": "outdoor", "a high mountain ridge above the clouds": "outdoor", "a white-out camp of tents half-buried in snow": "indoor", "an immense cavern with a tiny glowing city far below": "both", "a cave wall of animated ancient paintings": "both", "an underground ocean under a roof of stalactites": "outdoor", "1950s laboratory neon green glow": "indoor", "mad scientist laboratory bubbling tubes": "indoor", "underground bunker red emergency lighting": "indoor", "crumbling mansion exterior night": "outdoor", "vintage observatory dome night": "indoor", "clock tower night storm": "both", "basement stairs single overhead bulb": "indoor", "1950s suburban basement den night": "indoor", "abandoned space station corridor flickering": "indoor", "alien landscape matte painting sky": "outdoor", "B-movie spaceship control room retro": "both", "retro rocket ship launch pad": "outdoor", "alien mothership interior command deck retro blinking": "indoor", "crashed UFO crater smoking": "both", "nuclear test site restricted zone": "outdoor", "research station arctic storm outside": "indoor", "radio tower blink red night": "both", "suburban house at night exterior one light on": "outdoor", "1950s American street night creature approaching": "both", "small town main street deserted night": "both", "trailer park night one porch light": "outdoor", "gas station night rural isolated": "outdoor", "1960s diner night fluorescent": "indoor", "motel room at night single lamp": "both", "roadside motel neon sign night": "both", "bowling alley at night empty": "indoor", "bowling alley night creature in shadows 1950s": "both", "high school gymnasium prom night monster gate-crashes": "indoor", "school corridor at night lockers": "indoor", "drive-in movie screen at night": "outdoor", "drive-in car park night": "both", "fog-covered graveyard at night practical light": "outdoor", "dark forest practical torch light": "both", "swamp at night fog mist": "outdoor", "cave entrance dark night fog": "outdoor", "corn field at night path through": "outdoor", "giant spider web forest clearing silk glittering": "indoor", "carnival haunted house entrance": "both", "carnival ferris wheel night neon": "outdoor", "funfair ghost train entrance night": "both", "theatre balcony single spotlight": "indoor", "abandoned factory night emergency exit green": "both", "power plant cooling towers night": "outdoor", "quarry at night floodlit": "outdoor", "warehouse district night one lamp": "indoor", "rooftop at night city glow below": "outdoor", "hospital corridor night emergency red": "indoor", "rural highway night headlights": "outdoor", "beach at night bonfirelight": "outdoor", "pier at night fog horn": "outdoor", "lighthouse beam night fog": "outdoor", "old mill exterior night": "both", "church at night single candle interior": "indoor", "submarine interior cramped red light": "indoor", "a marble palace on Mount Olympus above the clouds": "both", "a golden banquet hall of the gods, laurel and wine": "indoor", "a sunlit amphitheatre carved into a hillside": "indoor", "a temple of white columns at the edge of the sea": "outdoor", "a laurel-lined chariot road in the sky": "outdoor", "an olive grove at dawn with a glowing oracle": "both", "a great hall of Valhalla with a roaring fire": "indoor", "the rainbow bridge Bifrost over the clouds": "outdoor", "a longship cutting through a golden sea": "outdoor", "a frozen fjord under a glowing aurora": "both", "a mead hall with carved pillars and feasting": "indoor", "a mountain peak crowned with a shining runestone": "outdoor", "Camelot's great hall with a round table": "indoor", "an enchanted forest clearing with a sword in a stone": "outdoor", "a castle tower at sunset, banners flying": "both", "a jousting field with colourful pavilions": "outdoor", "a misty lake with a hand holding a sword": "outdoor", "a fairy-lit orchard of Avalon": "outdoor", "a golden temple of the sun on the Nile at dawn": "both", "a desert palace of lanterns and silk": "outdoor", "a garden of fountains and jewel-coloured tiles": "outdoor", "a mountain monastery above a sea of clouds": "outdoor", "a pagoda palace of red lacquer and gold": "both", "a lotus lake before a glowing shrine": "outdoor", "a stepped sun temple of gold and jade at sunrise": "both", "a jungle citadel crowned with feathers": "both", "a Celtic hill fort under a rainbow": "both", "a stone circle alive with fireflies": "both", "a faerie mound glowing from within": "both", "a sea cave of mermaids and pearls": "outdoor", "the back of a great dragon above the clouds": "both", "a mountain of glittering treasure": "outdoor", "a floating island of waterfalls": "outdoor", "the gates of a city in the sky": "outdoor", "a moonlit crown of cloud with a phoenix nest": "both", "a rainbow-lit cave of crystals": "both", "a beanstalk spiralling into the clouds toward a castle": "both", "a giant's table with an enormous fork and a candle tall as a tower": "both", "a cloud village of rope bridges and floating lanterns": "outdoor", "a hot-air balloon basket drifting through a golden sunrise": "both", "a clifftop of enormous pumpkins and giant sunflowers": "outdoor", "a staircase made of giant stacked books": "both", "a goblin market of glowing jars and hanging lanterns": "outdoor", "a witch's kitchen with bubbling cauldrons and flying brooms": "indoor", "a crooked potion shop with shelves of sparkling bottles": "indoor", "a midnight library of floating books": "indoor", "a mirror maze that bends light into rainbows": "both", "a lantern-lit bazaar of enchanted trinkets": "both", "a dragon's cave of glittering treasure and curls of smoke": "both", "a castle courtyard with a banner storm and cheering crowds": "outdoor", "a drawbridge as a great shadow passes overhead": "outdoor", "a mountain pass with an ancient stone dragon statue": "outdoor", "a jousting field of thundering hooves and flags": "outdoor", "a tower top with the dragon circling in a fiery sunset": "both", "a pirate ship deck in a gale of spray and sails": "both", "a flying ship sailing above a sea of clouds": "outdoor", "a mermaid lagoon with glowing shells and coral towers": "both", "a lighthouse on a storm-lashed rock beaming across the waves": "both", "a treasure island beach with a map-marked X": "outdoor", "a cave of glowing crystals beneath the waves": "both", "an ice palace of glittering towers and snow-blown banners": "both", "a snowy forest with a runaway sleigh and a lantern": "outdoor", "a frozen lake rink of mirrored light": "outdoor", "a polar night of dancing aurora over a village": "outdoor", "a snow-laden bridge beside a waterfall frozen midair": "outdoor", "a snow cave of glowing ice": "both", "a candle-lit ballroom with a thousand floating lights": "indoor", "a turret room of books and a spiral stair": "indoor", "a banquet hall of golden goblets and living candelabra": "indoor", "a rose-covered balcony above a misty valley": "outdoor", "a clock-tower with giant spinning gears": "both", "a secret garden door in a high wall": "outdoor", "candlelit restaurant table for two red roses": "indoor", "restaurant window table rain outside candlelight": "indoor", "restaurant bar waiting evening dressed up": "indoor", "small restaurant neighbourhood intimate evening": "indoor", "table for two empty setting waiting": "both", "restaurant exterior evening arriving dressed": "indoor", "rooftop restaurant city view evening": "indoor", "wine bar intimate corner evening": "both", "paris bridge padlock city view evening": "outdoor", "bridge city lights reflection evening": "outdoor", "harbour evening lights reflection": "outdoor", "apartment balcony city evening lights": "both", "cinema queue cold evening together": "both", "home dining table candles simple intimate": "indoor", "home sofa evening candles wine": "indoor", "kitchen cooking together evening home": "indoor", "dining room home candles occasion": "indoor", "hotel room rose petals champagne evening": "indoor", "valentine card envelope table morning": "both", "kitchen table breakfast heart pancakes morning": "indoor", "bedroom morning light flowers on bedside": "indoor", "letter box valentine card morning discovered": "both", "valentine card writing desk lamp evening": "both", "red roses delivered doorstep evening": "outdoor", "doorstep moment evening arrival flowers": "outdoor", "florist shop red roses morning selection": "both", "flower market morning red roses selection": "outdoor", "park bench winter afternoon couples": "outdoor", "park winter afternoon hand in hand": "outdoor", "café window seat rainy afternoon": "indoor", "spring garden flowers morning sunlight": "outdoor", "garden path spring flowers either side": "outdoor", "garden gate spring morning arrival": "outdoor", "porch steps spring morning flowers": "outdoor", "park spring afternoon flowers blooming": "outdoor", "garden bench spring afternoon flowers": "outdoor", "garden table lunch spring afternoon": "outdoor", "home garden spring evening golden hour": "indoor", "conservatory morning light spring flowers": "both", "breakfast tray bedroom morning flowers": "indoor", "kitchen table Sunday morning flowers bouquet": "indoor", "front door flowers delivered morning": "outdoor", "kitchen flowers vase morning light": "indoor", "bedroom morning light flowers bedside": "indoor", "sunday morning light through window flowers": "both", "dining table sunday lunch spring": "both", "restaurant sunday lunch spring afternoon": "indoor", "café sunday morning flowers on table": "indoor", "living room spring afternoon light flowers": "indoor", "florist shop spring flowers selection morning": "both", "fireworks over city harbour night": "outdoor", "rooftop fireworks city view night": "outdoor", "public park fireworks crowd night": "indoor", "lake fireworks reflection night": "outdoor", "dock lake fireworks night": "outdoor", "bridge fireworks city view night": "outdoor", "pier end fireworks over water night": "outdoor", "small town parade main street day": "outdoor", "small town main street flags bunting day": "outdoor", "small town bandstand afternoon": "both", "small town church steps afternoon": "indoor", "memorial park flags afternoon": "outdoor", "backyard barbecue american flag bunting afternoon": "both", "suburban front porch american flag evening": "outdoor", "suburban backyard pool afternoon": "both", "baseball field small town afternoon": "outdoor", "beach bonfire fourth of july night": "outdoor", "fairground fourth of july afternoon": "both", "carnival midway fourth afternoon": "outdoor", "sunset beach american flags evening": "outdoor", "zocalo mexico city grito de independencia night": "both", "plaza principal pueblo night fireworks grito": "outdoor", "cathedral facade green white red lights night": "both", "colonial town square fireworks night": "outdoor", "cathedral bells ringing independence night": "both", "plaza de armas provincial town evening": "outdoor", "charro escaramuza horse arena afternoon": "both", "charreada arena afternoon traditional": "both", "traditional market dia de independencia stalls": "both", "traditional feast table day of independence": "both", "market stalls mexican crafts independence": "outdoor", "traditional kitchen independence feast morning": "indoor", "town square mariachi performance evening": "outdoor", "folk dance performance plaza evening": "outdoor", "traditional dress parade main street day": "outdoor", "mexican flag green white red waving plaza": "outdoor", "hacienda colonial courtyard evening": "both", "small pueblo plaza morning independence": "outdoor", "colonial archway green white red bunting": "both", "mountain village independence celebration afternoon": "both", "kitchen cooking thanksgiving morning steam": "indoor", "kitchen table morning coffee thanksgiving preparation": "indoor", "supermarket thanksgiving eve last minute": "both", "autumn farm stand harvest thanksgiving morning": "outdoor", "kitchen sink washing up thanksgiving evening": "indoor", "thanksgiving table full harvest decorations afternoon": "both", "dining room set table thanksgiving anticipation": "indoor", "dining table empty setting thanksgiving anticipation": "both", "dining room candles thanksgiving evening": "indoor", "living room after dinner thanksgiving evening": "indoor", "front porch autumn leaves afternoon golden": "outdoor", "front door wreath autumn thanksgiving": "outdoor", "backyard afternoon thanksgiving football": "both", "autumn park walk thanksgiving afternoon": "outdoor", "backyard bonfire after thanksgiving evening": "both", "neighbourhood thanksgiving morning quiet": "both", "parade crowd thanksgiving morning city": "outdoor", "small town parade thanksgiving morning": "outdoor", "airport arrival thanksgiving reunion": "both", "family living room thanksgiving afternoon football": "indoor", "halloween porch carved pumpkins orange night": "outdoor", "suburban trick or treat street night": "outdoor", "carved pumpkin line porch steps evening": "outdoor", "front door decorated cobwebs night": "outdoor", "halloween street blocked cars candy night": "outdoor", "jack o lantern lit porch dark night": "outdoor", "haunted house decorated exterior night": "outdoor", "cemetery halloween decorated night moon": "outdoor", "graveyard fog machine night halloween": "both", "haunted hayride field night dark": "outdoor", "corn maze halloween night torches": "outdoor", "halloween fog street night orange glow": "outdoor", "halloween bonfire field night dark": "outdoor", "halloween costume party interior crowded": "indoor", "halloween parade street costumes night": "outdoor", "apple bobbing tub indoor halloween party": "indoor", "halloween disco venue costumes night": "both", "school halloween parade daytime": "indoor", "halloween market stalls night orange": "outdoor", "halloween carnival funfair night orange": "outdoor", "day of the dead altar ofrenda marigolds candles photographs": "both", "ofrenda home altar photographs candles marigolds": "indoor", "altar community display photographs flowers": "both", "home ofrenda setting photographs loved ones": "indoor", "town plaza altar community display": "outdoor", "colonial church decorated marigolds night": "indoor", "cemetery marigold path candles night procession": "outdoor", "cemetery grave decorated marigolds candles night": "outdoor", "cemetery night candles thousands marigolds": "outdoor", "cemetery family gathering candles night": "outdoor", "marigold petal path cemetery candles": "outdoor", "parade dia de los muertos street costume night": "outdoor", "calavera parade float street night elaborate": "indoor", "procession street candles elaborate costumes night": "indoor", "traditional dia de los muertos performance plaza": "outdoor", "traditional dance dia de los muertos plaza": "outdoor", "marigold market stalls cempasuchil october": "outdoor", "traditional market dia de los muertos crafts": "both", "sugar skull making workshop table": "indoor", "paper marigold decorating workshop": "indoor", "christmas tree lights interior night warm": "indoor", "fireplace stockings interior christmas eve night": "indoor", "christmas morning unwrapping living room": "indoor", "bedroom christmas morning first light": "indoor", "snow exterior house christmas lights evening": "outdoor", "snow street christmas lights evening town": "outdoor", "christmas window shop lights snow exterior": "outdoor", "snowy landscape christmas day quiet": "outdoor", "christmas tree farm choosing morning snow": "outdoor", "christmas market stall mulled wine lights winter": "outdoor", "carol singing exterior night lanterns": "outdoor", "christmas fair outdoor stalls lights winter": "outdoor", "church midnight mass candles christmas eve": "indoor", "chapel candles christmas eve service": "indoor", "pub christmas eve fire interior warm": "indoor", "kitchen christmas cooking morning steam": "indoor", "christmas table set dinner candles formal": "both", "christmas dinner table full family afternoon": "both", "train station christmas arrival reunion": "outdoor", "airport arrivals christmas reunion": "outdoor", "rooftop fireworks city view midnight countdown": "outdoor", "rooftop small group midnight city glow": "outdoor", "penthouse view fireworks midnight toast": "outdoor", "bridge city fireworks river reflection midnight": "outdoor", "harbour fireworks water reflection midnight": "outdoor", "ballroom countdown midnight champagne": "indoor", "house party countdown midnight interior": "indoor", "pub midnight new year crowd interior": "indoor", "hotel bar new year midnight formal": "indoor", "theatre new year midnight performance": "indoor", "casino countdown midnight glamour": "indoor", "restaurant midnight countdown champagne toast": "indoor", "times square style crowd countdown night": "outdoor", "city street midnight fireworks crowd": "outdoor", "countdown clock public square midnight": "indoor", "city park fireworks crowd midnight": "outdoor", "beach bonfire new year midnight": "outdoor", "quiet home midnight just two champagne": "indoor", "riverside fireworks midnight cold": "outdoor", "dawn new year morning aftermath quiet": "both", "home diwali lights decorations lanterns evening": "indoor", "home puja room diwali candles evening": "indoor", "home drawing room diwali decorations evening": "indoor", "traditional diwali puja table offerings": "both", "family home diwali gathering evening warm": "indoor", "community diwali celebration hall lights": "both", "diwali diyas lit doorstep rangoli night": "outdoor", "rangoli design doorstep diwali morning": "outdoor", "street rangoli competition diwali morning": "outdoor", "balcony diyas lit city lights below diwali": "both", "market diwali sweets and lights shopping": "both", "sweet shop diwali selection morning": "both", "diwali lights market shopping evening": "both", "diwali mela fairground lights evening": "both", "rooftop fireworks diwali night city": "outdoor", "diwali fireworks park night crowd": "outdoor", "rooftop diyas city spread below diwali": "outdoor", "diwali lantern release night sky": "both", "street diwali lights procession night": "outdoor", "temple diwali celebration lights evening": "both", "chinese new year lanterns street night red gold": "outdoor", "lantern festival street night chinese new year": "outdoor", "night market chinese new year lanterns evening": "outdoor", "chinese new year fair stalls lights evening": "both", "chinatown exterior red lanterns night": "outdoor", "lion dance street performance chinese new year morning": "outdoor", "chinatown parade dragon lion dance day": "outdoor", "community hall chinese new year celebration": "indoor", "family reunion dinner table chinese new year eve": "both", "family home decorations red gold new year": "indoor", "dumpling making family table new year eve": "both", "restaurant family new year dinner formal": "indoor", "family home new year eve countdown midnight": "indoor", "red envelope giving family chinese new year": "both", "temple prayers new year morning incense": "both", "temple fair new year blessing morning": "outdoor", "market new year goods red decorations morning": "both", "flower market new year morning purchases": "outdoor", "fireworks chinatown street midnight new year": "outdoor", "harbour fireworks chinese new year midnight": "outdoor", "a Holi celebration in a cloud of pink and orange powder": "both", "a colour run finish line under a rainbow arch": "both", "a temple courtyard splashed with coloured powder": "outdoor", "a rooftop with water balloons and powder": "outdoor", "a village square of drums and dancers dusted in colour": "outdoor", "a meadow of rainbow smoke": "outdoor", "a paint-splattered festival gate at sunrise": "both", "a river of floating lanterns at night": "outdoor", "a sky filled with released paper lanterns": "outdoor", "a Hoi An street strung with silk lanterns": "outdoor", "a temple festival glowing with thousands of candles": "both", "a lantern-lit bridge over a still canal": "outdoor", "a night market under red lanterns": "outdoor", "a mountain lake scattered with floating lights": "outdoor", "a Songkran street water fight": "outdoor", "a tomato-splattered street festival": "outdoor", "a mud festival pit with grinning crowds": "both", "a foam party in a stadium of bubbles": "both", "a river tubing festival with colourful floats": "outdoor", "a lakeside jump at a summer festival": "outdoor", "a waterfall pool festival with banners": "outdoor", "a desert festival with giant art installations at sunset": "outdoor", "a field of tents and fairy lights": "indoor", "a main stage with a roaring crowd and confetti cannons": "indoor", "a silent disco under the stars": "both", "a lakeside festival with fire dancers": "outdoor", "a campsite at sunrise with flags": "both", "a glow-in-the-dark forest rave": "outdoor", "a cherry blossom picnic under pink petals": "both", "a tulip field in full bloom": "outdoor", "a lavender field at golden hour": "outdoor", "a flower parade float covered in blooms": "outdoor", "a shrine lane under a blossom canopy": "both", "a mountain meadow of wildflowers with a festival banner": "outdoor", "a sunflower field with a straw-hatted crowd": "outdoor", "a samba parade of feathers and drums": "outdoor", "a dragon dance weaving through a street": "outdoor", "a street parade with giant puppets": "outdoor", "a masked carnival on a Venetian canal": "both", "a street party with sound systems and steel drums": "outdoor", "a beer festival tent with long tables and an oompah band": "indoor", "a second line parade with umbrellas and brass": "outdoor"};
+const LOC_TYPES = {"rain-soaked street night neon reflections": "outdoor", "alleyway rain single lamp": "both", "Paris street rain autumn night": "outdoor", "phone box rain night neon": "both", "bridge night fog below": "outdoor", "fire escape night city below": "both", "rooftop pool city lights reflection midnight": "outdoor", "car park top level night city view": "outdoor", "rooftop water tower night city": "outdoor", "rooftop city edge at midnight": "outdoor", "champagne bar on a rooftop terrace": "indoor", "empty restaurant after closing one candle": "indoor", "library closed after hours one lamp": "both", "museum closed after hours one guard lamp": "indoor", "theatre wings backstage curtain": "indoor", "grand ballroom, chandelier still lit": "indoor", "empty cinema, last showing": "indoor", "swimming pool at night, lit from below": "both", "hotel corridor single light night": "indoor", "hotel room, morning light, rumpled sheets": "indoor", "hotel balcony at sunrise with croissants": "both", "lighthouse edge storm approaching": "both", "cliff edge storm sea below": "outdoor", "summer thunderstorm porch lit": "both", "midnight garden with moonlit statues": "outdoor", "night train compartment moving": "both", "jazz club late night last song": "indoor", "night market closing stalls": "outdoor", "train platform at golden hour": "both", "boardwalk fairy lights at night": "both", "Vespa ride on a cobbled square at dusk": "outdoor", "moonlit fountain in a Rome piazza": "both", "balcony over a Venetian canal": "both", "tango floor in a candlelit cellar club": "indoor", "a tiled corridor of an abandoned asylum": "indoor", "a derelict carnival midway": "both", "lighthouse keeper's cottage at night": "both", "the exterior of a ruined manor house": "outdoor", "a fog-covered graveyard path": "outdoor", "the edge of a reservoir above a drowned village": "outdoor", "a stone church crypt entrance": "indoor", "an overgrown sanatorium courtyard": "outdoor", "a creaking corridor in a haunted B&B": "indoor", "a corridor of peeling paint in an old institution": "indoor", "an abandoned school classroom": "indoor", "an empty hospital corridor at night": "indoor", "a fog-bound forest path that seems to have no end": "outdoor", "an empty motel parking lot at night": "both", "underground tunnel bricked-up end": "both", "the centre of an estate maze": "both", "a locked, overgrown walled garden": "outdoor", "a forest clearing with a numbers station": "outdoor", "the ordinary-looking exterior of a hidden compound": "outdoor", "a dark Victorian factory floor": "both", "a basement flooded ankle-deep": "indoor", "candlelit cellar steps": "indoor", "a secret passage behind a bookcase": "both", "a locked library at night, a window ajar": "indoor", "the inside of an old clock tower": "indoor", "a photography darkroom bathed in red light": "both", "an empty radio station at night": "both", "an old newspaper print room with a clattering rotary press": "both", "museum after hours case lit": "both", "an archive basement of endless boxes": "indoor", "attic trapdoor looking down": "indoor", "country house library fire out": "indoor", "speakeasy behind bookcase": "outdoor", "a dim police evidence room": "indoor", "a detective agency door with frosted glass": "both", "a private eye's office desk": "indoor", "a smoke-filled bar where information changes hands": "both", "a dockside warehouse meeting": "outdoor", "an industrial estate unit door": "both", "a locked room with a chalk diagram on the floor": "indoor", "crime scene before police arrive": "both", "a film noir street lamp in the rain": "outdoor", "a 1940s diner counter at night": "both", "the back-room door of a jazz club": "both", "a whodunit manor hall under a chandelier": "both", "an old hotel corridor at 3am": "indoor", "an empty village pub late at night": "outdoor", "a creaking balcony in an empty theatre": "indoor", "grand staircase under a portrait whose eyes seem to follow": "both", "ballroom of covered furniture and one lit chandelier": "indoor", "city hall steps on a simple elopement morning": "indoor", "courthouse simple just the two civil": "indoor", "a registry office queue on a practical morning": "indoor", "a Paris bridge in the rain, a spontaneous elopement": "outdoor", "a kitsch neon Las Vegas wedding chapel at night": "indoor", "an outdoor summer festival wedding": "outdoor", "cliffside elopement two and officiant sunset": "outdoor", "a barefoot beach ceremony at sunset": "outdoor", "a ceremony on a dramatic Scottish highland estate": "both", "an Italian villa wedding in the afternoon": "both", "a church aisle for a formal procession": "indoor", "chapel of ease rural small ceremony": "indoor", "a grand stately home, formal and traditional": "both", "a traditional wedding beneath a chuppah": "both", "an elaborate wedding ceremony beneath a mandap": "both", "a vibrant Mexican civil wedding": "both", "a marquee reception with evening dancing": "both", "a reception hall emptied after the guests have gone": "both", "hotel suite morning after soft light": "indoor", "a botanical greenhouse wedding ceremony": "indoor", "snowfield at dusk pink light": "outdoor", "glacier crevasse edge": "outdoor", "frozen waterfall ice wall": "outdoor", "narrow couloir ice": "outdoor", "snow cornice edge careful": "outdoor", "Alaska glacier terminus": "outdoor", "Mt Cook glacier New Zealand": "outdoor", "rock face midway pitch": "outdoor", "scree slope descent": "outdoor", "rocky summit cross": "outdoor", "talus slope scramble": "outdoor", "Dolomite rock tower base": "outdoor", "Patagonia spire mist": "outdoor", "Sierra Nevada granite dome": "outdoor", "Chamonix aiguille needle": "outdoor", "ridge at altitude blue sky above": "outdoor", "summit cairn wind-blown": "outdoor", "a ridgeline silhouette with valleys visible on either side": "outdoor", "Scottish highland ridge": "outdoor", "Philippine volcano caldera rim": "outdoor", "East African rift escarpment": "outdoor", "Urals ancient low ridge": "outdoor", "Appalachian bald summit": "outdoor", "Faroe plateau edge cliff": "outdoor", "alpine meadow wildflowers": "outdoor", "tree line edge looking up": "outdoor", "alpine lake reflection": "outdoor", "Swiss alpine meadow cowbell": "outdoor", "Rocky Mountain aspen grove autumn": "outdoor", "Norwegian fjord above": "outdoor", "Pyrenees pass stone refuge": "outdoor", "Japanese Alps cedar forest": "outdoor", "Taiwan high mountain fog": "outdoor", "Carpathian forest ridge": "outdoor", "Rockies moraine lake": "outdoor", "high camp tent door morning": "outdoor", "mountain hut exterior dawn": "outdoor", "cable car tower base": "outdoor", "lookout tower wooden stairs": "outdoor", "Himalayan base camp prayer flags": "outdoor", "Ben Nevis CIC hut below": "outdoor", "boulder field at sunrise": "outdoor", "New Zealand Southern Alps": "outdoor", "Andes condor sky above": "outdoor", "Atlas Mountains red earth": "outdoor", "Ethiopian Simien ridge": "outdoor", "Caucasus range ancient stone": "outdoor", "Iceland lava field above cloud": "outdoor", "ocean at horizon golden hour": "outdoor", "cliff above ocean": "outdoor", "surf break line": "both", "open sea swell no land": "outdoor", "ocean trench research vessel deck": "outdoor", "beach at low tide sandbars": "outdoor", "Irish sea cliffs base": "outdoor", "Faroe Islands sea stack": "outdoor", "Iceland black sand waves": "both", "coral reef shallows clear": "both", "mangrove channel slow water": "both", "limestone pool Halong Bay": "both", "lagoon atoll Pacific": "both", "submerged ruins shallow water": "outdoor", "Amazon tributary dawn": "both", "Lake Titicaca reed island": "outdoor", "Maldives lagoon clear": "both", "empty pool at dawn": "both", "harbor pier edge": "outdoor", "reservoir concrete dam edge": "both", "infinity pool edge ocean drop": "outdoor", "lido pool 1930s architecture": "both", "dam spillway roar": "both", "canal Venice dawn": "outdoor", "Venice canal gondola point": "outdoor", "Thames at low tide mud": "both", "Hudson River pier dusk": "outdoor", "lake at first light still water": "outdoor", "estuary at golden hour": "outdoor", "mountain lake snow-edged": "outdoor", "delta mouth wide sky": "both", "fjord still water reflection": "both", "alpine lake turquoise": "outdoor", "sea loch Scotland mist": "outdoor", "frozen lake crack line": "outdoor", "Lake Baikal winter ice": "outdoor", "Dead Sea float horizon": "outdoor", "sea cave entrance low tide": "both", "rocky tidal pool exposed": "both", "kelp forest shallows": "outdoor", "waterfall base mist rising": "outdoor", "hot spring sulfur mist": "both", "geyser field Iceland": "outdoor", "cenote entrance Mexico": "both", "rain-swollen river bank": "outdoor", "tide pool Oregon coast": "outdoor", "Sardinia grotto entrance": "both", "river bend at dusk": "outdoor", "Nile at dusk feluccas": "both", "Ganges ghat at dawn": "both", "dense forest clearing shafts of light": "outdoor", "ancient woodland root tangle": "outdoor", "old growth redwood base": "outdoor", "New Forest ancient oak hollow": "outdoor", "Norwegian birch forest autumn": "outdoor", "Swedish elk forest dawn": "outdoor", "Galician mountain forest green": "outdoor", "Bhutanese forest monastery visible above": "outdoor", "New Zealand beech forest": "outdoor", "Kiwi rainforest fern gully": "outdoor", "tidal flat at low tide exposed": "outdoor", "estuarine mudflat wide sky": "outdoor", "sand dune blowout hollow": "outdoor", "flint shingle beach storm": "outdoor", "reed bed at dawn mist": "outdoor", "Exmoor coastline cliff path": "outdoor", "Pembrokeshire sea stack distant": "outdoor", "Finnish lake island landing": "outdoor", "Baltic sea coast pine": "outdoor", "Breton coastal heathland": "outdoor", "Turkish mountain lake turquoise": "outdoor", "bog moorland at dusk": "outdoor", "heath in flower purple wide": "outdoor", "limestone pavement bare": "outdoor", "peat highland loch reflected": "outdoor", "Welsh upland reservoir edge": "outdoor", "Peak District gritstone edge": "outdoor", "Lake District fell top": "outdoor", "Dartmoor tor wind": "outdoor", "Cairngorm plateau tundra": "outdoor", "Estonian bog wooden walkway": "outdoor", "cliff face at golden hour lichen-covered": "outdoor", "river gorge base spray rising": "outdoor", "chalk downland escarpment edge": "outdoor", "Scottish glen river crossing": "outdoor", "Skye Cuillin black rock": "outdoor", "Corsican gorge river": "outdoor", "Croatian karst spring": "outdoor", "Slovenian Triglav plateau": "outdoor", "open grassland in wind": "outdoor", "Hebrides machair wildflowers": "outdoor", "Sardinian maquis scrub": "outdoor", "Georgian Caucasus meadow": "outdoor", "Mongolian steppe endless": "outdoor", "Kyrgyz alpine pasture yurt distant": "outdoor", "Tibetan plateau wind-scoured": "outdoor", "Indian hill station mist": "outdoor", "Sri Lanka highland tea": "outdoor", "Australian blue mountain heath": "outdoor", "Tasmanian alpine meadow": "outdoor", "Amazon river camp at dawn": "outdoor", "Sumatra jungle river crossing": "outdoor", "Ecuador Amazon tributary camp": "outdoor", "Pantanal waterway jungle edge Brazil": "outdoor", "Orinoco delta mangrove channel": "outdoor", "Mekong river bank jungle Cambodia": "outdoor", "Irrawaddy river jungle bank Myanmar": "outdoor", "Salween river jungle edge": "outdoor", "Sabah jungle river crossing": "outdoor", "Sarawak longhouse river arrival": "outdoor", "Trinidad Caroni swamp dawn": "outdoor", "Costa Rica cloud forest mist": "outdoor", "Papua New Guinea highland trail": "outdoor", "Peru cloud forest epiphyte trees": "outdoor", "Rwanda gorilla trekking forest": "outdoor", "Uganda Bwindi forest trail": "outdoor", "Kinabalu rainforest lower slope": "outdoor", "Mindanao highland forest trail": "outdoor", "Puerto Rico El Yunque cloud forest": "outdoor", "Jamaica Blue Mountain forest": "outdoor", "Trinidad Northern Range forest": "outdoor", "Cambodia temple overgrown vines": "outdoor", "Thailand hill tribe forest edge": "outdoor", "Vietnam karst limestone jungle": "outdoor", "Belize cenote jungle clearing": "outdoor", "Guatemala Tikal temple above canopy": "outdoor", "Mexico Yucatan jungle ruin": "outdoor", "Luzon rice terrace edge forest": "outdoor", "Borneo rainforest canopy walkway": "outdoor", "Daintree rainforest Queensland": "outdoor", "Congo basin clearing giant trees": "outdoor", "Sri Lanka jungle leopard territory": "outdoor", "India Corbett forest trail edge": "outdoor", "Kenya jungle border savannah": "outdoor", "Madagascar rainforest lemur clearing": "outdoor", "Comoros forest ancient tree": "outdoor", "Sulawesi jungle crater lake": "outdoor", "Flores jungle volcanic forest": "outdoor", "Hawaii fern gully waterfall": "outdoor", "Maui bamboo forest path": "outdoor", "Grenada Grand Etang crater forest": "outdoor", "Dominica rainforest river gorge": "outdoor", "Martinique Pelée lower forest": "outdoor", "Guadeloupe volcanic forest": "outdoor", "Reunion Cirque de Cilaos": "outdoor", "Philippines Palawan jungle cove": "outdoor", "Kauai Na Pali coast jungle": "outdoor", "St Lucia banana plantation edge": "outdoor", "Seychelles Vallée de Mai palm": "outdoor", "Mauritius Black River Gorges": "outdoor", "a Sahara dune sea at sunset, tiny figures on the horizon": "outdoor", "Moroccan desert Merzouga dune sea sunset gold": "outdoor", "Rub al Khali Empty Quarter dune sea endless": "outdoor", "Rub al Khali dune crest wind sand stream": "outdoor", "Sossusvlei Namibia dune red iron oxide dawn": "outdoor", "Namib vlei dead trees orange dune dawn iconic": "outdoor", "Wadi Rum red rock Jordan dawn long shadow": "outdoor", "Jordanian desert ancient Nabataean rock city Petra dusk": "outdoor", "Arizona Monument Valley sandstone butte long shadow": "outdoor", "Death Valley Zabriskie Point badlands dawn": "outdoor", "Painted Desert Arizona colour band formation": "outdoor", "Negev desert Ramon crater vast geological": "outdoor", "Judean desert cave dwelling ancient": "outdoor", "Death Valley salt flat noon bleached vast white": "outdoor", "White Sands New Mexico gypsum dune noon": "outdoor", "Atacama salt flat mirror sky reflection": "outdoor", "Lencois Maranhenses Brazil white dune lagoon": "outdoor", "Black Rock Desert Nevada vast flat nothing": "outdoor", "Danakil Depression Ethiopia hottest place earth": "both", "Atacama Chile night sky clearest stars world": "outdoor", "Sahara oasis palm trees mirage heat shimmer": "outdoor", "Wadi Rum desert camp fire night stars": "outdoor", "Arabian desert camel caravan horizon line dawn": "outdoor", "Gobi Mongolia vast flat sand storm approaching": "both", "Sonoran desert saguaro cactus sunset Arizona": "outdoor", "Great Sand Dunes Colorado snow mountain beyond": "outdoor", "Simpson Desert Australia red dune noon": "outdoor", "Taklamakan China Silk Road ancient route": "both", "Namib fog coastal desert ghost ship distant": "outdoor", "Chilean Atacama lava field volcanic moon": "outdoor", "a Mumbai street in the first monsoon rain, people dancing": "outdoor", "Kerala monsoon paddy field rain dramatic": "both", "a Bangkok monsoon street, motorbikes throwing up spray": "outdoor", "Hanoi monsoon street rain dramatic tropical": "outdoor", "Kolkata monsoon street rain reflection puddle": "outdoor", "after monsoon street reflection India dramatic": "outdoor", "Blade Runner noir rain alley neon wet reflection night": "both", "Los Angeles rain 1940s noir street": "outdoor", "Chandler rain San Francisco fog hill night": "both", "film noir wet pavement street lamp reflection": "outdoor", "Tokyo alley rain neon reflection night narrow": "both", "London grey drizzle Waterloo Bridge umbrella commute": "both", "Edinburgh drizzle grey castle behind mist": "both", "Dublin drizzle grey Georgian street umbrella": "outdoor", "Glasgow drizzle grey tenement street": "outdoor", "Portland Oregon grey drizzle everyday": "both", "tropical downpour beach shelter dramatic": "outdoor", "Scottish highland sudden downpour open moor": "outdoor", "New York summer downpour steam street": "outdoor", "Paris summer downpour cafe awning shelter": "both", "Rome sudden downpour fountain piazza": "both", "Icelandic rain dramatic rainbow cliff": "outdoor", "Vancouver rain forest dramatic mist": "outdoor", "Japanese rain bamboo forest atmospheric": "indoor", "Norwegian fjord rain mist dramatic": "outdoor", "New Zealand rain rainforest dramatic lush": "outdoor", "after rain Paris cobblestone reflection puddle golden": "both", "after rain Tokyo neon reflection puddle night": "outdoor", "after rain London Victorian street reflection lamp": "outdoor", "rainbow after storm field dramatic": "both", "frozen lake at first light crack pattern": "outdoor", "Russia Baikal clear ice walking": "outdoor", "Finland ice lake sauna shore": "outdoor", "Norway frozen fjord reflection": "outdoor", "Sweden frozen archipelago island": "outdoor", "Faroe Islands frozen waterfall": "outdoor", "Scotland winter glen frozen burn": "outdoor", "Maine coast harbor frozen": "outdoor", "Patagonia winter wind ice lake": "outdoor", "tundra flat under white sky": "outdoor", "Svalbard glacier calving edge": "outdoor", "Iceland black sand and snow": "outdoor", "Greenland ice sheet horizon": "outdoor", "Alaska Brooks Range winter": "outdoor", "Canada Yukon wilderness freeze": "outdoor", "Siberian taiga frozen river": "outdoor", "Antarctic research station exterior": "outdoor", "Sub-Antarctic island storm snow": "outdoor", "Lapland reindeer forest snow": "outdoor", "Vermont maple forest snow": "outdoor", "Japan Hokkaido snow forest": "outdoor", "Japan Aomori snow trees": "outdoor", "South Korea Jiri mountain snow": "outdoor", "Slovenia Triglav winter snow": "outdoor", "Czech Krkonose winter forest": "outdoor", "snowfield before storm dark sky": "outdoor", "ski resort predawn gondola loading": "outdoor", "Colorado high alpine winter meadow": "outdoor", "Utah Bryce Canyon snow hoodoos": "outdoor", "Spain Pyrenees winter pass": "outdoor", "Austria Dachstein glacier winter": "outdoor", "Switzerland Jungfrau winter": "outdoor", "Italy Dolomites winter ice": "outdoor", "Poland Tatra winter ridge": "outdoor", "Romania Fagaras winter ridge": "outdoor", "Montana big sky winter open": "outdoor", "Wyoming Yellowstone winter steam": "outdoor", "New Zealand South Island winter": "outdoor", "Kazakhstan steppe winter deep": "outdoor", "Kyrgyz winter yurt snow": "outdoor", "Tibet winter plateau wind": "outdoor", "Lesotho highland snow blanket": "outdoor", "Drakensberg winter frost dawn": "outdoor", "Morocco Atlas snow": "outdoor", "Bhutan winter mountain dzong": "outdoor", "Pakistan K2 base camp winter": "outdoor", "Nepal Thorong La winter crossing": "outdoor", "Bulgaria Rila winter monastery": "outdoor", "ice hall empty arena": "outdoor", "Canada Quebec winter ice hotel": "outdoor", "China Harbin ice sculpture": "outdoor", "street lamp cone of light empty": "outdoor", "predawn empty boulevard": "outdoor", "rain-soaked empty street lamp reflection": "outdoor", "a city bridge, the walkways empty on either side": "outdoor", "underground car park empty level": "outdoor", "phone box interior lit": "indoor", "underpass graffiti night colour": "outdoor", "park night fountain lit": "outdoor", "24h diner at 3am": "outdoor", "night club exterior queue gone": "outdoor", "casino exit early hours": "outdoor", "kebab shop 2am queue": "outdoor", "stadium exterior night event over": "outdoor", "theatre stage door night": "both", "concert venue exit after": "outdoor", "bar exterior last call street": "outdoor", "arcade empty closing time": "outdoor", "bowling alley last game": "outdoor", "hotel lobby late night": "indoor", "a late-night pharmacy glowing at 4am": "outdoor", "harbour lights reflection water night": "outdoor", "ferry terminal last boat gone": "outdoor", "train station concourse empty night": "outdoor", "airport arrivals 5am": "outdoor", "fuel station forecourt night": "outdoor", "empty beach night city beyond": "outdoor", "night bus last stop end line": "outdoor", "rooftop at midnight city below": "outdoor", "neon sign alley close": "outdoor", "botanical garden night event": "outdoor", "Tokyo Shinjuku Kabukicho neon": "outdoor", "Osaka Dotonbori night reflection": "outdoor", "Seoul Hongdae night street": "outdoor", "Hong Kong Mong Kok night dense": "outdoor", "Taipei night market open": "outdoor", "Bangkok Patpong night market": "outdoor", "Ho Chi Minh night street food": "outdoor", "Singapore Clarke Quay night": "outdoor", "Kuala Lumpur Petaling night": "outdoor", "New York Times Square 4am": "outdoor", "Las Vegas strip 3am": "outdoor", "Chicago Riverwalk night": "outdoor", "Miami South Beach night": "outdoor", "New Orleans Bourbon St late": "outdoor", "Nashville Broadway night": "outdoor", "London West End 2am": "outdoor", "Paris Pigalle night": "outdoor", "Berlin Kurfürstendamm night": "outdoor", "Brussels Grande Place night": "outdoor", "Prague Wenceslas night": "outdoor", "Amsterdam canal at night, bridges lit": "outdoor", "ancient amphitheater stepped seats Athens": "outdoor", "Roman forum at sunrise empty": "both", "Colosseum interior arch looking up": "indoor", "Parthenon pillars Athens dusk": "both", "Hadrian's Wall northern edge": "both", "Vindolanda excavation trench": "both", "Egyptian pyramid at dawn no tourists": "both", "Angkor Wat sunrise reflection pool": "both", "Machu Picchu sun gate first light": "both", "Mesa Verde cliff dwelling Colorado": "outdoor", "the ancient stone walls of Chaco Canyon in New Mexico": "outdoor", "Cahokia mounds Illinois": "both", "Serpent Mound Ohio aerial view possible": "both", "Cahokia Monks Mound base": "both", "Stonehenge solstice dawn mist": "both", "Avebury stone circle walking": "both", "Newgrange Ireland winter solstice": "both", "Viking longship museum interior": "indoor", "Jorvik Viking Centre York exterior": "outdoor", "Norman castle motte and bailey": "both", "Medieval cathedral chapter house": "both", "Tudor manor hall interior timber": "indoor", "a weathered Scottish castle courtyard": "outdoor", "a peaceful monastery cloister in Portugal": "both", "colonial port warehouse Jamaica": "indoor", "Bunker Hill monument Boston": "indoor", "Independence Hall Philadelphia": "both", "Colonial Williamsburg street": "outdoor", "Jamestown reconstruction Virginia": "both", "Plymouth Rock Massachusetts coast": "outdoor", "a colonial Salem street of historic houses": "both", "a stone monument glowing at dawn": "outdoor", "a historic marker on a misty hillside at dawn": "outdoor", "a monument on a French hillside at golden hour": "outdoor", "a Belgian hill monument above fields of wheat": "outdoor", "rolling Pennsylvania farmland at golden hour": "outdoor", "a misty Maryland field at dawn": "outdoor", "a sweeping Montana grassland under a big sky": "outdoor", "Tombstone Arizona OK Corral": "both", "Alamo San Antonio Texas exterior": "outdoor", "a mural-covered stretch of the Berlin Wall": "both", "Checkpoint Charlie museum exterior": "outdoor", "Dresden Frauenkirche rebuilt exterior": "outdoor", "pre-storm sky bruised purple green light eerie flat calm": "both", "tornado alley Great Plains storm wall approaching vast": "outdoor", "monsoon India storm wall approaching dust first": "both", "Great Plains supercell storm rotating vast sky": "outdoor", "Australian outback storm red dust approaching wall": "both", "dust storm haboob Arizona wall approaching": "both", "North Sea storm wave lighthouse spray dramatic": "both", "tropical storm eye wall approach Caribbean coast": "outdoor", "Norwegian coast storm fjord dramatic wave": "outdoor", "storm at sea container ship wave dramatic": "both", "Mediterranean storm dramatic cliff wave spray": "outdoor", "Great Lakes storm grey vast water horizon": "both", "hurricane eye approach coast dramatic satellite": "outdoor", "Cornish coast storm wave dramatic heritage": "outdoor", "typhoon approach Hong Kong dramatic sky": "outdoor", "Scottish moor storm approaching dramatic light shafts": "outdoor", "Patagonia storm mountain dramatic wind bent tree": "outdoor", "Alpine storm lightning peak dramatic": "both", "Yorkshire moor storm approaching Brontë register": "outdoor", "winter storm blizzard white out reduced visibility": "both", "lightning strike plain night dramatic single bolt": "outdoor", "storm electricity pylon lightning dramatic": "both", "storm shelter doorway waiting dramatic light": "both", "storm aftermath debris calm eerie light": "both", "storm drain rushing water urban aftermath": "both", "a car park glittering with storm water": "both", "storm rainbow aftermath dramatic light field": "both", "storm light dramatic shafts through cloud dramatic countryside": "both", "Turner painting storm sea ship dramatic": "both", "storm tide surge coastal town dramatic": "outdoor", "Los Angeles rain 1940s noir street lamp wet reflection": "outdoor", "Chicago noir El train overhead rain night shadow": "both", "San Francisco Chandler fog hill cable car night": "both", "New York fire escape rain night noir": "both", "Tokyo Shinjuku neon night alley narrow dense kanji": "both", "Hong Kong Mong Kok neon night dense vertical signs": "outdoor", "Seoul Gangnam neon night K-beauty signage": "both", "Osaka Dotonbori neon canal reflection night": "both", "Bangkok Chinatown neon night dense traffic": "both", "Las Vegas strip neon day garish": "both", "New York City steam vent night dramatic": "both", "London Soho alley night neon sign": "both", "New York Chinatown night dense narrow": "both", "East Berlin Plattenbau brutalist block 1970s grey": "both", "Moscow Khrushchyovka block estate winter": "both", "London Barbican brutalist concrete walkways": "both", "Marseille Unité d'Habitation Le Corbusier": "both", "Belgrade brutalist monument vast dramatic": "both", "Minsk Soviet boulevard vast ceremonial": "both", "Paris Haussmann boulevard golden stone dawn": "outdoor", "Edinburgh Old Town stone alley gaslight": "both", "Prague Old Town square golden cobblestone dawn": "both", "Budapest Parliament Danube reflection night": "both", "Vienna Ringstrasse imperial architecture dusk": "both", "Barcelona Gothic Quarter narrow golden": "both", "Paris catacombs skull lined narrow torch": "both", "Shanghai Pudong glass tower forest night": "outdoor", "Dubai glass tower desert edge dawn": "outdoor", "Singapore Marina Bay night reflection water": "both", "New York Hudson Yards contemporary glass": "both", "London Canary Wharf glass canyon night": "outdoor", "Singapore Jewel Changi waterfall interior": "outdoor", "desert highway at dusk heat shimmer": "outdoor", "state highway no buildings horizon": "outdoor", "desert road mirage ahead": "outdoor", "Mexico highway free road": "outdoor", "desert crossroads": "outdoor", "two-lane blacktop at sunset": "outdoor", "wet asphalt overpass night reflection": "outdoor", "motorway at night light trails": "outdoor", "freeway on-ramp shoulder": "outdoor", "road tunnel exit light end": "outdoor", "bridge expansion joint middle": "outdoor", "a toll booth at golden hour": "outdoor", "drive-in movie screen empty": "outdoor", "car wash tunnel entrance": "outdoor", "highway flyover construction": "outdoor", "motorway service park dark": "outdoor", "elevated highway bend": "outdoor", "industrial port road": "outdoor", "mountain switchback edge vertiginous": "outdoor", "coastal highway cliff edge": "outdoor", "mountain pass summit road": "outdoor", "valley road river beside": "outdoor", "forest road canopy over": "outdoor", "Norwegian fjord road tunnel": "outdoor", "Icelandic ring road empty": "outdoor", "New Zealand coastal highway": "outdoor", "South African coastal road": "outdoor", "Chilean carretera austral": "outdoor", "Colombian Pan-American mountain": "outdoor", "Peru Cusco mountain road": "outdoor", "Silk Road Kyrgyzstan pass": "outdoor", "mesa rim road": "outdoor", "interstate service road empty": "outdoor", "level crossing arms down alone": "outdoor", "weigh station closed": "outdoor", "roundabout centre at dawn": "outdoor", "main road empty market town": "outdoor", "a B-road through countryside, verges on either side": "outdoor", "dirt road becoming tarmac": "outdoor", "gravel road end tarmac starts": "outdoor", "Irish bog road endless narrow": "outdoor", "Scottish single-track passing place": "outdoor", "rural crossroads at dawn": "outdoor", "a road section shining under shallow flood water": "outdoor", "Australian outback highway road train track": "outdoor", "Patagonian ruta 40 gravel": "outdoor", "Bolivian salar crossing white": "outdoor", "Brazilian BR-116 jungle edge": "outdoor", "Trans-Siberian highway winter": "outdoor", "salt flat highway": "outdoor", "long straight flat road": "outdoor", "empty airstrip tarmac heat": "outdoor", "dragstrip start line": "outdoor", "race track pit lane": "outdoor", "a vintage race circuit, grass creeping through the tarmac": "outdoor", "race circuit backstraight": "outdoor", "tarmac airfield perimeter": "outdoor", "Route 66 desert diner exterior": "outdoor", "Route 66 motel sign rusted": "outdoor", "a retro Route 66 filling station": "outdoor", "truck stop empty 3am": "outdoor", "empty highway rest stop": "outdoor", "highway billboard empty": "outdoor", "North American highway billboard": "outdoor", "northern lights aurora borealis vast dark sky lake": "outdoor", "ice road frozen lake truck headlights vast night": "outdoor", "Churchill Manitoba polar bear tundra twilight": "indoor", "Yukon wilderness log cabin smoke rising winter": "both", "Iqaluit Arctic settlement winter dark noon": "both", "Quebec City Old Town winter snow lanterns cobblestone": "both", "Niagara Falls frozen winter mist": "both", "Toronto winter street snow CN Tower behind": "outdoor", "Montreal alley winter snow graffiti": "both", "Vancouver harbour night mountains snow behind": "outdoor", "Pacific coast British Columbia old growth forest fog": "outdoor", "Cape Breton coastal cliff Atlantic fog": "outdoor", "Newfoundland outport fishing village fog": "outdoor", "Prairie flat horizon grain elevator sky vast": "outdoor", "Arctic tundra vast flat horizon midnight sun": "outdoor", "Lake Louise turquoise impossible colour summer": "outdoor", "Algonquin Park autumn reflection lake": "outdoor", "Banff frozen lake mountain reflection winter": "outdoor", "Whistler ski run empty dawn fresh snow": "both", "Canadian Rockies glacier valley vast": "outdoor", "a faded-pastel colonial street in Havana with a 1950s Chevrolet at midday": "outdoor", "Cuba tobacco farm interior morning light": "indoor", "Havana rooftop sunset Malecón below": "outdoor", "Kingston dancehall night neon Jamaica": "indoor", "Jamaica Blue Mountains coffee farm morning mist": "outdoor", "Jamaica country road sugarcane afternoon": "outdoor", "Barbados rum shop interior afternoon": "indoor", "Trinidad carnival mas costume street night": "outdoor", "Trinidad Savannah carnival stage night": "both", "San Juan Old City colonial walls sunset Puerto Rico": "both", "Antigua English Harbour colonial dockyard": "outdoor", "Curaçao Willemstad colonial coloured buildings": "both", "Martinique rum distillery afternoon French colonial": "both", "Grenada nutmeg plantation afternoon": "indoor", "St Lucia Piton volcanic peak mist morning": "both", "Tobago rainforest waterfall morning": "outdoor", "Cayman Islands turtle farm": "both", "Barbados chattel house painted bright afternoon": "both", "Dominican Republic baseball field afternoon dust": "indoor", "Haiti Port-au-Prince street market colour": "outdoor", "Chichen Itza pyramid sunrise empty": "outdoor", "Oaxaca Monte Albán ruins": "outdoor", "Teotihuacan pyramids dawn": "outdoor", "Palenque jungle ruins Chiapas": "outdoor", "Uxmal Yucatan ruins": "outdoor", "Tulum ruins cliff sea below": "outdoor", "Coba pyramid climb top jungle": "outdoor", "Cholula pyramid church top": "outdoor", "Mexico City Zócalo plaza evening": "outdoor", "Merida colonial plaza Sunday": "outdoor", "San Cristóbal de las Casas highland": "outdoor", "Guanajuato callejón del Beso lane": "outdoor", "San Miguel de Allende jardin": "outdoor", "Izamal yellow town Yucatan": "outdoor", "Campeche colonial colour walls": "outdoor", "Xalapa anthro museum Veracruz": "outdoor", "Tlaxcala smallest state capital": "outdoor", "Morelia cathedral evening Michoacán": "outdoor", "Puebla Azulejo tile building": "outdoor", "Taxco silver town hilltop": "outdoor", "Oaxacan market stall morning colour": "outdoor", "Lucha libre arena ring between bouts": "outdoor", "Frida Kahlo blue house Coyoacán": "outdoor", "Xochimilco trajinera canal flower boat": "outdoor", "Guadalajara Tlaquepaque craft market": "outdoor", "Guanajuato Festival Cervantino stage": "outdoor", "Puerto Escondido surf beach Oaxaca": "outdoor", "Huatulco bay beach Oaxaca": "outdoor", "Sayulita beach Nayarit village": "outdoor", "Puerto Vallarta old town Jalisco": "outdoor", "Veracruz malecon evening": "outdoor", "Acapulco cliff diver platform": "outdoor", "Mazatlán old town Sinaloa": "outdoor", "Los Cabos arch sea rock": "outdoor", "Tulum cenote swim jungle": "outdoor", "Bacalar lake colours Quintana Roo": "outdoor", "Valladolid cenote swim Yucatan": "outdoor", "Pátzcuaro Day of Dead lake": "outdoor", "Janitzio island midnight ceremony": "outdoor", "Baja peninsula road trip": "outdoor", "Copper Canyon train Chihuahua": "outdoor", "Creel Tarahumara area Chihuahua": "outdoor", "New York Times Square 5am empty": "outdoor", "Brooklyn rooftop summer Manhattan behind": "outdoor", "San Francisco Lombard Street": "outdoor", "Chicago Bean Millennium Park reflection": "outdoor", "Seattle Pike Place Market dawn": "outdoor", "Portland Oregon Powell's Books exterior": "outdoor", "Hollywood Sign hillside view": "outdoor", "Super Bowl adjacent city street": "outdoor", "Nashville Broadway honky-tonk stage exterior": "outdoor", "New Orleans French Quarter Bourbon exterior": "outdoor", "Austin 6th Street music row": "outdoor", "New Orleans Garden District mansion": "outdoor", "Savannah mossy square Georgia": "outdoor", "Charleston Rainbow Row South Carolina": "outdoor", "Bourbon Street parade day": "outdoor", "Mardi Gras New Orleans crowd": "outdoor", "LA Venice Beach boardwalk morning": "outdoor", "Miami South Beach art deco morning": "outdoor", "Annapolis harbour Maryland": "outdoor", "Cape Cod beach Massachusetts summer": "outdoor", "Maine Portland lobster pier": "outdoor", "Hawaii Na Pali coast Kauai": "outdoor", "Pacific Coast Highway Big Sur": "outdoor", "Malibu beach LA adjacent": "outdoor", "Santa Monica pier evening": "outdoor", "Alaska Denali clear day base": "outdoor", "Grand Canyon south rim early": "outdoor", "Bryce Canyon hoodoos Utah dawn": "outdoor", "Zion Narrows Utah hiking": "outdoor", "Arches Utah Delicate Arch sunrise": "outdoor", "Monument Valley Arizona Navajo": "outdoor", "Death Valley salt pan California": "outdoor", "Yosemite Valley El Capitan view": "outdoor", "Sequoia forest drive-through tree": "outdoor", "Route 66 Cadillac Ranch Texas art": "outdoor", "Vermont fall foliage road General Store": "outdoor", "New Hampshire White Mountains": "outdoor", "NBA Finals watch party bar": "outdoor", "Black Friday mall opening queue": "outdoor", "American diner any state any time": "outdoor", "Fourth of July fireworks open": "outdoor", "the Thanksgiving parade in New York": "outdoor", "county fair midway at dusk": "outdoor", "high school football stadium Friday night": "outdoor", "small-town Main Street parade": "outdoor", "a Havana rooftop with washing lines and the colourful old city below": "outdoor", "Havana rooftop 1950s Chevrolet visible below dawn": "outdoor", "a Havana rooftop with the Malecón and the sea beyond": "outdoor", "Tokyo neon rooftop water tank city spread night dense": "outdoor", "Hong Kong cage home rooftop dense city beyond dramatic": "outdoor", "Seoul rooftop Han River beyond night neon": "outdoor", "Osaka rooftop dense city night neon sign": "outdoor", "New York water tower rooftop Manhattan skyline dawn": "outdoor", "Brooklyn rooftop Manhattan bridge view sunset": "outdoor", "New York rooftop 1970s vintage city behind": "outdoor", "New York rooftop party night skyline": "outdoor", "Chicago water tower rooftop industrial city": "outdoor", "Paris Haussmann rooftop chimney zinc dawn golden": "outdoor", "Paris rooftop Eiffel visible golden light": "outdoor", "Paris rooftop 6th arrondissement zinc slate dawn": "outdoor", "Lisbon Alfama rooftop tile fado city below": "outdoor", "Porto rooftop azulejo tile city below river": "outdoor", "Rome rooftop terracotta dome city eternal": "outdoor", "Naples rooftop Vesuvius beyond city below": "outdoor", "Athens rooftop Acropolis visible dramatic dusk": "outdoor", "an Istanbul rooftop among mosque minarets": "outdoor", "São Paulo rooftop favela meets glass tower": "outdoor", "a Beirut rooftop above the Mediterranean at sunset": "outdoor", "Cairo rooftop minaret city ancient sprawl": "outdoor", "a Mumbai rooftop with the city sprawling to the sea at dusk": "outdoor", "an industrial rooftop above the city at dawn": "outdoor", "rooftop garden city dawn first light plants": "outdoor", "rooftop pool city below luxury night reflection": "outdoor", "rooftop helipad empty city spread dramatic": "outdoor", "rooftop solar panels practical city beyond": "outdoor", "a limestone cliff above a deep blue cove, jump rocks far below": "outdoor", "a sea cave with a glowing turquoise mouth": "outdoor", "a catamaran speeding across white-capped water": "both", "a sea kayak line threading arched grottoes": "outdoor", "a clifftop path above crashing waves": "outdoor", "a rope swing off a rocky ledge into the sea": "outdoor", "a Vespa weaving through the narrow lanes of Rome at speed": "both", "a corniche road above the sea, taking a hairpin bend": "outdoor", "a vintage Fiat bouncing down a cobbled Amalfi lane": "both", "a harbour front where a speedboat race is starting": "outdoor", "a tunnel of lights on the coast road at dusk": "outdoor", "a ferry ramp as the engines roar": "both", "a street ablaze with fireworks and drums at a fire festival": "outdoor", "a feria night of swirling polka dots and swinging lanterns": "both", "a Venetian carnival canal of masks and gondolas": "both", "a village procession of lights and brass bands": "outdoor", "a packed square of flags and cheering crowds at a horse-race festival": "outdoor", "a Greek island festival night of plates, drums and fireworks": "outdoor", "a cliffside club at sunrise with the dance floor open to the sea": "indoor", "a beach bar with fire dancers and drums": "indoor", "a rooftop party above the old town with a DJ and lanterns": "outdoor", "a harbour boat party under strings of lights": "outdoor", "a cave bar carved into the rock, glowing neon": "indoor", "a midnight beach with glowing waves and torches": "outdoor", "a grand prix street with roaring cars and a packed harbour": "outdoor", "a casino terrace over the glittering sea": "outdoor", "a superyacht deck at a lively sunset party": "both", "a villa pool at midnight lit from below": "both", "a vintage seaplane skimming the bay": "outdoor", "an opera house on the waterfront with fireworks": "outdoor", "a heaving fish market with silver catch flying at dawn": "outdoor", "a vineyard harvest with grapes stomped in barrels": "indoor", "a long-table feast with raised glasses and flying napkins": "both", "a tomato-splattered square at a food-fight festival": "outdoor", "an olive mill with golden streams and laughter": "both", "a windy hilltop with kites and a flapping sail": "both", "the Shibuya crossing in a downpour of neon and umbrellas": "both", "a tiny-bar alley of glowing doors, crowds spilling out": "indoor", "an electronics street of flashing screens and giant robots": "outdoor", "a Shinjuku street of towering signs and steam from the grates": "outdoor", "a robot cabaret of lasers and shimmering costumes": "indoor", "a rooftop with the whole electric skyline blazing": "outdoor", "a bullet train rocketing past Mount Fuji": "both", "a midnight express platform lit like a movie set": "both", "a mountain pass road with a car cornering above the clouds": "outdoor", "a ferry crossing in a roaring spray at dawn": "both", "a capsule hotel corridor of glowing pods": "indoor", "a lakeside cycle path with a bridge and bikes": "outdoor", "a night parade of enormous glowing lantern floats": "outdoor", "a summer fireworks night with the sky exploding over a river": "outdoor", "a drum festival with enormous drums pounding in a village square": "outdoor", "a snow festival of towering ice sculptures glowing blue": "both", "a festival street of floats and lanterns": "outdoor", "a lantern-lit gate path during a night festival": "outdoor", "an immersive digital art room of falling light blossoms": "indoor", "a mirrored infinity room of floating lanterns": "indoor", "a giant robot statue towering over a port at dusk": "both", "a pachinko hall of rushing silver balls and neon": "indoor", "a themed café of cats and cartoon cakes": "both", "a rainy neon alley reflected in puddles": "outdoor", "a snowy hot-spring valley with steaming snow monkeys": "outdoor", "a volcanic crater rim at sunrise with Mount Fuji beyond": "both", "a rope bridge across a deep gorge in a blaze of autumn colour": "outdoor", "a coastal cliff with a lone lighthouse and crashing waves": "outdoor", "a thundering waterfall in a mossy ravine": "outdoor", "a blizzard-swept ski slope with a lone chairlift": "both", "a canal glittering with giant food signs": "both", "a fish market at dawn with tuna on ice and shouting vendors": "outdoor", "a ramen alley of steaming bowls and queues": "outdoor", "a rooftop skewer grill with smoke and lanterns": "outdoor", "a vending-machine street at midnight blazing in colour": "outdoor", "a dessert street of towering cream crepes": "outdoor", "garage band practice space": "indoor", "piano shop showroom evening": "both", "rooftop speaker setup": "outdoor", "busker pitch underground empty": "both", "acoustic session stairwell": "indoor", "music school practice room": "both", "recording studio control room": "indoor", "a mixing desk mid-session": "both", "Abbey Road Studios crosswalk London": "indoor", "Sun Studio Memphis empty": "indoor", "Electric Lady Studio New York": "indoor", "Muscle Shoals Alabama studio": "indoor", "Criteria Studios Miami": "indoor", "Capitol Studios Los Angeles": "indoor", "Olympic Studios Barnes London": "indoor", "Hansa Tonstudio Berlin": "indoor", "Polar Studios Stockholm": "indoor", "RAK Studios London": "indoor", "Rockfield Studios Wales": "indoor", "Rockfield Quadrangle Wales": "outdoor", "Konk Studios London": "indoor", "Maida Vale Studios BBC London": "indoor", "Air Studios Lyndhurst Hall London": "indoor", "British Grove London": "both", "Metropolis London": "indoor", "Master Rock London": "both", "empty concert hall seats": "outdoor", "Madison Square Garden empty": "outdoor", "O2 Arena London empty": "both", "Radio City Music Hall empty": "both", "Royal Albert Hall stage level": "both", "Wembley Arena empty": "both", "La Cigale Paris empty": "both", "Olympia Paris empty": "both", "Zenith Paris empty": "both", "Berghain Berlin empty": "both", "Fabric London empty": "both", "Printworks London empty": "both", "Tobacco Dock London empty": "outdoor", "The Warehouse Leeds empty": "indoor", "Sub Club Glasgow empty": "both", "SWG3 Glasgow warehouse": "indoor", "live venue empty soundcheck": "both", "tour bus bunk corridor": "indoor", "backstage catering area quiet": "both", "green room pre-gig": "both", "jazz club stage between sets": "both", "Barrowland Glasgow stage": "both", "King Tut's Glasgow stage": "both", "vinyl record store aisle": "both", "vinyl pressing plant, records stacked to the ceiling": "indoor", "wall of tour posters in a back alley": "outdoor", "Latitude Festival stage dawn": "both", "festival camping field at golden hour": "outdoor", "outdoor festival crowd at sunset": "outdoor", "1970s Roland Garros clay court red dust late afternoon": "outdoor", "Wimbledon grass court morning dew empty pre-match": "outdoor", "1960s Flushing Meadows hard court crowd behind": "outdoor", "indoor tennis court 1980s green carpet empty": "indoor", "Rolland Garros press box 1980s clay below": "both", "Harlem street basketball court chain-link night 1990s": "outdoor", "1990s school gymnasium basketball finals night": "indoor", "outdoor basketball court Los Angeles sunset 1990s": "outdoor", "1980s boxing gym ring ropes overhead single light": "indoor", "Brooklyn boxing gym 1950s leather bag dust": "indoor", "Soviet sports hall gymnasium late 1970s fluorescent": "indoor", "squash court white walls echo 1970s": "outdoor", "wrestling mat gymnasium 1970s fluorescent": "indoor", "snooker hall green baize single overhead lamp": "indoor", "fencing hall épée 1970s European championship": "indoor", "Olympic velodrome track banking 1980s": "outdoor", "ice hockey rink empty practice dawn": "both", "horse racing paddock morning dew 1960s": "outdoor", "street football pitch Brazil favela evening": "outdoor", "stadium corridor tunnel pre-match concrete": "indoor", "Soviet state circus ring red spotlight 1960s": "indoor", "Soviet circus animal trainer ring 1960s": "indoor", "Moscow State Circus dressing room backstage 1970s": "indoor", "Moscow circus school practice hall": "indoor", "Depression-era big top sawdust 1930s": "both", "Depression water for elephants register 1930s": "both", "Barnum Bailey travelling circus poster backdrop 1920s": "both", "circus train car siding dawn performers": "both", "circus parade street 1920s elephants": "outdoor", "circus wagon painted carved travelling": "both", "Cirque du Soleil contemporary rig dramatic": "both", "aerial silks rig warehouse rehearsal contemporary": "indoor", "wire act high above no net ring below": "indoor", "flying trapeze platform height big top": "both", "clown alley backstage dressing tables": "both", "circus ring empty between shows sawdust": "indoor", "circus ring single spotlight performer dust": "indoor", "big top exterior night lights": "outdoor", "1950s Italian circus Fellini register outdoor": "outdoor", "big top rippling in the wind at dusk": "both", "a dusty western main street at high noon": "outdoor", "a saloon with swinging doors and a piano gone quiet": "indoor", "a canyon of red rocks at dawn, an ambush": "both", "a misty field at dawn, long grass and drifting fog": "outdoor", "a bamboo forest in falling rain": "outdoor", "a feudal village churned to mud as a storm breaks": "outdoor", "a rain-slick alley under a flickering streetlamp": "outdoor", "a detective's office striped with blind shadows": "indoor", "a rooftop in the rain above a neon city": "outdoor", "a wooden training hall of dummies and paper screens": "indoor", "a neon-lit rooftop at night": "outdoor", "a crowded market street mid-brawl": "outdoor", "a chapel full of white doves and flying splinters": "indoor", "a warehouse of splintering crates and spent shells": "indoor", "a stairwell under flashing alarm lights, boots pounding": "indoor", "a storm-tossed ship deck of swinging ropes": "outdoor", "a harbour tavern mid-brawl": "indoor", "a sea cave of treasure and torchlight": "outdoor", "a city skyline at night cut by a searchlight beam": "outdoor", "a rooftop ledge above a rain of neon": "outdoor", "a crumbling bridge mid-collapse": "outdoor", "a dust-choked highway of wrecked cars": "outdoor", "a scrap-built fortress under a blood-orange sky": "outdoor", "a salt flat crossed by armoured vehicles": "outdoor", "a night city street of screeching tyres": "outdoor", "a graffiti-covered parking structure under flickering lights": "outdoor", "a fire escape above a steaming alley": "outdoor", "a misty mountain peak above a sea of cloud": "outdoor", "a bamboo canopy high above the forest floor": "outdoor", "a courtyard of falling cherry blossom": "outdoor", "the top of a Ferris wheel above a glowing city at night": "outdoor", "waltzers spinning in a neon blur at night": "outdoor", "big wheel base looking up night": "both", "carousel horses spinning under night lights": "outdoor", "a big wheel gondola hanging high in the night": "both", "bumper cars with sparks flying overhead at night": "both", "a neon dodgems arena": "both", "the base of a helter skelter at night": "both", "a waltzer operator's platform at night": "both", "a dodgem car parked and waiting": "both", "waltzer stationary between rides": "both", "a candyfloss stall glowing pink at dusk": "outdoor", "hook-a-duck stall fairground lights": "outdoor", "a coconut shy under string lights": "outdoor", "a carnival food van selling toffee apples at dusk": "both", "a toffee apple stall in amber light": "outdoor", "a test-your-strength tower": "both", "a neon shooting gallery full of prizes": "both", "a prize stall piled high with soft toys": "both", "a cotton candy machine spinning pink": "both", "hook-a-duck water reflection lights": "both", "a neon prize wheel mid-spin": "both", "a ghost train entrance at the carnival at night": "outdoor", "hall of mirrors funfair interior": "both", "a fortune teller's caravan at the carnival": "outdoor", "inside a ghost train car in the dark": "indoor", "hall of mirrors reflection infinite": "both", "a carnival performance area with a fire eater": "both", "inside a candy-striped carnival tent": "indoor", "a carnival stage": "both", "a carnival midway at night, lit along every side": "outdoor", "a neon carnival entrance arch at night": "both", "a carnival crowd on the midway at night": "both", "a carnival ticket booth with a queue at night": "both", "carnival arc lights blazing at full night": "both", "carnival fireworks above ferris wheel": "outdoor", "a Ferris wheel reflected in a rain puddle": "outdoor", "carnival back lot behind rides": "both", "the back area of a carnival with a generator truck": "both", "the carnival workers' trailer park": "outdoor", "an empty carnival back lot in the evening": "both", "a funfair field in the afternoon, rides being set up": "both", "funfair at closing time lights going out": "both", "carnival field dawn before opening": "outdoor", "carousel empty morning after": "outdoor", "a carnival field on the last night of the season": "outdoor", "funfair entrance gates in the daytime": "both", "carnival midway dawn packing up": "outdoor", "a carnival field at first light": "outdoor", "a fairground organ playing beside the carousel": "outdoor", "a bank vault with criss-crossing laser beams": "indoor", "a museum gallery with a velvet-roped diamond": "indoor", "a jewellery store at midnight, one display glowing": "indoor", "an air duct above a glittering casino floor": "both", "a control room of blinking security monitors": "indoor", "a private bank's marble lobby after hours": "indoor", "a safe-deposit corridor with a door ajar": "indoor", "a casino floor in full roar": "both", "a high-roller room with green baize and chandeliers": "indoor", "a roulette table ringed with onlookers": "both", "a champagne bar in a grand hotel lobby": "indoor", "a penthouse suite with a city view and a hidden safe": "indoor", "a yacht deck at a billionaire's party": "both", "an opera box with a view of the target": "both", "a vintage convertible speeding along a coast road": "outdoor", "a garage of gleaming sports cars": "both", "a helicopter pad on a skyscraper roof at dusk": "outdoor", "a neon-lit tunnel with tail lights streaking": "both", "a train carriage at night with a stolen case": "both", "a speedboat cutting across a harbour at night": "outdoor", "a dockside warehouse with a waiting van": "outdoor", "a smoky back room with blueprints pinned to the wall": "indoor", "a rooftop above the city with a model of the plan": "outdoor", "a jazz bar corner booth with a conspiratorial candle": "indoor", "a workshop of gadgets and gloves": "indoor", "a diner booth at 3am with coffee and a map": "indoor", "a boxing gym office with a chalkboard plan": "indoor", "a tailor's shop with a hidden door": "indoor", "a masquerade ballroom with swirling gowns": "indoor", "a backstage dressing room full of wigs and costumes": "indoor", "a fashion show catwalk used as cover": "both", "an embassy reception under chandeliers": "both", "a gala dinner beneath a dome of lights": "both", "a film premiere on the red carpet": "both", "a ski chalet with a roaring fire": "both", "a rooftop under the stars with a suitcase of loot": "outdoor", "a beach at dawn with a jeep and champagne": "outdoor", "a private jet cabin with feet up": "both", "a balcony in Monaco overlooking the sea": "outdoor", "a fountain at night with confetti falling": "both", "an alpine pass with a convertible": "both", "a Venice canal with a water taxi at sunrise": "both", "a courtyard with a live horn band and strings of bulbs": "outdoor", "a candlelit dance hall with polished wooden floors": "indoor", "a rooftop night under string lights with a salsa band": "outdoor", "a street corner with a speaker and a gathering crowd": "outdoor", "a colourful plaza with drummers": "outdoor", "a dance hall with red velvet curtains and a mirror ball": "indoor", "a 1940s hall with a big band on stage": "indoor", "a grand ballroom with a chandelier and a sprung floor": "indoor", "a rooftop jazz terrace with lanterns": "outdoor", "an art-deco club with a checkerboard floor": "indoor", "a town hall dance with bunting": "indoor", "a vintage cruise-ship ballroom with porthole windows": "indoor", "an airport terminal turned flash mob, luggage everywhere": "both", "a library aisle with books flying": "indoor", "a rain-soaked street where everyone is dancing under umbrellas": "outdoor", "a laundromat with spinning machines and soap bubbles": "both", "a supermarket aisle at midnight with a boombox": "outdoor", "an empty swimming pool with echoing music": "both", "a concrete plaza with a speaker and a circle of dancers": "outdoor", "a graffiti-covered underpass with a cardboard floor": "both", "a rooftop dance battle at sunset": "outdoor", "a warehouse studio with a mirror wall": "indoor", "a basketball court turned dance floor at dusk": "both", "a metro station with a busker and echo": "both", "a disco with a mirror ball and a glittering floor": "both", "a neon-lit club with a smoke machine and lasers": "indoor", "a beach party at sunset with a DJ on the sand": "outdoor", "a silent disco under the stars with glowing headphones": "both", "a roller rink with disco lights and polished boards": "both", "a festival tent swaying with confetti and bass": "indoor", "a ballet studio with a barre and tall windows": "indoor", "a sun-filled rehearsal room with a wooden floor": "indoor", "a theatre stage with a spotlight and a velvet curtain": "indoor", "a dance school corridor of mirrors and posters": "indoor", "an open-air amphitheatre at golden hour": "indoor", "a quiet empty stage lit by a single bulb": "indoor", "a neon karaoke room with a glowing screen and tambourines": "indoor", "a living room game night with board games and snacks everywhere": "indoor", "a bowling alley with glowing lanes and a messy scoreboard": "outdoor", "an arcade with air hockey and claw machines": "both", "a pub quiz table with a chalkboard and pints": "both", "a pizza-night kitchen with flour everywhere": "indoor", "a battered camper van at a lookout with the doors flung open": "both", "a convertible on an open road with the radio blaring": "outdoor", "a petrol station snack run at midnight": "both", "a desert roadside with a picnic table and a cooler": "outdoor", "a ferry deck with wind in the hair and bags of crisps": "both", "a mountain pass viewpoint with a thermos and a map": "outdoor", "a go-kart track with tyre walls and a chequered flag": "both", "a trampoline park mid-air with foam pits": "outdoor", "a water park slide launching into a splash": "outdoor", "a zipline platform above a green canyon": "both", "a roller coaster front row at the top of the drop": "outdoor", "a laser-tag arena of fog and neon": "both", "a house party with fairy lights and a crowded kitchen": "indoor", "a rooftop birthday with balloons and a cake": "outdoor", "a long dinner table with candles, wine and too many dishes": "both", "a dinner-party hallway with coats piled everywhere": "indoor", "a picnic in the park with a speaker and bunting": "outdoor", "a cosy pub corner with a fire and a basket of chips": "both", "a rooftop with a skyline view and takeaway boxes": "outdoor", "a street food market with steam and string lights": "outdoor", "a thrift store with racks of silly hats": "indoor", "a photo booth with a curtain and four frames": "indoor", "a fairground carousel at dusk": "both", "a graffiti alley with a boombox and chalk": "outdoor", "a festival crowd at sunset with confetti cannons and hands in the air": "both", "a concert barrier with lights and a roaring stage": "indoor", "a street party with a brass band and flying streamers": "outdoor", "a stadium stand with flags, face paint and chanting": "both", "a rooftop pool party with neon floats and a DJ": "outdoor", "a bonfire night on the beach with fire spinners": "outdoor", "private yacht sundeck at dawn, deflated balloons and empty flutes": "both", "yacht saloon after the party, canapés and confetti underfoot": "both", "yacht back deck with a jacuzzi and floating champagne bottles": "both", "a tender speeding to shore at sunrise, glitter still on their skin": "both", "yacht galley at 4am, raiding the lobster tails": "outdoor", "yacht bow at golden hour, towels and sunglasses strewn about": "both", "a swim platform with feet dangling in the sea and a bottle of champagne": "outdoor", "a huge hotel bed with a lobster dinner on a silver tray": "both", "a penthouse bed covered in room service and champagne": "indoor", "a suite's marble bathtub with a bottle on the edge": "indoor", "a hotel balcony laid for a breakfast of caviar on toast": "both", "a four-poster bed with rumpled silk sheets and a tray of oysters": "both", "a hotel corridor with a trolley of abandoned champagne bottles": "indoor", "a private jet bedroom with croissants and sunglasses": "indoor", "a penthouse living room after the party, a toppled ice bucket": "indoor", "a mansion staircase with a trail of shoes and a tuxedo jacket": "outdoor", "a sunken lounge of cushions and half-eaten desserts": "indoor", "a billiard room at dawn, the table covered in glasses": "indoor", "a library with a chandelier and a pizza box on the antique desk": "indoor", "a ballroom emptied of guests, serving trays still full": "indoor", "a kitchen island strewn with caviar tins and a box of cereal": "indoor", "an infinity pool with a floating champagne bar": "indoor", "a villa terrace with a half-eaten brunch spread": "both", "a hot tub strung with fairy lights and a bottle in a bucket": "both", "a cabana with sunhats, tennis whites and an upturned bottle": "both", "a Riviera lawn with croquet mallets and a toppled champagne tower": "both", "a tennis bench with champagne instead of water": "both", "a private jet cabin with a caviar spread": "both", "a convertible parked on a clifftop road, champagne in the cup holders": "outdoor", "a helicopter pad at sunrise": "both", "a first-class lounge with a silver trolley of snacks": "indoor", "the open boot of a vintage car laid out as a picnic": "both", "a speedboat's seats strewn with designer bags": "outdoor", "a casino lounge at 5am, chips scattered and a loosened bow tie": "indoor", "a rooftop bar at closing time, glasses abandoned": "indoor", "a boutique after hours, trying on everything with champagne": "both", "an opera box with feet on the rail and chocolates": "both", "a gallery after-party on the floor": "indoor", "a nightclub booth at dawn, sparklers burnt out": "indoor", "a dark candlelit interior with a deep brown ground": "both", "a grand biblical scene with figures emerging from darkness": "both", "a bare winter landscape under a cold grey Dutch sky": "both", "a stone-floored room lit by a single candle": "both", "a sunlit yard with deep diagonal shadows": "both", "a tavern table in dramatic low light": "both", "a grand Spanish court room receding into shadow": "both", "a working kitchen with one bright window": "both", "airy Spanish countryside under a pale sky": "both", "a night sky over a little village of tilted rooftops": "outdoor", "a garden of enormous bouquets and a glowing moon": "outdoor", "a violinist's rooftop above the clouds": "outdoor", "a tiled-floor Dutch room lit by a left-hand window": "both", "a quiet corner with a map on the wall and a table": "both", "a window over a canal with the room in soft shadow": "both", "a mythological landscape under a stormy golden sky": "both", "a hunt with galloping horses": "both", "an allegorical interior hung with rich drapery": "both", "a wheat field under a swirling sky at noon": "both", "a night café lit by yellow gaslight": "both", "a small bedroom of tilted flat colour walls": "both", "a gold ornamental background of swirling patterns": "both", "a flat golden tree of life with scrolling branches": "both", "a patterned Viennese interior of gold and mosaic": "both", "an ochre and grey interior of fractured planes": "both", "a sparse blue-toned room with a guitar and a window": "both", "a warm terracotta circus ring in soft light": "both", "an interior of clashing patterned fabrics and wallpaper": "both", "an open blue sky with dancing figures": "both", "abstract cut-paper shapes in bright flat colour": "both", "a warm ochre wall of a Paris studio": "both", "a plain warm ground behind a reclining figure": "both", "a bare room with one chair in warm earth tones": "both", "a lush tropical clearing in flat bold colour": "both", "a hut interior with a woven mat floor": "both", "a Brittany village green in flat colour": "both", "a cabaret stage with a red glow and a dancing crowd": "both", "a cluttered intimate backstage dressing room": "both", "a lamplit café table at night": "both", "a late-night diner with a glaring fluorescent glow": "both", "a sunlit bedroom with a bare window": "both", "a white clapboard house under harsh sunlight": "both", "a mirrored infinity room of glowing lights": "indoor", "a field of giant polka-dotted pumpkins": "outdoor", "a white room blooming with red and white dots": "indoor", "a grid of four repeated panels in clashing colours": "both", "a silver foil walled factory room": "both", "a flat newsprint background in stark black and white": "both", "a comic panel with a speech bubble and dotted background": "both", "a war comic explosion in red and yellow": "both", "a giant brushstroke painted as a comic": "both", "a peeling brick wall with a stencilled rat": "both", "a seaside wall with a red balloon": "both", "a museum wall hung with a stencilled scene": "both", "an ornate floral border with a gold halo": "both", "a circular four-seasons panel with ornamental border": "both", "a theatre poster frame with space for lettering": "both", "a broadsheet page with a bold inked border": "both", "a Paris street scene in lithograph shading": "both", "an over-the-top Georgian parlour": "both", "a water lily pond with a Japanese bridge": "both", "a sunlit poppy field in soft haze": "both", "a harbour at dawn in pastel mist": "both", "a garden of giant tropical leaves and flowers": "both", "a blue house courtyard with parrots": "both", "a bed surrounded by symbols and roots": "both", "an empty desert plain under a golden sky with melted clocks": "both", "a dream landscape of floating objects and crutches": "both", "a long-shadowed beach of impossible rocks": "both", "a blue sky of white clouds above a quiet street": "both", "an ordinary room where a green apple floats": "both", "a seaside with a bird-shaped sky": "both", "a towering wave about to crash with Mount Fuji beyond": "both", "a cherry blossom bridge in flat colour": "both", "a snowy village under a pale sky": "both", "a scrawled graffiti ground with handwritten words": "both", "a crowded canvas of crowns and symbols": "both", "an orange and blue background with crossed-out text": "both", "a bright flat colour background with radiating lines": "both", "a dance floor of dancing outlines": "both", "a subway-wall style chalk drawing": "both", "an Art Deco skyline of silver skyscrapers": "both", "a sleek open-top car in gleaming chrome": "both", "a night terrace of geometric shadows": "both", "a hazy blue mountain landscape behind a balcony": "both", "a rocky grotto in soft light": "both", "a plain dark ground with delicate shadows": "both", "a sunlit garden party under dappled leaves": "outdoor", "a Parisian cafe terrace in the golden hour": "indoor", "a riverside dance floor strung with lanterns": "outdoor", "a green hill under towering clouds and a breeze": "both", "a small seaside town with a train running on the water": "both", "a forest clearing of glowing spirits": "both", "a gold mosaic apse under a starry dome": "both", "a jewelled arch with peacocks and vines": "both", "a church wall of blue and gold tiles": "both", "a river of floating flowers in dense detail": "both", "a tapestried medieval chamber": "both", "a woodland glade of ivy and wildflowers": "both", "a warm 1950s kitchen with a family table": "both", "a small-town soda fountain counter": "both", "a front porch on a sunny afternoon": "both", "a clear-sky harbour with a steamship": "both", "a desert of flat yellow sand and a tiny plane": "both", "a busy cobbled European street in neat colour": "both", "Paris fashion week backstage Palais Royal": "both", "empty runway post-show dust settling": "outdoor", "Milan Brera showroom white space": "both", "studio white cyc wall full-length": "indoor", "New York garment district loft": "both", "Lagos Lagos Fashion Week backstage": "both", "Copenhagen show space industrial": "both", "Berlin show space former power plant": "both", "Shanghai former factory show space": "indoor", "Brooklyn Navy Yard show space": "outdoor", "BFI Southbank show London": "both", "Barbican Centre show London": "both", "Roundhouse show London": "both", "Birmingham Custard Factory show": "indoor", "Manchester Victoria Warehouse show": "indoor", "Glasgow SWG3 show": "both", "Lisbon LX Factory show": "indoor", "Barcelona Palo Alto show": "both", "London Somerset House courtyard show": "outdoor", "Palais de Tokyo Paris show": "both", "Grand Palais Paris interior nave": "indoor", "Louvre Cour Carrée show Paris": "both", "Guggenheim rotunda show New York": "both", "Whitney Biennial adjacent show": "both", "MoMA garden show New York": "outdoor", "Tate Modern Bankside show London": "both", "V&A Cromwell Road steps London": "outdoor", "Natural History Museum London show": "both", "Edinburgh Dovecot Studios show": "indoor", "Dublin National Museum show": "both", "Seoul DDP show exterior": "outdoor", "Tokyo Rainbow Bridge show exterior": "outdoor", "Champs-Elysées midnight show": "both", "Eiffel Tower platform show Paris": "both", "Versailles garden show Paris": "outdoor", "Uffizi Piazzale Michelangelo show Florence": "both", "Colosseum exterior show Rome": "outdoor", "Hudson Yards public show New York": "outdoor", "Met Stairs show New York": "both", "BAFTA 195 Piccadilly show London": "both", "Selfridges rooftop show London": "outdoor", "Fashion East venue London": "both", "Goldsmiths show London": "both", "Central Saint Martins BA show": "both", "RCA show London": "both", "LCF MA show London": "both", "seamless white paper backdrop studio infinity curve": "indoor", "seamless black paper backdrop studio infinity curve": "indoor", "seamless mid-grey paper backdrop studio": "indoor", "seamless cream paper backdrop studio": "indoor", "seamless pale blush paper backdrop studio": "indoor", "seamless forest green paper backdrop studio": "indoor", "seamless dusty blue paper backdrop studio": "indoor", "seamless burgundy paper backdrop studio": "indoor", "bare off-white plaster studio wall textured": "indoor", "raw concrete studio wall exposed aggregate": "indoor", "painted brick interior studio wall white": "indoor", "dark painted studio wall charcoal matte": "indoor", "hand-painted grey muslin backdrop studio": "indoor", "hand-painted white-to-dark graduated muslin studio": "indoor", "cream linen textured backdrop studio": "indoor", "dark velvet fabric backdrop studio deep black": "indoor", "raw canvas unpainted backdrop studio neutral": "indoor", "draped silk fabric backdrop studio ivory": "indoor", "torn edge paper backdrop studio textured white": "indoor", "layered fabric draped backdrop studio improvised dark": "indoor", "white painted studio floor with white backdrop seamless": "indoor", "black painted studio floor with black backdrop seamless": "indoor", "light wood studio floor with white backdrop": "indoor", "dark wood studio floor with dark backdrop": "indoor", "white studio floor posing platform raised": "indoor", "plain wooden stool studio white backdrop": "indoor", "director's chair canvas studio grey backdrop": "indoor", "mid-century posing chair studio neutral backdrop": "indoor", "chaise longue upholstered studio white backdrop": "indoor", "chaise longue upholstered studio dark backdrop": "indoor", "a white studio at floor level": "indoor", "minimal white cube set studio": "indoor", "minimal black plinth set studio": "indoor", "clear perspex block prop studio white backdrop": "indoor", "seamless silver reflective backdrop studio": "indoor", "seamless gold reflective backdrop studio warm": "indoor", "frosted perspex panel backlit studio white glow": "indoor", "coloured gel background studio deep blue": "indoor", "coloured gel background studio deep red": "indoor", "split gel backdrop in hot pink and electric blue": "indoor", "saturated yellow backdrop with a hard graphic shadow": "indoor", "rainbow gel wash across a white cyc": "indoor", "green and magenta gel crossfire on a dark set": "indoor", "a 1970s living room set with shag carpet and a lava lamp": "indoor", "a retro diner booth built on the studio floor": "indoor", "a striped circus-tent set with a single spotlight": "indoor", "a hall of draped red velvet curtains": "indoor", "a pastel inflatable set of giant soft shapes": "indoor", "a wall of stacked vintage televisions flickering": "indoor", "a faux-marble staircase set with a gold balustrade": "indoor", "a black set with a confetti cannon mid-burst": "indoor", "a white cyc with a wind machine and flowing fabric": "indoor", "a haze-filled black set cut by a single beam of light": "indoor", "a set drenched in a curtain of falling droplets": "indoor", "a coloured powder cloud against a clean backdrop": "indoor", "a bubble machine filling a pastel set": "indoor", "a hanging foil curtain shimmering": "indoor", "studio wall mirror full length floor to ceiling": "indoor", "a mirrored room reflecting them endlessly": "indoor", "a Hollywood glamour set with a velvet sofa and champagne": "indoor", "a boudoir set with lace curtains and a vanity mirror": "indoor", "a black-and-white checkerboard floor with a single chair": "indoor", "a wall of glowing neon tubes in solid colour": "indoor", "daguerreotype studio 1850s painted backdrop column": "indoor", "early photography studio plate camera 1850s": "indoor", "Victorian parlour formal sitting 1860s": "both", "Victorian conservatory glass light 1860s": "both", "cyanotype portrait early experimental": "both", "Victorian photographer studio painted garden backdrop": "indoor", "Victorian cabinet card studio velvet chair": "indoor", "Victorian studio painted landscape backdrop": "indoor", "Edwardian seaside portrait studio pier": "indoor", "Edwardian country house drawing room formal": "indoor", "Edwardian portrait studio electric light early": "indoor", "sepia toned portrait formal studio": "indoor", "1920s glamour portrait studio dramatic light": "indoor", "1930s Hollywood studio portrait backdrop": "indoor", "1920s art deco portrait studio": "indoor", "1930s press photograph studio flash": "indoor", "1930s documentary press photograph street": "outdoor", "1940s studio portrait wartime formal": "indoor", "1940s press photo studio flash powder": "indoor", "1940s railway platform homecoming platform station": "both", "1940s family portrait studio Sunday best": "indoor", "large format studio portrait 1940s sharp": "indoor", "black and white film portrait studio grain": "indoor", "1950s colour portrait studio Kodachrome": "indoor", "1950s suburban garden snapshot summer": "outdoor", "1950s school portrait individual backdrop": "indoor", "1950s department store portrait studio": "indoor", "1950s news agency portrait flash": "both", "medium format portrait studio sharp": "indoor", "1960s portrait studio soft focus colour": "indoor", "1960s snapshot garden party Kodak": "outdoor", "1960s photobooth strip four frames": "both", "1960s news photograph street candid": "outdoor", "1960s photojournalism candid street": "outdoor", "colour slide transparency 1960s portrait": "both", "1970s Polaroid instant kitchen casual": "indoor", "1970s family portrait velvet studio backdrop": "indoor", "1970s snapshot holiday beach Kodak": "outdoor", "1970s school photograph class outdoor": "indoor", "1970s documentary portrait natural light": "both", "instant Polaroid border white portrait": "both", "1980s portrait studio laser background": "indoor", "1980s snapshot disposable camera party": "both", "1980s passport photograph strip booth": "both", "1980s wedding portrait formal studio": "indoor", "35mm film grain portrait casual snapshot": "both", "1990s disposable camera snapshot casual": "both", "1990s portrait studio soft focus": "indoor", "1990s photobooth mall strip": "both", "1990s school portrait blue gradient backdrop": "indoor", "early 2000s digital camera party low resolution": "both", "2000s photo print kiosk portrait": "both", "2000s candid phone photograph first generation": "both", "2010s instagram square portrait early": "outdoor", "roller disco rink under a mirror ball": "both", "1970s disco floor lit from below": "both", "roller rink snack bar with checkerboard tiles": "indoor", "skate shop wall of neon wheels and posters": "indoor", "retro bowling alley with glowing scoreboards": "outdoor", "1970s conversation pit lounge with shag carpet": "indoor", "velvet rope entrance of a glittering nightclub": "indoor", "neon arcade lined with glowing cabinets": "both", "80s shopping mall fountain with potted palms": "indoor", "mall food court under skylights": "outdoor", "record and cassette shop with walls of tapes": "indoor", "video rental store aisle of VHS covers": "indoor", "photo booth at the mall entrance": "indoor", "mini-golf course with neon obstacles": "both", "drive-in movie lot with a giant screen": "both", "1950s diner booth with a jukebox": "indoor", "convertible parked under a neon motel sign": "outdoor", "sock hop gym with streamers": "indoor", "malt shop counter with striped awnings": "indoor", "tailfin car on an empty desert road": "outdoor", "vintage gas pump forecourt at sunset": "both", "90s sitcom-style living room with a plaid couch": "indoor", "teen bedroom plastered with posters": "indoor", "slumber party in a fairy-lit bedroom": "indoor", "stairwell covered in rave flyers": "both", "internet cafe with chunky monitors": "indoor", "Y2K mall escalator under glitter lights": "both", "skate park with 90s graffiti": "outdoor", "swinging-sixties London street with a phone box": "outdoor", "mod scooter rally on a seafront": "outdoor", "go-go club with a checkerboard floor": "indoor", "psychedelic poster-covered flat": "both", "record shop listening booth": "indoor", "Carnaby-style boutique with mini-skirts": "both", "hippie van parked in a flower field": "outdoor", "atomic-age living room with a starburst clock": "indoor", "retro-futurist diner with chrome and neon": "both", "world's fair pavilion with a silver rocket": "both", "showroom of glowing television sets": "indoor", "suburban lawn party with a transistor radio": "both", "vintage airport lounge with tulip chairs": "indoor", "a 1969 mission control room of glowing consoles and cigarette smoke": "indoor", "a flight control floor at the moment of success": "both", "a control room doorway lit by the big screen's glow": "indoor", "a grey cratered lunar plain under a black sky": "outdoor", "a lander's leg and long shadows on grey dust": "both", "a ridge of grey dust with a small planted flag": "outdoor", "a cramped space station module crowded with cables": "indoor", "a module wall of laptops and floating tools": "indoor", "a sleeping nook of bags clipped to the wall": "indoor", "a pre-launch suit-up room with white suits on racks": "indoor", "a gantry walkway to a towering rocket at dawn": "outdoor", "a crew van beside the launch pad in pale light": "outdoor", "a station cupola window with Earth glowing blue below": "both", "a dome of windows over the curve of the planet": "both", "a porthole at sunrise over a vast ocean": "outdoor", "a 1960s canteen of formica tables and trays": "indoor", "a suburban backyard barbecue near the space centre": "outdoor", "a motel pool near the launch site at dusk": "both", "a huge training pool holding a submerged station mock-up": "indoor", "a centrifuge room with a giant spinning arm": "indoor", "a simulator cabin of switches and dials": "indoor", "a windswept Soviet launch site on the steppe": "outdoor", "a cosmonaut dressing room of heavy orange suits": "indoor", "a steppe railway with a rocket rolling out at dawn": "outdoor", "an orange capsule bobbing in a calm ocean": "outdoor", "a navy recovery ship deck at sunrise": "outdoor", "a helicopter pad above a blue sea": "outdoor", "a sleek white capsule interior with a huge window": "indoor", "a launch viewing lounge of glass and screens": "indoor", "a desert spaceport hangar at dawn": "indoor", "room floating in open sky above clouds": "both", "staircase descending into ocean depth": "both", "bed floating in dark space": "both", "moon on ground everyone else ignores": "both", "a window in an underground ceiling with the sun shining through": "both", "a horizon so close you can walk up to it": "both", "sky below feet walking on clouds solid": "both", "a sky with two moons of different sizes": "both", "corridor of infinite identical doors": "both", "library with books falling upward slowly": "both", "kitchen with ocean instead of floor": "both", "office with desert instead of carpet": "both", "train arriving through bedroom wall": "both", "telephone booth inside out ringing": "both", "a spiral staircase that goes up and down at once": "both", "window looking at same room from inside": "both", "door knob too large to turn reasonable": "both", "forest growing on ceiling roots up": "both", "a field of house-sized flowers": "both", "door in middle of open field nowhere": "both", "a wedding beneath the water, everyone somehow dry": "both", "eye looking back from pond surface": "both", "a tree growing sideways, defying gravity": "both", "rain falling upward": "both", "snow falling in one spot only precision": "both", "an enormous clock face you can walk on": "both", "mirror room reflecting into infinity": "both", "a painting you can step into": "both", "shadows that fall in the wrong direction": "both", "melting clocks all showing different times": "both", "a crowd all moving in one direction": "both", "two of the same place at the same time": "both", "echo of selves visible slight delay": "both", "objects frozen mid-fall": "both", "a full-size chessboard landscape": "both", "city inverted above head walking": "both", "mouth of cave that is a face enormous": "both", "hands visible not the body they belong": "both", "animals behaving like people": "both", "architecture bending around you": "both", "punk DIY basement show crowd pressed against a tiny stage": "indoor", "punk gig mosh pit crowd surfers hands in the air": "indoor", "squat house gig graffiti walls mattress on the floor": "indoor", "free party warehouse rave strobe lasers packed dance floor": "indoor", "field rave at sunrise speaker stack dancers in silhouette": "outdoor", "railway arch rave smoke machine green lasers": "both", "huge mural wall mid-paint scaffolding and spray cans below": "outdoor", "alley wheatpaste posters peeling in layers at night": "outdoor", "graffiti hall of fame wall colourful legal wall": "outdoor", "grrrl punk gig tiny venue crowd singing along sweaty": "indoor", "zine fair folding tables tote bags colourful": "indoor", "photocopier shop at 2am copying flyers": "indoor", "record fair hall crates stacked wall to wall": "indoor", "basement record shop crates floor to ceiling gig posters": "indoor", "flea market vinyl stall morning crates in the sun": "outdoor", "street cipher circle crowd ring boombox night": "outdoor", "cardboard breakdance floor park jam crowd ring": "outdoor", "90s block party fire hydrant sprinkler summer": "outdoor", "lowrider car meet car park night chrome and candy paint": "outdoor", "boulevard cruising lowriders slow at sunset": "outdoor", "hydraulics hop contest crowd cheering": "outdoor", "goth club fog machine dance floor candelabras": "indoor", "a goth picnic among old stone ruins at dusk": "outdoor", "dark fashion shop corset rack velvet curtains": "indoor", "seafront promenade scooters lined up mod rally": "outdoor", "ska club checkerboard floor skanking crowd": "indoor", "scooter rally campsite Union Jack sunset": "outdoor", "tattoo convention hall booths buzzing machines": "indoor", "tattoo studio flash walls neon sign buzzing": "indoor", "tattoo chair mid-session artist leaning in": "indoor", "roller derby bout track jammers pack blur crowd": "indoor", "roller rink disco ball neon retro": "indoor", "roller derby locker room helmets pads and tape": "indoor", "concrete skate bowl DIY under a bridge covered in graffiti": "outdoor", "street skate spot handrail and stairs at dusk": "outdoor", "skate park pool coping floodlit night": "outdoor", "towering speaker stack sound system carnival street bass": "outdoor", "pirate radio rooftop aerial city night": "outdoor", "dub dance basement sound system dripping ceiling": "indoor", "rooftop leap gap between buildings city sunrise": "outdoor", "concrete steps urban parkour spot at night": "outdoor", "construction site scaffold climb at dusk": "outdoor", "backyard wrestling ring in a car park makeshift ropes crowd": "outdoor", "lucha libre arena masks ring crowd roaring": "indoor", "basement wrestling ring plastic chairs fairy lights": "indoor", "tiled underpass busker crowd echoing walls": "both", "busy pedestrian street busking crowd hat on the ground": "outdoor", "open air market street band improvised dance": "outdoor", "after-hours queer bar glitter disco ball packed floor": "indoor", "drag show stage glitter curtain audience roaring": "indoor", "bar back door smoking area rainbow neon sign": "outdoor", "northern soul all-nighter ballroom talc on the floor": "indoor", "1970s northern soul hall spin and drop dancers": "indoor", "soul club basement wooden dance floor sweat": "indoor", "rockabilly dance hall jive floor bunting": "indoor", "greaser car meet neon diner forecourt": "outdoor", "vintage car show pomade and flames paintwork": "outdoor", "ballroom competition runway judges panel glitter spotlight": "indoor", "queer ballroom house category walk packed audience": "indoor", "backstage ballroom dressing room mirrors sequins": "indoor", "a vast cave glowing electric blue": "both", "a luminous sea bay glowing at night": "outdoor", "a crystal cave of giant glittering geodes": "both", "a Victorian camp under strange towering trees": "outdoor", "a canvas tent lit by lantern beside a vast skeleton": "indoor", "a map table at the edge of the known world": "both", "a sunken city of coral-covered columns": "both", "a deep sea vent field of glowing creatures": "outdoor", "a flooded cave of impossible blue darkness": "both", "a jungle clearing with a giant footprint filling with water": "outdoor", "a canopy hung with an enormous woven nest": "outdoor", "a riverbank scattered with giant eggshell": "outdoor", "a jungle temple strangled by roots and vines": "outdoor", "a cloud-forest city of terraces in mist": "outdoor", "a library cave of ancient books and dripping water": "indoor", "a chain of floating rock islands above the clouds": "outdoor", "a sky island with waterfalls pouring into nothing": "outdoor", "a rope bridge between drifting rocks": "outdoor", "a waterfall pouring upward into the sky": "outdoor", "a huge door carved into a cliff of ancient stone": "outdoor", "a vertical forest hanging from a cliff": "outdoor", "a volcano crater glowing with rivers of lava": "outdoor", "a glacier cave of blue ice and cracking sounds": "outdoor", "a thermal pool of steaming turquoise water": "both", "a polar ice shelf under swirling green light": "outdoor", "a high mountain ridge above the clouds": "outdoor", "a white-out camp of tents half-buried in snow": "indoor", "an immense cavern with a tiny glowing city far below": "both", "a cave wall of animated ancient paintings": "both", "an underground ocean under a roof of stalactites": "outdoor", "a 1950s laboratory glowing neon green": "indoor", "a mad scientist's laboratory of bubbling tubes": "indoor", "an underground bunker lit by red emergency lights": "indoor", "a crumbling mansion at night": "outdoor", "a vintage observatory dome at night": "indoor", "a clock tower in a night storm": "both", "basement stairs lit by a single bulb": "indoor", "a 1950s suburban basement den at night": "indoor", "a flickering corridor of an abandoned space station": "indoor", "an alien landscape under a painted sky": "outdoor", "a retro B-movie spaceship control room": "both", "a retro rocket on its launch pad": "outdoor", "the blinking command deck of a retro alien mothership": "indoor", "a smoking crater around a crashed UFO": "both", "a restricted desert test site with warning signs": "outdoor", "research station arctic storm outside": "indoor", "a radio tower blinking red at night": "both", "suburban house at night exterior one light on": "outdoor", "a 1950s American street at night, something approaching": "both", "a deserted small-town main street at night": "both", "a trailer park at night with a single porch light": "outdoor", "an isolated rural gas station at night": "outdoor", "a 1960s diner glowing under fluorescent light": "indoor", "motel room at night single lamp": "both", "a roadside motel under a neon sign at night": "both", "bowling alley at night empty": "indoor", "bowling alley night creature in shadows 1950s": "both", "a high-school gym on prom night, a monster gate-crashing": "indoor", "school corridor at night lockers": "indoor", "drive-in movie screen at night": "outdoor", "drive-in car park night": "both", "a fog-covered graveyard lit by torches": "outdoor", "a dark forest lit by torches": "both", "swamp at night fog mist": "outdoor", "a foggy cave entrance at night": "outdoor", "corn field at night path through": "outdoor", "a forest clearing strung with a giant glittering spider web": "indoor", "a carnival haunted house entrance": "both", "a neon Ferris wheel at a night carnival": "outdoor", "a funfair ghost train entrance at night": "both", "a theatre balcony under a single spotlight": "indoor", "a factory at night lit by a green emergency exit sign": "both", "power plant cooling towers at night": "outdoor", "a floodlit quarry at night": "outdoor", "a warehouse district at night under one lamp": "indoor", "rooftop at night city glow below": "outdoor", "a laboratory corridor under flashing red alarms": "indoor", "a rural highway at night, headlights approaching": "outdoor", "beach at night bonfirelight": "outdoor", "pier at night fog horn": "outdoor", "a lighthouse beam cutting through night fog": "outdoor", "an old mill at night": "both", "church at night single candle interior": "indoor", "a cramped submarine interior in red light": "indoor", "a marble palace on Mount Olympus above the clouds": "both", "a golden banquet hall of the gods, laurel and wine": "indoor", "a sunlit amphitheatre carved into a hillside": "indoor", "a temple of white columns at the edge of the sea": "outdoor", "a laurel-lined chariot road in the sky": "outdoor", "an olive grove at dawn with a glowing oracle": "both", "a great hall of Valhalla with a roaring fire": "indoor", "the rainbow bridge Bifrost over the clouds": "outdoor", "a longship cutting through a golden sea": "outdoor", "a frozen fjord under a glowing aurora": "both", "a mead hall with carved pillars and feasting": "indoor", "a mountain peak crowned with a shining runestone": "outdoor", "Camelot's great hall with a round table": "indoor", "an enchanted forest clearing with a sword in a stone": "outdoor", "a castle tower at sunset, banners flying": "both", "a jousting field with colourful pavilions": "outdoor", "a misty lake with a hand holding a sword": "outdoor", "a fairy-lit orchard of Avalon": "outdoor", "a golden temple of the sun on the Nile at dawn": "both", "a desert palace of lanterns and silk": "outdoor", "a garden of fountains and jewel-coloured tiles": "outdoor", "a mountain monastery above a sea of clouds": "outdoor", "a pagoda palace of red lacquer and gold": "both", "a lotus lake before a glowing shrine": "outdoor", "a stepped sun temple of gold and jade at sunrise": "both", "a jungle citadel crowned with feathers": "both", "a Celtic hill fort under a rainbow": "both", "a stone circle alive with fireflies": "both", "a faerie mound glowing from within": "both", "a sea cave of mermaids and pearls": "outdoor", "the back of a great dragon above the clouds": "both", "a mountain of glittering treasure": "outdoor", "a floating island of waterfalls": "outdoor", "the gates of a city in the sky": "outdoor", "a moonlit crown of cloud with a phoenix nest": "both", "a rainbow-lit cave of crystals": "both", "a beanstalk spiralling into the clouds toward a castle": "both", "a giant's table with an enormous fork and a candle tall as a tower": "both", "a cloud village of rope bridges and floating lanterns": "outdoor", "a hot-air balloon basket drifting through a golden sunrise": "both", "a clifftop of enormous pumpkins and giant sunflowers": "outdoor", "a staircase made of giant stacked books": "both", "a goblin market of glowing jars and hanging lanterns": "outdoor", "a witch's kitchen with bubbling cauldrons and flying brooms": "indoor", "a crooked potion shop with shelves of sparkling bottles": "indoor", "a midnight library of floating books": "indoor", "a mirror maze that bends light into rainbows": "both", "a lantern-lit bazaar of enchanted trinkets": "both", "a dragon's cave of glittering treasure and curls of smoke": "both", "a castle courtyard with a banner storm and cheering crowds": "outdoor", "a drawbridge as a great shadow passes overhead": "outdoor", "a mountain pass with an ancient stone dragon statue": "outdoor", "a jousting field of thundering hooves and flags": "outdoor", "a tower top with the dragon circling in a fiery sunset": "both", "a pirate ship deck in a gale of spray and sails": "both", "a flying ship sailing above a sea of clouds": "outdoor", "a mermaid lagoon with glowing shells and coral towers": "both", "a lighthouse on a storm-lashed rock beaming across the waves": "both", "a treasure island beach with a map-marked X": "outdoor", "a cave of glowing crystals beneath the waves": "both", "an ice palace of glittering towers and snow-blown banners": "both", "a snowy forest with a runaway sleigh and a lantern": "outdoor", "a frozen lake rink of mirrored light": "outdoor", "a polar night of dancing aurora over a village": "outdoor", "a snow-laden bridge beside a waterfall frozen midair": "outdoor", "a snow cave of glowing ice": "both", "a candle-lit ballroom with a thousand floating lights": "indoor", "a turret room of books and a spiral stair": "indoor", "a banquet hall of golden goblets and living candelabra": "indoor", "a rose-covered balcony above a misty valley": "outdoor", "a clock-tower with giant spinning gears": "both", "a secret garden door in a high wall": "outdoor", "candlelit restaurant table for two red roses": "indoor", "restaurant window table rain outside candlelight": "indoor", "restaurant bar waiting evening dressed up": "indoor", "a small neighbourhood restaurant on an intimate evening": "indoor", "table for two empty setting waiting": "both", "a restaurant doorway in the evening, guests arriving dressed up": "indoor", "a rooftop restaurant with a city view in the evening": "indoor", "an intimate corner of a wine bar in the evening": "both", "a Paris bridge hung with love padlocks, the city glowing beyond": "outdoor", "a bridge with city lights reflected in the water below": "outdoor", "a harbour in the evening, lights reflected in the water": "outdoor", "an apartment balcony above the city lights": "both", "a cinema queue on a cold evening": "both", "a simple home dining table lit by candles": "indoor", "a home sofa in the evening with candles and wine": "indoor", "a home kitchen in the evening, dinner in progress": "indoor", "a dining room set for a special occasion with candles": "indoor", "a hotel room strewn with rose petals and champagne": "indoor", "a table with a valentine card and envelope in the morning light": "both", "a kitchen table with heart-shaped pancakes at breakfast": "indoor", "bedroom morning light flowers on bedside": "indoor", "a letterbox with a valentine card poking out, found in the morning": "both", "a writing desk under a lamp, a valentine card half written": "both", "a doorstep with a bouquet of red roses delivered in the evening": "outdoor", "a doorstep in the evening, flowers in hand": "outdoor", "a florist's shop in the morning, buckets of red roses": "both", "a flower market in the morning, heaps of red roses": "outdoor", "a park bench on a crisp winter afternoon": "outdoor", "park winter afternoon hand in hand": "outdoor", "a café window seat on a rainy afternoon": "indoor", "a spring garden in bloom in the morning sunlight": "outdoor", "a garden path lined with spring flowers": "outdoor", "a garden gate on a spring morning": "outdoor", "porch steps with spring flowers on a morning": "outdoor", "a park in spring, flowers blooming in the afternoon": "outdoor", "a garden bench among spring flowers": "outdoor", "a garden table laid for a spring lunch": "outdoor", "a home garden at golden hour in spring": "indoor", "a conservatory full of morning light and spring flowers": "both", "a bedroom with a breakfast tray and flowers in the morning": "indoor", "a kitchen table with a bouquet on a Sunday morning": "indoor", "a front door with flowers delivered in the morning": "outdoor", "a kitchen with flowers in a vase in the morning light": "indoor", "a bedroom in the morning light with flowers at the bedside": "indoor", "sunday morning light through window flowers": "both", "a dining table set for a Sunday spring lunch": "both", "a restaurant on a spring Sunday afternoon": "indoor", "café sunday morning flowers on table": "indoor", "a living room in the spring afternoon light with flowers": "indoor", "a florist's shop in the morning, buckets of spring flowers": "both", "fireworks over city harbour night": "outdoor", "a rooftop with fireworks over the city at night": "outdoor", "a park crowd under fireworks at night": "indoor", "a lake with fireworks reflected at night": "outdoor", "a lake dock under fireworks at night": "outdoor", "a bridge with fireworks over the city": "outdoor", "pier end fireworks over water night": "outdoor", "a small-town parade down Main Street": "outdoor", "a small-town Main Street hung with flags and bunting": "outdoor", "a small-town bandstand in the afternoon": "both", "small-town church steps in the afternoon": "indoor", "a park full of flags in the afternoon": "outdoor", "a backyard barbecue hung with flag bunting": "both", "a suburban porch with a flag in the evening": "outdoor", "a suburban backyard pool in the afternoon": "both", "a small-town baseball field in the afternoon": "outdoor", "beach bonfire fourth of july night": "outdoor", "fairground fourth of july afternoon": "both", "a carnival midway on the Fourth in the afternoon": "outdoor", "a beach at sunset with flags flying": "outdoor", "the Zócalo in Mexico City on Independence night": "both", "a town plaza under fireworks on Independence night": "outdoor", "a cathedral facade lit green, white and red": "both", "a colonial town square under fireworks": "outdoor", "a cathedral ringing its bells on Independence night": "both", "a provincial plaza de armas in the evening": "outdoor", "a charro arena where escaramuza riders gallop": "both", "a traditional charreada arena in the afternoon": "both", "a market of stalls on Independence Day": "both", "traditional feast table day of independence": "both", "market stalls full of Mexican crafts": "outdoor", "a traditional kitchen preparing the Independence feast": "indoor", "a town square with a mariachi band in the evening": "outdoor", "a plaza with a folk dance performance": "outdoor", "a parade in traditional dress along the main street": "outdoor", "a plaza full of waving Mexican flags": "outdoor", "a colonial hacienda courtyard in the evening": "both", "a small village plaza on Independence morning": "outdoor", "a colonial archway hung with green, white and red bunting": "both", "a mountain village celebrating Independence in the afternoon": "both", "a steamy kitchen on Thanksgiving morning": "indoor", "a kitchen table with morning coffee, Thanksgiving preparations under way": "indoor", "a supermarket on Thanksgiving eve, a last-minute shop": "both", "an autumn farm stand heaped with harvest": "outdoor", "kitchen sink washing up thanksgiving evening": "indoor", "a Thanksgiving table laden with harvest decorations": "both", "a dining room with the Thanksgiving table set": "indoor", "a dining table with the places set, waiting for guests": "both", "a dining room with candles on Thanksgiving evening": "indoor", "living room after dinner thanksgiving evening": "indoor", "a front porch with golden autumn leaves": "outdoor", "a front door with an autumn wreath": "outdoor", "a backyard on Thanksgiving afternoon, a football game under way": "both", "an autumn park path on Thanksgiving afternoon": "outdoor", "backyard bonfire after thanksgiving evening": "both", "a quiet neighbourhood street on Thanksgiving morning": "both", "a city parade crowd on Thanksgiving morning": "outdoor", "a small-town Thanksgiving parade": "outdoor", "an airport arrivals hall, a Thanksgiving reunion": "both", "a family living room with the football on, Thanksgiving afternoon": "indoor", "a porch lined with glowing carved pumpkins at night": "outdoor", "a suburban street full of trick-or-treaters at night": "outdoor", "porch steps lined with carved pumpkins in the evening": "outdoor", "a front door draped in cobwebs at night": "outdoor", "a street closed to cars for trick-or-treating": "outdoor", "a porch lit only by jack-o'-lanterns": "outdoor", "a decorated haunted house at night": "outdoor", "a Halloween-decorated cemetery under the moon": "outdoor", "a graveyard wreathed in fog-machine mist": "both", "a hayride field at night, lanterns swinging": "outdoor", "a corn maze lit by torches at night": "outdoor", "a foggy street glowing orange on Halloween night": "outdoor", "a field bonfire on Halloween night": "outdoor", "a crowded Halloween costume party": "indoor", "a night parade of Halloween costumes": "outdoor", "an apple-bobbing tub at a Halloween party": "indoor", "a Halloween disco full of costumes": "both", "a daytime school Halloween parade": "indoor", "an orange-lit Halloween market at night": "outdoor", "a Halloween funfair glowing orange at night": "outdoor", "a Day of the Dead altar with marigolds, candles and photographs": "both", "a home altar with photographs, candles and marigolds": "indoor", "a community altar of photographs and flowers": "both", "a home ofrenda set with photographs of loved ones": "indoor", "a town plaza with a community altar": "outdoor", "a colonial church decorated with marigolds at night": "indoor", "a marigold path lit by candles in a night procession": "outdoor", "a decorated grave glowing with marigolds and candles": "outdoor", "a cemetery glowing with thousands of candles and marigolds": "outdoor", "a family gathering by candlelight": "outdoor", "a path of marigold petals lined with candles": "outdoor", "a Day of the Dead street parade in costume at night": "outdoor", "an elaborate calavera parade float in the street at night": "indoor", "a candlelit street procession in elaborate costumes": "indoor", "a Day of the Dead performance in the plaza": "outdoor", "a traditional dance in the plaza": "outdoor", "a market of stalls heaped with marigolds": "outdoor", "a market of Day of the Dead crafts": "both", "a workshop table of sugar skulls being decorated": "indoor", "a workshop making paper marigolds": "indoor", "a warm room lit by Christmas tree lights at night": "indoor", "a fireplace hung with stockings on Christmas Eve": "indoor", "a living room on Christmas morning, wrapping paper everywhere": "indoor", "a bedroom at first light on Christmas morning": "indoor", "a snowy house outlined in Christmas lights": "outdoor", "a snowy town street strung with Christmas lights": "outdoor", "a shop window glowing with Christmas lights in the snow": "outdoor", "a quiet snowy landscape on Christmas Day": "outdoor", "a Christmas tree farm in the snow, choosing a tree": "outdoor", "a Christmas market stall with mulled wine and twinkling lights": "outdoor", "a night of carol singing by lantern light": "outdoor", "an outdoor Christmas fair of lit stalls": "outdoor", "a candlelit church on Christmas Eve": "indoor", "a candlelit chapel on Christmas Eve": "indoor", "a warm pub with a fire on Christmas Eve": "indoor", "a steamy kitchen on Christmas morning": "indoor", "a formal Christmas table set with candles": "both", "a Christmas dinner table full of family": "both", "a train station at Christmas, a joyful reunion": "outdoor", "an airport arrivals hall at Christmas, a reunion": "outdoor", "a rooftop with a city view as the midnight countdown begins": "outdoor", "a rooftop gathering under the city glow at midnight": "outdoor", "a penthouse with fireworks beyond the glass at the midnight toast": "outdoor", "a bridge with fireworks reflected in the river at midnight": "outdoor", "a harbour with fireworks reflected in the water at midnight": "outdoor", "a ballroom counting down to midnight with champagne": "indoor", "a house party counting down to midnight": "indoor", "a pub crowd at the stroke of midnight": "indoor", "a formal hotel bar at midnight on New Year's Eve": "indoor", "a theatre performance reaching midnight on New Year's Eve": "indoor", "a glamorous casino counting down to midnight": "indoor", "a restaurant toasting midnight with champagne": "indoor", "a packed city square counting down to midnight": "outdoor", "a city street crowded with fireworks at midnight": "outdoor", "a public square beneath a giant countdown clock": "indoor", "a city park crowded for midnight fireworks": "outdoor", "a beach bonfire at midnight on New Year's Eve": "outdoor", "a quiet home at midnight with champagne": "indoor", "a cold riverside with fireworks at midnight": "outdoor", "a quiet New Year's morning at dawn, confetti still on the ground": "both", "a home glowing with Diwali lights and lanterns in the evening": "indoor", "a home prayer room lit with candles": "indoor", "a drawing room decorated for Diwali": "indoor", "a Diwali table of offerings": "both", "a warm family home gathered for Diwali": "indoor", "a community hall strung with Diwali lights": "both", "a doorstep of lit diyas and rangoli at night": "outdoor", "a doorstep with a freshly made rangoli in the morning": "outdoor", "a street rangoli competition in the morning": "outdoor", "balcony diyas lit city lights below diwali": "both", "market diwali sweets and lights shopping": "both", "a sweet shop piled with Diwali treats": "both", "a Diwali lights market in the evening": "both", "a Diwali fair glittering with lights in the evening": "both", "a rooftop with Diwali fireworks over the city": "outdoor", "a park crowded for Diwali fireworks": "outdoor", "rooftop diyas city spread below diwali": "outdoor", "a night sky filling with lanterns for Diwali": "both", "a street procession under Diwali lights": "outdoor", "a temple glowing with Diwali lights": "both", "a street hung with red and gold lanterns at night": "outdoor", "a lantern festival street at night": "outdoor", "a night market under New Year lanterns": "outdoor", "a New Year fair of lit stalls in the evening": "both", "a Chinatown street under red lanterns at night": "outdoor", "a lion dance in the street on New Year morning": "outdoor", "a Chinatown parade with dragon and lion dances": "outdoor", "a community hall decked out for New Year": "indoor", "a family reunion dinner table on New Year's Eve": "both", "a family home decorated in red and gold": "indoor", "a family table making dumplings on New Year's Eve": "both", "a restaurant laid out for a family New Year dinner": "indoor", "a family home counting down to the New Year": "indoor", "a family home where red envelopes are given": "both", "a temple courtyard curling with incense on New Year morning": "both", "a temple fair on New Year morning": "outdoor", "a market stacked with red New Year decorations": "both", "a flower market buying blossoms for the New Year": "outdoor", "a Chinatown street under midnight fireworks": "outdoor", "a harbour lit by New Year fireworks at midnight": "outdoor", "a Holi celebration in a cloud of pink and orange powder": "both", "a colour run finish line under a rainbow arch": "both", "a temple courtyard splashed with coloured powder": "outdoor", "a rooftop with water balloons and powder": "outdoor", "a village square of drums and dancers dusted in colour": "outdoor", "a meadow of rainbow smoke": "outdoor", "a paint-splattered festival gate at sunrise": "both", "a river of floating lanterns at night": "outdoor", "a sky filled with released paper lanterns": "outdoor", "a Hoi An street strung with silk lanterns": "outdoor", "a temple festival glowing with thousands of candles": "both", "a lantern-lit bridge over a still canal": "outdoor", "a night market under red lanterns": "outdoor", "a mountain lake scattered with floating lights": "outdoor", "a Songkran street water fight": "outdoor", "a tomato-splattered street festival": "outdoor", "a mud festival pit with grinning crowds": "both", "a foam party in a stadium of bubbles": "both", "a river tubing festival with colourful floats": "outdoor", "a lakeside jump at a summer festival": "outdoor", "a waterfall pool festival with banners": "outdoor", "a desert festival with giant art installations at sunset": "outdoor", "a field of tents and fairy lights": "indoor", "a main stage with a roaring crowd and confetti cannons": "indoor", "a silent disco under the stars": "both", "a lakeside festival with fire dancers": "outdoor", "a campsite at sunrise with flags": "both", "a glow-in-the-dark forest rave": "outdoor", "a cherry blossom picnic under pink petals": "both", "a tulip field in full bloom": "outdoor", "a lavender field at golden hour": "outdoor", "a flower parade float covered in blooms": "outdoor", "a shrine lane under a blossom canopy": "both", "a mountain meadow of wildflowers with a festival banner": "outdoor", "a sunflower field with a straw-hatted crowd": "outdoor", "a samba parade of feathers and drums": "outdoor", "a dragon dance weaving through a street": "outdoor", "a street parade with giant puppets": "outdoor", "a masked carnival on a Venetian canal": "both", "a street party with sound systems and steel drums": "outdoor", "a beer festival tent with long tables and an oompah band": "indoor", "a second line parade with umbrellas and brass": "outdoor"};
 
 const SHOT_OPTIONS = [
   "extreme close-up faces","tight two-shot","medium two-shot",
@@ -21815,11 +21832,9 @@ const TENSION_TRANSLATIONS = {
   "winning vs. losing": "the prize and the walk home without it",
   "applause vs. silence": "applause cracking under the weight of silence",
   "spectacle vs. ordinary": "the waltzer and the man who runs it",
-  "alone vs. together": "alone pressing against together",
   "real vs. performance": "the person behind the face paint",
   "beautiful vs. ugly": "the thing that is both at once under carnival light",
   "bright vs. dark": "the gap between the lit ride and the field beyond",
-  "together vs. alone in a crowd": "the loneliness of the midway",
   "magical vs. mechanical": "the ride and its engine",
   "season vs. end of season": "the carnival on its last night",
   "last night vs. first night": "the carnival opening and the carnival closing",
@@ -21878,7 +21893,6 @@ const TENSION_TRANSLATIONS = {
   "strength vs. tenderness": "force held softly, held back for someone",
   "stillness vs. tension": "the body at rest but the mind at full stretch",
   "classical vs. raw": "the old language of beauty meeting something that refuses to be beautiful on command",
-  "together vs. alone in the same frame": "proximity without connection, or connection across impossible distance",
   "eye contact vs. avoidance": "the most intimate thing two people can do, and its refusal",
   "dressed vs. undressed": "what clothes perform and what they protect",
   "public self vs. private self": "the version you put on and the one that slips through",
@@ -21886,7 +21900,6 @@ const TENSION_TRANSLATIONS = {
   "beauty vs. truth": "the flattering lie versus the accurate fact",
   "formal vs. candid": "the gap between the face prepared for the camera and the one caught without warning",
   "posed vs. caught": "the difference between what was arranged and what happened",
-  "preserved vs. faded": "what the photograph kept and what it let go",
   "public face vs. private moment": "the version given to the lens and the version that slipped through",
   "stiff vs. tender": "the posture held for the exposure and the feeling underneath it",
   "the sitter vs. the subject": "who came to be photographed and who the photograph found",
@@ -21929,7 +21942,6 @@ const TENSION_TRANSLATIONS = {
   "old school vs. new wave": "old school and the new wave that owes it everything",
   "pure vs. sold out": "pure and the argument about what that means",
   "insider vs. outsider": "inside and the outside pressing against the glass",
-  "alone vs. together in it": "alone in it and together in it at the same time",
   "signal vs. noise": "the signal and the noise you learn to ignore",
   "underground vs. above ground": "underground and the world above that doesn't know it exists",
   "passion vs. cool": "passion and the cool that tries to hide it",
@@ -21974,7 +21986,6 @@ const TENSION_TRANSLATIONS = {
   "trick vs. treat": "the threat and the sweetness",
   "the mask vs. the face": "what you put on and what it reveals",
   "sacred vs. spectacle": "the old meaning and the costume party it became",
-  "here vs. gone": "the person remembered on the altar and the fact of their absence",
   "colour vs. darkness": "the brightness of dia de los muertos against what it mourns",
   "held vs. let go": "held back from the sea and almost letting go",
   "magic vs. commercial": "the wonder and the receipt",
@@ -22020,7 +22031,12 @@ function _soloPose(text){
   var t=String(text).trim().replace(/the other (side|end|shore|bank|way|direction|room)\b/gi,'the far $1').replace(/\bmatching\s+/gi,''), m;
   if(/^one\b/i.test(t)&&(m=t.match(/^one\s+(.+?),\s+(?:and\s+)?(?:the\s+)?other\b/i))) t=m[1];
   else if(/^both\b/i.test(t)) t=t.replace(/^both\s+/i,'');
+  else if(/^one\b/i.test(t)&&(m=t.match(/^one\s+(.+?)\s+other\s+\w/i))&&!/\bthe other\b/i.test(m[1])) t=m[1];
   else if(/^one\b/i.test(t)) t=t.replace(/^one\s+/i,'');
+  t=t.replace(/\bsharing\s+(?=(?:(?:a|an|one|the)\s+)?(?:slice|thermos|joke|drink|bottle|stick|flask|sweets?|bread|picnic|funnel|horn|mango|taco|dessert|beer|bag|bowl|grapes|plate|meal|trail|milkshake|toast|cake|pie|mead|candy))/gi,'enjoying ');
+  t=t.replace(/\bwith clinking (?:(?:small|their|tall)\s+)?(glasses|mugs|cups|flutes|goblets)\b/gi,function(x,n){return 'with a '+n.replace(/s$/,'');});
+  t=t.replace(/\bclinking (?:(?:small|their|tall)\s+)?(glasses|mugs|cups|flutes|goblets)\b/gi,function(x,n){return 'raising a '+n.replace(/s$/,'');});
+  t=t.replace(/\b(a|one) shared\b/gi,'$1');
   t=_stripPartner(t);
   if(!t||t.split(/\s+/).length<2||REL_SOLO_HARD.test(t)) return null;
   for(var i=0;i<SINGULARS.length;i++) t=t.replace(SINGULARS[i][0],SINGULARS[i][1]);

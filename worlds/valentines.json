@@ -23,9 +23,9 @@
   "affinities": {
     "love vs. butterflies": {
       "locs": [
-        "paris bridge padlock city view evening",
-        "bridge city lights reflection evening",
-        "harbour evening lights reflection"
+        "a Paris bridge hung with love padlocks, the city glowing beyond",
+        "a bridge with city lights reflected in the water below",
+        "a harbour in the evening, lights reflected in the water"
       ],
       "poses": [
         "both walking close, shoulders touching, the city glittering",
@@ -40,8 +40,8 @@
     },
     "given vs. received": {
       "locs": [
-        "valentine card envelope table morning",
-        "kitchen table breakfast heart pancakes morning",
+        "a table with a valentine card and envelope in the morning light",
+        "a kitchen table with heart-shaped pancakes at breakfast",
         "bedroom morning light flowers on bedside"
       ],
       "poses": [
@@ -74,9 +74,9 @@
     },
     "romantic vs. real": {
       "locs": [
-        "home dining table candles simple intimate",
-        "home sofa evening candles wine",
-        "kitchen cooking together evening home"
+        "a simple home dining table lit by candles",
+        "a home sofa in the evening with candles and wine",
+        "a home kitchen in the evening, dinner in progress"
       ],
       "poses": [
         "both on the sofa, facing each other, knees touching",
@@ -91,9 +91,9 @@
     },
     "expectation vs. presence": {
       "locs": [
-        "small restaurant neighbourhood intimate evening",
+        "a small neighbourhood restaurant on an intimate evening",
         "table for two empty setting waiting",
-        "restaurant exterior evening arriving dressed"
+        "a restaurant doorway in the evening, guests arriving dressed up"
       ],
       "poses": [
         "one reading the menu, the other not looking away",
@@ -108,9 +108,9 @@
     },
     "desire vs. delight": {
       "locs": [
-        "apartment balcony city evening lights",
-        "cinema queue cold evening together",
-        "paris bridge padlock city view evening"
+        "an apartment balcony above the city lights",
+        "a cinema queue on a cold evening",
+        "a Paris bridge hung with love padlocks, the city glowing beyond"
       ],
       "poses": [
         "both stopping at the rail, one resting a head on the other",
@@ -125,9 +125,9 @@
     },
     "together vs. twirling": {
       "locs": [
-        "park bench winter afternoon couples",
+        "a park bench on a crisp winter afternoon",
         "park winter afternoon hand in hand",
-        "café window seat rainy afternoon"
+        "a café window seat on a rainy afternoon"
       ],
       "poses": [
         "both walking hand in hand, breath misting",
@@ -142,9 +142,9 @@
     },
     "first vs. last": {
       "locs": [
-        "bridge city lights reflection evening",
-        "harbour evening lights reflection",
-        "apartment balcony city evening lights"
+        "a bridge with city lights reflected in the water below",
+        "a harbour in the evening, lights reflected in the water",
+        "an apartment balcony above the city lights"
       ],
       "poses": [
         "both laughing, one pulling the other into a kiss",
@@ -159,9 +159,9 @@
     },
     "sweet vs. spicy": {
       "locs": [
-        "letter box valentine card morning discovered",
-        "valentine card writing desk lamp evening",
-        "red roses delivered doorstep evening"
+        "a letterbox with a valentine card poking out, found in the morning",
+        "a writing desk under a lamp, a valentine card half written",
+        "a doorstep with a bouquet of red roses delivered in the evening"
       ],
       "poses": [
         "one reading a card, the other watching with a huge grin",
@@ -176,9 +176,9 @@
     },
     "hope vs. giddiness": {
       "locs": [
-        "park bench winter afternoon couples",
+        "a park bench on a crisp winter afternoon",
         "park winter afternoon hand in hand",
-        "café window seat rainy afternoon"
+        "a café window seat on a rainy afternoon"
       ],
       "poses": [
         "both huddled over a shared drink, laughing",
@@ -193,8 +193,8 @@
     },
     "public vs. private love": {
       "locs": [
-        "rooftop restaurant city view evening",
-        "wine bar intimate corner evening",
+        "a rooftop restaurant with a city view in the evening",
+        "an intimate corner of a wine bar in the evening",
         "candlelit restaurant table for two red roses"
       ],
       "poses": [
@@ -210,9 +210,9 @@
     },
     "gesture vs. feeling": {
       "locs": [
-        "doorstep moment evening arrival flowers",
-        "florist shop red roses morning selection",
-        "flower market morning red roses selection"
+        "a doorstep in the evening, flowers in hand",
+        "a florist's shop in the morning, buckets of red roses",
+        "a flower market in the morning, heaps of red roses"
       ],
       "poses": [
         "both laughing at a failed romantic gesture",
@@ -227,9 +227,9 @@
     },
     "passion vs. comfort": {
       "locs": [
-        "dining room home candles occasion",
-        "hotel room rose petals champagne evening",
-        "home dining table candles simple intimate"
+        "a dining room set for a special occasion with candles",
+        "a hotel room strewn with rose petals and champagne",
+        "a simple home dining table lit by candles"
       ],
       "poses": [
         "both cooking together, one tasting from the other's spoon",
@@ -244,9 +244,9 @@
     },
     "new vs. familiar love": {
       "locs": [
-        "home sofa evening candles wine",
-        "kitchen cooking together evening home",
-        "dining room home candles occasion"
+        "a home sofa in the evening with candles and wine",
+        "a home kitchen in the evening, dinner in progress",
+        "a dining room set for a special occasion with candles"
       ],
       "poses": [
         "both dancing slowly, no music",
@@ -261,8 +261,8 @@
     },
     "the card vs. the truth": {
       "locs": [
-        "valentine card envelope table morning",
-        "kitchen table breakfast heart pancakes morning",
+        "a table with a valentine card and envelope in the morning light",
+        "a kitchen table with heart-shaped pancakes at breakfast",
         "bedroom morning light flowers on bedside"
       ],
       "poses": [
@@ -281,33 +281,33 @@
     "candlelit restaurant table for two red roses",
     "restaurant window table rain outside candlelight",
     "restaurant bar waiting evening dressed up",
-    "small restaurant neighbourhood intimate evening",
+    "a small neighbourhood restaurant on an intimate evening",
     "table for two empty setting waiting",
-    "restaurant exterior evening arriving dressed",
-    "rooftop restaurant city view evening",
-    "wine bar intimate corner evening",
-    "paris bridge padlock city view evening",
-    "bridge city lights reflection evening",
-    "harbour evening lights reflection",
-    "apartment balcony city evening lights",
-    "cinema queue cold evening together",
-    "home dining table candles simple intimate",
-    "home sofa evening candles wine",
-    "kitchen cooking together evening home",
-    "dining room home candles occasion",
-    "hotel room rose petals champagne evening",
-    "valentine card envelope table morning",
-    "kitchen table breakfast heart pancakes morning",
+    "a restaurant doorway in the evening, guests arriving dressed up",
+    "a rooftop restaurant with a city view in the evening",
+    "an intimate corner of a wine bar in the evening",
+    "a Paris bridge hung with love padlocks, the city glowing beyond",
+    "a bridge with city lights reflected in the water below",
+    "a harbour in the evening, lights reflected in the water",
+    "an apartment balcony above the city lights",
+    "a cinema queue on a cold evening",
+    "a simple home dining table lit by candles",
+    "a home sofa in the evening with candles and wine",
+    "a home kitchen in the evening, dinner in progress",
+    "a dining room set for a special occasion with candles",
+    "a hotel room strewn with rose petals and champagne",
+    "a table with a valentine card and envelope in the morning light",
+    "a kitchen table with heart-shaped pancakes at breakfast",
     "bedroom morning light flowers on bedside",
-    "letter box valentine card morning discovered",
-    "valentine card writing desk lamp evening",
-    "red roses delivered doorstep evening",
-    "doorstep moment evening arrival flowers",
-    "florist shop red roses morning selection",
-    "flower market morning red roses selection",
-    "park bench winter afternoon couples",
+    "a letterbox with a valentine card poking out, found in the morning",
+    "a writing desk under a lamp, a valentine card half written",
+    "a doorstep with a bouquet of red roses delivered in the evening",
+    "a doorstep in the evening, flowers in hand",
+    "a florist's shop in the morning, buckets of red roses",
+    "a flower market in the morning, heaps of red roses",
+    "a park bench on a crisp winter afternoon",
     "park winter afternoon hand in hand",
-    "café window seat rainy afternoon"
+    "a café window seat on a rainy afternoon"
   ],
   "poses": [
     "both leaning across the table toward each other, eyes locked",
@@ -359,33 +359,33 @@
     "candlelit restaurant table for two red roses": "indoor",
     "restaurant window table rain outside candlelight": "indoor",
     "restaurant bar waiting evening dressed up": "indoor",
-    "small restaurant neighbourhood intimate evening": "indoor",
+    "a small neighbourhood restaurant on an intimate evening": "indoor",
     "table for two empty setting waiting": "both",
-    "restaurant exterior evening arriving dressed": "indoor",
-    "rooftop restaurant city view evening": "indoor",
-    "wine bar intimate corner evening": "both",
-    "paris bridge padlock city view evening": "outdoor",
-    "bridge city lights reflection evening": "outdoor",
-    "harbour evening lights reflection": "outdoor",
-    "apartment balcony city evening lights": "both",
-    "cinema queue cold evening together": "both",
-    "home dining table candles simple intimate": "indoor",
-    "home sofa evening candles wine": "indoor",
-    "kitchen cooking together evening home": "indoor",
-    "dining room home candles occasion": "indoor",
-    "hotel room rose petals champagne evening": "indoor",
-    "valentine card envelope table morning": "both",
-    "kitchen table breakfast heart pancakes morning": "indoor",
+    "a restaurant doorway in the evening, guests arriving dressed up": "indoor",
+    "a rooftop restaurant with a city view in the evening": "indoor",
+    "an intimate corner of a wine bar in the evening": "both",
+    "a Paris bridge hung with love padlocks, the city glowing beyond": "outdoor",
+    "a bridge with city lights reflected in the water below": "outdoor",
+    "a harbour in the evening, lights reflected in the water": "outdoor",
+    "an apartment balcony above the city lights": "both",
+    "a cinema queue on a cold evening": "both",
+    "a simple home dining table lit by candles": "indoor",
+    "a home sofa in the evening with candles and wine": "indoor",
+    "a home kitchen in the evening, dinner in progress": "indoor",
+    "a dining room set for a special occasion with candles": "indoor",
+    "a hotel room strewn with rose petals and champagne": "indoor",
+    "a table with a valentine card and envelope in the morning light": "both",
+    "a kitchen table with heart-shaped pancakes at breakfast": "indoor",
     "bedroom morning light flowers on bedside": "indoor",
-    "letter box valentine card morning discovered": "both",
-    "valentine card writing desk lamp evening": "both",
-    "red roses delivered doorstep evening": "outdoor",
-    "doorstep moment evening arrival flowers": "outdoor",
-    "florist shop red roses morning selection": "both",
-    "flower market morning red roses selection": "outdoor",
-    "park bench winter afternoon couples": "outdoor",
+    "a letterbox with a valentine card poking out, found in the morning": "both",
+    "a writing desk under a lamp, a valentine card half written": "both",
+    "a doorstep with a bouquet of red roses delivered in the evening": "outdoor",
+    "a doorstep in the evening, flowers in hand": "outdoor",
+    "a florist's shop in the morning, buckets of red roses": "both",
+    "a flower market in the morning, heaps of red roses": "outdoor",
+    "a park bench on a crisp winter afternoon": "outdoor",
     "park winter afternoon hand in hand": "outdoor",
-    "café window seat rainy afternoon": "indoor"
+    "a café window seat on a rainy afternoon": "indoor"
   },
   "connectors": [
     "in",

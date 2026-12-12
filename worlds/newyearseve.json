@@ -8,7 +8,7 @@
     "celebration vs. cuddles",
     "midnight vs. morning",
     "what was vs. what will be",
-    "together vs. the year alone",
+    "together vs. the countdown",
     "hope vs. mischief",
     "the countdown vs. the silence after",
     "old vs. new",
@@ -18,9 +18,9 @@
   "affinities": {
     "past vs. future": {
       "locs": [
-        "rooftop fireworks city view midnight countdown",
-        "rooftop small group midnight city glow",
-        "penthouse view fireworks midnight toast"
+        "a rooftop with a city view as the midnight countdown begins",
+        "a rooftop gathering under the city glow at midnight",
+        "a penthouse with fireworks beyond the glass at the midnight toast"
       ],
       "poses": [
         "both counting down, arms around each other, sparks above",
@@ -35,9 +35,9 @@
     },
     "celebration vs. cuddles": {
       "locs": [
-        "beach bonfire new year midnight",
-        "quiet home midnight just two champagne",
-        "riverside fireworks midnight cold"
+        "a beach bonfire at midnight on New Year's Eve",
+        "a quiet home at midnight with champagne",
+        "a cold riverside with fireworks at midnight"
       ],
       "poses": [
         "both sitting close, one resting on the other's shoulder",
@@ -52,9 +52,9 @@
     },
     "midnight vs. morning": {
       "locs": [
-        "dawn new year morning aftermath quiet",
-        "beach bonfire new year midnight",
-        "quiet home midnight just two champagne"
+        "a quiet New Year's morning at dawn, confetti still on the ground",
+        "a beach bonfire at midnight on New Year's Eve",
+        "a quiet home at midnight with champagne"
       ],
       "poses": [
         "both sitting close, one resting on the other's shoulder",
@@ -69,9 +69,9 @@
     },
     "what was vs. what will be": {
       "locs": [
-        "bridge city fireworks river reflection midnight",
-        "harbour fireworks water reflection midnight",
-        "rooftop fireworks city view midnight countdown"
+        "a bridge with fireworks reflected in the river at midnight",
+        "a harbour with fireworks reflected in the water at midnight",
+        "a rooftop with a city view as the midnight countdown begins"
       ],
       "poses": [
         "both counting down, arms around each other, sparks above",
@@ -84,11 +84,11 @@
         "midnight blue formal wear each"
       ]
     },
-    "together vs. the year alone": {
+    "together vs. the countdown": {
       "locs": [
-        "riverside fireworks midnight cold",
-        "dawn new year morning aftermath quiet",
-        "beach bonfire new year midnight"
+        "a cold riverside with fireworks at midnight",
+        "a quiet New Year's morning at dawn, confetti still on the ground",
+        "a beach bonfire at midnight on New Year's Eve"
       ],
       "poses": [
         "both sitting close, one resting on the other's shoulder",
@@ -103,9 +103,9 @@
     },
     "hope vs. mischief": {
       "locs": [
-        "times square style crowd countdown night",
-        "city street midnight fireworks crowd",
-        "countdown clock public square midnight"
+        "a packed city square counting down to midnight",
+        "a city street crowded with fireworks at midnight",
+        "a public square beneath a giant countdown clock"
       ],
       "poses": [
         "both lifted by the roar, arms high",
@@ -120,9 +120,9 @@
     },
     "the countdown vs. the silence after": {
       "locs": [
-        "city park fireworks crowd midnight",
-        "times square style crowd countdown night",
-        "city street midnight fireworks crowd"
+        "a city park crowded for midnight fireworks",
+        "a packed city square counting down to midnight",
+        "a city street crowded with fireworks at midnight"
       ],
       "poses": [
         "both lifted by the roar, arms high",
@@ -137,9 +137,9 @@
     },
     "old vs. new": {
       "locs": [
-        "ballroom countdown midnight champagne",
-        "house party countdown midnight interior",
-        "pub midnight new year crowd interior"
+        "a ballroom counting down to midnight with champagne",
+        "a house party counting down to midnight",
+        "a pub crowd at the stroke of midnight"
       ],
       "poses": [
         "both dancing close, glasses in hand",
@@ -154,9 +154,9 @@
     },
     "held vs. released": {
       "locs": [
-        "countdown clock public square midnight",
-        "city park fireworks crowd midnight",
-        "times square style crowd countdown night"
+        "a public square beneath a giant countdown clock",
+        "a city park crowded for midnight fireworks",
+        "a packed city square counting down to midnight"
       ],
       "poses": [
         "both lifted by the roar, arms high",
@@ -171,9 +171,9 @@
     },
     "the last vs. the first": {
       "locs": [
-        "hotel bar new year midnight formal",
-        "theatre new year midnight performance",
-        "casino countdown midnight glamour"
+        "a formal hotel bar at midnight on New Year's Eve",
+        "a theatre performance reaching midnight on New Year's Eve",
+        "a glamorous casino counting down to midnight"
       ],
       "poses": [
         "both dancing close, glasses in hand",
@@ -188,26 +188,26 @@
     }
   },
   "locs": [
-    "rooftop fireworks city view midnight countdown",
-    "rooftop small group midnight city glow",
-    "penthouse view fireworks midnight toast",
-    "bridge city fireworks river reflection midnight",
-    "harbour fireworks water reflection midnight",
-    "ballroom countdown midnight champagne",
-    "house party countdown midnight interior",
-    "pub midnight new year crowd interior",
-    "hotel bar new year midnight formal",
-    "theatre new year midnight performance",
-    "casino countdown midnight glamour",
-    "restaurant midnight countdown champagne toast",
-    "times square style crowd countdown night",
-    "city street midnight fireworks crowd",
-    "countdown clock public square midnight",
-    "city park fireworks crowd midnight",
-    "beach bonfire new year midnight",
-    "quiet home midnight just two champagne",
-    "riverside fireworks midnight cold",
-    "dawn new year morning aftermath quiet"
+    "a rooftop with a city view as the midnight countdown begins",
+    "a rooftop gathering under the city glow at midnight",
+    "a penthouse with fireworks beyond the glass at the midnight toast",
+    "a bridge with fireworks reflected in the river at midnight",
+    "a harbour with fireworks reflected in the water at midnight",
+    "a ballroom counting down to midnight with champagne",
+    "a house party counting down to midnight",
+    "a pub crowd at the stroke of midnight",
+    "a formal hotel bar at midnight on New Year's Eve",
+    "a theatre performance reaching midnight on New Year's Eve",
+    "a glamorous casino counting down to midnight",
+    "a restaurant toasting midnight with champagne",
+    "a packed city square counting down to midnight",
+    "a city street crowded with fireworks at midnight",
+    "a public square beneath a giant countdown clock",
+    "a city park crowded for midnight fireworks",
+    "a beach bonfire at midnight on New Year's Eve",
+    "a quiet home at midnight with champagne",
+    "a cold riverside with fireworks at midnight",
+    "a quiet New Year's morning at dawn, confetti still on the ground"
   ],
   "poses": [
     "both counting down, arms around each other, sparks above",
@@ -245,26 +245,26 @@
     "the last vs. the first": "the last moment of the year and the first"
   },
   "locTypes": {
-    "rooftop fireworks city view midnight countdown": "outdoor",
-    "rooftop small group midnight city glow": "outdoor",
-    "penthouse view fireworks midnight toast": "outdoor",
-    "bridge city fireworks river reflection midnight": "outdoor",
-    "harbour fireworks water reflection midnight": "outdoor",
-    "ballroom countdown midnight champagne": "indoor",
-    "house party countdown midnight interior": "indoor",
-    "pub midnight new year crowd interior": "indoor",
-    "hotel bar new year midnight formal": "indoor",
-    "theatre new year midnight performance": "indoor",
-    "casino countdown midnight glamour": "indoor",
-    "restaurant midnight countdown champagne toast": "indoor",
-    "times square style crowd countdown night": "outdoor",
-    "city street midnight fireworks crowd": "outdoor",
-    "countdown clock public square midnight": "indoor",
-    "city park fireworks crowd midnight": "outdoor",
-    "beach bonfire new year midnight": "outdoor",
-    "quiet home midnight just two champagne": "indoor",
-    "riverside fireworks midnight cold": "outdoor",
-    "dawn new year morning aftermath quiet": "both"
+    "a rooftop with a city view as the midnight countdown begins": "outdoor",
+    "a rooftop gathering under the city glow at midnight": "outdoor",
+    "a penthouse with fireworks beyond the glass at the midnight toast": "outdoor",
+    "a bridge with fireworks reflected in the river at midnight": "outdoor",
+    "a harbour with fireworks reflected in the water at midnight": "outdoor",
+    "a ballroom counting down to midnight with champagne": "indoor",
+    "a house party counting down to midnight": "indoor",
+    "a pub crowd at the stroke of midnight": "indoor",
+    "a formal hotel bar at midnight on New Year's Eve": "indoor",
+    "a theatre performance reaching midnight on New Year's Eve": "indoor",
+    "a glamorous casino counting down to midnight": "indoor",
+    "a restaurant toasting midnight with champagne": "indoor",
+    "a packed city square counting down to midnight": "outdoor",
+    "a city street crowded with fireworks at midnight": "outdoor",
+    "a public square beneath a giant countdown clock": "indoor",
+    "a city park crowded for midnight fireworks": "outdoor",
+    "a beach bonfire at midnight on New Year's Eve": "outdoor",
+    "a quiet home at midnight with champagne": "indoor",
+    "a cold riverside with fireworks at midnight": "outdoor",
+    "a quiet New Year's morning at dawn, confetti still on the ground": "both"
   },
   "connectors": [
     "in",

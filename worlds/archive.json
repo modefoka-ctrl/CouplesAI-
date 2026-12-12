@@ -6,7 +6,7 @@
   "tensions": [
     "formal vs. candid",
     "posed vs. caught",
-    "preserved vs. faded",
+    "preserved vs. restored",
     "public face vs. private moment",
     "stiff vs. tender",
     "the sitter vs. the subject",
@@ -60,7 +60,7 @@
         "polo neck and tailored trousers each"
       ]
     },
-    "preserved vs. faded": {
+    "preserved vs. restored": {
       "locs": [
         "daguerreotype studio 1850s painted backdrop column",
         "early photography studio plate camera 1850s",
@@ -137,7 +137,7 @@
       "poses": [
         "both striking a confident pose, shoulders squared",
         "both laughing mid-party, flash-lit and red-eyed",
-        "both posed stiffly, looking proud"
+        "both posed upright and proud, chins lifted, utterly still"
       ],
       "looks": [
         "power-shoulder dress and double-breasted suit each",
@@ -255,7 +255,7 @@
       ],
       "poses": [
         "both laughing mid-party, flash-lit and red-eyed",
-        "both posed stiffly, looking proud",
+        "both posed upright and proud, chins lifted, utterly still",
         "both striking a confident pose, shoulders squared"
       ],
       "looks": [
@@ -447,7 +447,7 @@
     "both squinting into the sun, arms around each other",
     "both striking a confident pose, shoulders squared",
     "both laughing mid-party, flash-lit and red-eyed",
-    "both posed stiffly, looking proud",
+    "both posed upright and proud, chins lifted, utterly still",
     "both pulling faces at the camera, flash-lit",
     "both slouched together, casual and cheeky",
     "both squeezed into the frame, laughing",
@@ -500,7 +500,6 @@
   "translations": {
     "formal vs. candid": "the gap between the face prepared for the camera and the one caught without warning",
     "posed vs. caught": "the difference between what was arranged and what happened",
-    "preserved vs. faded": "what the photograph kept and what it let go",
     "public face vs. private moment": "the version given to the lens and the version that slipped through",
     "stiff vs. tender": "the posture held for the exposure and the feeling underneath it",
     "the sitter vs. the subject": "who came to be photographed and who the photograph found",

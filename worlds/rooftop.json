@@ -69,9 +69,9 @@
     },
     "the city vs. the person on it": {
       "locs": [
-        "Havana rooftop washing lines crumbling colonial city below",
+        "a Havana rooftop with washing lines and the colourful old city below",
         "Havana rooftop 1950s Chevrolet visible below dawn",
-        "Havana rooftop Malecón sea beyond crumbling beautiful"
+        "a Havana rooftop with the Malecón and the sea beyond"
       ],
       "poses": [
         "both leaning on the parapet beside a line of washing, laughing",
@@ -86,7 +86,7 @@
     },
     "seen from above vs. unseen": {
       "locs": [
-        "Detroit abandoned factory rooftop city below dramatic",
+        "an industrial rooftop above the city at dawn",
         "rooftop garden city dawn first light plants",
         "rooftop pool city below luxury night reflection"
       ],
@@ -103,14 +103,14 @@
     },
     "the roof vs. the world beneath": {
       "locs": [
-        "Istanbul rooftop mosque minaret city both sides",
+        "an Istanbul rooftop among mosque minarets",
         "São Paulo rooftop favela meets glass tower",
-        "Beirut rooftop bullet holes city rebuild"
+        "a Beirut rooftop above the Mediterranean at sunset"
       ],
       "poses": [
         "both framed against the sprawling skyline, quiet",
         "both listening to the city's evening noise rise from below",
-        "both leaning together above the crowded streets"
+        "both leaning out over the edge, hair blowing, the city roaring far below"
       ],
       "looks": [
         "loose cotton shirt and scarf each",
@@ -139,7 +139,7 @@
       "locs": [
         "rooftop helipad empty city spread dramatic",
         "rooftop solar panels practical city beyond",
-        "Detroit abandoned factory rooftop city below dramatic"
+        "an industrial rooftop above the city at dawn"
       ],
       "poses": [
         "both wrapped in blankets at the edge, watching the night",
@@ -171,9 +171,9 @@
     },
     "small vs. vast city spread": {
       "locs": [
-        "Havana rooftop washing lines crumbling colonial city below",
+        "a Havana rooftop with washing lines and the colourful old city below",
         "Havana rooftop 1950s Chevrolet visible below dawn",
-        "Havana rooftop Malecón sea beyond crumbling beautiful"
+        "a Havana rooftop with the Malecón and the sea beyond"
       ],
       "poses": [
         "both leaning on the parapet beside a line of washing, laughing",
@@ -188,9 +188,9 @@
     }
   },
   "locs": [
-    "Havana rooftop washing lines crumbling colonial city below",
+    "a Havana rooftop with washing lines and the colourful old city below",
     "Havana rooftop 1950s Chevrolet visible below dawn",
-    "Havana rooftop Malecón sea beyond crumbling beautiful",
+    "a Havana rooftop with the Malecón and the sea beyond",
     "Tokyo neon rooftop water tank city spread night dense",
     "Hong Kong cage home rooftop dense city beyond dramatic",
     "Seoul rooftop Han River beyond night neon",
@@ -208,12 +208,12 @@
     "Rome rooftop terracotta dome city eternal",
     "Naples rooftop Vesuvius beyond city below",
     "Athens rooftop Acropolis visible dramatic dusk",
-    "Istanbul rooftop mosque minaret city both sides",
+    "an Istanbul rooftop among mosque minarets",
     "São Paulo rooftop favela meets glass tower",
-    "Beirut rooftop bullet holes city rebuild",
+    "a Beirut rooftop above the Mediterranean at sunset",
     "Cairo rooftop minaret city ancient sprawl",
-    "Mumbai rooftop slum city beyond contrast",
-    "Detroit abandoned factory rooftop city below dramatic",
+    "a Mumbai rooftop with the city sprawling to the sea at dusk",
+    "an industrial rooftop above the city at dawn",
     "rooftop garden city dawn first light plants",
     "rooftop pool city below luxury night reflection",
     "rooftop helipad empty city spread dramatic",
@@ -237,7 +237,7 @@
     "both laughing as a church bell rings",
     "both framed against the sprawling skyline, quiet",
     "both listening to the city's evening noise rise from below",
-    "both leaning together above the crowded streets",
+    "both leaning out over the edge, hair blowing, the city roaring far below",
     "both wrapped in blankets at the edge, watching the night",
     "both walking the edge with arms out for balance",
     "both lying back, looking at the sky"
@@ -271,9 +271,9 @@
     "private vs. public height": "private at the top of a very public city"
   },
   "locTypes": {
-    "Havana rooftop washing lines crumbling colonial city below": "outdoor",
+    "a Havana rooftop with washing lines and the colourful old city below": "outdoor",
     "Havana rooftop 1950s Chevrolet visible below dawn": "outdoor",
-    "Havana rooftop Malecón sea beyond crumbling beautiful": "outdoor",
+    "a Havana rooftop with the Malecón and the sea beyond": "outdoor",
     "Tokyo neon rooftop water tank city spread night dense": "outdoor",
     "Hong Kong cage home rooftop dense city beyond dramatic": "outdoor",
     "Seoul rooftop Han River beyond night neon": "outdoor",
@@ -291,12 +291,12 @@
     "Rome rooftop terracotta dome city eternal": "outdoor",
     "Naples rooftop Vesuvius beyond city below": "outdoor",
     "Athens rooftop Acropolis visible dramatic dusk": "outdoor",
-    "Istanbul rooftop mosque minaret city both sides": "outdoor",
+    "an Istanbul rooftop among mosque minarets": "outdoor",
     "São Paulo rooftop favela meets glass tower": "outdoor",
-    "Beirut rooftop bullet holes city rebuild": "outdoor",
+    "a Beirut rooftop above the Mediterranean at sunset": "outdoor",
     "Cairo rooftop minaret city ancient sprawl": "outdoor",
-    "Mumbai rooftop slum city beyond contrast": "outdoor",
-    "Detroit abandoned factory rooftop city below dramatic": "outdoor",
+    "a Mumbai rooftop with the city sprawling to the sea at dusk": "outdoor",
+    "an industrial rooftop above the city at dawn": "outdoor",
     "rooftop garden city dawn first light plants": "outdoor",
     "rooftop pool city below luxury night reflection": "outdoor",
     "rooftop helipad empty city spread dramatic": "outdoor",

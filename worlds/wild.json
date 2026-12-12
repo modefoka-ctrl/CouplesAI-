@@ -23,7 +23,7 @@
     "familiar vs. unknown",
     "fed vs. hungry",
     "warm vs. cold night",
-    "watched vs. alone"
+    "watched vs. wandering"
   ],
   "locs": [
     "dense forest clearing shafts of light",
@@ -440,7 +440,7 @@
         "wool coat and scarf each"
       ]
     },
-    "watched vs. alone": {
+    "watched vs. wandering": {
       "locs": [
         "Breton coastal heathland",
         "Turkish mountain lake turquoise",

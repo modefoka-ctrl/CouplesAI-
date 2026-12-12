@@ -18,9 +18,9 @@
   "affinities": {
     "given vs. received": {
       "locs": [
-        "breakfast tray bedroom morning flowers",
-        "kitchen table Sunday morning flowers bouquet",
-        "front door flowers delivered morning"
+        "a bedroom with a breakfast tray and flowers in the morning",
+        "a kitchen table with a bouquet on a Sunday morning",
+        "a front door with flowers delivered in the morning"
       ],
       "poses": [
         "one carrying a tray, the other still in bed, beaming",
@@ -35,8 +35,8 @@
     },
     "past vs. present": {
       "locs": [
-        "dining table sunday lunch spring",
-        "restaurant sunday lunch spring afternoon",
+        "a dining table set for a Sunday spring lunch",
+        "a restaurant on a spring Sunday afternoon",
         "café sunday morning flowers on table"
       ],
       "poses": [
@@ -52,9 +52,9 @@
     },
     "child vs. adult": {
       "locs": [
-        "spring garden flowers morning sunlight",
-        "garden path spring flowers either side",
-        "garden gate spring morning arrival"
+        "a spring garden in bloom in the morning sunlight",
+        "a garden path lined with spring flowers",
+        "a garden gate on a spring morning"
       ],
       "poses": [
         "both walking arm in arm, blossoms in their hands",
@@ -69,9 +69,9 @@
     },
     "remembered vs. present": {
       "locs": [
-        "living room spring afternoon light flowers",
-        "florist shop spring flowers selection morning",
-        "dining table sunday lunch spring"
+        "a living room in the spring afternoon light with flowers",
+        "a florist's shop in the morning, buckets of spring flowers",
+        "a dining table set for a Sunday spring lunch"
       ],
       "poses": [
         "both sharing a dessert, laughing",
@@ -86,8 +86,8 @@
     },
     "gratitude vs. giggles": {
       "locs": [
-        "kitchen flowers vase morning light",
-        "bedroom morning light flowers bedside",
+        "a kitchen with flowers in a vase in the morning light",
+        "a bedroom in the morning light with flowers at the bedside",
         "sunday morning light through window flowers"
       ],
       "poses": [
@@ -103,9 +103,9 @@
     },
     "love vs. time": {
       "locs": [
-        "garden table lunch spring afternoon",
-        "home garden spring evening golden hour",
-        "conservatory morning light spring flowers"
+        "a garden table laid for a spring lunch",
+        "a home garden at golden hour in spring",
+        "a conservatory full of morning light and spring flowers"
       ],
       "poses": [
         "both at a laid table, passing plates",
@@ -120,9 +120,9 @@
     },
     "then vs. now": {
       "locs": [
-        "restaurant sunday lunch spring afternoon",
+        "a restaurant on a spring Sunday afternoon",
         "café sunday morning flowers on table",
-        "living room spring afternoon light flowers"
+        "a living room in the spring afternoon light with flowers"
       ],
       "poses": [
         "both sharing a dessert, laughing",
@@ -137,9 +137,9 @@
     },
     "the mother vs. the woman": {
       "locs": [
-        "porch steps spring morning flowers",
-        "park spring afternoon flowers blooming",
-        "garden bench spring afternoon flowers"
+        "porch steps with spring flowers on a morning",
+        "a park in spring, flowers blooming in the afternoon",
+        "a garden bench among spring flowers"
       ],
       "poses": [
         "both walking arm in arm, blossoms in their hands",
@@ -154,9 +154,9 @@
     },
     "devotion vs. fun": {
       "locs": [
-        "breakfast tray bedroom morning flowers",
-        "kitchen table Sunday morning flowers bouquet",
-        "front door flowers delivered morning"
+        "a bedroom with a breakfast tray and flowers in the morning",
+        "a kitchen table with a bouquet on a Sunday morning",
+        "a front door with flowers delivered in the morning"
       ],
       "poses": [
         "one carrying a tray, the other still in bed, beaming",
@@ -171,9 +171,9 @@
     },
     "held vs. twirled": {
       "locs": [
-        "garden table lunch spring afternoon",
-        "home garden spring evening golden hour",
-        "conservatory morning light spring flowers"
+        "a garden table laid for a spring lunch",
+        "a home garden at golden hour in spring",
+        "a conservatory full of morning light and spring flowers"
       ],
       "poses": [
         "both at a laid table, passing plates",
@@ -188,26 +188,26 @@
     }
   },
   "locs": [
-    "spring garden flowers morning sunlight",
-    "garden path spring flowers either side",
-    "garden gate spring morning arrival",
-    "porch steps spring morning flowers",
-    "park spring afternoon flowers blooming",
-    "garden bench spring afternoon flowers",
-    "garden table lunch spring afternoon",
-    "home garden spring evening golden hour",
-    "conservatory morning light spring flowers",
-    "breakfast tray bedroom morning flowers",
-    "kitchen table Sunday morning flowers bouquet",
-    "front door flowers delivered morning",
-    "kitchen flowers vase morning light",
-    "bedroom morning light flowers bedside",
+    "a spring garden in bloom in the morning sunlight",
+    "a garden path lined with spring flowers",
+    "a garden gate on a spring morning",
+    "porch steps with spring flowers on a morning",
+    "a park in spring, flowers blooming in the afternoon",
+    "a garden bench among spring flowers",
+    "a garden table laid for a spring lunch",
+    "a home garden at golden hour in spring",
+    "a conservatory full of morning light and spring flowers",
+    "a bedroom with a breakfast tray and flowers in the morning",
+    "a kitchen table with a bouquet on a Sunday morning",
+    "a front door with flowers delivered in the morning",
+    "a kitchen with flowers in a vase in the morning light",
+    "a bedroom in the morning light with flowers at the bedside",
     "sunday morning light through window flowers",
-    "dining table sunday lunch spring",
-    "restaurant sunday lunch spring afternoon",
+    "a dining table set for a Sunday spring lunch",
+    "a restaurant on a spring Sunday afternoon",
     "café sunday morning flowers on table",
-    "living room spring afternoon light flowers",
-    "florist shop spring flowers selection morning"
+    "a living room in the spring afternoon light with flowers",
+    "a florist's shop in the morning, buckets of spring flowers"
   ],
   "poses": [
     "both walking arm in arm, blossoms in their hands",
@@ -246,26 +246,26 @@
     "the mother vs. the woman": "the role and the person beneath the role"
   },
   "locTypes": {
-    "spring garden flowers morning sunlight": "outdoor",
-    "garden path spring flowers either side": "outdoor",
-    "garden gate spring morning arrival": "outdoor",
-    "porch steps spring morning flowers": "outdoor",
-    "park spring afternoon flowers blooming": "outdoor",
-    "garden bench spring afternoon flowers": "outdoor",
-    "garden table lunch spring afternoon": "outdoor",
-    "home garden spring evening golden hour": "indoor",
-    "conservatory morning light spring flowers": "both",
-    "breakfast tray bedroom morning flowers": "indoor",
-    "kitchen table Sunday morning flowers bouquet": "indoor",
-    "front door flowers delivered morning": "outdoor",
-    "kitchen flowers vase morning light": "indoor",
-    "bedroom morning light flowers bedside": "indoor",
+    "a spring garden in bloom in the morning sunlight": "outdoor",
+    "a garden path lined with spring flowers": "outdoor",
+    "a garden gate on a spring morning": "outdoor",
+    "porch steps with spring flowers on a morning": "outdoor",
+    "a park in spring, flowers blooming in the afternoon": "outdoor",
+    "a garden bench among spring flowers": "outdoor",
+    "a garden table laid for a spring lunch": "outdoor",
+    "a home garden at golden hour in spring": "indoor",
+    "a conservatory full of morning light and spring flowers": "both",
+    "a bedroom with a breakfast tray and flowers in the morning": "indoor",
+    "a kitchen table with a bouquet on a Sunday morning": "indoor",
+    "a front door with flowers delivered in the morning": "outdoor",
+    "a kitchen with flowers in a vase in the morning light": "indoor",
+    "a bedroom in the morning light with flowers at the bedside": "indoor",
     "sunday morning light through window flowers": "both",
-    "dining table sunday lunch spring": "both",
-    "restaurant sunday lunch spring afternoon": "indoor",
+    "a dining table set for a Sunday spring lunch": "both",
+    "a restaurant on a spring Sunday afternoon": "indoor",
     "café sunday morning flowers on table": "indoor",
-    "living room spring afternoon light flowers": "indoor",
-    "florist shop spring flowers selection morning": "both"
+    "a living room in the spring afternoon light with flowers": "indoor",
+    "a florist's shop in the morning, buckets of spring flowers": "both"
   },
   "connectors": [
     "in",

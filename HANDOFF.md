@@ -64,6 +64,7 @@ Per-world fields: `id, name, sub, color, tensions[], locs[], poses[], looks[], a
 10. **Goal:** every output should be an image people want to create and post. Prefer specific, active, visual, a little quirky over generic.
 11. **Upbeat only.** The product exists so someone can make an image with a partner or friends and frame it or post it. No poses, wardrobe or tensions that read as arguing, confessing, grieving, fleeing, being hunted or gloom (`check.py` fails on a list of such words). Sensitive or sombre themes get a joyful treatment or no world at all.
 12. **Write for a couple; the adapter does the rest.** Poses and wardrobe stay in the couple form (`both ...`, `one ..., the other ...`, `... each`). `adaptPose` / `adaptLook` / `adaptWords` in `src/data.template.js` reshape them for Solo and Group at prompt time and drop poses that need a partner (Solo) or are romantic (Group). Keep poses that work for one person or a group where you can; `check.py` verifies every prompt for both subjects.
+13. **Locations are natural noun phrases** ("a rooftop restaurant with a city view in the evening"), never keyword stacks, and never mention the people in the picture. `check.py` bans people-words in locations, bans battlefields, slums and hospitals outside Mystery, and ratchets the count of clipped names and bland poses so neither can grow. Tension labels must not read sad (no apart / gone / broken / faded).
 
 ## 7. The two generators
 - **Quick page:** `randomize()` picks a world, a tension, then location/pose/look **from that tension's matched set** (added in the latest change; before that it ignored matched sets entirely), lighting via `getLightingForLoc()`, and occasionally a shot and an era. `buildVariants()` makes the six; `renderVariants()` draws the cards; Copy reads `card.dataset.prompt`.
@@ -106,7 +107,7 @@ Started with 52 worlds. **Removed:** kitchen, farm, pier, dusk, spring, summer, 
 - **No rendered images have been reviewed.** Everything above was judged from the text of the prompts and from tests; how the image generators respond is unknown.
 - In the full generator, manual dropdown picks can still mix scenes (the Cohesive / Moderate / Scattered badge shows how well they match).
 - Every world is now scene-built (matched sets drawn from one scene per tension). `check.py` fails if a world's matched items stray outside its pools.
-- Location names are telegraphic, so some combinations read oddly ("knees touching in dark wood studio floor").
+- Location names: the holiday, genre and Mystery worlds are natural phrases. The geographic worlds (Archive, Road, Jungle, Cold, Water, USA, Mexico, Music, Runway and others) still use place-name-plus-feature stacks such as "Sumatra jungle river crossing"; these read acceptably to image models and are ratcheted, not rewritten.
 - Templates 4 and 6 restart a sentence in lowercase after a full stop.
 - Carnival contains "fire eater" and "fireworks"; a user once saw a fiery image from it (the cause was never established).
 - Some locations lack a `locTypes` entry (the lighting filter then allows indoor and outdoor lighting).

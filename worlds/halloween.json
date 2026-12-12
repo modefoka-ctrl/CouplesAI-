@@ -18,9 +18,9 @@
   "affinities": {
     "costume vs. self": {
       "locs": [
-        "halloween porch carved pumpkins orange night",
-        "suburban trick or treat street night",
-        "carved pumpkin line porch steps evening"
+        "a porch lined with glowing carved pumpkins at night",
+        "a suburban street full of trick-or-treaters at night",
+        "porch steps lined with carved pumpkins in the evening"
       ],
       "poses": [
         "both on the porch in matching costumes, candy bags held out",
@@ -35,9 +35,9 @@
     },
     "spooky vs. silly": {
       "locs": [
-        "haunted house decorated exterior night",
-        "cemetery halloween decorated night moon",
-        "graveyard fog machine night halloween"
+        "a decorated haunted house at night",
+        "a Halloween-decorated cemetery under the moon",
+        "a graveyard wreathed in fog-machine mist"
       ],
       "poses": [
         "both creeping through the fog, one clutching the other's sleeve",
@@ -52,9 +52,9 @@
     },
     "real vs. imagined": {
       "locs": [
-        "haunted hayride field night dark",
-        "corn maze halloween night torches",
-        "halloween fog street night orange glow"
+        "a hayride field at night, lanterns swinging",
+        "a corn maze lit by torches at night",
+        "a foggy street glowing orange on Halloween night"
       ],
       "poses": [
         "both lit from below by a flickering torch, faces eerie",
@@ -69,9 +69,9 @@
     },
     "child vs. adult": {
       "locs": [
-        "front door decorated cobwebs night",
-        "halloween street blocked cars candy night",
-        "jack o lantern lit porch dark night"
+        "a front door draped in cobwebs at night",
+        "a street closed to cars for trick-or-treating",
+        "a porch lit only by jack-o'-lanterns"
       ],
       "poses": [
         "both answering the door, mid-scare, laughing",
@@ -86,9 +86,9 @@
     },
     "darkness vs. light": {
       "locs": [
-        "halloween bonfire field night dark",
-        "haunted house decorated exterior night",
-        "cemetery halloween decorated night moon"
+        "a field bonfire on Halloween night",
+        "a decorated haunted house at night",
+        "a Halloween-decorated cemetery under the moon"
       ],
       "poses": [
         "both striking a spooky pose, giggling",
@@ -103,9 +103,9 @@
     },
     "trick vs. treat": {
       "locs": [
-        "halloween porch carved pumpkins orange night",
-        "suburban trick or treat street night",
-        "carved pumpkin line porch steps evening"
+        "a porch lined with glowing carved pumpkins at night",
+        "a suburban street full of trick-or-treaters at night",
+        "porch steps lined with carved pumpkins in the evening"
       ],
       "poses": [
         "both posed beside the carved pumpkins, candle glow on their faces",
@@ -120,9 +120,9 @@
     },
     "seen vs. hidden": {
       "locs": [
-        "halloween costume party interior crowded",
-        "halloween parade street costumes night",
-        "apple bobbing tub indoor halloween party"
+        "a crowded Halloween costume party",
+        "a night parade of Halloween costumes",
+        "an apple-bobbing tub at a Halloween party"
       ],
       "poses": [
         "both mid-dance, costumes swirling, the crowd behind them",
@@ -137,9 +137,9 @@
     },
     "the mask vs. the face": {
       "locs": [
-        "halloween disco venue costumes night",
-        "school halloween parade daytime",
-        "halloween market stalls night orange"
+        "a Halloween disco full of costumes",
+        "a daytime school Halloween parade",
+        "an orange-lit Halloween market at night"
       ],
       "poses": [
         "both bobbing for apples, faces dripping, laughing",
@@ -154,9 +154,9 @@
     },
     "ghoul vs. glam": {
       "locs": [
-        "graveyard fog machine night halloween",
-        "haunted hayride field night dark",
-        "corn maze halloween night torches"
+        "a graveyard wreathed in fog-machine mist",
+        "a hayride field at night, lanterns swinging",
+        "a corn maze lit by torches at night"
       ],
       "poses": [
         "both creeping through the fog, one clutching the other's sleeve",
@@ -171,9 +171,9 @@
     },
     "sacred vs. spectacle": {
       "locs": [
-        "halloween carnival funfair night orange",
-        "halloween costume party interior crowded",
-        "halloween parade street costumes night"
+        "a Halloween funfair glowing orange at night",
+        "a crowded Halloween costume party",
+        "a night parade of Halloween costumes"
       ],
       "poses": [
         "both striking a spooky pose, ready for the contest",
@@ -188,26 +188,26 @@
     }
   },
   "locs": [
-    "halloween porch carved pumpkins orange night",
-    "suburban trick or treat street night",
-    "carved pumpkin line porch steps evening",
-    "front door decorated cobwebs night",
-    "halloween street blocked cars candy night",
-    "jack o lantern lit porch dark night",
-    "haunted house decorated exterior night",
-    "cemetery halloween decorated night moon",
-    "graveyard fog machine night halloween",
-    "haunted hayride field night dark",
-    "corn maze halloween night torches",
-    "halloween fog street night orange glow",
-    "halloween bonfire field night dark",
-    "halloween costume party interior crowded",
-    "halloween parade street costumes night",
-    "apple bobbing tub indoor halloween party",
-    "halloween disco venue costumes night",
-    "school halloween parade daytime",
-    "halloween market stalls night orange",
-    "halloween carnival funfair night orange"
+    "a porch lined with glowing carved pumpkins at night",
+    "a suburban street full of trick-or-treaters at night",
+    "porch steps lined with carved pumpkins in the evening",
+    "a front door draped in cobwebs at night",
+    "a street closed to cars for trick-or-treating",
+    "a porch lit only by jack-o'-lanterns",
+    "a decorated haunted house at night",
+    "a Halloween-decorated cemetery under the moon",
+    "a graveyard wreathed in fog-machine mist",
+    "a hayride field at night, lanterns swinging",
+    "a corn maze lit by torches at night",
+    "a foggy street glowing orange on Halloween night",
+    "a field bonfire on Halloween night",
+    "a crowded Halloween costume party",
+    "a night parade of Halloween costumes",
+    "an apple-bobbing tub at a Halloween party",
+    "a Halloween disco full of costumes",
+    "a daytime school Halloween parade",
+    "an orange-lit Halloween market at night",
+    "a Halloween funfair glowing orange at night"
   ],
   "poses": [
     "both on the porch in matching costumes, candy bags held out",
@@ -240,26 +240,26 @@
     "sacred vs. spectacle": "the old meaning and the costume party it became"
   },
   "locTypes": {
-    "halloween porch carved pumpkins orange night": "outdoor",
-    "suburban trick or treat street night": "outdoor",
-    "carved pumpkin line porch steps evening": "outdoor",
-    "front door decorated cobwebs night": "outdoor",
-    "halloween street blocked cars candy night": "outdoor",
-    "jack o lantern lit porch dark night": "outdoor",
-    "haunted house decorated exterior night": "outdoor",
-    "cemetery halloween decorated night moon": "outdoor",
-    "graveyard fog machine night halloween": "both",
-    "haunted hayride field night dark": "outdoor",
-    "corn maze halloween night torches": "outdoor",
-    "halloween fog street night orange glow": "outdoor",
-    "halloween bonfire field night dark": "outdoor",
-    "halloween costume party interior crowded": "indoor",
-    "halloween parade street costumes night": "outdoor",
-    "apple bobbing tub indoor halloween party": "indoor",
-    "halloween disco venue costumes night": "both",
-    "school halloween parade daytime": "indoor",
-    "halloween market stalls night orange": "outdoor",
-    "halloween carnival funfair night orange": "outdoor"
+    "a porch lined with glowing carved pumpkins at night": "outdoor",
+    "a suburban street full of trick-or-treaters at night": "outdoor",
+    "porch steps lined with carved pumpkins in the evening": "outdoor",
+    "a front door draped in cobwebs at night": "outdoor",
+    "a street closed to cars for trick-or-treating": "outdoor",
+    "a porch lit only by jack-o'-lanterns": "outdoor",
+    "a decorated haunted house at night": "outdoor",
+    "a Halloween-decorated cemetery under the moon": "outdoor",
+    "a graveyard wreathed in fog-machine mist": "both",
+    "a hayride field at night, lanterns swinging": "outdoor",
+    "a corn maze lit by torches at night": "outdoor",
+    "a foggy street glowing orange on Halloween night": "outdoor",
+    "a field bonfire on Halloween night": "outdoor",
+    "a crowded Halloween costume party": "indoor",
+    "a night parade of Halloween costumes": "outdoor",
+    "an apple-bobbing tub at a Halloween party": "indoor",
+    "a Halloween disco full of costumes": "both",
+    "a daytime school Halloween parade": "indoor",
+    "an orange-lit Halloween market at night": "outdoor",
+    "a Halloween funfair glowing orange at night": "outdoor"
   },
   "connectors": [
     "in",

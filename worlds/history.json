@@ -36,7 +36,7 @@
     "Angkor Wat sunrise reflection pool",
     "Machu Picchu sun gate first light",
     "Mesa Verde cliff dwelling Colorado",
-    "Chaco Canyon ruins New Mexico",
+    "the ancient stone walls of Chaco Canyon in New Mexico",
     "Cahokia mounds Illinois",
     "Serpent Mound Ohio aerial view possible",
     "Cahokia Monks Mound base",
@@ -48,25 +48,25 @@
     "Norman castle motte and bailey",
     "Medieval cathedral chapter house",
     "Tudor manor hall interior timber",
-    "crumbling castle courtyard Scotland",
-    "abandoned monastery cloister Portugal",
+    "a weathered Scottish castle courtyard",
+    "a peaceful monastery cloister in Portugal",
     "colonial port warehouse Jamaica",
     "Bunker Hill monument Boston",
     "Independence Hall Philadelphia",
     "Colonial Williamsburg street",
     "Jamestown reconstruction Virginia",
     "Plymouth Rock Massachusetts coast",
-    "Salem witch trial memorial",
-    "battlefield memorial dawn silence",
-    "Civil War battlefield marker dawn",
-    "Napoleonic battlefield monument France",
-    "Waterloo battlefield Belgium",
-    "Gettysburg battlefield Pennsylvania",
-    "Antietam battlefield Maryland dawn",
-    "Little Bighorn battlefield Montana",
+    "a colonial Salem street of historic houses",
+    "a stone monument glowing at dawn",
+    "a historic marker on a misty hillside at dawn",
+    "a monument on a French hillside at golden hour",
+    "a Belgian hill monument above fields of wheat",
+    "rolling Pennsylvania farmland at golden hour",
+    "a misty Maryland field at dawn",
+    "a sweeping Montana grassland under a big sky",
     "Tombstone Arizona OK Corral",
     "Alamo San Antonio Texas exterior",
-    "Berlin Wall remaining section",
+    "a mural-covered stretch of the Berlin Wall",
     "Checkpoint Charlie museum exterior",
     "Dresden Frauenkirche rebuilt exterior"
   ],
@@ -137,7 +137,7 @@
   "affinities": {
     "past vs. present": {
       "locs": [
-        "Berlin Wall remaining section",
+        "a mural-covered stretch of the Berlin Wall",
         "Checkpoint Charlie museum exterior",
         "Dresden Frauenkirche rebuilt exterior"
       ],
@@ -154,9 +154,9 @@
     },
     "remembered vs. forgotten": {
       "locs": [
-        "battlefield memorial dawn silence",
-        "Civil War battlefield marker dawn",
-        "Napoleonic battlefield monument France"
+        "a stone monument glowing at dawn",
+        "a historic marker on a misty hillside at dawn",
+        "a monument on a French hillside at golden hour"
       ],
       "poses": [
         "both standing proud, hats raised in salute",
@@ -190,7 +190,7 @@
       "locs": [
         "Machu Picchu sun gate first light",
         "Mesa Verde cliff dwelling Colorado",
-        "Chaco Canyon ruins New Mexico"
+        "the ancient stone walls of Chaco Canyon in New Mexico"
       ],
       "poses": [
         "both standing at the edge of the old stone, looking out",
@@ -271,9 +271,9 @@
     },
     "silence vs. testimony": {
       "locs": [
-        "Waterloo battlefield Belgium",
-        "Gettysburg battlefield Pennsylvania",
-        "Antietam battlefield Maryland dawn"
+        "a Belgian hill monument above fields of wheat",
+        "rolling Pennsylvania farmland at golden hour",
+        "a misty Maryland field at dawn"
       ],
       "poses": [
         "one laying a flower on the monument, the other smiling",
@@ -389,7 +389,7 @@
     },
     "revolution vs. order": {
       "locs": [
-        "Salem witch trial memorial",
+        "a colonial Salem street of historic houses",
         "colonial port warehouse Jamaica",
         "Bunker Hill monument Boston"
       ],
@@ -406,8 +406,8 @@
     },
     "crown vs. crowd": {
       "locs": [
-        "crumbling castle courtyard Scotland",
-        "abandoned monastery cloister Portugal",
+        "a weathered Scottish castle courtyard",
+        "a peaceful monastery cloister in Portugal",
         "Norman castle motte and bailey"
       ],
       "poses": [
@@ -423,9 +423,9 @@
     },
     "battlefield vs. peace": {
       "locs": [
-        "Little Bighorn battlefield Montana",
-        "battlefield memorial dawn silence",
-        "Civil War battlefield marker dawn"
+        "a sweeping Montana grassland under a big sky",
+        "a stone monument glowing at dawn",
+        "a historic marker on a misty hillside at dawn"
       ],
       "poses": [
         "both gazing across the golden fields at dawn",
@@ -494,7 +494,7 @@
     "Angkor Wat sunrise reflection pool": "both",
     "Machu Picchu sun gate first light": "both",
     "Mesa Verde cliff dwelling Colorado": "outdoor",
-    "Chaco Canyon ruins New Mexico": "outdoor",
+    "the ancient stone walls of Chaco Canyon in New Mexico": "outdoor",
     "Cahokia mounds Illinois": "both",
     "Serpent Mound Ohio aerial view possible": "both",
     "Cahokia Monks Mound base": "both",
@@ -506,25 +506,25 @@
     "Norman castle motte and bailey": "both",
     "Medieval cathedral chapter house": "both",
     "Tudor manor hall interior timber": "indoor",
-    "crumbling castle courtyard Scotland": "outdoor",
-    "abandoned monastery cloister Portugal": "both",
+    "a weathered Scottish castle courtyard": "outdoor",
+    "a peaceful monastery cloister in Portugal": "both",
     "colonial port warehouse Jamaica": "indoor",
     "Bunker Hill monument Boston": "indoor",
     "Independence Hall Philadelphia": "both",
     "Colonial Williamsburg street": "outdoor",
     "Jamestown reconstruction Virginia": "both",
     "Plymouth Rock Massachusetts coast": "outdoor",
-    "Salem witch trial memorial": "both",
-    "battlefield memorial dawn silence": "outdoor",
-    "Civil War battlefield marker dawn": "outdoor",
-    "Napoleonic battlefield monument France": "outdoor",
-    "Waterloo battlefield Belgium": "outdoor",
-    "Gettysburg battlefield Pennsylvania": "outdoor",
-    "Antietam battlefield Maryland dawn": "outdoor",
-    "Little Bighorn battlefield Montana": "outdoor",
+    "a colonial Salem street of historic houses": "both",
+    "a stone monument glowing at dawn": "outdoor",
+    "a historic marker on a misty hillside at dawn": "outdoor",
+    "a monument on a French hillside at golden hour": "outdoor",
+    "a Belgian hill monument above fields of wheat": "outdoor",
+    "rolling Pennsylvania farmland at golden hour": "outdoor",
+    "a misty Maryland field at dawn": "outdoor",
+    "a sweeping Montana grassland under a big sky": "outdoor",
     "Tombstone Arizona OK Corral": "both",
     "Alamo San Antonio Texas exterior": "outdoor",
-    "Berlin Wall remaining section": "both",
+    "a mural-covered stretch of the Berlin Wall": "both",
     "Checkpoint Charlie museum exterior": "outdoor",
     "Dresden Frauenkirche rebuilt exterior": "outdoor"
   },
