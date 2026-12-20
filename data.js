@@ -4543,9 +4543,7 @@ const WORLDS = [
       "both seated on worn stone steps, relaxed and smiling",
       "both small before the vast stonework, awestruck",
       "both climbing the ancient steps, hand in hand",
-      "both kneeling to touch the carved wall",
       "both standing at the edge of the old stone, looking out",
-      "both climbing the earthen steps, hand in hand",
       "both kneeling to touch the weathered wall",
       "both standing among the giant stones, dwarfed by them",
       "both walking the ring at first light, mist at their feet",
@@ -4661,7 +4659,7 @@ const WORLDS = [
         ],
         "poses": [
           "both standing at the edge of the old stone, looking out",
-          "both climbing the earthen steps, hand in hand",
+          "both climbing the ancient steps, hand in hand",
           "both kneeling to touch the weathered wall"
         ],
         "looks": [
@@ -4695,7 +4693,7 @@ const WORLDS = [
         "poses": [
           "both small before the vast stonework, awestruck",
           "both climbing the ancient steps, hand in hand",
-          "both kneeling to touch the carved wall"
+          "both kneeling to touch the weathered wall"
         ],
         "looks": [
           "draped white linen and broad gold collar each",
@@ -4777,7 +4775,7 @@ const WORLDS = [
         ],
         "poses": [
           "both climbing the ancient steps, hand in hand",
-          "both kneeling to touch the carved wall",
+          "both kneeling to touch the weathered wall",
           "both small before the vast stonework, awestruck"
         ],
         "looks": [
@@ -4810,7 +4808,7 @@ const WORLDS = [
           "Cahokia Monks Mound base"
         ],
         "poses": [
-          "both climbing the earthen steps, hand in hand",
+          "both climbing the ancient steps, hand in hand",
           "both kneeling to touch the weathered wall",
           "both standing at the edge of the old stone, looking out"
         ],
@@ -22017,10 +22015,6 @@ var GENDER_SPLIT=/(?:suit|tuxedo|tailcoat|doublet|sherwani|dinner jacket|morning
 var PARTNER_CLAUSE=/,\s*(?:hand in hand|arm in arm|side by side|shoulder to shoulder|\b(?:heads?|shoulders?) (?:together|touching)|holding hands|hands (?:joined|clasped|linked)|arms around each other|close together|together)(?=\s*(?:,|$))/gi;
 var PARTNER_WORD=/\b(?:hand in hand|arm in arm|side by side|shoulder to shoulder|together)\b/gi;
 
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
 function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
 function _isGeneric(text){return (typeof SOLO_POSES!=='undefined'&&SOLO_POSES.indexOf(text)>-1)||(typeof GROUP_POSES!=='undefined'&&GROUP_POSES.indexOf(text)>-1);}
 function _stripPartner(t){

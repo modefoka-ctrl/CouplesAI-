@@ -76,9 +76,7 @@
     "both seated on worn stone steps, relaxed and smiling",
     "both small before the vast stonework, awestruck",
     "both climbing the ancient steps, hand in hand",
-    "both kneeling to touch the carved wall",
     "both standing at the edge of the old stone, looking out",
-    "both climbing the earthen steps, hand in hand",
     "both kneeling to touch the weathered wall",
     "both standing among the giant stones, dwarfed by them",
     "both walking the ring at first light, mist at their feet",
@@ -194,7 +192,7 @@
       ],
       "poses": [
         "both standing at the edge of the old stone, looking out",
-        "both climbing the earthen steps, hand in hand",
+        "both climbing the ancient steps, hand in hand",
         "both kneeling to touch the weathered wall"
       ],
       "looks": [
@@ -228,7 +226,7 @@
       "poses": [
         "both small before the vast stonework, awestruck",
         "both climbing the ancient steps, hand in hand",
-        "both kneeling to touch the carved wall"
+        "both kneeling to touch the weathered wall"
       ],
       "looks": [
         "draped white linen and broad gold collar each",
@@ -310,7 +308,7 @@
       ],
       "poses": [
         "both climbing the ancient steps, hand in hand",
-        "both kneeling to touch the carved wall",
+        "both kneeling to touch the weathered wall",
         "both small before the vast stonework, awestruck"
       ],
       "looks": [
@@ -343,7 +341,7 @@
         "Cahokia Monks Mound base"
       ],
       "poses": [
-        "both climbing the earthen steps, hand in hand",
+        "both climbing the ancient steps, hand in hand",
         "both kneeling to touch the weathered wall",
         "both standing at the edge of the old stone, looking out"
       ],

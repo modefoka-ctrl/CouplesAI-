@@ -420,10 +420,6 @@ var PARTNER_CLAUSE=/,\s*(?:hand in hand|arm in arm|side by side|shoulder to shou
 var PARTNER_WORD=/\b(?:hand in hand|arm in arm|side by side|shoulder to shoulder|together)\b/gi;
 
 function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
-function subjectKind(){var s=String(S.subject||'couple').toLowerCase();if(s==='solo'||s==='single'||s==='individual') return 'solo';if(s==='group'||s==='friends') return 'group';return 'couple';}
 function _isGeneric(text){return (typeof SOLO_POSES!=='undefined'&&SOLO_POSES.indexOf(text)>-1)||(typeof GROUP_POSES!=='undefined'&&GROUP_POSES.indexOf(text)>-1);}
 function _stripPartner(t){
   t=t.replace(PARTNER_CLAUSE,'').replace(PARTNER_WORD,'');

@@ -239,7 +239,6 @@ main{max-width:600px;margin:0 auto;padding:14px 14px 60px}
 .guide .guide-hint{display:block}
 .step-badge{font-size:10px;font-weight:600;padding:3px 9px;border-radius:10px;
   flex-shrink:0;white-space:nowrap}
-.sb-done{background:rgba(62,201,122,.1);color:var(--green)}
 .sb-todo{background:rgba(255,255,255,.04);color:var(--mute)}
 .chev{color:var(--mute);font-size:16px;flex-shrink:0;transition:transform var(--t);line-height:1}
 .chev.open{transform:rotate(90deg)}
@@ -315,7 +314,6 @@ select optgroup{color:var(--gold);font-style:normal}
   cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;
   transition:all var(--t);-webkit-tap-highlight-color:transparent}
 .btn-rand:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(232,160,48,.25)}
-.actions-sec{display:flex;gap:8px}
 .btn-sec{flex:1;height:44px;border-radius:22px;background:transparent;
   border:1px solid var(--rim2);color:var(--sub);font-family:"Inter",sans-serif;
   font-size:13px;font-weight:500;cursor:pointer;transition:all var(--t);
@@ -346,12 +344,8 @@ select optgroup{color:var(--gold);font-style:normal}
 .stale-note:hover{background:rgba(232,160,48,.12)}
 .variant{background:var(--raise);border:1px solid var(--rim);
   border-radius:var(--r);padding:13px}
-.v-tag{font-size:9px;font-weight:700;color:var(--purple);
-  letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px}
 .v-text{font-family:"JetBrains Mono",monospace;font-size:10px;
   line-height:1.8;color:var(--sub)}
-.v-foot{display:flex;align-items:center;margin-top:9px;gap:8px}
-.v-wc{font-size:10px;color:var(--mute);font-family:"JetBrains Mono",monospace}
 .v-copy{margin-left:auto;height:30px;padding:0 12px;border-radius:15px;
   background:transparent;border:1px solid var(--rim2);color:var(--sub);
   font-size:11px;cursor:pointer;transition:all var(--t);
@@ -365,31 +359,12 @@ select optgroup{color:var(--gold);font-style:normal}
 .hist-clear-btn{margin-left:auto;background:transparent;border:none;
   color:var(--mute);font-size:11px;cursor:pointer;padding:4px;transition:color var(--t)}
 .hist-clear-btn:hover{color:var(--rose)}
-#hist-list .hist-row{display:flex;align-items:flex-start;gap:8px;
-  padding:10px 14px;border-bottom:1px solid var(--rim);transition:background var(--t)}
-#hist-list .hist-row:last-child{border-bottom:none}
-#hist-list .hist-row:hover{background:var(--raise)}
 .hist-item{flex:1;background:transparent;border:none;color:var(--sub);
   font-family:"JetBrains Mono",monospace;font-size:10px;text-align:left;
   cursor:pointer;padding:0;line-height:1.5;white-space:nowrap;
   overflow:hidden;text-overflow:ellipsis;-webkit-tap-highlight-color:transparent}
-.hist-cp-btn{width:28px;height:28px;border-radius:50%;flex-shrink:0;
-  background:transparent;border:1px solid var(--rim2);color:var(--mute);
-  font-size:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;
-  transition:all var(--t);-webkit-tap-highlight-color:transparent}
-.hist-cp-btn:hover{border-color:var(--green);color:var(--green)}
-
-/* ── WORLD TICKER ── */
-.ticker-wrap{overflow:hidden;padding:12px 0;border-bottom:1px solid var(--rim);
-  mask-image:linear-gradient(90deg,transparent,black 8%,black 92%,transparent);
-  -webkit-mask-image:linear-gradient(90deg,transparent,black 8%,black 92%,transparent)}
-@media(max-width:480px){.ticker-wrap{display:none}}
-.ticker-inner{display:flex;gap:8px;width:max-content;animation:tick 40s linear infinite}
+@media(max-width:480px){}
 @keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.world-chip{background:var(--lift);border:1px solid var(--rim);color:var(--sub);
-  font-family:"JetBrains Mono",monospace;font-size:9px;padding:3px 10px;
-  white-space:nowrap;border-radius:20px;letter-spacing:.04em;
-  border-left-width:3px}
 
 /* ── SOCIAL ── */
 .social{background:var(--lift);border:1px solid var(--rim);border-radius:var(--r-lg);padding:20px;text-align:center}
@@ -410,7 +385,7 @@ footer a{color:var(--sub);text-decoration:none;transition:color var(--t)}
 footer a:hover{color:var(--gold)}
 
 /* ── MISC ── */
-@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+
 .spacer{height:16px}
 
 .world-bar{display:flex;align-items:center;gap:9px;padding:0 16px;height:36px;min-height:36px;
@@ -918,14 +893,13 @@ function buildPromptString(){
   else if(S.look==='__ai__') sentence+=', [AI: wardrobe]';
 
   // Lighting suppressed for prefix worlds
-  if(!(_w&&_w.promptPrefix)){
+  if(!(w&&w.promptPrefix)){
     if(S.lighting&&S.lighting!=='__ai__') sentence+=', bathed in '+S.lighting;
     else if(S.lighting==='__ai__') sentence+=', [AI: lighting]';
   }
 
   // Era suppressed for prefix worlds (they define their own era)
-  var _w=getWorld();
-  if(S.era&&!(_w&&_w.promptPrefix)){var e=ERAS.find(function(x){return x.label===S.era;});if(e)sentence+=', '+e.tone+' aesthetic';}
+  if(S.era&&!(w&&w.promptPrefix)){var e=ERAS.find(function(x){return x.label===S.era;});if(e)sentence+=', '+e.tone+' aesthetic';}
 
   // Shot type appended at END as composition directive (not before the scene)
   if(S.shot&&S.shot!=='__ai__') sentence+='. Shot as: '+S.shot;
