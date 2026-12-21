@@ -28,12 +28,11 @@ print(f"{len(W)} worlds\n")
 print("1. Files parse")
 check(node_ok(data), "data.js is valid JavaScript")
 check(node_ok(inline_of(index, "function generate()")), "index.html script is valid")
-check(node_ok(inline_of(full, "function buildPromptString")), "full.html script is valid")
+check(node_ok(inline_of(full, "function updatePrompt")), "full.html script is valid")
 check("simple.html" not in index and "simple.html" not in full, "no page links to the removed simple.html")
 
 print("\n2. Every world is selectable in the full generator (Carnival went missing once)")
-s = data.find("WORLD_CATS=["); e = data.find("];", s) + 2
-listed = [x for x in re.findall(r"'([a-z0-9]+)'", data[s:e])]
+_g = data.find("var WORLD_GROUPS="); listed = [i for g in json.loads(data[_g + len("var WORLD_GROUPS="):data.find(";", _g)]) for i in g["worlds"]]
 check(sorted(listed) == sorted(W), "each world is in exactly one category")
 if sorted(listed) != sorted(W):
     print("      missing:", sorted(set(W) - set(listed)), "| unknown:", sorted(set(listed) - set(W)), "| repeated:", sorted({x for x in listed if listed.count(x) > 1}))
@@ -196,14 +195,18 @@ FULLTEST = r"""
    for(var i=0;i<600;i++){unlock();(i%2?spinUnlocked:randomizeAll)();n++; if(S.pose&&!_isGeneric(S.pose)&&!poseFits(S.pose,k)) unfit++; var p=buildPromptString(); if(FORB[k].test(p)){bad++; if(!res['s_'+k]){var q=p.search(FORB[k]); res['s_'+k]=p.slice(Math.max(0,q-70),q+50);}}}
    res['subj_'+k]={n:n,unfit:unfit,bad:bad};});
  S.subject='couple';
- var errs=0; for(var di=0;di<300;di++){var dw=pick(WORLDS); S.world=dw.id; S.tension=pick(dw.tensions); S.loc=pick(dw.locs); S.subject=['couple','solo','group'][di%3]==='couple'?'couple':__IDS[['couple','solo','group'][di%3]]; try{populateDial('pose');populateDial('look');populatePoseForSubject();}catch(e){errs++;}} res.dialErrs=errs; S.subject='couple';
+ var errs=0; for(var di=0;di<300;di++){var dw=pick(WORLDS); S.world=dw.id; S.tension=pick(dw.tensions); S.loc=pick(dw.locs); S.subject=['couple','solo','group'][di%3]==='couple'?'couple':__IDS[['couple','solo','group'][di%3]]; try{populateDial('pose');populateDial('look');populatePoseForSubject();}catch(e){errs++;}} res.dialErrs=errs;
+ var vErr=0,vNoun=0,vDot=0; WORLDS.forEach(function(w){ if(w.promptPrefix) return; ['solo','group'].forEach(function(k){ S.world=w.id;S.tension=w.tensions[0];var a=w.affinities[S.tension];S.loc=a.locs[0];S.pose=a.poses[0];S.look=a.looks[0];S.subject=__IDS[k]; var v=composeVariants({rotate:true,era:true}); if(v.length!==6) vErr++; v.forEach(function(x){ if(k==='solo'&&/\bsubjects\b|faces fill|the figures\b/i.test(x.full)) vNoun++; if(/[^.]\sThe emotional tension/.test(x.full)) vDot++; }); }); });
+ res.variantChecks={err:vErr,noun:vNoun,dot:vDot};
+ var rok=true; try{ setTimeout=function(f){f();}; S.world='romance'; S.tension=WORLDS.filter(function(x){return x.id==='romance';})[0].tensions[0]; S.subject='couple'; refineLocal(); }catch(e){ rok=String(e); } res.refineOk=rok;
+ S.subject='couple';
  console.log('@@F@@'+JSON.stringify(res));process.exit(0);
 })();
 """
 ap = re.findall(r"const AFFINITY_RATE\s*=\s*([0-9.]+)", full)
 check(bool(ap) and float(ap[0]) == 1.0, "AFFINITY_RATE is 1: randomizeAll/spinUnlocked always draw from the tension's matched set (0.7 mixed scenes)")
 try:
-    fr = run_js(FULL_STUBS + "var __IDS=" + json.dumps(SID) + ";\n" + data + "\n" + inline_of(full, "function buildPromptString") + FULLTEST, "@@F@@")
+    fr = run_js(FULL_STUBS + "var __IDS=" + json.dumps(SID) + ";\n" + data + "\n" + inline_of(full, "function updatePrompt") + FULLTEST, "@@F@@")
     check(not fr["errors"], "randomizeAll and spinUnlocked run without errors")
     if fr["errors"]: print("      ", fr["errors"][:2])
     for kind, label in (("rand", "randomizeAll"), ("spin", "spinUnlocked")):
@@ -214,6 +217,10 @@ try:
         check(_s["unfit"] == 0 and _s["bad"] == 0, f"full generator {_kind}: {_s['n']} randomize/spin draws, every pose fits and every prompt reads correctly")
         if _s["unfit"] or _s["bad"]: print("      ", _s, "|", fr.get("s_" + _kind))
     check(fr.get("dialErrs", 1) == 0, "the pose and wardrobe dropdowns rebuild without errors for any chosen location, in all three subjects")
+    _vc = fr.get("variantChecks", {"err": 1, "noun": 1, "dot": 1})
+    check(_vc["err"] == 0 and _vc["noun"] == 0, "Full-page variants: six per world, and the generic directives are reworded for Solo (it used to leave 'subjects' and 'faces fill')")
+    check(_vc["dot"] == 0, "Full-page variants end the scene with a full stop before the mood note")
+    check(fr.get("refineOk") is True, "Rewrite & Tighten runs end to end")
 except Exception as ex:
     warn("could not run the full page's randomizers in the stub DOM: " + str(ex)[:200])
 
@@ -274,6 +281,17 @@ _p = run_js(STUBS + data + "\n" + inline_of(index, "function generate()") + _WP,
 check(_p["all"] == len(W) and _p["none"] == 0, f"an empty search shows all {len(W)} worlds and a nonsense search shows none")
 check("dancefloor" in _p["dance"] and "heist" in _p["vault"], "search finds worlds by name and by subtitle (dance -> The Dance Floor, vault -> The Heist)")
 check(_p["ok"] is True, "building the chips, searching and opening or closing the sheet runs without errors")
+
+print("\n12. Architecture")
+_q = inline_of(index, "function generate()"); _f = inline_of(full, "function updatePrompt"); _all = data + "\n" + _q + "\n" + _f
+for _nm, _pg in (("quick", _q), ("full", _f)):
+    _defs = {}
+    for _n in re.findall(r"(?m)^function (\w+)\(", data + "\n" + _pg): _defs[_n] = _defs.get(_n, 0) + 1
+    _dups = sorted(n for n, k in _defs.items() if k > 1)
+    check(not _dups, f"no function is defined twice in what the {_nm} page loads ({_dups})")
+check(not re.search(r"var __\w+=\w+;\s*\w+=function", _all), "no monkey-patch wrappers (functions re-assigned after they are defined)")
+for _c in ("VARIANT_DIRECTIVES", "VARIANT_LABELS"):
+    check(len(re.findall(r"(?m)^(?:const|var|let) " + _c + r"\b", _all)) == 1, f"{_c} is defined exactly once")
 
 print("\n11. Content quality")
 _LEAK = re.compile(r"\bboth\b|\bcouples?\b|\btogether\b|\btwo (?:figures|people)\b|\bjust two\b", re.I)

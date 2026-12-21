@@ -334,95 +334,20 @@ html,body{background:var(--ink);color:var(--text);font-family:"Inter",sans-serif
 
 <script src="analytics.js"></script>
 <script src="data.js"></script>
-<script>
+<script>if(typeof track==='undefined'){var track=function(){};}
+
 // S and LOCKS defined in data.js
 
-var VARIANT_LABELS=[
-  'Variant 1 — Cinematic Scale',
-  'Variant 2 — Human Scale',
-  'Variant 3 — Intimacy',
-  'Variant 4 — Essential',
-  'Variant 5 — Location-Led',
-  'Variant 6 — Wardrobe-Led'
-];
-const VARIANT_DIRECTIVES=[
-  'Wide angle, environmental scale — subjects small within the frame, scene tells the story: ',
-  '50mm equivalent, full body or three-quarter frame — body language and gesture carry the emotional weight: ',
-  '85mm equivalent, wide open aperture, shallow depth of field, faces fill the frame: ',
-  'Single light source, graphic simplicity, compressed — one powerful image: ',
-  'Architecture and environment lead — subjects secondary to the space around them: ',
-  'Fashion editorial treatment — garments are the protagonist, bodies as canvas: '
-];
 var vC=['#e8a030','#f0a060','#38c8b8','#e05870','#3ec97a','#a07af0'];
 
 // ── Helpers ───────────────────────────────────────────────────
 // pick() defined in data.js
 
-function getLightingForLoc(locVal){
-  if(!locVal) return LIGHTING_OPTIONS;
-  var t=(typeof LOC_TYPES!=='undefined')&&LOC_TYPES[locVal]||'both';
-  var OUT=typeof LIGHTING_OUTDOOR!=='undefined'?LIGHTING_OUTDOOR:LIGHTING_OPTIONS;
-  var IND=typeof LIGHTING_INDOOR!=='undefined'?LIGHTING_INDOOR:LIGHTING_OPTIONS;
-  if(t==='indoor') return IND;
-  if(t==='outdoor') return OUT;
-  var merged=[],seen={};
-  OUT.concat(IND).forEach(function(v){if(!seen[v]){seen[v]=1;merged.push(v);}});
-  return merged;
-}
 
-function translateTension(t){
-  if(!t) return null;
-  return (typeof TENSION_TRANSLATIONS!=='undefined'&&TENSION_TRANSLATIONS[t])||t;
-}
 
-function pickConn(w){
-  if(!w) return 'amid';
-  var pool=CONNECTORS&&CONNECTORS[w.id]||['amid','against','beside'];
-  if(S.tension){
-    var seed=S.tension.length+w.id.length;
-    return pool[seed%pool.length];
-  }
-  return pick(pool);
-}
 
-function getWorld(){return WORLDS.find(function(w){return w.id===S.world;});}
 
-function buildFixed(){
-  var subj=SUBJECTS.find(function(s){return s.value===S.subject;})||SUBJECTS[1];
-  return 'Create a '+S.ratio+' '+subj.prefix+' \u2014';
-}
 
-function buildPromptString(){
-  if(!S.world) return null;
-  var w=getWorld();
-  var conn=pickConn(w);
-  var ten=S.tension?translateTension(S.tension):null; if(ten===S.tension&&(S.pose||S.loc)) ten=null;
-  var sentence='';
-  if(ten&&S.pose&&S.loc) sentence=ten+' \u2014 '+S.pose+' '+conn+' '+S.loc;
-  else if(ten&&S.pose) sentence=ten+', '+S.pose;
-  else if(ten&&S.loc) sentence=ten+' '+conn+' '+S.loc;
-  else if(S.pose&&S.loc) sentence=S.pose+' '+conn+' '+S.loc;
-  else if(ten) sentence=ten;
-  else if(S.pose) sentence=S.pose;
-  else if(S.loc) sentence=S.loc;
-  if(S.look) sentence+=', wearing '+S.look;
-  if(S.lighting) sentence+=', bathed in '+S.lighting;
-  var _w=getWorld();
-  if(S.era&&!(_w&&_w.promptPrefix)){
-    var e=ERAS&&ERAS.find(function(x){return x.label===S.era;});
-    if(e) sentence+=', '+e.tone+' aesthetic';
-  }
-  if(S.shot) sentence+='. Shot as: '+S.shot;
-  if(!sentence) return null;
-  var opening=(_w&&_w.promptPrefix)?buildFixed()+' '+_w.promptPrefix:buildFixed()+' ';
-  var moodNote='';
-  if(_w&&_w.promptSuffix){
-    moodNote=(S.tension&&!_w.tensionIsStyle?' The emotional tension \u2014 '+S.tension+' \u2014 is atmosphere only. Do not illustrate it literally. ':' ')+_w.promptSuffix;
-  } else if(ten){
-    moodNote=' The emotional tension \u2014 '+S.tension+' \u2014 is atmosphere only. Do not illustrate it literally.';
-  }
-  return opening+sentence+'.'+moodNote;
-}
 
 // ── Random selection ──────────────────────────────────────────
 function randomize(){
@@ -455,43 +380,6 @@ function randomize(){
 }
 
 // ── Build variants ────────────────────────────────────────────
-function buildVariants(){
-  var w=getWorld();
-  var ten=S.tension?translateTension(S.tension):null; if(ten===S.tension&&(S.pose||S.loc)) ten=null;
-  var conn=pickConn(w);
-  var variants=[];
-
-  // Template functions — same 6 as main generator
-  var baseT={
-    tension:S.tension||null,
-    loc:S.loc||null,
-    pose:S.pose||null,
-    look:S.look||null,
-    lighting:S.lighting||null,
-    shot:S.shot||null,
-    era:null,
-    worldSub:w?w.sub.toLowerCase():'',
-    hasPrefix:!!(w&&w.promptPrefix)
-  };
-
-  for(var i=0;i<Math.min(TEMPLATES.length,6);i++){
-    var t=Object.assign({},baseT,{connector:conn});
-    var inner=TEMPLATES[i](t)
-      .replace(/^,\s*/,'').replace(/,\s*,/g,',').replace(/,\s*\./g,'.').replace(/\.$/,'');
-    var vDir=(w&&w.variantDirectives&&w.variantDirectives[i])?w.variantDirectives[i]:((w&&w.promptPrefix)?'':VARIANT_DIRECTIVES[i]);
-    var vOpening=(w&&w.promptPrefix)?buildFixed()+' '+w.promptPrefix:buildFixed()+' ';
-    var vMood='';
-    if(w&&w.promptSuffix){
-      vMood=(S.tension&&!w.tensionIsStyle?' The emotional tension \u2014 '+S.tension+' \u2014 is atmosphere only. Do not illustrate it literally. ':' ')+w.promptSuffix;
-    } else if(S.tension){
-      vMood=' The emotional tension \u2014 '+S.tension+' \u2014 is atmosphere only. Do not illustrate it literally.';
-    }
-    var full=vOpening+(vDir?vDir+inner:inner)+'.'+vMood;
-    var wc=inner.split(/\s+/).filter(Boolean).length;
-    variants.push({full:full,wc:wc,label:VARIANT_LABELS[i]});
-  }
-  return variants;
-}
 
 // ── Render variants ───────────────────────────────────────────
 function renderVariants(variants){
@@ -595,10 +483,8 @@ function setSubject(k){
   generate();
 }
 // Solo / Group: the prompt builders see the pose, wardrobe, location and wording adapted to the subject
-if(typeof buildVariants==='function'){var __bv=buildVariants; buildVariants=function(){return withSubject(__bv,arguments,this);};}
-if(typeof buildPromptString==='function'){var __bpi=buildPromptString; buildPromptString=function(){return withSubject(__bpi,arguments,this);};}
+function buildVariants(){ return composeVariants({}); }
 
-if(typeof track==='undefined'){var track=function(){};}
 function _prettyWorld(n){return String(n).replace(/^THE /,'').toLowerCase().replace(/(^|[\s-])([a-zà-ÿ])/g,function(m,a,b){return a+b.toUpperCase();});}
 function matchWorld(w,q,cat){
   q=String(q||'').trim().toLowerCase(); if(!q) return true;

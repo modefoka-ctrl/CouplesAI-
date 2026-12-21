@@ -21534,114 +21534,16 @@ const history = [];
 function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
 function getWorld(){ return WORLDS.find(w=>w.id===S.world); }
 
-function applyWorldColor(color){
-  document.documentElement.style.setProperty('--wc', color || '#4a8fff');
-}
 
 // ── INIT ──────────────────────────────────────────────────────
-function updateDynamicStats(){
-  var worldCount=WORLDS.length;
-  var tensionCount=WORLDS.reduce(function(sum,w){return sum+w.tensions.length;},0);
-  var tensionLabel=tensionCount+'+';
-  var sw=document.getElementById('stat-worlds');
-  var st=document.getElementById('stat-tensions');
-  if(sw) sw.textContent=worldCount;
-  if(st) st.textContent=tensionLabel;
-  var hw=document.getElementById('hero-sub-worlds');
-  var ht=document.getElementById('hero-sub-tensions');
-  if(hw) hw.textContent=worldCount;
-  if(ht) ht.textContent=tensionLabel;
-  document.title='CouplesAI Portrait Generator — '+worldCount+' Worlds · Cinematic AI Portrait Prompts';
-  var md=document.getElementById('meta-desc');
-  if(md) md.setAttribute('content','Generate cinematic AI portrait prompts for couples, solo subjects and groups. '+worldCount+' worlds, '+tensionLabel+' tensions, lighting, shot type and wardrobe — all in one click.');
-}
 
-function init(){
-  const ws = document.getElementById('s-world');
-  const WORLD_CATS=[
-    ['❤️  Emotion & Relationship',['romance','mystery','wedding']],
-    ['🌏  Nature & Landscape',['mountain','water','wild','jungle','desert','rain','cold']],
-    ['🌆  Time & Atmosphere',['night','history','storm']],
-    ['🌍  Place & Culture',['city','road','canada','caribbean','mexico','usa','rooftop','mediterranean','japan']],
-    ['🎵  Performance & Life',['music','court','circus','hero','carnival','heist','dancefloor','crew']],
-    ['✨  Style & Craft',['gold','art','runway','studio','archive','retro']],
-    ['🚀  Beyond Reality',['space','surreal','underground','expedition','bmovie','legend','storybook']],
-    ['🎉  Celebrations & Holidays',['valentines','mothersday','fourthofjuly','septiembre16','thanksgiving','halloween','diadelosmuertos','christmas','newyearseve','diwali','chinesenewyear','festival']]
-  ];
-  const wMap={};
-  WORLDS.forEach(function(w){wMap[w.id]=w;});
-  WORLD_CATS.forEach(function(cat){
-    const grp=document.createElement('optgroup');
-    grp.label=cat[0];
-    cat[1].forEach(function(id){
-      const w=wMap[id]; if(!w) return;
-      const o=document.createElement('option');
-      o.value=w.id; o.textContent=w.name+' — '+w.sub;
-      grp.appendChild(o);
-    });
-    ws.appendChild(grp);
-  });
-  renderEras();
-  initLightingShot();
-  initRatioSubject();
-  initWorldTicker();
-  updateDynamicStats();
-  updatePrompt();
-}
 
 // ── WORLD ─────────────────────────────────────────────────────
 const MOOD_WORLDS_LIGHTING_AI=['dusk','spring','romance','gold','night','rain','cold'];
-function onWorldChange(){
-  if(LOCKS.world) return;
-  const id=document.getElementById('s-world').value;
-  S.world=id||null;
-  document.getElementById('s-world').classList.toggle('has-val',!!id);
-  applyWorldColor(id?WORLDS.find(w=>w.id===id)?.color:null);
-  if(!LOCKS.tension){S.tension=null;}
-  if(!LOCKS.loc){S.loc=null;}
-  if(!LOCKS.pose){S.pose=null;}
-  if(!LOCKS.look){S.look=null;}
-  if(id&&MOOD_WORLDS_LIGHTING_AI.includes(id)&&!LOCKS.lighting){
-    S.lighting='__ai__';
-    const ls=document.getElementById('s-lighting');
-    if(ls){ls.value='__ai__';ls.classList.remove('has-val');}
-  } else if(!LOCKS.lighting){
-    S.lighting=null;
-    const ls=document.getElementById('s-lighting');
-    if(ls){ls.value='';ls.classList.remove('has-val');}
-  }
-  populateTension();
-  populateDials();
-  updatePrompt();
-  if(typeof updateWorldBar==='function') updateWorldBar();
-}
 
-function populateTension(){
-  const sel = document.getElementById('s-tension');
-  const w = getWorld();
-  sel.innerHTML = '<option value="">\u2014 choose tension \u2014</option>';
-  sel.disabled = !w;
-  if(!w){ S.tension=null; return; }
-  w.tensions.forEach(t=>{
-    const o=document.createElement('option'); o.value=t; o.textContent=t; sel.appendChild(o);
-  });
-  if(S.tension && w.tensions.includes(S.tension)) sel.value = S.tension;
-  sel.classList.toggle('has-val', !!S.tension);
-}
 
-function onTensionChange(){
-  if(LOCKS.tension) return;
-  S.tension = document.getElementById('s-tension').value || null;
-  document.getElementById('s-tension').classList.toggle('has-val', !!S.tension);
-  // repopulate dials with affinity suggestions
-  populateDials();
-  updatePrompt();
-}
 
 // ── DIALS ─────────────────────────────────────────────────────
-function populateDials(){
-  populateDial('loc'); populatePoseForSubject(); populateDial('look');
-}
 
 function locFitItems(w,loc,pool){
   if(!w||!loc||loc==='__ai__'||!w.affinities) return [];
@@ -21649,91 +21551,13 @@ function locFitItems(w,loc,pool){
   Object.keys(w.affinities).forEach(t=>{ const a=w.affinities[t]; if(a&&a.locs&&a.locs.includes(loc)) (a[pool]||[]).forEach(v=>{ if(!out.includes(v)) out.push(v); }); });
   return out;
 }
-function populateDial(key){
-  const sel = document.getElementById('s-'+key);
-  const w = getWorld();
-  const pool = key==='loc'?'locs':key==='pose'?'poses':'looks';
-  sel.innerHTML = '<option value="">\u2014 choose '+key+' \u2014</option><option value="__ai__">✦ AI decides</option>';
-  sel.disabled = !w;
-  if(!w) return;
-  const aff = S.tension && w.affinities && w.affinities[S.tension] ? (w.affinities[S.tension][pool]||[]) : [];
-  const fit0 = key==='loc' ? [] : locFitItems(w,S.loc,pool);
-  const fit = fit0.filter(v=>!aff.includes(v));
-  const affLocs = (S.tension && w.affinities && w.affinities[S.tension] && w.affinities[S.tension].locs) || [];
-  const mismatch = !!(S.loc && S.loc!=='__ai__' && affLocs.length && !affLocs.includes(S.loc));
-  const groups = [];
-  if(mismatch && fit.length) groups.push(['▸ Fits this location', fit]);
-  if(aff.length) groups.push(['▸ Best for this tension', aff]);
-  if(!mismatch && fit.length) groups.push(['▸ Fits this location', fit]);
-  if(groups.length){
-    const used = new Set(); groups.forEach(g=>g[1].forEach(v=>used.add(v)));
-    groups.forEach(g=>{
-      const og=document.createElement('optgroup'); og.label=g[0];
-      g[1].forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;og.appendChild(o); });
-      sel.appendChild(og);
-    });
-    const ag=document.createElement('optgroup'); ag.label='▸ All options';
-    w[pool].filter(v=>!used.has(v)).forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;ag.appendChild(o); });
-    sel.appendChild(ag);
-  } else {
-    w[pool].forEach(v=>{ const o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o); });
-  }
-  if(S[key]) { try{ sel.value=S[key]; }catch(e){} }
-  sel.classList.toggle('has-val', !!(S[key] && S[key]!=='__ai__'));
-}
 
-function onDialChange(key){
-  if(LOCKS[key]) return;
-  const v = document.getElementById('s-'+key).value;
-  S[key] = v || null;
-  document.getElementById('s-'+key).classList.toggle('has-val', !!(v && v!=='__ai__'));
-  if(key==='loc'&&typeof repopulateLighting==='function') repopulateLighting();
-  updatePrompt();
-}
 
 // ── LOCK ──────────────────────────────────────────────────────
-function toggleLock(key){
-  LOCKS[key] = !LOCKS[key];
-  const btn = document.getElementById('lk-'+key);
-  btn.classList.toggle('locked', LOCKS[key]);
-  btn.innerHTML = LOCKS[key] ? '&#x1F512;' : '&#x1F513;';
-  const sel = document.getElementById('s-'+key);
-  if(sel) sel.style.opacity = LOCKS[key] ? '.6' : '1';
-}
 
 // ── REROLL ────────────────────────────────────────────────────
-function rerollDial(key){
-  const w = getWorld(); if(!w) return;
-  if(LOCKS[key]) return;
-  if(key==='tension'){
-    S.tension = pick(w.tensions);
-    document.getElementById('s-tension').value = S.tension;
-    document.getElementById('s-tension').classList.add('has-val');
-    populateDials();
-    updatePrompt(); return;
-  }
-  const pool = key==='loc'?'locs':key==='pose'?'poses':'looks';
-  const aff = S.tension && w.affinities && w.affinities[S.tension] ? (w.affinities[S.tension][pool]||[]) : [];
-  const src = aff.length && Math.random()<.7 ? aff : w[pool];
-  S[key] = pick(src);
-  const sel = document.getElementById('s-'+key);
-  sel.value = S[key]; sel.classList.add('has-val');
-  updatePrompt();
-}
 
 // ── ERA ───────────────────────────────────────────────────────
-function renderEras(){
-  const c = document.getElementById('era-pills');
-  ERAS.forEach(e=>{
-    const b=document.createElement('button'); b.className='pill'; b.textContent=e.label;
-    b.onclick=()=>{
-      S.era = S.era===e.label ? null : e.label;
-      document.querySelectorAll('.pill').forEach(p=>p.classList.toggle('active', p.textContent===S.era));
-      updatePrompt();
-    };
-    c.appendChild(b);
-  });
-}
 
 
 const LIGHTING_OPTIONS = [
@@ -22117,16 +21941,126 @@ function withSubject(fn,args,self){
 }
 
 // a populateDial that is subject-aware: poses are listed by populatePoseForSubject; wardrobe and location labels are reworded
-function subjectDial(_pd){
-  return function(key){
-    var kind=subjectKind();
-    if(key==='pose'&&kind!=='couple'&&typeof populatePoseForSubject==='function'){populatePoseForSubject();return;}
-    var r=_pd.apply(this,arguments);
-    if(key!=='pose'&&kind!=='couple'){
-      var sel=document.getElementById('s-'+key);
-      if(sel&&sel.options){for(var i=0;i<sel.options.length;i++){var o=sel.options[i];if(o.value&&o.value!=='__ai__') o.textContent=(key==='look')?adaptLook(o.value,kind):adaptLoc(o.value,kind);}}
-    }
-    return r;
-  };
-}
 var WORLD_GROUPS=[{"name": "❤️  Emotion & Relationship", "worlds": ["romance", "mystery", "wedding"]}, {"name": "🌏  Nature & Landscape", "worlds": ["mountain", "water", "wild", "jungle", "desert", "rain", "cold"]}, {"name": "🌆  Time & Atmosphere", "worlds": ["night", "history", "storm"]}, {"name": "🌍  Place & Culture", "worlds": ["city", "road", "canada", "caribbean", "mexico", "usa", "rooftop", "mediterranean", "japan"]}, {"name": "🎵  Performance & Life", "worlds": ["music", "court", "circus", "hero", "carnival", "heist", "dancefloor", "crew"]}, {"name": "✨  Style & Craft", "worlds": ["gold", "art", "runway", "studio", "archive", "retro"]}, {"name": "🚀  Beyond Reality", "worlds": ["space", "surreal", "underground", "expedition", "bmovie", "legend", "storybook"]}, {"name": "🎉  Celebrations & Holidays", "worlds": ["valentines", "mothersday", "fourthofjuly", "septiembre16", "thanksgiving", "halloween", "diadelosmuertos", "christmas", "newyearseve", "diwali", "chinesenewyear", "festival"]}];
+
+// ── Prompt composition, shared by both pages ─────────────────────────────────────────
+var VARIANT_LABELS=[
+  'Variant 1 — Cinematic Scale',
+  'Variant 2 — Human Scale',
+  'Variant 3 — Intimacy',
+  'Variant 4 — Essential',
+  'Variant 5 — Location-Led',
+  'Variant 6 — Wardrobe-Led'
+];
+const VARIANT_DIRECTIVES=[
+  'Wide angle, environmental scale — subjects small within the frame, scene tells the story: ',
+  '50mm equivalent, full body or three-quarter frame — body language and gesture carry the emotional weight: ',
+  '85mm equivalent, wide open aperture, shallow depth of field, faces fill the frame: ',
+  'Single light source, graphic simplicity, compressed — one powerful image: ',
+  'Architecture and environment lead — subjects secondary to the space around them: ',
+  'Fashion editorial treatment — garments are the protagonist, bodies as canvas: '
+];
+function pickConn(w){
+  if(!w) return 'amid';
+  const pool = CONNECTORS[w.id] || ['amid','against','beside'];
+  // Deterministic per tension+world combo so it doesn't change on re-render
+  if(S.tension){
+    const seed = S.tension.length + w.id.length;
+    return pool[seed % pool.length];
+  }
+  return pool[0];
+}
+function translateTension(t){
+  return TENSION_TRANSLATIONS[t] || t;
+}
+function getLightingForLoc(locVal){
+  if(!locVal||locVal==='__ai__') return LIGHTING_OPTIONS;
+  var t=(typeof LOC_TYPES!=='undefined')&&LOC_TYPES[locVal]||'both';
+  var OUT=typeof LIGHTING_OUTDOOR!=='undefined'?LIGHTING_OUTDOOR:LIGHTING_OPTIONS;
+  var IND=typeof LIGHTING_INDOOR!=='undefined'?LIGHTING_INDOOR:LIGHTING_OPTIONS;
+  if(t==='indoor') return IND;
+  if(t==='outdoor') return OUT;
+  var merged=[],seen={};
+  OUT.concat(IND).forEach(function(v){if(!seen[v]){seen[v]=1;merged.push(v);}});
+  return merged;
+}
+function buildPromptString(){ return withSubject(_composePrompt,arguments,this); }
+function _composePrompt(){
+  if(!S.world) return null;
+  var w=getWorld();
+  var conn=pickConn(w);
+  var ten=S.tension?translateTension(S.tension):null; if(ten===S.tension&&(S.pose||S.loc)) ten=null;
+
+  var sentence='';
+
+  // Core: tension — pose [connector] location
+  if(ten&&S.pose&&S.pose!=='__ai__'&&S.loc&&S.loc!=='__ai__')
+    sentence=ten+' — '+S.pose+' '+conn+' '+S.loc;
+  else if(ten&&S.pose&&S.pose!=='__ai__')
+    sentence=ten+', '+S.pose;
+  else if(ten&&S.loc&&S.loc!=='__ai__')
+    sentence=ten+' '+conn+' '+S.loc;
+  else if(S.pose&&S.pose!=='__ai__'&&S.loc&&S.loc!=='__ai__')
+    sentence=S.pose+' '+conn+' '+S.loc;
+  else if(ten) sentence=ten;
+  else if(S.pose&&S.pose!=='__ai__') sentence=S.pose;
+  else if(S.loc&&S.loc!=='__ai__') sentence=S.loc;
+
+  // AI placeholders
+  if(S.pose==='__ai__') sentence+=(sentence?', ':'')+'[AI: pose]';
+  if(S.loc==='__ai__') sentence+=(sentence?' amid ':'')+'[AI: location]';
+
+  // Look as wearing clause
+  if(S.look&&S.look!=='__ai__') sentence+=', wearing '+S.look;
+  else if(S.look==='__ai__') sentence+=', [AI: wardrobe]';
+
+  // Lighting suppressed for prefix worlds
+  if(!(w&&w.promptPrefix)){
+    if(S.lighting&&S.lighting!=='__ai__') sentence+=', bathed in '+S.lighting;
+    else if(S.lighting==='__ai__') sentence+=', [AI: lighting]';
+  }
+
+  // Era suppressed for prefix worlds (they define their own era)
+  if(S.era&&!(w&&w.promptPrefix)){var e=ERAS.find(function(x){return x.label===S.era;});if(e)sentence+=', '+e.tone+' aesthetic';}
+
+  // Shot type appended at END as composition directive (not before the scene)
+  if(S.shot&&S.shot!=='__ai__') sentence+='. Shot as: '+S.shot;
+
+  if(!sentence) return null;
+
+  // World-specific prompt prefix (always starts with ratio+subject, then world style)
+  var opening=(w&&w.promptPrefix)?buildFixed()+' '+w.promptPrefix:buildFixed()+' ';
+
+  // World-specific mood suffix (overrides standard mood note)
+  var moodNote='';
+  if(w&&w.promptSuffix){
+    var tensionNote=(S.tension&&!w.tensionIsStyle)?' The emotional tension — '+S.tension+' — is atmosphere only. Do not illustrate it literally. ':' ';
+    moodNote=tensionNote+w.promptSuffix;
+  } else if(ten){
+    moodNote=' The emotional tension — '+S.tension+' — is atmosphere only. Do not illustrate it literally.';
+  }
+
+  return opening+sentence+'.'+moodNote;
+}
+function composeVariants(opts){ return withSubject(_composeVariants,[opts||{}],this); }
+// opts.rotate: cycle through the world's connectors (Full page); otherwise one connector for all six (quick page)
+// opts.era: honour the selected era (Full page)
+function _composeVariants(opts){
+  var w=getWorld(), clean=function(v){return v&&v!=='__ai__'?v:null;};
+  var eraD=(opts.era&&S.era)?ERAS.find(function(e){return e.label===S.era;}):null;
+  var baseT={tension:S.tension||null,loc:clean(S.loc),pose:clean(S.pose),look:clean(S.look),lighting:clean(S.lighting),shot:clean(S.shot),era:eraD?eraD.tone:null,worldSub:w?w.sub.toLowerCase():'',hasPrefix:!!(w&&w.promptPrefix)};
+  if(eraD&&!baseT.look&&eraD.hint) baseT.look=eraD.hint;
+  var pool=opts.rotate?(CONNECTORS[S.world]||['defined by']):null, conns=pool?(pool.length>=5?pool:pool.concat(pool,pool)):null, single=conns?null:pickConn(w);
+  var out=[];
+  for(var i=0;i<TEMPLATES.length;i++){
+    var t=Object.assign({},baseT,{connector:conns?conns[i%conns.length]:single});
+    var inner=TEMPLATES[i](t).replace(/^,\s*/,'').replace(/,\s*,/g,',').replace(/,\s*\./g,'.').replace(/\.$/,'');
+    var vDir=(w&&w.variantDirectives&&w.variantDirectives[i])?w.variantDirectives[i]:((w&&w.promptPrefix)?'':VARIANT_DIRECTIVES[i]);
+    var vOpening=(w&&w.promptPrefix)?buildFixed()+' '+w.promptPrefix:buildFixed()+' ';
+    var vMood='';
+    if(w&&w.promptSuffix){ vMood=((S.tension&&!w.tensionIsStyle)?' The emotional tension — '+S.tension+' — is atmosphere only. Do not illustrate it literally. ':' ')+w.promptSuffix; }
+    else if(S.tension){ vMood=' The emotional tension — '+S.tension+' — is atmosphere only. Do not illustrate it literally.'; }
+    out.push({full:vOpening+(vDir?vDir+inner:inner)+'.'+vMood,wc:inner.split(/\s+/).filter(Boolean).length,label:VARIANT_LABELS[i]});
+  }
+  return out;
+}
