@@ -1,7 +1,7 @@
 {
   "id": "wildcompanions",
   "name": "WILD COMPANIONS",
-  "sub": "Lions, Tigers, Wolves, Bears & More in the Wild",
+  "sub": "Face to Face with Lions, Tigers, Wolves & More",
   "color": "#b8863b",
   "tensions": [
     "pride vs. patience",
@@ -26,122 +26,122 @@
     "colour vs. canopy"
   ],
   "locs": [
-    "a golden savannah at dusk, a lioness resting in the long grass",
-    "a flat-topped acacia on the plains, a pride of lions dozing in its shade",
-    "a dry riverbed at sunrise, a young male lion walking the far bank",
-    "a rocky kopje at golden hour, a lion surveying the plains from the top",
-    "a misty jungle stream, a tiger drinking at the water's edge",
-    "a sunlit bamboo forest, a tiger padding along a trail",
-    "a snowy taiga clearing, a Siberian tiger crossing a frozen stream",
-    "a mossy riverbank at dawn, a tiger resting beneath a banyan",
-    "a snowy forest clearing, a grey wolf standing at the tree line",
-    "a high alpine meadow at dawn, a wolf watching from a ridge",
-    "a frozen lake at blue hour, a wolf trotting along the shore",
-    "a golden autumn valley, a wolf pack crossing the far hillside",
-    "a wide salmon river at dawn, a brown bear fishing in the shallows across the water",
-    "a sunlit alpine meadow, a brown bear grazing beyond a stream",
-    "a pine forest at golden hour, a bear ambling along the far shore",
-    "a wide waterhole at golden hour, an elephant herd drinking",
-    "a dusty plain at sunrise, a matriarch elephant leading her family",
-    "a river crossing in soft haze, an elephant wading through the shallows",
-    "a sprawling acacia at dusk, a leopard stretched along a high branch",
-    "a rocky outcrop at sunrise, a leopard watching from the boulders",
-    "a riverside tree at golden hour, a leopard lounging in the fork of a branch",
-    "a misty mountain forest, a silverback gorilla resting among the ferns",
-    "a bamboo thicket on a green slope, a gorilla family feeding",
-    "a cloud-draped hillside clearing, a young gorilla swinging from a vine",
-    "an open prairie at sunrise, a herd of wild horses grazing",
-    "a windswept coastal dune, a horse galloping along the surf",
-    "a golden meadow at sunset, a chestnut horse approaching across the grass",
-    "a misty valley at dawn, a grey horse standing among the reeds",
-    "a dewy meadow at dawn, a red fox watching from the tall grass",
-    "an autumn woodland edge, a fox pausing on a fallen log",
-    "a wildflower hillside at golden hour, a fox trotting through the blooms",
-    "a misty beech wood at dawn, a stag standing among the trees",
-    "a sunlit forest glade, a doe and fawn grazing at the edge",
-    "an autumn heath at sunrise, a red deer calling across the heather",
-    "a moonlit meadow at dusk, a barn owl perched on a fence post",
-    "a twilight forest, a great horned owl on a bare branch",
-    "a stone wall at blue hour, a snowy owl on the ridge",
-    "open turquoise water at sunrise, dolphins leaping beside a small boat",
-    "a calm bay at golden hour, a dolphin surfacing near the shore",
-    "a sparkling sea, a pod of dolphins riding the bow wave",
-    "a sheltered lagoon, a dolphin gliding past in the clear shallows",
-    "a high cliff at sunrise, a golden eagle perched on a ledge",
-    "a mountain lake at golden hour, a bald eagle on a pine",
-    "an open ridge in the wind, an eagle soaring overhead",
-    "an ice-white shoreline at sunrise, penguins waddling across the snow",
-    "a rocky coast, a penguin colony by the surf",
-    "a pebble beach in soft light, a penguin standing near the water",
-    "a rainforest clearing, a scarlet macaw perched on a mossy branch",
-    "a canopy walkway above the treetops, macaws gliding by",
-    "a riverbank at morning, macaws in vivid colour on a tree"
+    "a burning-gold savannah at dusk, the grass glowing like embers under a vast sky",
+    "a dry riverbed at sunrise, mist rising as the plains turn copper",
+    "a lone acacia silhouetted against a tangerine sunset, dust drifting in the light",
+    "a storm-lit plain, towering clouds split by shafts of golden light",
+    "a mist-wrapped jungle at first light, shafts of gold falling through the canopy",
+    "a bamboo forest glowing green, sunlight flickering between the stalks",
+    "a frozen taiga at dawn, breath hanging in the freezing air",
+    "a monsoon-dark riverbank, rain hammering the water and silver light on the ripples",
+    "a moonlit snowfield, breath frosting in the silver air",
+    "a frozen lake under a sky of drifting aurora",
+    "a pine forest at blue hour, snow glittering like scattered stars",
+    "a windswept ridge at dawn, clouds burning pink below",
+    "a roaring salmon river at dawn, mist rising as the water glitters",
+    "an autumn mountain valley, birches blazing gold under a clear sky",
+    "a glacier-fed lake in soft morning haze, peaks mirrored in its surface",
+    "a dusty plain at golden hour, the air thick with glowing dust",
+    "a mist-covered river at sunrise, silhouettes moving through the haze",
+    "a waterhole under a thunderous orange sky, reflections shimmering",
+    "a twilit acacia plain, the last orange light catching the dust",
+    "a rocky outcrop at sunrise, long shadows and a sea of golden grass",
+    "a moonlit riverside forest, silver light threading the branches",
+    "a cloud forest swallowed by mist, ferns dripping with dew",
+    "a bamboo-clad slope glowing emerald in the morning sun",
+    "a high mountain clearing where cloud pours over the ridge like a waterfall",
+    "a wild prairie at sunrise, threads of pale mist rising",
+    "a windswept dune at the sea's edge, surf thundering",
+    "a golden meadow at sunset, the sky ablaze",
+    "a misty valley at dawn, silver light pooling in the hollows",
+    "a dewy meadow at dawn, mist curling around wildflowers",
+    "an autumn forest glowing amber, leaves drifting down like sparks",
+    "a snow-covered hillside at blue hour, a pale moon rising",
+    "a misty beech wood at dawn, rays of light slanting through the trunks",
+    "a heather moor at sunrise, the sky streaked with gold",
+    "an autumn forest glade, leaves spiralling in the still air",
+    "a moonlit meadow at dusk, fireflies drifting in the blue air",
+    "a twilight forest, silver mist pooling between the trunks",
+    "a stone ruin at blue hour, ivy glowing in the last light",
+    "a turquoise sea at sunrise, the horizon on fire",
+    "a bioluminescent bay at night, every ripple glowing electric blue",
+    "a sparkling open ocean, sun-shafts plunging into the deep",
+    "a sheltered lagoon, glass-clear and shimmering",
+    "a high cliff at sunrise, the valley below filled with cloud",
+    "a mountain lake at golden hour, peaks blazing around it",
+    "a storm-edged ridge, sunlight breaking through towering clouds",
+    "an ice-white shoreline at sunrise, the sky glowing pink and violet",
+    "a black-sand beach under a vast cloudy sky, surf crashing",
+    "a glacier's edge in crisp blue light, ice cracking like crystal",
+    "a rainforest canopy drenched in sunlight, every leaf dripping with colour",
+    "a misty rainforest clearing at dawn, a waterfall thundering nearby",
+    "a riverbank at golden hour, the jungle glowing green and gold"
   ],
   "poses": [
-    "both sitting quietly a few metres away, watching it with quiet awe",
-    "both standing still, hands at their sides, as the big cat turns its head",
-    "both crouched low and silent, smiling as the great cat stretches and yawns",
-    "both walking slowly, glancing across with wide, delighted eyes",
-    "both standing quietly at a distance, breath held in wonder",
-    "both sitting on a fallen log, watching the great cat with shining eyes",
-    "both frozen mid-step, then smiling as the big cat glances their way",
-    "both leaning on a tree, completely still, utterly enchanted",
-    "both standing in the snow, hands tucked in their sleeves, watching in awe",
-    "both sitting side by side on a log, smiling as the wild canine watches back",
-    "both crouching slowly, whispering, eyes shining",
-    "both walking quietly, pausing to look back at it over their shoulders",
-    "both standing on the near bank, watching in hushed wonder",
-    "both sitting on a boulder, grinning as the huge animal looks up",
-    "both lowering their voices, eyes wide with delight",
-    "both sitting in the shade of a tree, watching the gentle giants with awe",
-    "both standing quietly, hands over their hearts, as the herd passes",
-    "both smiling softly, a respectful distance away",
-    "both standing quietly below, gazing up with wonder",
-    "both whispering and pointing gently, delighted",
-    "both sitting very still on the ground, eyes on the spotted cat",
-    "both sitting low and calm, eyes soft, watching in wonder",
-    "both crouched together behind the foliage, smiling in awe",
-    "both keeping their voices low, grinning at the sight",
-    "both standing still, a hand held out, as it steps closer",
-    "both laughing softly as it nuzzles the air beside them",
-    "both stroking its neck gently, eyes shining",
-    "both walking beside it, a hand trailing along its flank",
-    "both sitting very still, smiling as it tilts its head",
-    "both kneeling low, a hand extended, eyes sparkling",
-    "both laughing quietly, watching it bound away",
-    "both standing motionless, amazed, as it lifts its head",
-    "both sitting on the mossy ground, watching with soft smiles",
-    "both whispering with delight, pointing gently into the trees",
-    "both standing still, looking up, eyes wide with wonder",
-    "both sitting in the grass, whispering and smiling",
-    "both holding their breath as it turns its head",
-    "both laughing with their arms wide as the sea bursts into spray",
-    "both leaning over the side, trailing their fingers in the waves",
-    "both wading in up to their knees, mouths open in delight",
-    "both gasping and grinning as a fin slices past nearby",
-    "both standing tall with their arms spread, grinning up at it",
-    "both shielding their eyes, laughing, as the great bird circles",
-    "both with heads tilted back, amazed",
-    "both kneeling low, delighted, as the little bird waddles closer",
-    "both laughing, hands over their mouths",
-    "both sitting very still, grinning as it shuffles past",
-    "both gazing up, smiling, as the colour flashes overhead",
-    "both with arms stretched out, laughing, as it settles nearby",
-    "both whispering in delight, pointing up"
+    "both standing frozen, breath held, as a huge lion steps out of the shadows and meets their gaze",
+    "both rooted to the spot, a lioness holding their gaze from a few paces away, her eyes gleaming",
+    "both lowering their eyes in respect as a black-maned lion walks slowly past, close enough to feel its heat",
+    "both silhouetted against the sky, a lion standing tall on the rock ahead of them, mane blazing",
+    "both perfectly still as a tiger rises from the stream, water streaming from its stripes, eyes locked on theirs",
+    "both rooted by the shoreline as the great tiger pads toward them, amber eyes blazing",
+    "both standing tall, a tiger's gaze holding theirs from a few paces away",
+    "both breathless and awestruck, the tiger's stripes melting into the shadows",
+    "both standing in the snow as a grey wolf steps from the trees and holds their gaze, silver eyes glinting",
+    "both kneeling low and still, a wolf approaching with slow, curious steps, close enough to see its breath",
+    "both turning slowly as a pack of wolves drifts past like shadows, the leader pausing to look back at them",
+    "both standing beneath the green fire overhead, a wolf lifting its head to the sky beside them",
+    "both standing on the bank, thunderstruck, as a huge brown bear rises on its hind legs across the way",
+    "both freezing in awe as the bear looks up from its fishing, eyes meeting theirs",
+    "both holding still, hearts pounding, as a great bear ambles toward the trees",
+    "both standing in awe as a towering elephant stops just ahead and lifts its trunk toward them",
+    "both overwhelmed by the sight of a matriarch leading her herd, the ground trembling softly beneath their feet",
+    "both hands over their hearts, eyes shining, as a great elephant regards them calmly",
+    "both standing beneath a leopard draped along a branch, its glowing eyes looking right at them",
+    "both transfixed as a leopard slips down from the rocks, spotted coat rippling like liquid gold",
+    "both tilting their heads back in wonder as a leopard watches them from above, tail swaying",
+    "both sitting low and calm as a silverback gorilla studies them with deep, thoughtful eyes",
+    "both barely breathing, a young gorilla peering at them from the leaves, curious and bold",
+    "both smiling in wonder as a gorilla family settles nearby, the silverback keeping watch",
+    "both standing with arms raised as a herd of wild horses thunders past in a golden blur",
+    "both with a hand outstretched as a wild horse steps close and breathes warm air against their palm",
+    "both laughing with joy as a horse gallops straight toward them and swerves at the last moment",
+    "both resting their cheeks against a horse's neck, eyes closed, utterly at peace",
+    "both sitting very still as a red fox trots up and sniffs the air at their feet, its eyes bright and bold",
+    "both kneeling, a hand outstretched, as a fox leaps through the air in a fiery arc",
+    "both laughing softly as a curious fox circles them, its tail brushing past their knees",
+    "both standing motionless as a great stag steps into the clearing, antlers crowned with mist",
+    "both reaching out slowly as a doe lowers her nose to their outstretched hand",
+    "both watching, hearts full, as a stag lifts his head and calls across the valley",
+    "both standing still as a barn owl glides out of the dark on silent wings, close enough to feel the rush of its flight",
+    "both looking up, spellbound, as a great horned owl swivels its head and locks eyes with them",
+    "both holding their breath as a snowy owl lands on a post beside them and fixes them with golden eyes",
+    "both leaning over the bow, arms wide, as dolphins surge alongside in a spray of diamonds",
+    "both wading in up to their waists, a dolphin surfacing to meet their outstretched hands",
+    "both gasping with joy as a dolphin leaps high and arcs over their heads in a shower of light",
+    "both floating in glowing water, a dolphin gliding past close enough to touch",
+    "both standing tall on the edge, arms spread, as a golden eagle drops from the sky and wheels around them",
+    "both shielding their eyes, laughing, as a bald eagle skims the surface and lifts away in a spray of silver",
+    "both with heads tilted back, awestruck, as an eagle hangs motionless in the wind above them",
+    "both kneeling low as a colony of penguins waddles straight up to them, inquisitive and bold",
+    "both laughing out loud as a penguin leaps from the surf and lands in front of them",
+    "both sitting very still as a penguin shuffles up and tugs at a bootlace",
+    "both with arms stretched out as a scarlet macaw sweeps down and lands on a forearm in a blaze of red and gold",
+    "both gazing up, laughing, as a pair of macaws spirals overhead, trailing red and blue",
+    "both whispering in delight as a macaw perches close by and tilts its head to study them"
   ],
   "looks": [
-    "safari-neutral shirts and sturdy boots each",
-    "linen shirts, khaki trousers and wide-brim hats each",
-    "sun-faded field jackets and scarves each",
-    "light cotton layers in sand and olive each",
-    "muted green field shirts and waterproof jackets each",
-    "quick-dry trekking layers and bucket hats each",
-    "warm wool jackets and scarves in forest tones each",
-    "olive rain shells and sturdy boots each",
+    "dusty safari shirts and long scarves each",
+    "linen shirts and leather boots, collars open each",
+    "sun-bleached field jackets and rolled sleeves each",
+    "earth-toned shirts and wide-brim hats each",
+    "waterproof jackets and rolled trousers each",
+    "olive field shirts and trekking boots each",
+    "dark rain shells and scarves each",
+    "quick-dry layers and wide-brim hats each",
     "thick wool coats and fur-trimmed hoods each",
-    "heavy knit sweaters and insulated boots each",
-    "layered fleece and woollen hats each",
+    "heavy parkas and woollen hats each",
     "long down coats and cosy scarves each",
+    "layered fleece and insulated boots each",
     "waterproof jackets and wading boots each",
     "flannel shirts and rugged vests each",
     "hooded fleeces and trekking trousers each",
@@ -181,120 +181,120 @@
     "linen shirts and quick-dry trousers each",
     "bright tees and rain jackets each"
   ],
-  "promptSuffix": "Colour grade: natural, documentary-realistic wildlife light, the animal calm and at ease in its habitat.",
+  "promptSuffix": "Colour grade: cinematic and atmospheric, mist and shafts of golden light, deep saturated colour and a sense of awe; the real animal and the people share the frame as equals.",
   "affinities": {
     "pride vs. patience": {
       "locs": [
-        "a golden savannah at dusk, a lioness resting in the long grass",
-        "a flat-topped acacia on the plains, a pride of lions dozing in its shade",
-        "a dry riverbed at sunrise, a young male lion walking the far bank"
+        "a burning-gold savannah at dusk, the grass glowing like embers under a vast sky",
+        "a dry riverbed at sunrise, mist rising as the plains turn copper",
+        "a lone acacia silhouetted against a tangerine sunset, dust drifting in the light"
       ],
       "poses": [
-        "both sitting quietly a few metres away, watching it with quiet awe",
-        "both standing still, hands at their sides, as the big cat turns its head",
-        "both crouched low and silent, smiling as the great cat stretches and yawns"
+        "both standing frozen, breath held, as a huge lion steps out of the shadows and meets their gaze",
+        "both rooted to the spot, a lioness holding their gaze from a few paces away, her eyes gleaming",
+        "both lowering their eyes in respect as a black-maned lion walks slowly past, close enough to feel its heat"
       ],
       "looks": [
-        "safari-neutral shirts and sturdy boots each",
-        "linen shirts, khaki trousers and wide-brim hats each",
-        "sun-faded field jackets and scarves each"
+        "dusty safari shirts and long scarves each",
+        "linen shirts and leather boots, collars open each",
+        "sun-bleached field jackets and rolled sleeves each"
       ]
     },
     "roar vs. rest": {
       "locs": [
-        "a rocky kopje at golden hour, a lion surveying the plains from the top",
-        "a golden savannah at dusk, a lioness resting in the long grass",
-        "a flat-topped acacia on the plains, a pride of lions dozing in its shade"
+        "a storm-lit plain, towering clouds split by shafts of golden light",
+        "a burning-gold savannah at dusk, the grass glowing like embers under a vast sky",
+        "a dry riverbed at sunrise, mist rising as the plains turn copper"
       ],
       "poses": [
-        "both standing still, hands at their sides, as the big cat turns its head",
-        "both crouched low and silent, smiling as the great cat stretches and yawns",
-        "both walking slowly, glancing across with wide, delighted eyes"
+        "both rooted to the spot, a lioness holding their gaze from a few paces away, her eyes gleaming",
+        "both lowering their eyes in respect as a black-maned lion walks slowly past, close enough to feel its heat",
+        "both silhouetted against the sky, a lion standing tall on the rock ahead of them, mane blazing"
       ],
       "looks": [
-        "linen shirts, khaki trousers and wide-brim hats each",
-        "sun-faded field jackets and scarves each",
-        "light cotton layers in sand and olive each"
+        "linen shirts and leather boots, collars open each",
+        "sun-bleached field jackets and rolled sleeves each",
+        "earth-toned shirts and wide-brim hats each"
       ]
     },
     "stripe vs. shadow": {
       "locs": [
-        "a misty jungle stream, a tiger drinking at the water's edge",
-        "a sunlit bamboo forest, a tiger padding along a trail",
-        "a snowy taiga clearing, a Siberian tiger crossing a frozen stream"
+        "a mist-wrapped jungle at first light, shafts of gold falling through the canopy",
+        "a bamboo forest glowing green, sunlight flickering between the stalks",
+        "a frozen taiga at dawn, breath hanging in the freezing air"
       ],
       "poses": [
-        "both standing quietly at a distance, breath held in wonder",
-        "both sitting on a fallen log, watching the great cat with shining eyes",
-        "both frozen mid-step, then smiling as the big cat glances their way"
+        "both perfectly still as a tiger rises from the stream, water streaming from its stripes, eyes locked on theirs",
+        "both rooted by the shoreline as the great tiger pads toward them, amber eyes blazing",
+        "both standing tall, a tiger's gaze holding theirs from a few paces away"
       ],
       "looks": [
-        "muted green field shirts and waterproof jackets each",
-        "quick-dry trekking layers and bucket hats each",
-        "warm wool jackets and scarves in forest tones each"
+        "waterproof jackets and rolled trousers each",
+        "olive field shirts and trekking boots each",
+        "dark rain shells and scarves each"
       ]
     },
     "stream vs. stillness": {
       "locs": [
-        "a mossy riverbank at dawn, a tiger resting beneath a banyan",
-        "a misty jungle stream, a tiger drinking at the water's edge",
-        "a sunlit bamboo forest, a tiger padding along a trail"
+        "a monsoon-dark riverbank, rain hammering the water and silver light on the ripples",
+        "a mist-wrapped jungle at first light, shafts of gold falling through the canopy",
+        "a bamboo forest glowing green, sunlight flickering between the stalks"
       ],
       "poses": [
-        "both sitting on a fallen log, watching the great cat with shining eyes",
-        "both frozen mid-step, then smiling as the big cat glances their way",
-        "both leaning on a tree, completely still, utterly enchanted"
+        "both rooted by the shoreline as the great tiger pads toward them, amber eyes blazing",
+        "both standing tall, a tiger's gaze holding theirs from a few paces away",
+        "both breathless and awestruck, the tiger's stripes melting into the shadows"
       ],
       "looks": [
-        "quick-dry trekking layers and bucket hats each",
-        "warm wool jackets and scarves in forest tones each",
-        "olive rain shells and sturdy boots each"
+        "olive field shirts and trekking boots each",
+        "dark rain shells and scarves each",
+        "quick-dry layers and wide-brim hats each"
       ]
     },
     "howl vs. hush": {
       "locs": [
-        "a snowy forest clearing, a grey wolf standing at the tree line",
-        "a high alpine meadow at dawn, a wolf watching from a ridge",
-        "a frozen lake at blue hour, a wolf trotting along the shore"
+        "a moonlit snowfield, breath frosting in the silver air",
+        "a frozen lake under a sky of drifting aurora",
+        "a pine forest at blue hour, snow glittering like scattered stars"
       ],
       "poses": [
-        "both standing in the snow, hands tucked in their sleeves, watching in awe",
-        "both sitting side by side on a log, smiling as the wild canine watches back",
-        "both crouching slowly, whispering, eyes shining"
+        "both standing in the snow as a grey wolf steps from the trees and holds their gaze, silver eyes glinting",
+        "both kneeling low and still, a wolf approaching with slow, curious steps, close enough to see its breath",
+        "both turning slowly as a pack of wolves drifts past like shadows, the leader pausing to look back at them"
       ],
       "looks": [
         "thick wool coats and fur-trimmed hoods each",
-        "heavy knit sweaters and insulated boots each",
-        "layered fleece and woollen hats each"
+        "heavy parkas and woollen hats each",
+        "long down coats and cosy scarves each"
       ]
     },
     "pack vs. path": {
       "locs": [
-        "a golden autumn valley, a wolf pack crossing the far hillside",
-        "a snowy forest clearing, a grey wolf standing at the tree line",
-        "a high alpine meadow at dawn, a wolf watching from a ridge"
+        "a windswept ridge at dawn, clouds burning pink below",
+        "a moonlit snowfield, breath frosting in the silver air",
+        "a frozen lake under a sky of drifting aurora"
       ],
       "poses": [
-        "both sitting side by side on a log, smiling as the wild canine watches back",
-        "both crouching slowly, whispering, eyes shining",
-        "both walking quietly, pausing to look back at it over their shoulders"
+        "both kneeling low and still, a wolf approaching with slow, curious steps, close enough to see its breath",
+        "both turning slowly as a pack of wolves drifts past like shadows, the leader pausing to look back at them",
+        "both standing beneath the green fire overhead, a wolf lifting its head to the sky beside them"
       ],
       "looks": [
-        "heavy knit sweaters and insulated boots each",
-        "layered fleece and woollen hats each",
-        "long down coats and cosy scarves each"
+        "heavy parkas and woollen hats each",
+        "long down coats and cosy scarves each",
+        "layered fleece and insulated boots each"
       ]
     },
     "gallop vs. grazing": {
       "locs": [
-        "an open prairie at sunrise, a herd of wild horses grazing",
-        "a windswept coastal dune, a horse galloping along the surf",
-        "a golden meadow at sunset, a chestnut horse approaching across the grass"
+        "a wild prairie at sunrise, threads of pale mist rising",
+        "a windswept dune at the sea's edge, surf thundering",
+        "a golden meadow at sunset, the sky ablaze"
       ],
       "poses": [
-        "both standing still, a hand held out, as it steps closer",
-        "both laughing softly as it nuzzles the air beside them",
-        "both stroking its neck gently, eyes shining"
+        "both standing with arms raised as a herd of wild horses thunders past in a golden blur",
+        "both with a hand outstretched as a wild horse steps close and breathes warm air against their palm",
+        "both laughing with joy as a horse gallops straight toward them and swerves at the last moment"
       ],
       "looks": [
         "denim shirts and leather boots each",
@@ -304,14 +304,14 @@
     },
     "herd vs. horizon": {
       "locs": [
-        "a misty valley at dawn, a grey horse standing among the reeds",
-        "an open prairie at sunrise, a herd of wild horses grazing",
-        "a windswept coastal dune, a horse galloping along the surf"
+        "a misty valley at dawn, silver light pooling in the hollows",
+        "a wild prairie at sunrise, threads of pale mist rising",
+        "a windswept dune at the sea's edge, surf thundering"
       ],
       "poses": [
-        "both laughing softly as it nuzzles the air beside them",
-        "both stroking its neck gently, eyes shining",
-        "both walking beside it, a hand trailing along its flank"
+        "both with a hand outstretched as a wild horse steps close and breathes warm air against their palm",
+        "both laughing with joy as a horse gallops straight toward them and swerves at the last moment",
+        "both resting their cheeks against a horse's neck, eyes closed, utterly at peace"
       ],
       "looks": [
         "cotton shirts and riding boots each",
@@ -321,14 +321,14 @@
     },
     "wave vs. leap": {
       "locs": [
-        "open turquoise water at sunrise, dolphins leaping beside a small boat",
-        "a calm bay at golden hour, a dolphin surfacing near the shore",
-        "a sparkling sea, a pod of dolphins riding the bow wave"
+        "a turquoise sea at sunrise, the horizon on fire",
+        "a bioluminescent bay at night, every ripple glowing electric blue",
+        "a sparkling open ocean, sun-shafts plunging into the deep"
       ],
       "poses": [
-        "both laughing with their arms wide as the sea bursts into spray",
-        "both leaning over the side, trailing their fingers in the waves",
-        "both wading in up to their knees, mouths open in delight"
+        "both leaning over the bow, arms wide, as dolphins surge alongside in a spray of diamonds",
+        "both wading in up to their waists, a dolphin surfacing to meet their outstretched hands",
+        "both gasping with joy as a dolphin leaps high and arcs over their heads in a shower of light"
       ],
       "looks": [
         "swimwear and light shirts each",
@@ -338,14 +338,14 @@
     },
     "bow vs. wake": {
       "locs": [
-        "a sheltered lagoon, a dolphin gliding past in the clear shallows",
-        "open turquoise water at sunrise, dolphins leaping beside a small boat",
-        "a calm bay at golden hour, a dolphin surfacing near the shore"
+        "a sheltered lagoon, glass-clear and shimmering",
+        "a turquoise sea at sunrise, the horizon on fire",
+        "a bioluminescent bay at night, every ripple glowing electric blue"
       ],
       "poses": [
-        "both leaning over the side, trailing their fingers in the waves",
-        "both wading in up to their knees, mouths open in delight",
-        "both gasping and grinning as a fin slices past nearby"
+        "both wading in up to their waists, a dolphin surfacing to meet their outstretched hands",
+        "both gasping with joy as a dolphin leaps high and arcs over their heads in a shower of light",
+        "both floating in glowing water, a dolphin gliding past close enough to touch"
       ],
       "looks": [
         "rolled-up linen trousers and salt-stained shirts each",
@@ -355,14 +355,14 @@
     },
     "river vs. rest": {
       "locs": [
-        "a wide salmon river at dawn, a brown bear fishing in the shallows across the water",
-        "a sunlit alpine meadow, a brown bear grazing beyond a stream",
-        "a pine forest at golden hour, a bear ambling along the far shore"
+        "a roaring salmon river at dawn, mist rising as the water glitters",
+        "an autumn mountain valley, birches blazing gold under a clear sky",
+        "a glacier-fed lake in soft morning haze, peaks mirrored in its surface"
       ],
       "poses": [
-        "both standing on the near bank, watching in hushed wonder",
-        "both sitting on a boulder, grinning as the huge animal looks up",
-        "both lowering their voices, eyes wide with delight"
+        "both standing on the bank, thunderstruck, as a huge brown bear rises on its hind legs across the way",
+        "both freezing in awe as the bear looks up from its fishing, eyes meeting theirs",
+        "both holding still, hearts pounding, as a great bear ambles toward the trees"
       ],
       "looks": [
         "waterproof jackets and wading boots each",
@@ -372,14 +372,14 @@
     },
     "gentle vs. giant": {
       "locs": [
-        "a wide waterhole at golden hour, an elephant herd drinking",
-        "a dusty plain at sunrise, a matriarch elephant leading her family",
-        "a river crossing in soft haze, an elephant wading through the shallows"
+        "a dusty plain at golden hour, the air thick with glowing dust",
+        "a mist-covered river at sunrise, silhouettes moving through the haze",
+        "a waterhole under a thunderous orange sky, reflections shimmering"
       ],
       "poses": [
-        "both sitting in the shade of a tree, watching the gentle giants with awe",
-        "both standing quietly, hands over their hearts, as the herd passes",
-        "both smiling softly, a respectful distance away"
+        "both standing in awe as a towering elephant stops just ahead and lifts its trunk toward them",
+        "both overwhelmed by the sight of a matriarch leading her herd, the ground trembling softly beneath their feet",
+        "both hands over their hearts, eyes shining, as a great elephant regards them calmly"
       ],
       "looks": [
         "light safari shirts and sun hats each",
@@ -389,14 +389,14 @@
     },
     "ember vs. meadow": {
       "locs": [
-        "a dewy meadow at dawn, a red fox watching from the tall grass",
-        "an autumn woodland edge, a fox pausing on a fallen log",
-        "a wildflower hillside at golden hour, a fox trotting through the blooms"
+        "a dewy meadow at dawn, mist curling around wildflowers",
+        "an autumn forest glowing amber, leaves drifting down like sparks",
+        "a snow-covered hillside at blue hour, a pale moon rising"
       ],
       "poses": [
-        "both sitting very still, smiling as it tilts its head",
-        "both kneeling low, a hand extended, eyes sparkling",
-        "both laughing quietly, watching it bound away"
+        "both sitting very still as a red fox trots up and sniffs the air at their feet, its eyes bright and bold",
+        "both kneeling, a hand outstretched, as a fox leaps through the air in a fiery arc",
+        "both laughing softly as a curious fox circles them, its tail brushing past their knees"
       ],
       "looks": [
         "cosy knit sweaters and corduroy trousers each",
@@ -406,14 +406,14 @@
     },
     "antler vs. mist": {
       "locs": [
-        "a misty beech wood at dawn, a stag standing among the trees",
-        "a sunlit forest glade, a doe and fawn grazing at the edge",
-        "an autumn heath at sunrise, a red deer calling across the heather"
+        "a misty beech wood at dawn, rays of light slanting through the trunks",
+        "a heather moor at sunrise, the sky streaked with gold",
+        "an autumn forest glade, leaves spiralling in the still air"
       ],
       "poses": [
-        "both standing motionless, amazed, as it lifts its head",
-        "both sitting on the mossy ground, watching with soft smiles",
-        "both whispering with delight, pointing gently into the trees"
+        "both standing motionless as a great stag steps into the clearing, antlers crowned with mist",
+        "both reaching out slowly as a doe lowers her nose to their outstretched hand",
+        "both watching, hearts full, as a stag lifts his head and calls across the valley"
       ],
       "looks": [
         "tweed jackets and woollen scarves each",
@@ -423,14 +423,14 @@
     },
     "dusk vs. feather": {
       "locs": [
-        "a moonlit meadow at dusk, a barn owl perched on a fence post",
-        "a twilight forest, a great horned owl on a bare branch",
-        "a stone wall at blue hour, a snowy owl on the ridge"
+        "a moonlit meadow at dusk, fireflies drifting in the blue air",
+        "a twilight forest, silver mist pooling between the trunks",
+        "a stone ruin at blue hour, ivy glowing in the last light"
       ],
       "poses": [
-        "both standing still, looking up, eyes wide with wonder",
-        "both sitting in the grass, whispering and smiling",
-        "both holding their breath as it turns its head"
+        "both standing still as a barn owl glides out of the dark on silent wings, close enough to feel the rush of its flight",
+        "both looking up, spellbound, as a great horned owl swivels its head and locks eyes with them",
+        "both holding their breath as a snowy owl lands on a post beside them and fixes them with golden eyes"
       ],
       "looks": [
         "wool coats and scarves in dusk tones each",
@@ -440,14 +440,14 @@
     },
     "updraft vs. perch": {
       "locs": [
-        "a high cliff at sunrise, a golden eagle perched on a ledge",
-        "a mountain lake at golden hour, a bald eagle on a pine",
-        "an open ridge in the wind, an eagle soaring overhead"
+        "a high cliff at sunrise, the valley below filled with cloud",
+        "a mountain lake at golden hour, peaks blazing around it",
+        "a storm-edged ridge, sunlight breaking through towering clouds"
       ],
       "poses": [
-        "both standing tall with their arms spread, grinning up at it",
-        "both shielding their eyes, laughing, as the great bird circles",
-        "both with heads tilted back, amazed"
+        "both standing tall on the edge, arms spread, as a golden eagle drops from the sky and wheels around them",
+        "both shielding their eyes, laughing, as a bald eagle skims the surface and lifts away in a spray of silver",
+        "both with heads tilted back, awestruck, as an eagle hangs motionless in the wind above them"
       ],
       "looks": [
         "windproof jackets and hiking boots each",
@@ -457,14 +457,14 @@
     },
     "mighty vs. mild": {
       "locs": [
-        "a misty mountain forest, a silverback gorilla resting among the ferns",
-        "a bamboo thicket on a green slope, a gorilla family feeding",
-        "a cloud-draped hillside clearing, a young gorilla swinging from a vine"
+        "a cloud forest swallowed by mist, ferns dripping with dew",
+        "a bamboo-clad slope glowing emerald in the morning sun",
+        "a high mountain clearing where cloud pours over the ridge like a waterfall"
       ],
       "poses": [
-        "both sitting low and calm, eyes soft, watching in wonder",
-        "both crouched together behind the foliage, smiling in awe",
-        "both keeping their voices low, grinning at the sight"
+        "both sitting low and calm as a silverback gorilla studies them with deep, thoughtful eyes",
+        "both barely breathing, a young gorilla peering at them from the leaves, curious and bold",
+        "both smiling in wonder as a gorilla family settles nearby, the silverback keeping watch"
       ],
       "looks": [
         "waterproof jackets and trekking boots each",
@@ -474,14 +474,14 @@
     },
     "spot vs. shade": {
       "locs": [
-        "a sprawling acacia at dusk, a leopard stretched along a high branch",
-        "a rocky outcrop at sunrise, a leopard watching from the boulders",
-        "a riverside tree at golden hour, a leopard lounging in the fork of a branch"
+        "a twilit acacia plain, the last orange light catching the dust",
+        "a rocky outcrop at sunrise, long shadows and a sea of golden grass",
+        "a moonlit riverside forest, silver light threading the branches"
       ],
       "poses": [
-        "both standing quietly below, gazing up with wonder",
-        "both whispering and pointing gently, delighted",
-        "both sitting very still on the ground, eyes on the spotted cat"
+        "both standing beneath a leopard draped along a branch, its glowing eyes looking right at them",
+        "both transfixed as a leopard slips down from the rocks, spotted coat rippling like liquid gold",
+        "both tilting their heads back in wonder as a leopard watches them from above, tail swaying"
       ],
       "looks": [
         "earthy field shirts and khaki trousers each",
@@ -491,14 +491,14 @@
     },
     "waddle vs. glide": {
       "locs": [
-        "an ice-white shoreline at sunrise, penguins waddling across the snow",
-        "a rocky coast, a penguin colony by the surf",
-        "a pebble beach in soft light, a penguin standing near the water"
+        "an ice-white shoreline at sunrise, the sky glowing pink and violet",
+        "a black-sand beach under a vast cloudy sky, surf crashing",
+        "a glacier's edge in crisp blue light, ice cracking like crystal"
       ],
       "poses": [
-        "both kneeling low, delighted, as the little bird waddles closer",
-        "both laughing, hands over their mouths",
-        "both sitting very still, grinning as it shuffles past"
+        "both kneeling low as a colony of penguins waddles straight up to them, inquisitive and bold",
+        "both laughing out loud as a penguin leaps from the surf and lands in front of them",
+        "both sitting very still as a penguin shuffles up and tugs at a bootlace"
       ],
       "looks": [
         "bright parkas and woolly hats each",
@@ -508,14 +508,14 @@
     },
     "colour vs. canopy": {
       "locs": [
-        "a rainforest clearing, a scarlet macaw perched on a mossy branch",
-        "a canopy walkway above the treetops, macaws gliding by",
-        "a riverbank at morning, macaws in vivid colour on a tree"
+        "a rainforest canopy drenched in sunlight, every leaf dripping with colour",
+        "a misty rainforest clearing at dawn, a waterfall thundering nearby",
+        "a riverbank at golden hour, the jungle glowing green and gold"
       ],
       "poses": [
-        "both gazing up, smiling, as the colour flashes overhead",
-        "both with arms stretched out, laughing, as it settles nearby",
-        "both whispering in delight, pointing up"
+        "both with arms stretched out as a scarlet macaw sweeps down and lands on a forearm in a blaze of red and gold",
+        "both gazing up, laughing, as a pair of macaws spirals overhead, trailing red and blue",
+        "both whispering in delight as a macaw perches close by and tilts its head to study them"
       ],
       "looks": [
         "light cotton shirts and trekking sandals each",
@@ -526,56 +526,56 @@
   },
   "translations": {},
   "locTypes": {
-    "a golden savannah at dusk, a lioness resting in the long grass": "both",
-    "a flat-topped acacia on the plains, a pride of lions dozing in its shade": "outdoor",
-    "a dry riverbed at sunrise, a young male lion walking the far bank": "outdoor",
-    "a rocky kopje at golden hour, a lion surveying the plains from the top": "outdoor",
-    "a misty jungle stream, a tiger drinking at the water's edge": "both",
-    "a sunlit bamboo forest, a tiger padding along a trail": "outdoor",
-    "a snowy taiga clearing, a Siberian tiger crossing a frozen stream": "both",
-    "a mossy riverbank at dawn, a tiger resting beneath a banyan": "outdoor",
-    "a snowy forest clearing, a grey wolf standing at the tree line": "outdoor",
-    "a high alpine meadow at dawn, a wolf watching from a ridge": "outdoor",
-    "a frozen lake at blue hour, a wolf trotting along the shore": "outdoor",
-    "a golden autumn valley, a wolf pack crossing the far hillside": "outdoor",
-    "a wide salmon river at dawn, a brown bear fishing in the shallows across the water": "indoor",
-    "a sunlit alpine meadow, a brown bear grazing beyond a stream": "outdoor",
-    "a pine forest at golden hour, a bear ambling along the far shore": "outdoor",
-    "a wide waterhole at golden hour, an elephant herd drinking": "both",
-    "a dusty plain at sunrise, a matriarch elephant leading her family": "outdoor",
-    "a river crossing in soft haze, an elephant wading through the shallows": "indoor",
-    "a sprawling acacia at dusk, a leopard stretched along a high branch": "both",
-    "a rocky outcrop at sunrise, a leopard watching from the boulders": "both",
-    "a riverside tree at golden hour, a leopard lounging in the fork of a branch": "outdoor",
-    "a misty mountain forest, a silverback gorilla resting among the ferns": "outdoor",
-    "a bamboo thicket on a green slope, a gorilla family feeding": "both",
-    "a cloud-draped hillside clearing, a young gorilla swinging from a vine": "both",
-    "an open prairie at sunrise, a herd of wild horses grazing": "both",
-    "a windswept coastal dune, a horse galloping along the surf": "outdoor",
-    "a golden meadow at sunset, a chestnut horse approaching across the grass": "outdoor",
-    "a misty valley at dawn, a grey horse standing among the reeds": "outdoor",
-    "a dewy meadow at dawn, a red fox watching from the tall grass": "outdoor",
-    "an autumn woodland edge, a fox pausing on a fallen log": "both",
-    "a wildflower hillside at golden hour, a fox trotting through the blooms": "both",
-    "a misty beech wood at dawn, a stag standing among the trees": "both",
-    "a sunlit forest glade, a doe and fawn grazing at the edge": "outdoor",
-    "an autumn heath at sunrise, a red deer calling across the heather": "both",
-    "a moonlit meadow at dusk, a barn owl perched on a fence post": "indoor",
-    "a twilight forest, a great horned owl on a bare branch": "indoor",
-    "a stone wall at blue hour, a snowy owl on the ridge": "outdoor",
-    "open turquoise water at sunrise, dolphins leaping beside a small boat": "both",
-    "a calm bay at golden hour, a dolphin surfacing near the shore": "both",
-    "a sparkling sea, a pod of dolphins riding the bow wave": "outdoor",
-    "a sheltered lagoon, a dolphin gliding past in the clear shallows": "indoor",
-    "a high cliff at sunrise, a golden eagle perched on a ledge": "outdoor",
-    "a mountain lake at golden hour, a bald eagle on a pine": "outdoor",
-    "an open ridge in the wind, an eagle soaring overhead": "outdoor",
-    "an ice-white shoreline at sunrise, penguins waddling across the snow": "both",
-    "a rocky coast, a penguin colony by the surf": "outdoor",
-    "a pebble beach in soft light, a penguin standing near the water": "outdoor",
-    "a rainforest clearing, a scarlet macaw perched on a mossy branch": "outdoor",
-    "a canopy walkway above the treetops, macaws gliding by": "both",
-    "a riverbank at morning, macaws in vivid colour on a tree": "outdoor"
+    "a burning-gold savannah at dusk, the grass glowing like embers under a vast sky": "outdoor",
+    "a dry riverbed at sunrise, mist rising as the plains turn copper": "outdoor",
+    "a lone acacia silhouetted against a tangerine sunset, dust drifting in the light": "both",
+    "a storm-lit plain, towering clouds split by shafts of golden light": "outdoor",
+    "a mist-wrapped jungle at first light, shafts of gold falling through the canopy": "both",
+    "a bamboo forest glowing green, sunlight flickering between the stalks": "outdoor",
+    "a frozen taiga at dawn, breath hanging in the freezing air": "both",
+    "a monsoon-dark riverbank, rain hammering the water and silver light on the ripples": "outdoor",
+    "a moonlit snowfield, breath frosting in the silver air": "outdoor",
+    "a frozen lake under a sky of drifting aurora": "outdoor",
+    "a pine forest at blue hour, snow glittering like scattered stars": "outdoor",
+    "a windswept ridge at dawn, clouds burning pink below": "outdoor",
+    "a roaring salmon river at dawn, mist rising as the water glitters": "outdoor",
+    "an autumn mountain valley, birches blazing gold under a clear sky": "outdoor",
+    "a glacier-fed lake in soft morning haze, peaks mirrored in its surface": "outdoor",
+    "a dusty plain at golden hour, the air thick with glowing dust": "outdoor",
+    "a mist-covered river at sunrise, silhouettes moving through the haze": "outdoor",
+    "a waterhole under a thunderous orange sky, reflections shimmering": "outdoor",
+    "a twilit acacia plain, the last orange light catching the dust": "outdoor",
+    "a rocky outcrop at sunrise, long shadows and a sea of golden grass": "outdoor",
+    "a moonlit riverside forest, silver light threading the branches": "outdoor",
+    "a cloud forest swallowed by mist, ferns dripping with dew": "outdoor",
+    "a bamboo-clad slope glowing emerald in the morning sun": "both",
+    "a high mountain clearing where cloud pours over the ridge like a waterfall": "outdoor",
+    "a wild prairie at sunrise, threads of pale mist rising": "both",
+    "a windswept dune at the sea's edge, surf thundering": "outdoor",
+    "a golden meadow at sunset, the sky ablaze": "outdoor",
+    "a misty valley at dawn, silver light pooling in the hollows": "outdoor",
+    "a dewy meadow at dawn, mist curling around wildflowers": "outdoor",
+    "an autumn forest glowing amber, leaves drifting down like sparks": "outdoor",
+    "a snow-covered hillside at blue hour, a pale moon rising": "both",
+    "a misty beech wood at dawn, rays of light slanting through the trunks": "both",
+    "a heather moor at sunrise, the sky streaked with gold": "outdoor",
+    "an autumn forest glade, leaves spiralling in the still air": "outdoor",
+    "a moonlit meadow at dusk, fireflies drifting in the blue air": "outdoor",
+    "a twilight forest, silver mist pooling between the trunks": "outdoor",
+    "a stone ruin at blue hour, ivy glowing in the last light": "both",
+    "a turquoise sea at sunrise, the horizon on fire": "outdoor",
+    "a bioluminescent bay at night, every ripple glowing electric blue": "both",
+    "a sparkling open ocean, sun-shafts plunging into the deep": "outdoor",
+    "a sheltered lagoon, glass-clear and shimmering": "both",
+    "a high cliff at sunrise, the valley below filled with cloud": "outdoor",
+    "a mountain lake at golden hour, peaks blazing around it": "outdoor",
+    "a storm-edged ridge, sunlight breaking through towering clouds": "outdoor",
+    "an ice-white shoreline at sunrise, the sky glowing pink and violet": "outdoor",
+    "a black-sand beach under a vast cloudy sky, surf crashing": "outdoor",
+    "a glacier's edge in crisp blue light, ice cracking like crystal": "outdoor",
+    "a rainforest canopy drenched in sunlight, every leaf dripping with colour": "outdoor",
+    "a misty rainforest clearing at dawn, a waterfall thundering nearby": "outdoor",
+    "a riverbank at golden hour, the jungle glowing green and gold": "outdoor"
   },
   "connectors": [
     "in",
